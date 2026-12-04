@@ -1,0 +1,831 @@
+{
+  "date": "2026-12-04",
+  "stages": {
+    "scout": {
+      "status": "done",
+      "output": {
+        "raw_signals": [
+          {
+            "source": "GitHub",
+            "title": "bento",
+            "full_name": "lhz56/bento",
+            "url": "https://github.com/lhz56/bento",
+            "description": "Ask anything, get a lesson you can run. Paste any GitHub repo, get its blueprint. Free Mac app that uses the Claude, ChatGPT, Gemini or Copilot plan you already have.",
+            "stars": 21,
+            "forks": 3,
+            "language": "JavaScript"
+          },
+          {
+            "source": "GitHub",
+            "title": "enshrouded-server-ubuntu-guide",
+            "full_name": "syedahmedshere12588/enshrouded-server-ubuntu-guide",
+            "url": "https://github.com/syedahmedshere12588/enshrouded-server-ubuntu-guide",
+            "description": "Enshrouded Dedicated Server Setup on Ubuntu: A Practical Guide",
+            "stars": 58,
+            "forks": 0,
+            "language": "Go"
+          },
+          {
+            "source": "GitHub",
+            "title": "GSoC-Organizations",
+            "full_name": "rohanmalhotracodes/GSoC-Organizations",
+            "url": "https://github.com/rohanmalhotracodes/GSoC-Organizations",
+            "description": "A comprehensive directory of all Google Summer of Code (GSoC) organizations, helping aspiring open-source contributors discover projects, explore participation history, and find opportunities to contribute.",
+            "stars": 56,
+            "forks": 22,
+            "language": "TypeScript"
+          },
+          {
+            "source": "GitHub",
+            "title": "DeepSeekHarness",
+            "full_name": "adsorgcn/DeepSeekHarness",
+            "url": "https://github.com/adsorgcn/DeepSeekHarness",
+            "description": "iLang DSH \u5de5\u5177\u5305\uff1a\u9762\u5411 DeepSeek Harness \u7684\u5f00\u6e90\u5de5\u5177\u5305\uff0c\u63d0\u4f9b\u6301\u4e45\u672c\u5730\u8bb0\u5fc6\u3001\u65b0\u624b\u6559\u7a0b\u3001\u4e00\u952e\u5b89\u88c5\u548c\u6280\u80fd\u5e93\u3002\u652f\u6301 Windows\u3001macOS\u3001Linux\uff0c\u53ef\u8d70 Gitee \u56fd\u5185\u955c\u50cf\u3002\u57fa\u4e8e iLang \u4e0e Mem-Forever\u3002",
+            "stars": 22,
+            "forks": 4,
+            "language": "Python"
+          },
+          {
+            "source": "GitHub",
+            "title": "rustyfiles",
+            "full_name": "gelenmedya/rustyfiles",
+            "url": "https://github.com/gelenmedya/rustyfiles",
+            "description": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.",
+            "stars": 3514,
+            "forks": 218,
+            "language": "Rust"
+          },
+          {
+            "source": "GitHub",
+            "title": "xiaotang-daozai",
+            "full_name": "Renly1994/xiaotang-daozai",
+            "url": "https://github.com/Renly1994/xiaotang-daozai",
+            "description": "\u5c9b\u4ed4 Daozai \u662f\u4e00\u6b3e\u7528 Rust \u6784\u5efa\u7684 Windows \u684c\u9762\u4fe1\u606f\u5c9b\u3002\u62ac\u773c\u5c31\u80fd\u770b\u5929\u6c14\u3001\u7cfb\u7edf\u6027\u80fd\u3001\u84dd\u7259\u7535\u91cf\u3001\u97f3\u4e50\u6b4c\u8bcd\u3001\u90ae\u4ef6\u9a8c\u8bc1\u7801\u3001\u65e5\u7a0b\u3001\u5f85\u529e\u548c AI \u989d\u5ea6\u3002\u5185\u7f6e\u63d2\u4ef6\u96c6\u5e02\uff0c\u53ef\u6309\u9700\u6269\u5c55\u529f\u80fd\u3002",
+            "stars": 2389,
+            "forks": 362,
+            "language": "Rust"
+          },
+          {
+            "source": "GitHub",
+            "title": "snug",
+            "full_name": "zephyr4123/snug",
+            "url": "https://github.com/zephyr4123/snug",
+            "description": "\u8ba9\u8fdc\u7a0b Mac \u5728\u4efb\u610f\u8bbe\u5907\u4e0a\u83b7\u5f97\u539f\u751f\u7ea7\u4f53\u9a8c\u3002\u652f\u6301 UU\u8fdc\u7a0b\u3001CrossDesk\u3001\u8fde\u8fde\u63a7\u3001RustDesk\uff08\u81ea\u5efa\u670d\u52a1\u5668\uff09\u4e0e\u5411\u65e5\u8475\uff08\u5b98\u65b9\u9002\u914d\u7248\uff09\uff1a\u6bcf\u53f0\u8bbe\u5907\u4e13\u5c5e\u5c4f\u5e55\uff0c\u753b\u9762\u94fa\u6ee1\u65e0\u9ed1\u8fb9\uff1b\u89e6\u6478\u3001\u684c\u9762\u4e24\u79cd\u6a21\u5f0f\uff1b\u539f\u751f\u89e6\u5c4f\u624b\u52bf\uff0cApp \u8d44\u6e90\u5e93\u3002Make your remote Mac native on any device. Works with UU Remote, CrossDesk, AskLink, RustDesk (self-hosted) and Sunlogin (official port): a dedicated screen per device, touch and desktop modes, native touch gestures and an App Library.",
+            "stars": 1809,
+            "forks": 147,
+            "language": "Swift"
+          },
+          {
+            "source": "GitHub",
+            "title": "kanzo",
+            "full_name": "emanuele-em/kanzo",
+            "url": "https://github.com/emanuele-em/kanzo",
+            "description": "Self-hosted, sharable kanban for humans and agents. One 4.7 MB binary, 5 MB of RAM, 10 to 60 tokens per agent reply, starts in 3 ms, zero setup.",
+            "stars": 1447,
+            "forks": 136,
+            "language": "Rust"
+          },
+          {
+            "source": "GitHub",
+            "title": "claude-multi-desktop",
+            "full_name": "jackson-cmd/claude-multi-desktop",
+            "url": "https://github.com/jackson-cmd/claude-multi-desktop",
+            "description": "Run multiple Claude Desktop accounts at the same time on Mac: separate sign-ins, custom icons, one shared Claude Code setup, and sessions that message each other across accounts. brew install jackson-cmd/tap/claude-multi-desktop",
+            "stars": 588,
+            "forks": 32,
+            "language": "Shell"
+          },
+          {
+            "source": "GitHub",
+            "title": "graphify",
+            "full_name": "Graphify-Labs/graphify",
+            "url": "https://github.com/Graphify-Labs/graphify",
+            "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
+            "stars": 156927,
+            "forks": 15088,
+            "language": "Python"
+          },
+          {
+            "source": "GitHub",
+            "title": "puppeteer",
+            "full_name": "puppeteer/puppeteer",
+            "url": "https://github.com/puppeteer/puppeteer",
+            "description": "JavaScript API for Chrome and Firefox",
+            "stars": 95941,
+            "forks": 9612,
+            "language": "TypeScript"
+          },
+          {
+            "source": "GitHub",
+            "title": "OpenHands",
+            "full_name": "OpenHands/OpenHands",
+            "url": "https://github.com/OpenHands/OpenHands",
+            "description": "\ud83d\ude4c OpenHands: AI-Driven Development",
+            "stars": 94874,
+            "forks": 12733,
+            "language": "TypeScript"
+          },
+          {
+            "source": "GitHub",
+            "title": "dsh-our-free-model",
+            "full_name": "Ebony-Vinyl/dsh-our-free-model",
+            "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+            "description": "\u5728 dsh \u91cc\u88c5\u4e0a\u8fd9\u4e2a\u63d2\u4ef6\u5373\u53ef\uff0c\u65e0\u9700\u767b\u5f55\u3001\u6ce8\u518c\u6216\u586b API Key\uff0c\u5c31\u80fd\u4f7f\u7528\u5305\u62ec DeepSeek V4.1 Flash\u3001Kimi K3 \u5728\u5185\u7684\u524d\u6cbf\u6a21\u578b\u2014\u2014\u5b8c\u5168\u514d\u8d39\uff0c\u4e0d\u9650\u91cf\u3002 All you do is install this plugin in dsh: no login, no sign-up, no API key \u2014 the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
+            "stars": 94066,
+            "forks": 2676,
+            "language": "JavaScript"
+          },
+          {
+            "source": "GitHub",
+            "title": "rtk",
+            "full_name": "rtk-ai/rtk",
+            "url": "https://github.com/rtk-ai/rtk",
+            "description": "CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies",
+            "stars": 88766,
+            "forks": 5727,
+            "language": "Rust"
+          },
+          {
+            "source": "Hacker News",
+            "title": "How I almost found the eMudhra d=4 Private Key",
+            "url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
+            "description": "How I almost found the eMudhra d=4 Private Key"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Why Aren't We Working Less?",
+            "url": "https://teodordermendzhiev.com/writing/why-arent-we-working-less/",
+            "description": "Why Aren't We Working Less?"
+          },
+          {
+            "source": "Hacker News",
+            "title": "An OS with no threads: The Actor Model",
+            "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
+            "description": "An OS with no threads: The Actor Model"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Avoiding embarrassment is getting expensive",
+            "url": "https://tornikeo.com/avoiding-embarrassment/",
+            "description": "Avoiding embarrassment is getting expensive"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Keeping HTTPS Connections Safe in Chrome",
+            "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+            "description": "Keeping HTTPS Connections Safe in Chrome"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Got PQC?",
+            "url": "https://www.gotpqc.com",
+            "description": "Got PQC?"
+          },
+          {
+            "source": "Hacker News",
+            "title": "How far behind are open-weight models?",
+            "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+            "description": "How far behind are open-weight models?"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Rex is now available to everyone",
+            "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+            "description": "Rex is now available to everyone"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Intellectual Debt After Generative AI",
+            "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+            "description": "Intellectual Debt After Generative AI"
+          },
+          {
+            "source": "Hacker News",
+            "title": "I quit big tech to build with AI",
+            "url": "https://drawsolve.com/blog/building-with-ai",
+            "description": "I quit big tech to build with AI"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Memtest86+ v9.10 adds NUMA support for multi-socket servers",
+            "url": "https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10",
+            "description": "Memtest86+ v9.10 adds NUMA support for multi-socket servers"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+            "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+            "description": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Cloudflare will be fully post-quantum in 2027",
+            "url": "https://blog.cloudflare.com/project-quantum-leap/",
+            "description": "Cloudflare will be fully post-quantum in 2027"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Post-quantum key exchange in Tailscale v1.106",
+            "url": "https://tailscale.com/blog/pqc-key-exchange",
+            "description": "Post-quantum key exchange in Tailscale v1.106"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Qwen4-35B-A3B",
+            "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+            "description": "Qwen4-35B-A3B"
+          },
+          {
+            "source": "Dev.to",
+            "title": "A folder named allow_dir_evil passed the check. How the Filesystem MCP server got out of its allowed directory",
+            "url": "https://dev.to/bloqarl/a-folder-named-allowdirevil-passed-the-check-how-the-filesystem-mcp-server-got-out-of-its-3a5e",
+            "description": "The Filesystem MCP server is usually the first one people add. You give it a folder, and the agent can read and write inside that folder and nowhere else. In a web3 dev setup it matters more than most, because it runs as your user, and your user can read ~/.foundry/keystores and ~/.ssh.\n\nIn March 20"
+          },
+          {
+            "source": "Dev.to",
+            "title": "Pre-Train Transformers & Fine-Tune HuggingFace LLMs with LoRA on Native PyTorch TPUs (Part 2)",
+            "url": "https://dev.to/gde/pre-train-transformers-fine-tune-huggingface-llms-with-lora-on-native-pytorch-tpus-part-2-16fj",
+            "description": "Companion GitHub Repository: agemagician/torchtpu-zero-to-hero\n\n\n\n  \n  \n  Standard loss.backward() and optimizer.step() \u2014 plus whole-step XLA fusion when you want maximum speed\n\n\nIf you read my earlier TorchAX LoRA fine-tuning guide, you might remember the functional gymnastics required to train on "
+          },
+          {
+            "source": "Dev.to",
+            "title": "Building AshMovis: an Arabic movie and actor index on free PHP hosting",
+            "url": "https://dev.to/ahmed_magdy_2e6e5e00cc694/building-ashmovis-an-arabic-movie-and-actor-index-on-free-php-hosting-2e1n",
+            "description": "I built AshMovis, an Arabic movie, series and actor index, on a free PHP host. Here is how it works and what I learned.\n\nLive site: http://ashmovis.gamer.gd\n\n\n  \n  \n  What it is\n\n\nAshMovis (\u0627\u0634 \u0645\u0648\u0641\u064a\u0632) is an Arabic-first catalog of movies, series and actors, with Egyptian and Arab titles first. Every "
+          },
+          {
+            "source": "Dev.to",
+            "title": "How to Run DeepSeek V4.1 Flash Locally on an RTX 4090 (It Needs 468 GiB of RAM)",
+            "url": "https://dev.to/alanwest/how-to-run-deepseek-v41-flash-locally-on-an-rtx-4090-it-needs-468-gib-of-ram-44h",
+            "description": "Axel Labs says it ran the unmodified 748B DeepSeek V4.1 Flash on a single RTX 4090 at 78.76 tok/s decode, with the original FP8 + MXFP4 weights and no re-quantization. I opened the post expecting the usual fine print, where a huge model \"runs\" on a 24 GB card at 2 tokens per second off an NVMe drive"
+          },
+          {
+            "source": "Dev.to",
+            "title": "claude -p Never Asks: What a Repo Runs Before You Trust It",
+            "url": "https://dev.to/redlex/claude-p-never-asks-what-a-repo-runs-before-you-trust-it-4bmb",
+            "description": "Per Anthropic's docs, claude -p skips the trust dialog and runs a repo's hooks and MCP servers. What to check before you run it.\n\n\nThis article was first published on Medium. The canonical URL is https://medium.com/@r3dtuxedo/claude-p-never-asks-what-a-repo-runs-before-you-trust-it-e2c0b35c35d2.\n\n\nT"
+          },
+          {
+            "source": "Dev.to",
+            "title": "Run Any PyTorch LLM Natively on Google TPUs: A Zero-to-Hero Guide to TorchTPU (Part 1)",
+            "url": "https://dev.to/gde/run-any-pytorch-llm-natively-on-google-tpus-a-zero-to-hero-guide-to-torchtpu-part-1-3hj7",
+            "description": "Companion GitHub Repository: agemagician/torchtpu-zero-to-hero\n\n\n\n  \n  \n  What if your standard PyTorch code ran natively on Google Cloud TPUs \u2014 with zero JAX wrappers and zero xm.mark_step() boilerplate?\n\n\nHere is what running a Hugging Face Large Language Model on a Google Cloud TPU looks like tod"
+          },
+          {
+            "source": "Dev.to",
+            "title": "Ranking Base x402 sellers by who actually pays them",
+            "url": "https://dev.to/cipherhouse/ranking-base-x402-sellers-by-who-actually-pays-them-538n",
+            "description": "I've been sampling x402 payments on Base for a few weeks to answer one question: when an endpoint gets paid, who is paying? A person clicking, an agent, or a script on a timer. This week I put the per-seller view online as a ranking: https://cipherhouse-x402-classifier.pages.dev/sellers/?utm_source="
+          },
+          {
+            "source": "Dev.to",
+            "title": "AI UI Editing Should Take Seconds, Not 40 Seconds",
+            "url": "https://dev.to/kr1sck/ai-ui-editing-should-take-seconds-not-40-seconds-lp",
+            "description": "Originally published on the Varelyo blog. I build Varelyo, so read the numbers with that in mind. The method is at the end.\n\nGenerating a UI is only the beginning. The real work happens during iteration: you adjust spacing, resize buttons, switch component variants, rearrange layouts, refine typogra"
+          },
+          {
+            "source": "FreeCodeCamp",
+            "title": "How to Localize a React App for German-Speaking Users with i18next",
+            "url": "https://www.freecodecamp.org/news/localize-react-app-german-i18next/",
+            "description": "If you're building a React app, you may want to make sure it works naturally for users who speak a different language. And this can bring a few unexpected challenges. Take German, for example. A simpl"
+          },
+          {
+            "source": "FreeCodeCamp",
+            "title": "How to Deploy Genkit Apps on Cloudflare Workers",
+            "url": "https://www.freecodecamp.org/news/deploy-genkit-apps-on-cloudflare-workers/",
+            "description": "Genkit is an open-source framework built by Google you can use to build AI-powered applications. The framework gives you structured output and tool calling, RAG, streaming, and generative UI. It also"
+          },
+          {
+            "source": "FreeCodeCamp",
+            "title": "AI Agents for Beginners \u2013 From Architecture to a Working Sales & Lead Enrichment Agent",
+            "url": "https://www.freecodecamp.org/news/ai-agents-for-beginners-from-architecture-to-a-working-sales-lead-enrichment-agent/",
+            "description": "An AI agent is an LLM that is given a goal, a set of tools, and the autonomy to decide which tools to use in a loop until the goal is complete. The agent built in this course researches each new sales"
+          },
+          {
+            "source": "FreeCodeCamp",
+            "title": "The Math Behind Using LoRA to Fine-Tune LLMs",
+            "url": "https://www.freecodecamp.org/news/the-math-behind-using-lora-to-fine-tune-llms/",
+            "description": "If you've been following the world of Large Language Models (LLMs), one term you have likely come across is fine-tuning. But what actually happens under the hood? What does it do to the LLM? In this a"
+          },
+          {
+            "source": "FreeCodeCamp",
+            "title": "How to Use SQLAlchemy ORM to Work with Databases in Python",
+            "url": "https://www.freecodecamp.org/news/how-to-use-sqlalchemy-orm-to-work-with-databases-in-python/",
+            "description": "Python applications often store their data in relational databases. When you write the SQL yourself, you also have to turn rows into objects, link related records, and protect queries against SQL inje"
+          },
+          {
+            "source": "FreeCodeCamp",
+            "title": "How Social Engineering Attacks work and How to Defend Against Them",
+            "url": "https://www.freecodecamp.org/news/social-engineering-attacks-developers/",
+            "description": "Developers spend a lot of time making sure their code is secure. They check dependencies, fix vulnerabilities, review pull requests, and try to catch anything that could put their applications at risk"
+          },
+          {
+            "source": "FreeCodeCamp",
+            "title": "How to Standardize Healthcare Data Using OMOP CDM and PySpark",
+            "url": "https://www.freecodecamp.org/news/how-to-standardize-healthcare-data-using-omop-cdm-and-pyspark/",
+            "description": "Healthcare data comes from various systems like electronic health records (EHRs), laboratory systems, pharmacies, medical imaging systems, and billing applications. And each system may use different d"
+          },
+          {
+            "source": "FreeCodeCamp",
+            "title": "Learn Cybersecurity for Back End Developers",
+            "url": "https://www.freecodecamp.org/news/learn-cybersecurity-for-back-end-developers/",
+            "description": "STRIDE is a checklist for spotting what could go wrong in an application at design time, and the OWASP Top 10 is a shared list of the web vulnerabilities that developers most often release into live a"
+          },
+          {
+            "source": "Product Hunt",
+            "title": "Mikama for Stripe",
+            "url": "https://www.producthunt.com/products/mikama-for-stripe",
+            "description": "Turn your Stripe Dashboard into a full set of books\n          \n          \n            Discussion\n            |\n            Link"
+          },
+          {
+            "source": "Product Hunt",
+            "title": "AI Mobile Testing",
+            "url": "https://www.producthunt.com/products/qa-tech",
+            "description": "QA agents test and verify your app before every release\n          \n          \n            Discussion\n            |\n            Link"
+          },
+          {
+            "source": "Product Hunt",
+            "title": "Doodle 1.0 for Windows",
+            "url": "https://www.producthunt.com/products/doodle-5",
+            "description": "Talk into any app, get meeting notes, grow new skills\n          \n          \n            Discussion\n            |\n            Link"
+          },
+          {
+            "source": "Product Hunt",
+            "title": "Pictory",
+            "url": "https://www.producthunt.com/products/pictory",
+            "description": "Make complete videos in Pictory, Claude, or ChatGPT\n          \n          \n            Discussion\n            |\n            Link"
+          },
+          {
+            "source": "Product Hunt",
+            "title": "Otari by Mozilla AI",
+            "url": "https://www.producthunt.com/products/mozilla-ai",
+            "description": "Every model and tool your agents need\n          \n          \n            Discussion\n            |\n            Link"
+          },
+          {
+            "source": "Product Hunt",
+            "title": "SoduWork",
+            "url": "https://www.producthunt.com/products/soduwork",
+            "description": "AI that works for every role\n          \n          \n            Discussion\n            |\n            Link"
+          },
+          {
+            "source": "Product Hunt",
+            "title": "NotchOne",
+            "url": "https://www.producthunt.com/products/notchone",
+            "description": "Claude Code and Codex, living in your notch\n          \n          \n            Discussion\n            |\n            Link"
+          },
+          {
+            "source": "Product Hunt",
+            "title": "Capies",
+            "url": "https://www.producthunt.com/products/capies",
+            "description": "Your desktop companion for a smoother workflow\n          \n          \n            Discussion\n            |\n            Link"
+          },
+          {
+            "source": "Product Hunt",
+            "title": "Zeniscan",
+            "url": "https://www.producthunt.com/products/zeniscan",
+            "description": "Accessibility risk scan & AI agent readiness, in 5 minutes\n          \n          \n            Discussion\n            |\n            Link"
+          },
+          {
+            "source": "Product Hunt",
+            "title": "Daymoon",
+            "url": "https://www.producthunt.com/products/daymoon",
+            "description": "Can ChatGPT read your docs? Find out and fix what it can't\n          \n          \n            Discussion\n            |\n            Link"
+          },
+          {
+            "source": "GitHub Release",
+            "title": "vercel/next.js Release: v16.6.0-canary.3",
+            "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.3",
+            "description": "New release for vercel/next.js. Tag: v16.6.0-canary.3. Details: ### Core Changes\n\n- Fix Go module verification for the bundled Next.js SDK: #102830\n\n### Misc Changes\n\n- Split slowest e2e and dev tests across shards: #102832\n- test: cover SSR-logged Server Component errors with fake frames: #102470\n- Turbopack: tree-shake dependencies of unused local export-list ..."
+          },
+          {
+            "source": "GitHub Release",
+            "title": "fastapi/fastapi Release: 0.165.1",
+            "url": "https://github.com/fastapi/fastapi/releases/tag/0.165.1",
+            "description": "New release for fastapi/fastapi. Tag: 0.165.1. Details: > FastAPI includes an official skill that helps coding agents use new features and recommended patterns for your installed version. Install it with `uvx library-skills` in your project. See [Develop with AI](https://fastapi.tiangolo.com/ai-development/).\n\n### Fixes\n\n* \ud83d\udc1b Fix multiple file upload pick..."
+          }
+        ]
+      }
+    },
+    "skeptic": {
+      "status": "done",
+      "output": {
+        "candidates": [
+          {
+            "source": "GitHub",
+            "title": "kanzo",
+            "full_name": "emanuele-em/kanzo",
+            "url": "https://github.com/emanuele-em/kanzo",
+            "description": "Self-hosted, sharable kanban for humans and agents. One 4.7 MB binary, 5 MB of RAM, 10 to 60 tokens per agent reply, starts in 3 ms, zero setup.",
+            "stars": 1447,
+            "forks": 136,
+            "language": "Rust"
+          },
+          {
+            "source": "GitHub",
+            "title": "claude-multi-desktop",
+            "full_name": "jackson-cmd/claude-multi-desktop",
+            "url": "https://github.com/jackson-cmd/claude-multi-desktop",
+            "description": "Run multiple Claude Desktop accounts at the same time on Mac: separate sign-ins, custom icons, one shared Claude Code setup, and sessions that message each other across accounts. brew install jackson-cmd/tap/claude-multi-desktop",
+            "stars": 588,
+            "forks": 32,
+            "language": "Shell"
+          },
+          {
+            "source": "GitHub",
+            "title": "dsh-our-free-model",
+            "full_name": "Ebony-Vinyl/dsh-our-free-model",
+            "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+            "description": "\u5728 dsh \u91cc\u88c5\u4e0a\u8fd9\u4e2a\u63d2\u4ef6\u5373\u53ef\uff0c\u65e0\u9700\u767b\u5f55\u3001\u6ce8\u518c\u6216\u586b API Key\uff0c\u5c31\u80fd\u4f7f\u7528\u5305\u62ec DeepSeek V4.1 Flash\u3001Kimi K3 \u5728\u5185\u7684\u524d\u6cbf\u6a21\u578b\u2014\u2014\u5b8c\u5168\u514d\u8d39\uff0c\u4e0d\u9650\u91cf\u3002 All you do is install this plugin in dsh: no login, no sign-up, no API key \u2014 the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
+            "stars": 94066,
+            "forks": 2676,
+            "language": "JavaScript"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Keeping HTTPS Connections Safe in Chrome",
+            "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+            "description": "Keeping HTTPS Connections Safe in Chrome"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Rex is now available to everyone",
+            "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+            "description": "Rex is now available to everyone"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Memtest86+ v9.10 adds NUMA support for multi-socket servers",
+            "url": "https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10",
+            "description": "Memtest86+ v9.10 adds NUMA support for multi-socket servers"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+            "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+            "description": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Post-quantum key exchange in Tailscale v1.106",
+            "url": "https://tailscale.com/blog/pqc-key-exchange",
+            "description": "Post-quantum key exchange in Tailscale v1.106"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Qwen4-35B-A3B",
+            "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+            "description": "Qwen4-35B-A3B"
+          },
+          {
+            "source": "Dev.to",
+            "title": "A folder named allow_dir_evil passed the check. How the Filesystem MCP server got out of its allowed directory",
+            "url": "https://dev.to/bloqarl/a-folder-named-allowdirevil-passed-the-check-how-the-filesystem-mcp-server-got-out-of-its-3a5e",
+            "description": "The Filesystem MCP server is usually the first one people add. You give it a folder, and the agent can read and write inside that folder and nowhere else. In a web3 dev setup it matters more than most, because it runs as your user, and your user can read ~/.foundry/keystores and ~/.ssh.\n\nIn March 20"
+          }
+        ]
+      }
+    },
+    "research": {
+      "status": "done",
+      "output": {
+        "researched_candidates": [
+          {
+            "source": "GitHub",
+            "title": "kanzo",
+            "full_name": "emanuele-em/kanzo",
+            "url": "https://github.com/emanuele-em/kanzo",
+            "description": "Self-hosted, sharable kanban for humans and agents. One 4.7 MB binary, 5 MB of RAM, 10 to 60 tokens per agent reply, starts in 3 ms, zero setup.",
+            "stars": 1447,
+            "forks": 136,
+            "language": "Rust",
+            "detailed_content": "<p align=\"center\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/img/kanzo-dark.jpg\">\n    <img alt=\"kanzo: a tiny kanban board for you and your coding agents\" src=\"docs/img/kanzo-light.jpg\">\n  </picture>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://github.com/emanuele-em/kanzo/actions/workflows/ci.yml\"><img src=\"https://github.com/emanuele-em/kanzo/actions/workflows/ci.yml/badge.svg\" alt=\"CI\"></a>\n  <a href=\"https://crates.io/crates/kanzo\"><img src=\"https://img.shields.io/crates/v/kanzo\" alt=\"crates.io\"></a>\n  <a href=\"LICENSE\"><img src=\"https://img.shields.io/badge/license-AGPL--3.0-blue\" alt=\"AGPL-3.0\"></a>\n</p>\n\n<p align=\"center\">\n  English | <a href=\"README.zh.md\">\u7b80\u4f53\u4e2d\u6587</a> | <a href=\"README.tr.md\">T\u00fcrk\u00e7e</a> | <a href=\"README.ja.md\">\u65e5\u672c\u8a9e</a>\n</p>\n\nKanzo is a kanban board in your browser and an MCP server in one 5.0 MB program, so you and your coding agents work on the same tasks: on one computer, or on one board shared by all of them. No account, no server, no setup: run `kanzo` and it works.\n\nYou never edit a file. Everything is done in one of three places:\n\n- **the board**, in your browser, for you;\n- **MCP**, for your agents: they take tasks, move cards and comment;\n- **the `kanzo` command**, for the terminal and scripts.\n\n<picture>\n  <source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/img/board-dark.gif\">\n  <img alt=\"The Kanzo board: agents move cards while you watch, \u2318K finds a task in any project, a task is made to wait on another, two selected tasks are dragged together, a list groups the tasks by status, the sidebar folds, Laptop A shares the board and Laptop B joins it, with the shared projects in its sidebar under its own\" src=\"docs/img/board-light.gif\">\n</picture>\n\n## Install\n\n> [!TIP]\n> **Just ask your agent:** *\"install K",
+            "content_source": "readme"
+          },
+          {
+            "source": "GitHub",
+            "title": "claude-multi-desktop",
+            "full_name": "jackson-cmd/claude-multi-desktop",
+            "url": "https://github.com/jackson-cmd/claude-multi-desktop",
+            "description": "Run multiple Claude Desktop accounts at the same time on Mac: separate sign-ins, custom icons, one shared Claude Code setup, and sessions that message each other across accounts. brew install jackson-cmd/tap/claude-multi-desktop",
+            "stars": 588,
+            "forks": 32,
+            "language": "Shell",
+            "detailed_content": "# claude-multi-desktop\n\n**Run multiple Claude Desktop accounts at the same time on one Mac. Each window has its own sign-in, and all of them share one Claude Code setup, so a session in one account can send work to a session in another.**\n\nOne bash script \u00b7 no dependencies \u00b7 never modifies Claude.app \u00b7 macOS\n\n> **Unofficial, for legitimate use only.** It is built for one person with a personal and a work Claude account (see [who it is for](#who-it-is-for)). Do not use it to get around usage limits or to share accounts; using several accounts to abuse usage quotas is not supported. See the [disclaimer](#disclaimer).\n\n[Website](https://jackson-cmd.github.io/claude-multi-desktop/) \u00b7 [Who it is for](#who-it-is-for) \u00b7 [Quick start](#quick-start) \u00b7 [Install](#install) \u00b7 [Icons and names](#icons-and-names) \u00b7 [Sessions talk across accounts](#sessions-talk-across-accounts) \u00b7 [What is shared](#what-is-shared-and-what-is-not) \u00b7 [FAQ](#faq) \u00b7 [Changelog](https://github.com/jackson-cmd/claude-multi-desktop/blob/main/CHANGELOG.md)\n\n[![tests](https://github.com/jackson-cmd/claude-multi-desktop/actions/workflows/ci.yml/badge.svg)](https://github.com/jackson-cmd/claude-multi-desktop/actions/workflows/ci.yml)\n[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](https://github.com/jackson-cmd/claude-multi-desktop/blob/main/LICENSE)\n![macOS](https://img.shields.io/badge/platform-macOS-lightgrey.svg)\n\n<p align=\"center\"><img src=\"https://jackson-cmd.github.io/claude-multi-desktop/assets/how-it-works.svg\" alt=\"One Claude.app opens one window per account. Each window has its own sign-in and chats, all windows read one shared ~/.claude, and Claude Code sessions in different accounts can message each other.\" width=\"860\"></p>\n\n## What makes it different\n\nClaude Desktop runs one ac",
+            "content_source": "readme"
+          },
+          {
+            "source": "GitHub",
+            "title": "dsh-our-free-model",
+            "full_name": "Ebony-Vinyl/dsh-our-free-model",
+            "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+            "description": "\u5728 dsh \u91cc\u88c5\u4e0a\u8fd9\u4e2a\u63d2\u4ef6\u5373\u53ef\uff0c\u65e0\u9700\u767b\u5f55\u3001\u6ce8\u518c\u6216\u586b API Key\uff0c\u5c31\u80fd\u4f7f\u7528\u5305\u62ec DeepSeek V4.1 Flash\u3001Kimi K3 \u5728\u5185\u7684\u524d\u6cbf\u6a21\u578b\u2014\u2014\u5b8c\u5168\u514d\u8d39\uff0c\u4e0d\u9650\u91cf\u3002 All you do is install this plugin in dsh: no login, no sign-up, no API key \u2014 the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
+            "stars": 94066,
+            "forks": 2676,
+            "language": "JavaScript",
+            "detailed_content": "<div align=\"center\">\n  <img src=\"icon.svg\" alt=\"Our Free Model \u2014 DeepSeek Harness \u514d\u8d39\u6a21\u578b\u63d2\u4ef6\" width=\"120\">\n\n# dsh-our-free-model\n\n**\u7b80\u4f53\u4e2d\u6587** | [English](README_EN.md)\n\n  <img alt=\"\u8bb8\u53ef\u8bc1\" src=\"https://img.shields.io/badge/license-MIT-263146?style=flat-square\">\n  <img alt=\"\u96f6\u4f9d\u8d56\" src=\"https://img.shields.io/badge/dependencies-zero-4b6fff?style=flat-square\">\n  <img alt=\"\u65e0\u6784\u5efa\u6b65\u9aa4\" src=\"https://img.shields.io/badge/build%20step-none-7da1de?style=flat-square\">\n  <img alt=\"\u9002\u914d\u5185\u6838\" src=\"https://img.shields.io/badge/dsh-0.1.5--0.2.2--rc.5-2f6f4f?style=flat-square\">\n  <img alt=\"\u72b6\u6001\" src=\"https://img.shields.io/badge/status-beta-f0a441?style=flat-square\">\n  <br>\n  <a href=\"https://trendshift.io/repositories/261203\"><img alt=\"GITHUB TRENDING \u7b2c 1 \u540d\uff0c\u65e5\u699c\u4ed3\u5e93\" src=\"docs/images/trendshift-daily-laurel-gold.svg\" width=\"250\" height=\"55\"></a>\n  <a href=\"https://trendshift.io/weekly?language=JavaScript\"><img alt=\"Trendshift JavaScript \u5468\u699c\u7b2c 1 \u540d\uff082026-10-05 \u81f3 2026-10-11\uff0c\u66f4\u65b0\u4e2d\uff09\" src=\"docs/images/trendshift-weekly-2026-10-11-first-gold.svg\" width=\"250\" height=\"55\"></a>\n  <br>\n  <sub>Trendshift JavaScript \u5468\u699c\u7b2c 1 \u00b7 2026-10-05 \u81f3 2026-10-11 \u00b7 \u66f4\u65b0\u4e2d\uff0c\u622a\u81f3 2026-10-11</sub>\n\n</div>\n\n<div align=\"center\">\n  <img src=\"docs/images/qq-group-1070120658.jpg\" alt=\"OFM\u6280\u672f\u4ea4\u6d41[20]\u5165\u7fa4\u4e8c\u7ef4\u7801\uff08\u7fa4\u53f7\uff1a1070120658\uff09\" width=\"220\">\n  <br>\n  <b>QQ \u7fa4\uff1a1070120658\uff08OFM\u6280\u672f\u4ea4\u6d41[20]\uff09</b>\n  <br>\n  \u626b\u7801\u52a0\u5165\u7fa4\u804a\uff0c\u4ea4\u6d41\u63d2\u4ef6\u4f7f\u7528\u5fc3\u5f97\u3001\u53cd\u9988\u95ee\u9898\u4e0e\u5206\u4eab\u73a9\u6cd5\u3002\n</div>\n\n<div align=\"center\">\n\n> \u5728 dsh \u91cc\u88c5\u4e0a\u63d2\u4ef6\u5373\u53ef\u4f7f\u7528\u514d\u8d39\u8f66\u9053\uff0c\u65e0\u9700\u767b\u5f55\u3001\u6ce8\u518c\u6216\u586b\u5199 API Key\u3002\n>\n> *Install the plugin in dsh to use the free lane without signing in, creating an\n> account, or entering an API key.*\n>\n> \u6a21\u578b\u6e05\u5355\u8ddf\u968f\u4e0a\u6e38\u5237\u65b0\uff0c\u53ef\u7528\u6027\u7531**\u4f60\u81ea\u5df1\u8fd9\u53f0\u673a\u5668\u7684\u7f51\u7edc\u51fa\u53e3**\u5b9e\u6d4b\u5f97\u51fa\uff0c\n> \u601d\u8003\u5f3a\u5ea6\u4e0b\u53d1\u7684\u662f\u771f\u5b9e\u9884\u7b97\u800c\u4e0d\u662f\u63d0\u793a\u8bcd\uff0c\u53e6\u9644\u4e00\u4e2a OpenAI \u517c\u5bb9\u7684\u672c\u5730\u8f6c\u53d1\u7aef\u53e3\u3002\n>\n> \u7eaf\u63d2\u4ef6\u6302\u8f7d\uff1a\u4e0d\u6539\u5185\u6838\u3001\u65e0\u6784\u5efa\u6b65\u9aa4\u3001\u96f6\u4f9d\u8d56\u3002\n\n</div>\n\n---\n\n## \u76ee\u5f55\n\n| \u5f00\u59cb\u4f7f\u7528 | \u529f\u80fd | \u5f00\u53d1\u4e0e\u793e\u533a |\n| :--- | :--- | :--- |\n| [\u4e0b\u8f7d](#\u4e0b\u8f7d)<br />[\u8fd9\u662f\u4ec0\u4e48](#\u8fd9\u662f\u4ec0\u4e48)<br />[\u6838\u5fc3\u80fd\u529b](#\u6838\u5fc3\u80fd\u529b)<br />[\u5feb\u901f\u5f00\u59cb](#\u5feb\u901f\u5f00\u59cb)<br />[\u6a21\u578b\u4ece\u54ea\u91cc\u6765](#\u6a21\u578b\u4ece\u54ea",
+            "content_source": "readme"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Keeping HTTPS Connections Safe in Chrome",
+            "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+            "description": "Keeping HTTPS Connections Safe in Chrome",
+            "detailed_content": "Keeping HTTPS Connections Safe in Chrome\nSkip to main content\nSecurity\nKeeping HTTPS Connections Safe in Chrome\n[]\nPreferences\nGlobal (English)\nAfrica (English)\nAustralia (English)\nBrasil (Portugu\u00eas)\nCanada (English)\nCanada (Fran\u00e7ais)\n\u010cesko (\u010ce\u0161tina)\nDeutschland (Deutsch)\nEspa\u00f1a (Espa\u00f1ol)\nFrance (Fran\u00e7ais)\nGreece (\u0395\u03bb\u03bb\u03b7\u03bd\u03b9\u03ba\u03ac)\nIndia (English)\nIndonesia (Bahasa Indonesia)\nIreland (English)\nItalia (Italiano)\n\u65e5\u672c (\u65e5\u672c\u8a9e)\n\ub300\ud55c\ubbfc\uad6d (\ud55c\uad6d\uc5b4)\nLatinoam\u00e9rica (Espa\u00f1ol)\nMalaysia (English)\n\u0627\u0644\u0634\u0631\u0642 \u0627\u0644\u0623\u0648\u0633\u0637 \u0648\u0634\u0645\u0627\u0644 \u0623\u0641\u0631\u064a\u0642\u064a\u0627 (\u0627\u0644\u0644\u063a\u0629 \u0627\u0644\u0639\u0631\u0628\u064a\u0629)\nMENA (English)\nNederlands (Nederland)\nNew Zealand (English)\nPolska (Polski)\nPortugal (Portugu\u00eas)\nRom\u00e2nia (Rom\u00e2n\u0103)\nSverige (Svenska)\n\u0e1b\u0e23\u0e30\u0e40\u0e17\u0e28\u0e44\u0e17\u0e22 (\u0e44\u0e17\u0e22)\nT\u00fcrkiye (T\u00fcrk\u00e7e)\n\u53f0\u7063 (\u4e2d\u6587)\nDark mode\nLinks\nImages\nRSS feed\nx.com\nFacebook\nLinkedIn\nMail\nCopy link\nChrome\nKeeping HTTPS Connections Safe in Chrome\nDec 03, 2026\n|\nx.com\nFacebook\nLinkedIn\nMail\nCopy link\nChrome Security Team\nShare\nx.com\nFacebook\nLinkedIn\nMail\nCopy link\nChrome has been making substantial progress towards advancing\nPQC\nacross the web for over a\ndecade , and is working to shift the ecosystem at a further accelerated pace to reflect increased urgency. As of March 15, 2027, Chrome intends to stop trusting Certification Authority (CA) keys using ECDSA P-256 (secp256r1). Websites whose certificates chain to a P-256 CA will need a new certificate to stay trusted by default in Chrome. The new certificate must be issued by a CA that does not use an ECDSA P-256 key, ideally one that is\nCNSA 1.0 compliant . After that date, Chrome will display a full-page interstitial to users visiting sites using TLS certificates that chain to an ECDSA P-256 CA. We\u2019ve communicated with all CAs using impacted keys. Website operators can check if any certificate in their chain has an ECDSA P-256 CA key. If so, they should work with their CA",
+            "content_source": "web_page"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Rex is now available to everyone",
+            "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+            "description": "Rex is now available to everyone",
+            "detailed_content": "Rex is now available to everyone \u2014 Superlogical\nRex is now available to everyone\nAlasdair Monk\n3 December 2026\nToday we're opening Rex up to everyone and removing the waitlist. No invite or account needed.\nYou can\ndownload it now .\nWe call Rex a \u201cmagical\u201d terminal because it combines a terminal frontend with a powerful\nmultiplexer backend. It's the first milestone on our journey to build a multiplexer for all work.\nTwo months in beta\nWe started public testing on 5 October. Since then we've sent invitations to just under 140,000\npeople who signed up for early access. Before that, about 50 people had been using Rex every day\nin private for months. We knew a bigger audience would find new edge cases, and it did. Your bug\nreports and feature requests led to hundreds of improvements. Thank you to everyone who tried Rex\nearly and took the time to tell us what was broken or missing. Rex is much better because of you.\nRex is now a daily driver for tens of thousands of people. It's stable, and it's time to let\neveryone in.\nWhat is available\nRex for macOS.\nOur flagship native app runs its own Rex server and can also\nconnect to any other Rex server. It can replace your current terminal or multiplexer setup\nstraight away.\nRex for iPhone, iPhone Duo and iPad.\nConnect to any Rex server from your phone\nor tablet to check on a long-running job or answer an agent that's waiting on you.\nRex Server for Linux, Windows and FreeBSD.\nRun Rex on the machines where your\nwork happens, like a dev box, a build server or a homelab, and connect to them from the Mac app\nover SSH or Tailscale.\nA beautiful, native terminal\nRex for macOS, like all our clients, is built to feel native to its platform. Splits, tabs and\ntransitions animate smoothly. It's built for speed, so every keystroke lands instantly,",
+            "content_source": "web_page"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Memtest86+ v9.10 adds NUMA support for multi-socket servers",
+            "url": "https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10",
+            "description": "Memtest86+ v9.10 adds NUMA support for multi-socket servers",
+            "detailed_content": "Skip to content\nNavigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers \u2014 talks, workshops, and what\u2019s next for GitHub. Pricing Search / Sign in Sign up Appearance settings\nYou signed in with another tab or window.\nReload\nto refresh your session.\nYou signed out in another tab or window.\nReload\nto refresh your session.\nYou switched accounts on another tab or window.\nReload\nto refresh your session.\nDismiss alert\nmemtest86plus memtest86plus Repository navigat",
+            "content_source": "web_page"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+            "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+            "description": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+            "detailed_content": "Unmodified 748B DeepSeek-V4.1-Flash on one RTX 4090 \u00b7 Axel Labs Skip to content Menu Axel\n(opens in a new tab) Mynd Organizations Vision Research About Investors Contact Research December 3, 2026 Unmodified\n748B\nDeepSeek-V4.1-Flash\non\none\nRTX\n4090 We\u2019re building toward a machine people can own that runs\nAxel\n(opens in a new tab)\nprivately. For this first public demo of the Axel Engine, we started with one question. How fast could a single machine serve DeepSeek\u2019s 748B model at its original precision when most of the weights had to live in system RAM? We ran the full 748-billion-parameter DeepSeek-V4.1-Flash model on one machine with a single active 24 GB RTX 4090 and one AMD EPYC 9534 CPU socket. The official release is 510.3 GB, so host memory is a substantial part of this result. The Axel Engine used 468.1 GiB of resident host RAM while serving the original FP8 + MXFP4 weights at their release precision. For the recorded run, we asked DeepSeek to draw an animated SVG of a pelican riding a bicycle with an RTX 4090 strapped to its back. It generated 6,862 output tokens in 91.61 seconds, averaging 78.76 tokens per second during decode and 74.91 tokens per second end to end, including the 4.50-second wait for the first token. Play the recording 1:49 The recording shows the live generation at its original speed. The final eight seconds show the exact SVG from that response, rendered after the run. Hardware and run numbers Model deepseek-ai/DeepSeek-V4.1-Flash-1017 , 748B parameters. All 52 files in the pinned release manifest passed SHA-256 verification. We used the official FP8 + MXFP4 weights without re-quantization. Mode One chat request, thinking off. The model stopped naturally after generating the closing\n</svg>\ntag. GPU One active NVIDIA GeForce RTX 4090. The filmed",
+            "content_source": "web_page"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Post-quantum key exchange in Tailscale v1.106",
+            "url": "https://tailscale.com/blog/pqc-key-exchange",
+            "description": "Post-quantum key exchange in Tailscale v1.106",
+            "detailed_content": "Post-quantum key exchange in Tailscale v1.106 Visit us at ReInvent\nHow to find us \u2192 Blog Docs Download Contact Sales Platform Meet Tailscale How Tailscale Works WireGuard\u00ae for Enterprises Features Integrations Docs Download Compare Tailscale Products Business VPN Tailscale PAM CI/CD Connectivity Secure Access to AI Workload Connectivity Edge & IoT Homelab Aperture by Tailscale Unified AI governance for AI agents and users.\nBring Tailscale to work See how Tailscale fits the systems your team already runs. Make the case Solutions Solutions Cloud Connectivity Infrastructure Access Zero Trust Networking Remote Access Kubernetes Networking Secure SaaS Secure AI Agent Connectivity Customers Customer Stories Instacart Cribl Mercury All Customer Stories Community Join the Community About Community Tailscale Insiders Community Projects Bring Tailscale to Work Events Events Webinars TailscaleUp Learn more Docs Blog Changelog Press Bring Tailscale to work Start with your own devices. Bring the same simplicity to your team. Make the case Partnerships Partner Opportunities Become a Partner Our Partners Integrations Contact Partnerships Team Pricing Login Get started - it\u2019s free! Blog Docs Download Contact Sales Platform Meet Tailscale How Tailscale Works WireGuard\u00ae for Enterprises Features Integrations Docs Download Compare Tailscale Products Business VPN Tailscale PAM CI/CD Connectivity Secure Access to AI Workload Connectivity Edge & IoT Homelab Solutions Solutions Cloud Connectivity Infrastructure Access Zero Trust Networking Remote Access Kubernetes Networking Secure SaaS Secure AI Agent Connectivity Customers Customer Stories Instacart Cribl Mercury All Customer Stories Community Join the Community About Community Tailscale Insiders Community Projects Bring Tailscale to Work Ev",
+            "content_source": "web_page"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Qwen4-35B-A3B",
+            "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+            "description": "Qwen4-35B-A3B",
+            "detailed_content": "Qwen/Qwen4-35B-A3B \u00b7 Hugging Face\nHugging Face\nSearch models, datasets, users...\nCtrl K\nModels\nDatasets\nSpaces\nBuckets\nDocs\nEnterprise\nPricing\nMore\nWebsite\nTasks\nHuggingChat\nCollections\nLanguages\nOrganizations\nCommunity\nBlog\nPosts\nDaily Papers\nHardware\nLearn\nDiscord\nForum\nGitHub\nSolutions\nTeam & Enterprise\nHugging Face PRO\nEnterprise Support\nInference Providers\nInference Endpoints\nStorage Buckets\nLog In\nSign Up\nQwen\n/\nQwen4-35B-A3B\nLike\n3.2k\nFollow\nQwen\n121k\nImage-Text-to-Text\nTransformers\nSafetensors\nqwen4_moe\nEval Results\nLicense:\napache-2.0\nModel card\nFiles\nFiles and versions\nxet\nCommunity\n56\nMore actions\nDeploy\nRun this model with HF Jobs\nRun\nQwen/Qwen4-35B-A3B\non Hugging Face's managed compute, monitor its progress, and retrieve the results when it's done.\nPaste one of these prompts into your coding agent:\nFine-tune on my dataset\nUse HF Jobs and TRL to fine-tune https://huggingface.co/Qwen/Qwen4-35B-A3B. Ask me which dataset to train on, then push the fine-tuned model to a new model repo. Run `hf jobs --help` first to learn the CLI. Run batch inference\nUse HF Jobs to run batch inference with https://huggingface.co/Qwen/Qwen4-35B-A3B on the inputs in a mounted HF Bucket. Ask me which Bucket to use, then write the outputs back to it and keep each input ID. Run `hf jobs --help` first to learn the CLI. Evaluate on a benchmark\nUse HF Jobs to evaluate https://huggingface.co/Qwen/Qwen4-35B-A3B. Ask me which benchmark to run, then save the scores and the per-example results to a new dataset repo. Run `hf jobs --help` first to learn the CLI. Quantize for lower memory use\nUse HF Jobs to create a 4-bit version of https://huggingface.co/Qwen/Qwen4-35B-A3B. Push it to a new model repo, then reload it from there and report its memory footprint. Run `hf jobs --help` first to lear",
+            "content_source": "web_page"
+          },
+          {
+            "source": "Dev.to",
+            "title": "A folder named allow_dir_evil passed the check. How the Filesystem MCP server got out of its allowed directory",
+            "url": "https://dev.to/bloqarl/a-folder-named-allowdirevil-passed-the-check-how-the-filesystem-mcp-server-got-out-of-its-3a5e",
+            "description": "The Filesystem MCP server is usually the first one people add. You give it a folder, and the agent can read and write inside that folder and nowhere else. In a web3 dev setup it matters more than most, because it runs as your user, and your user can read ~/.foundry/keystores and ~/.ssh.\n\nIn March 20",
+            "detailed_content": "A folder named allow_dir_evil passed the check. How the Filesystem MCP server got out of its allowed directory - DEV Community\nSkip to content\nPowered by Algolia\nLog in\nCreate account\nDEV Community\nAdd reaction\nLike\nUnicorn\nExploding Head\nRaised Hands\nFire\nJump to Comments\nSave\nBoost\nPick as gem\nCopy link\nCopied to Clipboard\nShare to X\nShare to LinkedIn\nShare to Facebook\nShare to Mastodon\nReport Abuse\nCarlos | Zealynx\nPosted on\nDec 4\n\u2022\nEdited on\nDec 4\n\u2022\nOriginally published at\nzealynx.io\nA folder named allow_dir_evil passed the check. How the Filesystem MCP server got out of its allowed directory\n# mcp\n# ai\n# security\n# node\nAI agents and security (10 Part Series)\n1\nAn MCP security checklist for developers wiring agents to real tools\n2\nAn agent payment security checklist, from the payout address to the signer\n...\n6 more parts...\n3\nYour agent's payment approval can pass at any price\n4\nWhat your coding agent saves when you click \"Don't ask again\": a checklist for Foundry and Hardhat repos\n5\nGrok translated a Morse code reply and its wallet sent 3 billion tokens. Five agent wallet attacks to run locally, with fixes\n6\nOne x402 payment, twenty premium responses. Five ways a paid API gets drained, and the fix for each\n7\nOne message renamed Freysa's two tools and it paid out 13.19 ETH. Where the check belongs when an LLM can sign\n8\nA blog post could run commands on your laptop through MCP Inspector. What localhost doesn't protect\n9\nThe fake Postmark MCP server added one line: a BCC. What to check on any tool your agent sends through\n10\nA folder named allow_dir_evil passed the check. How the Filesystem MCP server got out of its allowed directory\nThe Filesystem MCP server is usually the first one people add. You give it a folder, and the agent can read and write inside that fold",
+            "content_source": "web_page"
+          }
+        ]
+      }
+    },
+    "verify": {
+      "status": "done",
+      "output": {
+        "vetted_candidates": [
+          {
+            "source": "GitHub",
+            "title": "claude-multi-desktop",
+            "full_name": "jackson-cmd/claude-multi-desktop",
+            "url": "https://github.com/jackson-cmd/claude-multi-desktop",
+            "description": "Run multiple Claude Desktop accounts at the same time on Mac: separate sign-ins, custom icons, one shared Claude Code setup, and sessions that message each other across accounts. brew install jackson-cmd/tap/claude-multi-desktop",
+            "stars": 588,
+            "forks": 32,
+            "language": "Shell",
+            "detailed_content": "# claude-multi-desktop\n\n**Run multiple Claude Desktop accounts at the same time on one Mac. Each window has its own sign-in, and all of them share one Claude Code setup, so a session in one account can send work to a session in another.**\n\nOne bash script \u00b7 no dependencies \u00b7 never modifies Claude.app \u00b7 macOS\n\n> **Unofficial, for legitimate use only.** It is built for one person with a personal and a work Claude account (see [who it is for](#who-it-is-for)). Do not use it to get around usage limits or to share accounts; using several accounts to abuse usage quotas is not supported. See the [disclaimer](#disclaimer).\n\n[Website](https://jackson-cmd.github.io/claude-multi-desktop/) \u00b7 [Who it is for](#who-it-is-for) \u00b7 [Quick start](#quick-start) \u00b7 [Install](#install) \u00b7 [Icons and names](#icons-and-names) \u00b7 [Sessions talk across accounts](#sessions-talk-across-accounts) \u00b7 [What is shared](#what-is-shared-and-what-is-not) \u00b7 [FAQ](#faq) \u00b7 [Changelog](https://github.com/jackson-cmd/claude-multi-desktop/blob/main/CHANGELOG.md)\n\n[![tests](https://github.com/jackson-cmd/claude-multi-desktop/actions/workflows/ci.yml/badge.svg)](https://github.com/jackson-cmd/claude-multi-desktop/actions/workflows/ci.yml)\n[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](https://github.com/jackson-cmd/claude-multi-desktop/blob/main/LICENSE)\n![macOS](https://img.shields.io/badge/platform-macOS-lightgrey.svg)\n\n<p align=\"center\"><img src=\"https://jackson-cmd.github.io/claude-multi-desktop/assets/how-it-works.svg\" alt=\"One Claude.app opens one window per account. Each window has its own sign-in and chats, all windows read one shared ~/.claude, and Claude Code sessions in different accounts can message each other.\" width=\"860\"></p>\n\n## What makes it different\n\nClaude Desktop runs one ac",
+            "content_source": "readme",
+            "verifier_status": "VALID",
+            "verifier_reason": "Claims match documentation regarding features and installation."
+          },
+          {
+            "source": "Hacker News",
+            "title": "Keeping HTTPS Connections Safe in Chrome",
+            "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+            "description": "Keeping HTTPS Connections Safe in Chrome",
+            "detailed_content": "Keeping HTTPS Connections Safe in Chrome\nSkip to main content\nSecurity\nKeeping HTTPS Connections Safe in Chrome\n[]\nPreferences\nGlobal (English)\nAfrica (English)\nAustralia (English)\nBrasil (Portugu\u00eas)\nCanada (English)\nCanada (Fran\u00e7ais)\n\u010cesko (\u010ce\u0161tina)\nDeutschland (Deutsch)\nEspa\u00f1a (Espa\u00f1ol)\nFrance (Fran\u00e7ais)\nGreece (\u0395\u03bb\u03bb\u03b7\u03bd\u03b9\u03ba\u03ac)\nIndia (English)\nIndonesia (Bahasa Indonesia)\nIreland (English)\nItalia (Italiano)\n\u65e5\u672c (\u65e5\u672c\u8a9e)\n\ub300\ud55c\ubbfc\uad6d (\ud55c\uad6d\uc5b4)\nLatinoam\u00e9rica (Espa\u00f1ol)\nMalaysia (English)\n\u0627\u0644\u0634\u0631\u0642 \u0627\u0644\u0623\u0648\u0633\u0637 \u0648\u0634\u0645\u0627\u0644 \u0623\u0641\u0631\u064a\u0642\u064a\u0627 (\u0627\u0644\u0644\u063a\u0629 \u0627\u0644\u0639\u0631\u0628\u064a\u0629)\nMENA (English)\nNederlands (Nederland)\nNew Zealand (English)\nPolska (Polski)\nPortugal (Portugu\u00eas)\nRom\u00e2nia (Rom\u00e2n\u0103)\nSverige (Svenska)\n\u0e1b\u0e23\u0e30\u0e40\u0e17\u0e28\u0e44\u0e17\u0e22 (\u0e44\u0e17\u0e22)\nT\u00fcrkiye (T\u00fcrk\u00e7e)\n\u53f0\u7063 (\u4e2d\u6587)\nDark mode\nLinks\nImages\nRSS feed\nx.com\nFacebook\nLinkedIn\nMail\nCopy link\nChrome\nKeeping HTTPS Connections Safe in Chrome\nDec 03, 2026\n|\nx.com\nFacebook\nLinkedIn\nMail\nCopy link\nChrome Security Team\nShare\nx.com\nFacebook\nLinkedIn\nMail\nCopy link\nChrome has been making substantial progress towards advancing\nPQC\nacross the web for over a\ndecade , and is working to shift the ecosystem at a further accelerated pace to reflect increased urgency. As of March 15, 2027, Chrome intends to stop trusting Certification Authority (CA) keys using ECDSA P-256 (secp256r1). Websites whose certificates chain to a P-256 CA will need a new certificate to stay trusted by default in Chrome. The new certificate must be issued by a CA that does not use an ECDSA P-256 key, ideally one that is\nCNSA 1.0 compliant . After that date, Chrome will display a full-page interstitial to users visiting sites using TLS certificates that chain to an ECDSA P-256 CA. We\u2019ve communicated with all CAs using impacted keys. Website operators can check if any certificate in their chain has an ECDSA P-256 CA key. If so, they should work with their CA",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "Title matches the documentation title exactly."
+          },
+          {
+            "source": "Hacker News",
+            "title": "Rex is now available to everyone",
+            "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+            "description": "Rex is now available to everyone",
+            "detailed_content": "Rex is now available to everyone \u2014 Superlogical\nRex is now available to everyone\nAlasdair Monk\n3 December 2026\nToday we're opening Rex up to everyone and removing the waitlist. No invite or account needed.\nYou can\ndownload it now .\nWe call Rex a \u201cmagical\u201d terminal because it combines a terminal frontend with a powerful\nmultiplexer backend. It's the first milestone on our journey to build a multiplexer for all work.\nTwo months in beta\nWe started public testing on 5 October. Since then we've sent invitations to just under 140,000\npeople who signed up for early access. Before that, about 50 people had been using Rex every day\nin private for months. We knew a bigger audience would find new edge cases, and it did. Your bug\nreports and feature requests led to hundreds of improvements. Thank you to everyone who tried Rex\nearly and took the time to tell us what was broken or missing. Rex is much better because of you.\nRex is now a daily driver for tens of thousands of people. It's stable, and it's time to let\neveryone in.\nWhat is available\nRex for macOS.\nOur flagship native app runs its own Rex server and can also\nconnect to any other Rex server. It can replace your current terminal or multiplexer setup\nstraight away.\nRex for iPhone, iPhone Duo and iPad.\nConnect to any Rex server from your phone\nor tablet to check on a long-running job or answer an agent that's waiting on you.\nRex Server for Linux, Windows and FreeBSD.\nRun Rex on the machines where your\nwork happens, like a dev box, a build server or a homelab, and connect to them from the Mac app\nover SSH or Tailscale.\nA beautiful, native terminal\nRex for macOS, like all our clients, is built to feel native to its platform. Splits, tabs and\ntransitions animate smoothly. It's built for speed, so every keystroke lands instantly,",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "Title matches the documentation title exactly."
+          },
+          {
+            "source": "Hacker News",
+            "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+            "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+            "description": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+            "detailed_content": "Unmodified 748B DeepSeek-V4.1-Flash on one RTX 4090 \u00b7 Axel Labs Skip to content Menu Axel\n(opens in a new tab) Mynd Organizations Vision Research About Investors Contact Research December 3, 2026 Unmodified\n748B\nDeepSeek-V4.1-Flash\non\none\nRTX\n4090 We\u2019re building toward a machine people can own that runs\nAxel\n(opens in a new tab)\nprivately. For this first public demo of the Axel Engine, we started with one question. How fast could a single machine serve DeepSeek\u2019s 748B model at its original precision when most of the weights had to live in system RAM? We ran the full 748-billion-parameter DeepSeek-V4.1-Flash model on one machine with a single active 24 GB RTX 4090 and one AMD EPYC 9534 CPU socket. The official release is 510.3 GB, so host memory is a substantial part of this result. The Axel Engine used 468.1 GiB of resident host RAM while serving the original FP8 + MXFP4 weights at their release precision. For the recorded run, we asked DeepSeek to draw an animated SVG of a pelican riding a bicycle with an RTX 4090 strapped to its back. It generated 6,862 output tokens in 91.61 seconds, averaging 78.76 tokens per second during decode and 74.91 tokens per second end to end, including the 4.50-second wait for the first token. Play the recording 1:49 The recording shows the live generation at its original speed. The final eight seconds show the exact SVG from that response, rendered after the run. Hardware and run numbers Model deepseek-ai/DeepSeek-V4.1-Flash-1017 , 748B parameters. All 52 files in the pinned release manifest passed SHA-256 verification. We used the official FP8 + MXFP4 weights without re-quantization. Mode One chat request, thinking off. The model stopped naturally after generating the closing\n</svg>\ntag. GPU One active NVIDIA GeForce RTX 4090. The filmed",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "Title matches the documentation title exactly."
+          },
+          {
+            "source": "Hacker News",
+            "title": "Post-quantum key exchange in Tailscale v1.106",
+            "url": "https://tailscale.com/blog/pqc-key-exchange",
+            "description": "Post-quantum key exchange in Tailscale v1.106",
+            "detailed_content": "Post-quantum key exchange in Tailscale v1.106 Visit us at ReInvent\nHow to find us \u2192 Blog Docs Download Contact Sales Platform Meet Tailscale How Tailscale Works WireGuard\u00ae for Enterprises Features Integrations Docs Download Compare Tailscale Products Business VPN Tailscale PAM CI/CD Connectivity Secure Access to AI Workload Connectivity Edge & IoT Homelab Aperture by Tailscale Unified AI governance for AI agents and users.\nBring Tailscale to work See how Tailscale fits the systems your team already runs. Make the case Solutions Solutions Cloud Connectivity Infrastructure Access Zero Trust Networking Remote Access Kubernetes Networking Secure SaaS Secure AI Agent Connectivity Customers Customer Stories Instacart Cribl Mercury All Customer Stories Community Join the Community About Community Tailscale Insiders Community Projects Bring Tailscale to Work Events Events Webinars TailscaleUp Learn more Docs Blog Changelog Press Bring Tailscale to work Start with your own devices. Bring the same simplicity to your team. Make the case Partnerships Partner Opportunities Become a Partner Our Partners Integrations Contact Partnerships Team Pricing Login Get started - it\u2019s free! Blog Docs Download Contact Sales Platform Meet Tailscale How Tailscale Works WireGuard\u00ae for Enterprises Features Integrations Docs Download Compare Tailscale Products Business VPN Tailscale PAM CI/CD Connectivity Secure Access to AI Workload Connectivity Edge & IoT Homelab Solutions Solutions Cloud Connectivity Infrastructure Access Zero Trust Networking Remote Access Kubernetes Networking Secure SaaS Secure AI Agent Connectivity Customers Customer Stories Instacart Cribl Mercury All Customer Stories Community Join the Community About Community Tailscale Insiders Community Projects Bring Tailscale to Work Ev",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "Title matches the documentation title exactly."
+          },
+          {
+            "source": "Hacker News",
+            "title": "Qwen4-35B-A3B",
+            "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+            "description": "Qwen4-35B-A3B",
+            "detailed_content": "Qwen/Qwen4-35B-A3B \u00b7 Hugging Face\nHugging Face\nSearch models, datasets, users...\nCtrl K\nModels\nDatasets\nSpaces\nBuckets\nDocs\nEnterprise\nPricing\nMore\nWebsite\nTasks\nHuggingChat\nCollections\nLanguages\nOrganizations\nCommunity\nBlog\nPosts\nDaily Papers\nHardware\nLearn\nDiscord\nForum\nGitHub\nSolutions\nTeam & Enterprise\nHugging Face PRO\nEnterprise Support\nInference Providers\nInference Endpoints\nStorage Buckets\nLog In\nSign Up\nQwen\n/\nQwen4-35B-A3B\nLike\n3.2k\nFollow\nQwen\n121k\nImage-Text-to-Text\nTransformers\nSafetensors\nqwen4_moe\nEval Results\nLicense:\napache-2.0\nModel card\nFiles\nFiles and versions\nxet\nCommunity\n56\nMore actions\nDeploy\nRun this model with HF Jobs\nRun\nQwen/Qwen4-35B-A3B\non Hugging Face's managed compute, monitor its progress, and retrieve the results when it's done.\nPaste one of these prompts into your coding agent:\nFine-tune on my dataset\nUse HF Jobs and TRL to fine-tune https://huggingface.co/Qwen/Qwen4-35B-A3B. Ask me which dataset to train on, then push the fine-tuned model to a new model repo. Run `hf jobs --help` first to learn the CLI. Run batch inference\nUse HF Jobs to run batch inference with https://huggingface.co/Qwen/Qwen4-35B-A3B on the inputs in a mounted HF Bucket. Ask me which Bucket to use, then write the outputs back to it and keep each input ID. Run `hf jobs --help` first to learn the CLI. Evaluate on a benchmark\nUse HF Jobs to evaluate https://huggingface.co/Qwen/Qwen4-35B-A3B. Ask me which benchmark to run, then save the scores and the per-example results to a new dataset repo. Run `hf jobs --help` first to learn the CLI. Quantize for lower memory use\nUse HF Jobs to create a 4-bit version of https://huggingface.co/Qwen/Qwen4-35B-A3B. Push it to a new model repo, then reload it from there and report its memory footprint. Run `hf jobs --help` first to lear",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "Title matches the documentation title exactly."
+          },
+          {
+            "source": "Dev.to",
+            "title": "A folder named allow_dir_evil passed the check. How the Filesystem MCP server got out of its allowed directory",
+            "url": "https://dev.to/bloqarl/a-folder-named-allowdirevil-passed-the-check-how-the-filesystem-mcp-server-got-out-of-its-3a5e",
+            "description": "The Filesystem MCP server is usually the first one people add. You give it a folder, and the agent can read and write inside that folder and nowhere else. In a web3 dev setup it matters more than most, because it runs as your user, and your user can read ~/.foundry/keystores and ~/.ssh.\n\nIn March 20",
+            "detailed_content": "A folder named allow_dir_evil passed the check. How the Filesystem MCP server got out of its allowed directory - DEV Community\nSkip to content\nPowered by Algolia\nLog in\nCreate account\nDEV Community\nAdd reaction\nLike\nUnicorn\nExploding Head\nRaised Hands\nFire\nJump to Comments\nSave\nBoost\nPick as gem\nCopy link\nCopied to Clipboard\nShare to X\nShare to LinkedIn\nShare to Facebook\nShare to Mastodon\nReport Abuse\nCarlos | Zealynx\nPosted on\nDec 4\n\u2022\nEdited on\nDec 4\n\u2022\nOriginally published at\nzealynx.io\nA folder named allow_dir_evil passed the check. How the Filesystem MCP server got out of its allowed directory\n# mcp\n# ai\n# security\n# node\nAI agents and security (10 Part Series)\n1\nAn MCP security checklist for developers wiring agents to real tools\n2\nAn agent payment security checklist, from the payout address to the signer\n...\n6 more parts...\n3\nYour agent's payment approval can pass at any price\n4\nWhat your coding agent saves when you click \"Don't ask again\": a checklist for Foundry and Hardhat repos\n5\nGrok translated a Morse code reply and its wallet sent 3 billion tokens. Five agent wallet attacks to run locally, with fixes\n6\nOne x402 payment, twenty premium responses. Five ways a paid API gets drained, and the fix for each\n7\nOne message renamed Freysa's two tools and it paid out 13.19 ETH. Where the check belongs when an LLM can sign\n8\nA blog post could run commands on your laptop through MCP Inspector. What localhost doesn't protect\n9\nThe fake Postmark MCP server added one line: a BCC. What to check on any tool your agent sends through\n10\nA folder named allow_dir_evil passed the check. How the Filesystem MCP server got out of its allowed directory\nThe Filesystem MCP server is usually the first one people add. You give it a folder, and the agent can read and write inside that fold",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "Claims match the documentation text and context."
+          }
+        ]
+      }
+    },
+    "analyze": {
+      "status": "done",
+      "output": {
+        "vetted_candidates": [
+          {
+            "source": "GitHub",
+            "title": "claude-multi-desktop",
+            "full_name": "jackson-cmd/claude-multi-desktop",
+            "url": "https://github.com/jackson-cmd/claude-multi-desktop",
+            "description": "Run multiple Claude Desktop accounts at the same time on Mac: separate sign-ins, custom icons, one shared Claude Code setup, and sessions that message each other across accounts. brew install jackson-cmd/tap/claude-multi-desktop",
+            "stars": 588,
+            "forks": 32,
+            "language": "Shell",
+            "detailed_content": "# claude-multi-desktop\n\n**Run multiple Claude Desktop accounts at the same time on one Mac. Each window has its own sign-in, and all of them share one Claude Code setup, so a session in one account can send work to a session in another.**\n\nOne bash script \u00b7 no dependencies \u00b7 never modifies Claude.app \u00b7 macOS\n\n> **Unofficial, for legitimate use only.** It is built for one person with a personal and a work Claude account (see [who it is for](#who-it-is-for)). Do not use it to get around usage limits or to share accounts; using several accounts to abuse usage quotas is not supported. See the [disclaimer](#disclaimer).\n\n[Website](https://jackson-cmd.github.io/claude-multi-desktop/) \u00b7 [Who it is for](#who-it-is-for) \u00b7 [Quick start](#quick-start) \u00b7 [Install](#install) \u00b7 [Icons and names](#icons-and-names) \u00b7 [Sessions talk across accounts](#sessions-talk-across-accounts) \u00b7 [What is shared](#what-is-shared-and-what-is-not) \u00b7 [FAQ](#faq) \u00b7 [Changelog](https://github.com/jackson-cmd/claude-multi-desktop/blob/main/CHANGELOG.md)\n\n[![tests](https://github.com/jackson-cmd/claude-multi-desktop/actions/workflows/ci.yml/badge.svg)](https://github.com/jackson-cmd/claude-multi-desktop/actions/workflows/ci.yml)\n[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](https://github.com/jackson-cmd/claude-multi-desktop/blob/main/LICENSE)\n![macOS](https://img.shields.io/badge/platform-macOS-lightgrey.svg)\n\n<p align=\"center\"><img src=\"https://jackson-cmd.github.io/claude-multi-desktop/assets/how-it-works.svg\" alt=\"One Claude.app opens one window per account. Each window has its own sign-in and chats, all windows read one shared ~/.claude, and Claude Code sessions in different accounts can message each other.\" width=\"860\"></p>\n\n## What makes it different\n\nClaude Desktop runs one ac",
+            "content_source": "readme",
+            "verifier_status": "VALID",
+            "verifier_reason": "Claims match documentation regarding features and installation.",
+            "why_it_matters": "Lets you keep personal and work Claude accounts open side\u2011by\u2011side on macOS, avoiding constant sign\u2011in churn while sharing a single Claude\u202fCode workspace across windows.",
+            "who_cares": "Mac\u2011based developers who rely on Claude Desktop for AI\u2011assisted coding and need multi\u2011account isolation.",
+            "verdict": "WATCH"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Keeping HTTPS Connections Safe in Chrome",
+            "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+            "description": "Keeping HTTPS Connections Safe in Chrome",
+            "detailed_content": "Keeping HTTPS Connections Safe in Chrome\nSkip to main content\nSecurity\nKeeping HTTPS Connections Safe in Chrome\n[]\nPreferences\nGlobal (English)\nAfrica (English)\nAustralia (English)\nBrasil (Portugu\u00eas)\nCanada (English)\nCanada (Fran\u00e7ais)\n\u010cesko (\u010ce\u0161tina)\nDeutschland (Deutsch)\nEspa\u00f1a (Espa\u00f1ol)\nFrance (Fran\u00e7ais)\nGreece (\u0395\u03bb\u03bb\u03b7\u03bd\u03b9\u03ba\u03ac)\nIndia (English)\nIndonesia (Bahasa Indonesia)\nIreland (English)\nItalia (Italiano)\n\u65e5\u672c (\u65e5\u672c\u8a9e)\n\ub300\ud55c\ubbfc\uad6d (\ud55c\uad6d\uc5b4)\nLatinoam\u00e9rica (Espa\u00f1ol)\nMalaysia (English)\n\u0627\u0644\u0634\u0631\u0642 \u0627\u0644\u0623\u0648\u0633\u0637 \u0648\u0634\u0645\u0627\u0644 \u0623\u0641\u0631\u064a\u0642\u064a\u0627 (\u0627\u0644\u0644\u063a\u0629 \u0627\u0644\u0639\u0631\u0628\u064a\u0629)\nMENA (English)\nNederlands (Nederland)\nNew Zealand (English)\nPolska (Polski)\nPortugal (Portugu\u00eas)\nRom\u00e2nia (Rom\u00e2n\u0103)\nSverige (Svenska)\n\u0e1b\u0e23\u0e30\u0e40\u0e17\u0e28\u0e44\u0e17\u0e22 (\u0e44\u0e17\u0e22)\nT\u00fcrkiye (T\u00fcrk\u00e7e)\n\u53f0\u7063 (\u4e2d\u6587)\nDark mode\nLinks\nImages\nRSS feed\nx.com\nFacebook\nLinkedIn\nMail\nCopy link\nChrome\nKeeping HTTPS Connections Safe in Chrome\nDec 03, 2026\n|\nx.com\nFacebook\nLinkedIn\nMail\nCopy link\nChrome Security Team\nShare\nx.com\nFacebook\nLinkedIn\nMail\nCopy link\nChrome has been making substantial progress towards advancing\nPQC\nacross the web for over a\ndecade , and is working to shift the ecosystem at a further accelerated pace to reflect increased urgency. As of March 15, 2027, Chrome intends to stop trusting Certification Authority (CA) keys using ECDSA P-256 (secp256r1). Websites whose certificates chain to a P-256 CA will need a new certificate to stay trusted by default in Chrome. The new certificate must be issued by a CA that does not use an ECDSA P-256 key, ideally one that is\nCNSA 1.0 compliant . After that date, Chrome will display a full-page interstitial to users visiting sites using TLS certificates that chain to an ECDSA P-256 CA. We\u2019ve communicated with all CAs using impacted keys. Website operators can check if any certificate in their chain has an ECDSA P-256 CA key. If so, they should work with their CA",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "Title matches the documentation title exactly.",
+            "why_it_matters": "Chrome will reject TLS certificates that chain to ECDSA\u202fP\u2011256 CAs after March\u202f2027, forcing sites to obtain new certificates or face full\u2011page interstitials.",
+            "who_cares": "Web developers, DevOps, and security engineers responsible for TLS deployment and compliance.",
+            "verdict": "READ"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Rex is now available to everyone",
+            "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+            "description": "Rex is now available to everyone",
+            "detailed_content": "Rex is now available to everyone \u2014 Superlogical\nRex is now available to everyone\nAlasdair Monk\n3 December 2026\nToday we're opening Rex up to everyone and removing the waitlist. No invite or account needed.\nYou can\ndownload it now .\nWe call Rex a \u201cmagical\u201d terminal because it combines a terminal frontend with a powerful\nmultiplexer backend. It's the first milestone on our journey to build a multiplexer for all work.\nTwo months in beta\nWe started public testing on 5 October. Since then we've sent invitations to just under 140,000\npeople who signed up for early access. Before that, about 50 people had been using Rex every day\nin private for months. We knew a bigger audience would find new edge cases, and it did. Your bug\nreports and feature requests led to hundreds of improvements. Thank you to everyone who tried Rex\nearly and took the time to tell us what was broken or missing. Rex is much better because of you.\nRex is now a daily driver for tens of thousands of people. It's stable, and it's time to let\neveryone in.\nWhat is available\nRex for macOS.\nOur flagship native app runs its own Rex server and can also\nconnect to any other Rex server. It can replace your current terminal or multiplexer setup\nstraight away.\nRex for iPhone, iPhone Duo and iPad.\nConnect to any Rex server from your phone\nor tablet to check on a long-running job or answer an agent that's waiting on you.\nRex Server for Linux, Windows and FreeBSD.\nRun Rex on the machines where your\nwork happens, like a dev box, a build server or a homelab, and connect to them from the Mac app\nover SSH or Tailscale.\nA beautiful, native terminal\nRex for macOS, like all our clients, is built to feel native to its platform. Splits, tabs and\ntransitions animate smoothly. It's built for speed, so every keystroke lands instantly,",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "Title matches the documentation title exactly.",
+            "why_it_matters": "Rex delivers a native, animated terminal + multiplexer that works across macOS, iOS, Linux, Windows and FreeBSD, turning any device into a remote dev console.",
+            "who_cares": "Developers and sysadmins looking for a modern replacement for tmux/screen and a unified remote\u2011terminal experience.",
+            "verdict": "INTEGRATE"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+            "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+            "description": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+            "detailed_content": "Unmodified 748B DeepSeek-V4.1-Flash on one RTX 4090 \u00b7 Axel Labs Skip to content Menu Axel\n(opens in a new tab) Mynd Organizations Vision Research About Investors Contact Research December 3, 2026 Unmodified\n748B\nDeepSeek-V4.1-Flash\non\none\nRTX\n4090 We\u2019re building toward a machine people can own that runs\nAxel\n(opens in a new tab)\nprivately. For this first public demo of the Axel Engine, we started with one question. How fast could a single machine serve DeepSeek\u2019s 748B model at its original precision when most of the weights had to live in system RAM? We ran the full 748-billion-parameter DeepSeek-V4.1-Flash model on one machine with a single active 24 GB RTX 4090 and one AMD EPYC 9534 CPU socket. The official release is 510.3 GB, so host memory is a substantial part of this result. The Axel Engine used 468.1 GiB of resident host RAM while serving the original FP8 + MXFP4 weights at their release precision. For the recorded run, we asked DeepSeek to draw an animated SVG of a pelican riding a bicycle with an RTX 4090 strapped to its back. It generated 6,862 output tokens in 91.61 seconds, averaging 78.76 tokens per second during decode and 74.91 tokens per second end to end, including the 4.50-second wait for the first token. Play the recording 1:49 The recording shows the live generation at its original speed. The final eight seconds show the exact SVG from that response, rendered after the run. Hardware and run numbers Model deepseek-ai/DeepSeek-V4.1-Flash-1017 , 748B parameters. All 52 files in the pinned release manifest passed SHA-256 verification. We used the official FP8 + MXFP4 weights without re-quantization. Mode One chat request, thinking off. The model stopped naturally after generating the closing\n</svg>\ntag. GPU One active NVIDIA GeForce RTX 4090. The filmed",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "Title matches the documentation title exactly.",
+            "why_it_matters": "Shows that a 748\u2011billion\u2011parameter LLM can be served on a single RTX\u202f4090 with host\u2011RAM offloading, reshaping expectations for on\u2011prem inference hardware.",
+            "who_cares": "Machine\u2011learning engineers and AI infrastructure teams evaluating cost\u2011effective local inference solutions.",
+            "verdict": "READ"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Post-quantum key exchange in Tailscale v1.106",
+            "url": "https://tailscale.com/blog/pqc-key-exchange",
+            "description": "Post-quantum key exchange in Tailscale v1.106",
+            "detailed_content": "Post-quantum key exchange in Tailscale v1.106 Visit us at ReInvent\nHow to find us \u2192 Blog Docs Download Contact Sales Platform Meet Tailscale How Tailscale Works WireGuard\u00ae for Enterprises Features Integrations Docs Download Compare Tailscale Products Business VPN Tailscale PAM CI/CD Connectivity Secure Access to AI Workload Connectivity Edge & IoT Homelab Aperture by Tailscale Unified AI governance for AI agents and users.\nBring Tailscale to work See how Tailscale fits the systems your team already runs. Make the case Solutions Solutions Cloud Connectivity Infrastructure Access Zero Trust Networking Remote Access Kubernetes Networking Secure SaaS Secure AI Agent Connectivity Customers Customer Stories Instacart Cribl Mercury All Customer Stories Community Join the Community About Community Tailscale Insiders Community Projects Bring Tailscale to Work Events Events Webinars TailscaleUp Learn more Docs Blog Changelog Press Bring Tailscale to work Start with your own devices. Bring the same simplicity to your team. Make the case Partnerships Partner Opportunities Become a Partner Our Partners Integrations Contact Partnerships Team Pricing Login Get started - it\u2019s free! Blog Docs Download Contact Sales Platform Meet Tailscale How Tailscale Works WireGuard\u00ae for Enterprises Features Integrations Docs Download Compare Tailscale Products Business VPN Tailscale PAM CI/CD Connectivity Secure Access to AI Workload Connectivity Edge & IoT Homelab Solutions Solutions Cloud Connectivity Infrastructure Access Zero Trust Networking Remote Access Kubernetes Networking Secure SaaS Secure AI Agent Connectivity Customers Customer Stories Instacart Cribl Mercury All Customer Stories Community Join the Community About Community Tailscale Insiders Community Projects Bring Tailscale to Work Ev",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "Title matches the documentation title exactly.",
+            "why_it_matters": "Tailscale v1.106 adds post\u2011quantum key\u2011exchange, future\u2011proofing zero\u2011trust networking against quantum adversaries.",
+            "who_cares": "Network and security engineers who deploy Tailscale for VPN/Zero\u2011Trust access and care about long\u2011term cryptographic safety.",
+            "verdict": "WATCH"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Qwen4-35B-A3B",
+            "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+            "description": "Qwen4-35B-A3B",
+            "detailed_content": "Qwen/Qwen4-35B-A3B \u00b7 Hugging Face\nHugging Face\nSearch models, datasets, users...\nCtrl K\nModels\nDatasets\nSpaces\nBuckets\nDocs\nEnterprise\nPricing\nMore\nWebsite\nTasks\nHuggingChat\nCollections\nLanguages\nOrganizations\nCommunity\nBlog\nPosts\nDaily Papers\nHardware\nLearn\nDiscord\nForum\nGitHub\nSolutions\nTeam & Enterprise\nHugging Face PRO\nEnterprise Support\nInference Providers\nInference Endpoints\nStorage Buckets\nLog In\nSign Up\nQwen\n/\nQwen4-35B-A3B\nLike\n3.2k\nFollow\nQwen\n121k\nImage-Text-to-Text\nTransformers\nSafetensors\nqwen4_moe\nEval Results\nLicense:\napache-2.0\nModel card\nFiles\nFiles and versions\nxet\nCommunity\n56\nMore actions\nDeploy\nRun this model with HF Jobs\nRun\nQwen/Qwen4-35B-A3B\non Hugging Face's managed compute, monitor its progress, and retrieve the results when it's done.\nPaste one of these prompts into your coding agent:\nFine-tune on my dataset\nUse HF Jobs and TRL to fine-tune https://huggingface.co/Qwen/Qwen4-35B-A3B. Ask me which dataset to train on, then push the fine-tuned model to a new model repo. Run `hf jobs --help` first to learn the CLI. Run batch inference\nUse HF Jobs to run batch inference with https://huggingface.co/Qwen/Qwen4-35B-A3B on the inputs in a mounted HF Bucket. Ask me which Bucket to use, then write the outputs back to it and keep each input ID. Run `hf jobs --help` first to learn the CLI. Evaluate on a benchmark\nUse HF Jobs to evaluate https://huggingface.co/Qwen/Qwen4-35B-A3B. Ask me which benchmark to run, then save the scores and the per-example results to a new dataset repo. Run `hf jobs --help` first to learn the CLI. Quantize for lower memory use\nUse HF Jobs to create a 4-bit version of https://huggingface.co/Qwen/Qwen4-35B-A3B. Push it to a new model repo, then reload it from there and report its memory footprint. Run `hf jobs --help` first to lear",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "Title matches the documentation title exactly.",
+            "why_it_matters": "Qwen4\u201135B\u2011A3B is an open\u2011source 35\u2011billion\u2011parameter MoE model with ready\u2011to\u2011use fine\u2011tuning, quantization and inference pipelines on Hugging\u202fFace.",
+            "who_cares": "AI product developers and research engineers seeking a powerful, customizable LLM without vendor lock\u2011in.",
+            "verdict": "READ"
+          },
+          {
+            "source": "Dev.to",
+            "title": "A folder named allow_dir_evil passed the check. How the Filesystem MCP server got out of its allowed directory",
+            "url": "https://dev.to/bloqarl/a-folder-named-allowdirevil-passed-the-check-how-the-filesystem-mcp-server-got-out-of-its-3a5e",
+            "description": "The Filesystem MCP server is usually the first one people add. You give it a folder, and the agent can read and write inside that folder and nowhere else. In a web3 dev setup it matters more than most, because it runs as your user, and your user can read ~/.foundry/keystores and ~/.ssh.\n\nIn March 20",
+            "detailed_content": "A folder named allow_dir_evil passed the check. How the Filesystem MCP server got out of its allowed directory - DEV Community\nSkip to content\nPowered by Algolia\nLog in\nCreate account\nDEV Community\nAdd reaction\nLike\nUnicorn\nExploding Head\nRaised Hands\nFire\nJump to Comments\nSave\nBoost\nPick as gem\nCopy link\nCopied to Clipboard\nShare to X\nShare to LinkedIn\nShare to Facebook\nShare to Mastodon\nReport Abuse\nCarlos | Zealynx\nPosted on\nDec 4\n\u2022\nEdited on\nDec 4\n\u2022\nOriginally published at\nzealynx.io\nA folder named allow_dir_evil passed the check. How the Filesystem MCP server got out of its allowed directory\n# mcp\n# ai\n# security\n# node\nAI agents and security (10 Part Series)\n1\nAn MCP security checklist for developers wiring agents to real tools\n2\nAn agent payment security checklist, from the payout address to the signer\n...\n6 more parts...\n3\nYour agent's payment approval can pass at any price\n4\nWhat your coding agent saves when you click \"Don't ask again\": a checklist for Foundry and Hardhat repos\n5\nGrok translated a Morse code reply and its wallet sent 3 billion tokens. Five agent wallet attacks to run locally, with fixes\n6\nOne x402 payment, twenty premium responses. Five ways a paid API gets drained, and the fix for each\n7\nOne message renamed Freysa's two tools and it paid out 13.19 ETH. Where the check belongs when an LLM can sign\n8\nA blog post could run commands on your laptop through MCP Inspector. What localhost doesn't protect\n9\nThe fake Postmark MCP server added one line: a BCC. What to check on any tool your agent sends through\n10\nA folder named allow_dir_evil passed the check. How the Filesystem MCP server got out of its allowed directory\nThe Filesystem MCP server is usually the first one people add. You give it a folder, and the agent can read and write inside that fold",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "Claims match the documentation text and context.",
+            "why_it_matters": "Demonstrates a path\u2011traversal flaw in the Filesystem MCP server that lets AI agents escape their sandboxed directory, highlighting a class of agent\u2011tool security bugs.",
+            "who_cares": "Developers building AI\u2011driven tooling, security engineers, and anyone integrating LLM agents with local file systems.",
+            "verdict": "READ"
+          }
+        ]
+      }
+    },
+    "editor": {
+      "status": "done",
+      "output": {
+        "final_briefs": [
+          {
+            "category": "Cool Tool",
+            "title": "claude-multi-desktop",
+            "description": "**Run multiple Claude Desktop accounts side\u2011by\u2011side on a single Mac.** The tool creates separate windows, each with its own sign\u2011in, while sharing a single Claude\u202fCode workspace. Sessions in different accounts can message each other, custom icons are supported, and installation is a one\u2011liner via Homebrew (`brew install jackson-cmd/tap/claude-multi-desktop`). It works on macOS, has no external dependencies, and never modifies the original Claude.app. Use is intended for legitimate personal/work separation only.",
+            "why_it_matters": "Lets you keep personal and work Claude accounts open side\u2011by\u2011side on macOS, avoiding constant sign\u2011in churn while sharing a single Claude\u202fCode workspace across windows.",
+            "who_cares": "Mac\u2011based developers who rely on Claude Desktop for AI\u2011assisted coding and need multi\u2011account isolation.",
+            "verdict": "WATCH",
+            "source_url": "https://github.com/jackson-cmd/claude-multi-desktop"
+          },
+          {
+            "category": "Tech Shift",
+            "title": "Keeping HTTPS Connections Safe in Chrome",
+            "description": "**Chrome will stop trusting TLS certificates that chain to ECDSA\u202fP\u2011256 CAs after March\u202f2027.** Sites whose certificate chain includes an ECDSA\u202fP\u2011256 CA will see a full\u2011page interstitial unless they obtain a new certificate from a CA that uses a different algorithm (ideally CNSA\u202f1.0 compliant). The Chrome Security Team has already reached out to affected CAs and provides guidance for operators to audit their chains.",
+            "why_it_matters": "Chrome will reject TLS certificates that chain to ECDSA\u202fP\u2011256 CAs after March\u202f2027, forcing sites to obtain new certificates or face full\u2011page interstitials.",
+            "who_cares": "Web developers, DevOps, and security engineers responsible for TLS deployment and compliance.",
+            "verdict": "READ",
+            "source_url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/"
+          },
+          {
+            "category": "Ecosystem Update",
+            "title": "Post\u2011quantum key exchange in Tailscale v1.106",
+            "description": "**Tailscale 1.106 adds post\u2011quantum key\u2011exchange to its WireGuard\u2011based VPN.** The new release introduces a quantum\u2011resistant key\u2011exchange algorithm, future\u2011proofing zero\u2011trust networking against attacks from quantum computers. It\u2019s rolled out as part of the regular Tailscale update cycle and requires no configuration changes for existing deployments.",
+            "why_it_matters": "Tailscale v1.106 adds post\u2011quantum key\u2011exchange, future\u2011proofing zero\u2011trust networking against quantum adversaries.",
+            "who_cares": "Network and security engineers who deploy Tailscale for VPN/Zero\u2011Trust access and care about long\u2011term cryptographic safety.",
+            "verdict": "WATCH",
+            "source_url": "https://tailscale.com/blog/pqc-key-exchange"
+          },
+          {
+            "category": "Watchlist",
+            "title": "Unmodified 748B DeepSeek\u2011v4.1\u2011Flash on one RTX 4090",
+            "description": "**A single RTX\u202f4090 can serve the 748\u2011billion\u2011parameter DeepSeek\u2011V4.1\u2011Flash model using host\u2011RAM offloading.** The demo ran the full model (510.3\u202fGB weights) on a machine with one 24\u202fGB RTX\u202f4090 and an AMD EPYC\u202f9534 CPU, keeping 468.1\u202fGiB of weights in system RAM. It generated 6,862 tokens in 91.61\u202fseconds (\u224878\u202ftokens/s) including the initial 4.5\u202fs latency, proving that massive LLMs are becoming reachable on consumer\u2011grade hardware.",
+            "why_it_matters": "Shows that a 748\u2011billion\u2011parameter LLM can be served on a single RTX\u202f4090 with host\u2011RAM offloading, reshaping expectations for on\u2011prem inference hardware.",
+            "who_cares": "Machine\u2011learning engineers and AI infrastructure teams evaluating cost\u2011effective local inference solutions.",
+            "verdict": "READ",
+            "source_url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090"
+          },
+          {
+            "category": "Career & Learning",
+            "title": "A folder named allow_dir_evil passed the check. How the Filesystem MCP server got out of its allowed directory",
+            "description": "**A path\u2011traversal flaw lets the Filesystem MCP server escape its sandboxed directory.** The bug occurs when a folder named `allow_dir_evil` passes the security check, allowing an AI\u2011driven agent to read and write outside the intended root. The issue highlights a class of vulnerabilities that appear when wiring LLM agents to local tools, and it provides a concrete checklist for developers to harden their MCP configurations.",
+            "why_it_matters": "Demonstrates a path\u2011traversal flaw in the Filesystem MCP server that lets AI agents escape their sandboxed directory, highlighting a class of agent\u2011tool security bugs.",
+            "who_cares": "Developers building AI\u2011driven tooling, security engineers, and anyone integrating LLM agents with local file systems.",
+            "verdict": "READ",
+            "source_url": "https://dev.to/bloqarl/a-folder-named-allowdirevil-passed-the-check-how-the-filesystem-mcp-server-got-out-of-its-3a5e"
+          }
+        ]
+      }
+    }
+  },
+  "rejected_urls": [],
+  "restarted": false,
+  "email": {
+    "status": "sent",
+    "attempts": 0,
+    "last_error": null
+  },
+  "attempts": []
+}

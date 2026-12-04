@@ -3001,5 +3001,56 @@
         "source_url": "https://marcarea.com/weblog/2026/11/04/ai-and-me"
       }
     ]
+  },
+  {
+    "date": "2026-12-04",
+    "published_at": "2026-12-04T13:50:15.458537+00:00",
+    "briefs": [
+      {
+        "category": "Cool Tool",
+        "title": "claude-multi-desktop",
+        "description": "**Run multiple Claude Desktop accounts side\u2011by\u2011side on a single Mac.** The tool creates separate windows, each with its own sign\u2011in, while sharing a single Claude\u202fCode workspace. Sessions in different accounts can message each other, custom icons are supported, and installation is a one\u2011liner via Homebrew (`brew install jackson-cmd/tap/claude-multi-desktop`). It works on macOS, has no external dependencies, and never modifies the original Claude.app. Use is intended for legitimate personal/work separation only.",
+        "why_it_matters": "Lets you keep personal and work Claude accounts open side\u2011by\u2011side on macOS, avoiding constant sign\u2011in churn while sharing a single Claude\u202fCode workspace across windows.",
+        "who_cares": "Mac\u2011based developers who rely on Claude Desktop for AI\u2011assisted coding and need multi\u2011account isolation.",
+        "verdict": "WATCH",
+        "source_url": "https://github.com/jackson-cmd/claude-multi-desktop"
+      },
+      {
+        "category": "Tech Shift",
+        "title": "Keeping HTTPS Connections Safe in Chrome",
+        "description": "**Chrome will stop trusting TLS certificates that chain to ECDSA\u202fP\u2011256 CAs after March\u202f2027.** Sites whose certificate chain includes an ECDSA\u202fP\u2011256 CA will see a full\u2011page interstitial unless they obtain a new certificate from a CA that uses a different algorithm (ideally CNSA\u202f1.0 compliant). The Chrome Security Team has already reached out to affected CAs and provides guidance for operators to audit their chains.",
+        "why_it_matters": "Chrome will reject TLS certificates that chain to ECDSA\u202fP\u2011256 CAs after March\u202f2027, forcing sites to obtain new certificates or face full\u2011page interstitials.",
+        "who_cares": "Web developers, DevOps, and security engineers responsible for TLS deployment and compliance.",
+        "verdict": "READ",
+        "source_url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/"
+      },
+      {
+        "category": "Ecosystem Update",
+        "title": "Post\u2011quantum key exchange in Tailscale v1.106",
+        "description": "**Tailscale 1.106 adds post\u2011quantum key\u2011exchange to its WireGuard\u2011based VPN.** The new release introduces a quantum\u2011resistant key\u2011exchange algorithm, future\u2011proofing zero\u2011trust networking against attacks from quantum computers. It\u2019s rolled out as part of the regular Tailscale update cycle and requires no configuration changes for existing deployments.",
+        "why_it_matters": "Tailscale v1.106 adds post\u2011quantum key\u2011exchange, future\u2011proofing zero\u2011trust networking against quantum adversaries.",
+        "who_cares": "Network and security engineers who deploy Tailscale for VPN/Zero\u2011Trust access and care about long\u2011term cryptographic safety.",
+        "verdict": "WATCH",
+        "source_url": "https://tailscale.com/blog/pqc-key-exchange"
+      },
+      {
+        "category": "Watchlist",
+        "title": "Unmodified 748B DeepSeek\u2011v4.1\u2011Flash on one RTX 4090",
+        "description": "**A single RTX\u202f4090 can serve the 748\u2011billion\u2011parameter DeepSeek\u2011V4.1\u2011Flash model using host\u2011RAM offloading.** The demo ran the full model (510.3\u202fGB weights) on a machine with one 24\u202fGB RTX\u202f4090 and an AMD EPYC\u202f9534 CPU, keeping 468.1\u202fGiB of weights in system RAM. It generated 6,862 tokens in 91.61\u202fseconds (\u224878\u202ftokens/s) including the initial 4.5\u202fs latency, proving that massive LLMs are becoming reachable on consumer\u2011grade hardware.",
+        "why_it_matters": "Shows that a 748\u2011billion\u2011parameter LLM can be served on a single RTX\u202f4090 with host\u2011RAM offloading, reshaping expectations for on\u2011prem inference hardware.",
+        "who_cares": "Machine\u2011learning engineers and AI infrastructure teams evaluating cost\u2011effective local inference solutions.",
+        "verdict": "READ",
+        "source_url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090"
+      },
+      {
+        "category": "Career & Learning",
+        "title": "A folder named allow_dir_evil passed the check. How the Filesystem MCP server got out of its allowed directory",
+        "description": "**A path\u2011traversal flaw lets the Filesystem MCP server escape its sandboxed directory.** The bug occurs when a folder named `allow_dir_evil` passes the security check, allowing an AI\u2011driven agent to read and write outside the intended root. The issue highlights a class of vulnerabilities that appear when wiring LLM agents to local tools, and it provides a concrete checklist for developers to harden their MCP configurations.",
+        "why_it_matters": "Demonstrates a path\u2011traversal flaw in the Filesystem MCP server that lets AI agents escape their sandboxed directory, highlighting a class of agent\u2011tool security bugs.",
+        "who_cares": "Developers building AI\u2011driven tooling, security engineers, and anyone integrating LLM agents with local file systems.",
+        "verdict": "READ",
+        "source_url": "https://dev.to/bloqarl/a-folder-named-allowdirevil-passed-the-check-how-the-filesystem-mcp-server-got-out-of-its-3a5e"
+      }
+    ]
   }
 ]
