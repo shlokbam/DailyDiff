@@ -3052,5 +3052,47 @@
         "source_url": "https://dev.to/bloqarl/a-folder-named-allowdirevil-passed-the-check-how-the-filesystem-mcp-server-got-out-of-its-3a5e"
       }
     ]
+  },
+  {
+    "date": "2026-12-07",
+    "published_at": "2026-12-07T14:05:47.472359+00:00",
+    "briefs": [
+      {
+        "category": "Cool Tool",
+        "title": "app-quality",
+        "description": "**A ready\u2011made checklist forces AI\u2011generated code to meet production\u2011grade standards.** The repo ships \u201capp\u2011quality\u2011standard\u201d and \u201cgame\u2011quality\u2011standard\u201d as Agent Skills (SKILL.md) that automatically inject UI/UX, architecture, performance, security, and QA guardrails into AI\u2011assistant prompts, helping indie hackers and Indonesian devs ship code that\u2019s ready for real users.",
+        "why_it_matters": "Provides a ready\u2011to\u2011use checklist that forces AI\u2011generated code to meet production\u2011grade UI/UX, architecture, performance, security, and QA standards, cutting rework before deployment.",
+        "who_cares": "AI\u2011assisted developers, indie hackers, and teams that rely on code\u2011generation assistants.",
+        "verdict": "INTEGRATE",
+        "source_url": "https://github.com/hudagraph/app-quality"
+      },
+      {
+        "category": "Career & Learning",
+        "title": "Junior Cost Check: Separate Grants from Charges in Billing Filters",
+        "description": "**Billing\u2011filter UI is only a visibility control, not a calculation engine.** The DEV Community post explains that mixing category filters with entry\u2011type filters (charge, grant, refund, etc.) can lead to incorrect cost estimates, so junior engineers should treat the admin billing page as a way to slice data, not as the source of truth for totals.",
+        "why_it_matters": "Clarifies that UI billing filters are only visibility controls, preventing costly mis\u2011calculations when summing charges versus grants.",
+        "who_cares": "Junior engineers, fintech/ops developers, and anyone building admin or analytics dashboards for billing.",
+        "verdict": "READ",
+        "source_url": "https://dev.to/roronoa_/junior-cost-check-separate-grants-from-charges-in-billing-filters-29ai"
+      },
+      {
+        "category": "Tech Shift",
+        "title": "Building Trihub: Unified CRM & ERP on a Multi-Tenant Architecture",
+        "description": "**A single multi\u2011tenant core can power both CRM and ERP without data duplication.** The article walks through how Trihub extracts shared layers\u2014accounts, roles, permissions, workflow state machines, audit logging, and tenant isolation\u2014into one relational core, letting two domain surfaces sit on top and simplifying permission management across SaaS products.",
+        "why_it_matters": "Shows how to build a unified CRM/ERP SaaS on a single multi\u2011tenant core, eliminating data duplication and simplifying permission management across products.",
+        "who_cares": "SaaS architects, backend engineers, and product teams planning multi\u2011tenant platforms.",
+        "verdict": "INTEGRATE",
+        "source_url": "https://dev.to/vrajm12/building-trihub-unified-crm-erp-on-a-multi-tenant-architecture-ahk"
+      },
+      {
+        "category": "Watchlist",
+        "title": "Free Tools I Actually Use for the Office Writing I Hate Doing",
+        "description": "**Free AI\u2011powered utilities can automate the writing chores developers hate.** The post curates tools like Formula Bot for Excel formulas, a personal Excel Formula Generator, and a collection of prompt templates that turn plain\u2011English requests into ready\u2011to\u2011use outputs, shaving hours off weekly reports, emails, and spreadsheet work.",
+        "why_it_matters": "Lists free, AI\u2011powered tools that automate repetitive writing tasks\u2014reports, emails, formulas\u2014saving developers hours each week.",
+        "who_cares": "Developers who spend time on documentation, reporting, or spreadsheet work and want quick productivity hacks.",
+        "verdict": "READ",
+        "source_url": "https://dev.to/rinaooooooo/free-tools-i-actually-use-for-the-office-writing-i-hate-doing-3j02"
+      }
+    ]
   }
 ]

@@ -1,0 +1,779 @@
+{
+  "date": "2026-12-07",
+  "stages": {
+    "scout": {
+      "status": "done",
+      "output": {
+        "raw_signals": [
+          {
+            "source": "GitHub",
+            "title": "bento",
+            "full_name": "lhz56/bento",
+            "url": "https://github.com/lhz56/bento",
+            "description": "Ask anything, get a lesson you can run. Paste any GitHub repo, get its blueprint. Free Mac app that uses the Claude, ChatGPT, Gemini or Copilot plan you already have.",
+            "stars": 28,
+            "forks": 6,
+            "language": "JavaScript"
+          },
+          {
+            "source": "GitHub",
+            "title": "app-quality",
+            "full_name": "hudagraph/app-quality",
+            "url": "https://github.com/hudagraph/app-quality",
+            "description": "Kumpulan aturan & SOP pengembangan aplikasi berkualitas (UI/UX, Arsitektur, Performa, Keamanan & QA) dalam format Agent Skill (SKILL.md) untuk AI coding assistant.",
+            "stars": 31,
+            "forks": 4,
+            "language": "Unknown"
+          },
+          {
+            "source": "GitHub",
+            "title": "enshrouded-server-ubuntu-guide",
+            "full_name": "syedahmedshere12588/enshrouded-server-ubuntu-guide",
+            "url": "https://github.com/syedahmedshere12588/enshrouded-server-ubuntu-guide",
+            "description": "Enshrouded Dedicated Server Setup on Ubuntu: A Practical Guide",
+            "stars": 58,
+            "forks": 0,
+            "language": "Go"
+          },
+          {
+            "source": "GitHub",
+            "title": "GSoC-Organizations",
+            "full_name": "rohanmalhotracodes/GSoC-Organizations",
+            "url": "https://github.com/rohanmalhotracodes/GSoC-Organizations",
+            "description": "A comprehensive directory of all Google Summer of Code (GSoC) organizations, helping aspiring open-source contributors discover projects, explore participation history, and find opportunities to contribute.",
+            "stars": 57,
+            "forks": 23,
+            "language": "TypeScript"
+          },
+          {
+            "source": "GitHub",
+            "title": "DeepSeekHarness",
+            "full_name": "adsorgcn/DeepSeekHarness",
+            "url": "https://github.com/adsorgcn/DeepSeekHarness",
+            "description": "iLang DSH \u5de5\u5177\u5305\uff1a\u9762\u5411 DeepSeek Harness \u7684\u5f00\u6e90\u5de5\u5177\u5305\uff0c\u63d0\u4f9b\u6301\u4e45\u672c\u5730\u8bb0\u5fc6\u3001\u65b0\u624b\u6559\u7a0b\u3001\u4e00\u952e\u5b89\u88c5\u548c\u6280\u80fd\u5e93\u3002\u652f\u6301 Windows\u3001macOS\u3001Linux\uff0c\u53ef\u8d70 Gitee \u56fd\u5185\u955c\u50cf\u3002\u57fa\u4e8e iLang \u4e0e Mem-Forever\u3002",
+            "stars": 24,
+            "forks": 4,
+            "language": "Python"
+          },
+          {
+            "source": "GitHub",
+            "title": "rustyfiles",
+            "full_name": "gelenmedya/rustyfiles",
+            "url": "https://github.com/gelenmedya/rustyfiles",
+            "description": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.",
+            "stars": 4228,
+            "forks": 266,
+            "language": "Rust"
+          },
+          {
+            "source": "GitHub",
+            "title": "xiaotang-daozai",
+            "full_name": "Renly1994/xiaotang-daozai",
+            "url": "https://github.com/Renly1994/xiaotang-daozai",
+            "description": "\u5c9b\u4ed4 Daozai \u662f\u4e00\u6b3e\u7528 Rust \u6784\u5efa\u7684 Windows \u684c\u9762\u4fe1\u606f\u5c9b\u3002\u62ac\u773c\u5c31\u80fd\u770b\u5929\u6c14\u3001\u7cfb\u7edf\u6027\u80fd\u3001\u84dd\u7259\u7535\u91cf\u3001\u97f3\u4e50\u6b4c\u8bcd\u3001\u90ae\u4ef6\u9a8c\u8bc1\u7801\u3001\u65e5\u7a0b\u3001\u5f85\u529e\u548c AI \u989d\u5ea6\u3002\u5185\u7f6e\u63d2\u4ef6\u96c6\u5e02\uff0c\u53ef\u6309\u9700\u6269\u5c55\u529f\u80fd\u3002",
+            "stars": 2464,
+            "forks": 373,
+            "language": "Rust"
+          },
+          {
+            "source": "GitHub",
+            "title": "snug",
+            "full_name": "zephyr4123/snug",
+            "url": "https://github.com/zephyr4123/snug",
+            "description": "\u8ba9\u8fdc\u7a0b Mac \u5728\u4efb\u610f\u8bbe\u5907\u4e0a\u83b7\u5f97\u539f\u751f\u7ea7\u4f53\u9a8c\u3002\u652f\u6301 UU\u8fdc\u7a0b\u3001CrossDesk\u3001\u8fde\u8fde\u63a7\u3001RustDesk\uff08\u81ea\u5efa\u670d\u52a1\u5668\uff09\u4e0e\u5411\u65e5\u8475\uff08\u5b98\u65b9\u9002\u914d\u7248\uff09\uff1a\u6bcf\u53f0\u8bbe\u5907\u4e13\u5c5e\u5c4f\u5e55\uff0c\u753b\u9762\u94fa\u6ee1\u65e0\u9ed1\u8fb9\uff1b\u89e6\u6478\u3001\u684c\u9762\u4e24\u79cd\u6a21\u5f0f\uff1b\u539f\u751f\u89e6\u5c4f\u624b\u52bf\uff0cApp \u8d44\u6e90\u5e93\u3002Make your remote Mac native on any device. Works with UU Remote, CrossDesk, AskLink, RustDesk (self-hosted) and Sunlogin (official port): a dedicated screen per device, touch and desktop modes, native touch gestures and an App Library.",
+            "stars": 1875,
+            "forks": 155,
+            "language": "Swift"
+          },
+          {
+            "source": "GitHub",
+            "title": "kanzo",
+            "full_name": "emanuele-em/kanzo",
+            "url": "https://github.com/emanuele-em/kanzo",
+            "description": "Self-hosted, sharable kanban for humans and agents. One 4.7 MB binary, 5 MB of RAM, 10 to 60 tokens per agent reply, starts in 3 ms, zero setup.",
+            "stars": 1470,
+            "forks": 142,
+            "language": "Rust"
+          },
+          {
+            "source": "GitHub",
+            "title": "Fuyu",
+            "full_name": "TixXin/Fuyu",
+            "url": "https://github.com/TixXin/Fuyu",
+            "description": "Fuyu (\u6d6e\u5c7f) \u2014 a lightweight dynamic island for Windows & macOS: message alerts from Telegram, Discord, WhatsApp, QQ and WeChat, Claude Code / Codex status and approvals with alerts to your phone, clipboard history, translation, lyrics, todos and plugins.",
+            "stars": 580,
+            "forks": 9,
+            "language": "TypeScript"
+          },
+          {
+            "source": "GitHub",
+            "title": "ECC",
+            "full_name": "affaan-m/ECC",
+            "url": "https://github.com/affaan-m/ECC",
+            "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+            "stars": 317995,
+            "forks": 46555,
+            "language": "JavaScript"
+          },
+          {
+            "source": "GitHub",
+            "title": "graphify",
+            "full_name": "Graphify-Labs/graphify",
+            "url": "https://github.com/Graphify-Labs/graphify",
+            "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
+            "stars": 158033,
+            "forks": 15204,
+            "language": "Python"
+          },
+          {
+            "source": "GitHub",
+            "title": "archify",
+            "full_name": "tt-a1i/archify",
+            "url": "https://github.com/tt-a1i/archify",
+            "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+            "stars": 104957,
+            "forks": 7198,
+            "language": "JavaScript"
+          },
+          {
+            "source": "GitHub",
+            "title": "puppeteer",
+            "full_name": "puppeteer/puppeteer",
+            "url": "https://github.com/puppeteer/puppeteer",
+            "description": "JavaScript API for Chrome and Firefox",
+            "stars": 95942,
+            "forks": 9611,
+            "language": "TypeScript"
+          },
+          {
+            "source": "GitHub",
+            "title": "dsh-our-free-model",
+            "full_name": "Ebony-Vinyl/dsh-our-free-model",
+            "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+            "description": "\u5728 dsh \u91cc\u88c5\u4e0a\u8fd9\u4e2a\u63d2\u4ef6\u5373\u53ef\uff0c\u65e0\u9700\u767b\u5f55\u3001\u6ce8\u518c\u6216\u586b API Key\uff0c\u5c31\u80fd\u4f7f\u7528\u5305\u62ec DeepSeek V4.1 Flash\u3001Kimi K3 \u5728\u5185\u7684\u524d\u6cbf\u6a21\u578b\u2014\u2014\u5b8c\u5168\u514d\u8d39\uff0c\u4e0d\u9650\u91cf\u3002 All you do is install this plugin in dsh: no login, no sign-up, no API key \u2014 the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
+            "stars": 95555,
+            "forks": 2733,
+            "language": "JavaScript"
+          },
+          {
+            "source": "Hacker News",
+            "title": "RCE Exploit in TeamViewer",
+            "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+            "description": "RCE Exploit in TeamViewer"
+          },
+          {
+            "source": "Hacker News",
+            "title": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
+            "url": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
+            "description": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut"
+          },
+          {
+            "source": "Hacker News",
+            "title": "The smooth 4D Poincar\u00e9 conjecture is false",
+            "url": "https://kim-em.github.io/blog/2026-12-5-the-smooth-4d-poincar-conjecture-is-apparently-false/",
+            "description": "The smooth 4D Poincar\u00e9 conjecture is false"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)",
+            "url": "https://wasmdroid.dev/",
+            "description": "Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Hardware design rules you should never break",
+            "url": "https://predictabledesigns.com/hardware-design-rules-never-break/",
+            "description": "Hardware design rules you should never break"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Z86_PC \u2013 Full PC Platform and FPGA SoC for Z86",
+            "url": "https://github.com/nand2mario/z86_pc",
+            "description": "Z86_PC \u2013 Full PC Platform and FPGA SoC for Z86"
+          },
+          {
+            "source": "Hacker News",
+            "title": "When your kids cut snowflakes this December, teach them prime factorization",
+            "url": "https://moultano.wordpress.com/2026/05/01/cutting-snowflakes-and-prime-factorization/",
+            "description": "When your kids cut snowflakes this December, teach them prime factorization"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Formally verifying Erlang/Elixir programs with embedded Lean proofs",
+            "url": "https://dashbit.co/blog/formally-verifying-erlang-elixir-programs-with-lean",
+            "description": "Formally verifying Erlang/Elixir programs with embedded Lean proofs"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Tesla, SpaceX Call Off Merger Talks",
+            "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026/card/tesla-spacex-call-off-merger-talks-ZLBQIjMhclrcAMynQJPV",
+            "description": "Tesla, SpaceX Call Off Merger Talks"
+          },
+          {
+            "source": "Hacker News",
+            "title": "FreeCAD 26.3 released, moving to three releases a year",
+            "url": "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3",
+            "description": "FreeCAD 26.3 released, moving to three releases a year"
+          },
+          {
+            "source": "Hacker News",
+            "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+            "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+            "description": "What AI math is like: a look into the sub-n-log-n multiplication algorithm"
+          },
+          {
+            "source": "Hacker News",
+            "title": "So all software is free as in money now?",
+            "url": "https://matduggan.com/so-all-software-is-free-as-in-money-now/",
+            "description": "So all software is free as in money now?"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Show HN: Low-Poly Version of Helsinki",
+            "url": "https://helsinki.catjam.fi/",
+            "description": "Show HN: Low-Poly Version of Helsinki"
+          },
+          {
+            "source": "Hacker News",
+            "title": "NSA weighing restrictions on AI-powered cryptography work",
+            "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+            "description": "NSA weighing restrictions on AI-powered cryptography work"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Visited Links Are Purple",
+            "url": "https://dbushell.com/2026/11/16/visited-links/",
+            "description": "Visited Links Are Purple"
+          },
+          {
+            "source": "Dev.to",
+            "title": "Junior Cost Check: Separate Grants from Charges in Billing Filters",
+            "url": "https://dev.to/roronoa_/junior-cost-check-separate-grants-from-charges-in-billing-filters-29ai",
+            "description": "The question behind the filter sum\n\n\nA new engineer asked to estimate fallback cost per build channel might open the admin billing page and sum every row returned by the model category filter. That shortcut mixes two independent dimensions. The billing details page defines category filters for model"
+          },
+          {
+            "source": "Dev.to",
+            "title": "Designing Ethical AI Systems",
+            "url": "https://dev.to/vrajm12/designing-ethical-ai-systems-3o65",
+            "description": "Originally published at veerajmatnale.me.\n\nAs artificial intelligence becomes increasingly integrated into critical decision-making systems\u2014from healthcare to criminal justice to financial services\u2014the ethical implications of AI design become impossible to ignore. Building AI systems that are not ju"
+          },
+          {
+            "source": "Dev.to",
+            "title": "Admin Docs: Field Mappings Are Not Access Decisions",
+            "url": "https://dev.to/datago_7777/admin-docs-field-mappings-are-not-access-decisions-g3o",
+            "description": "Scenario (hypothetical, not a real deployment): a documentation pipeline is pointed at the model settings screen of a self-hosted team tool. The prompt asks for one paragraph: 'How model access is assigned.' The draft reads well but mixes sentences about what the editor does with data and sentences "
+          },
+          {
+            "source": "Dev.to",
+            "title": "Building Trihub: Unified CRM & ERP on a Multi-Tenant Architecture",
+            "url": "https://dev.to/vrajm12/building-trihub-unified-crm-erp-on-a-multi-tenant-architecture-ahk",
+            "description": "Originally published at veerajmatnale.me.\n\nMost SaaS platforms start with a single product. You build it, ship it, and iterate. When your second product needs to share the same accounts, permissions, and data model as the first, the architecture decisions you made for product one either compound int"
+          },
+          {
+            "source": "Dev.to",
+            "title": "Free Tools I Actually Use for the Office Writing I Hate Doing",
+            "url": "https://dev.to/rinaooooooo/free-tools-i-actually-use-for-the-office-writing-i-hate-doing-3j02",
+            "description": "I write code for a living. The code is not the problem. The problem is everything around it that has to be written in complete sentences: the weekly report, the meeting notes somebody has to turn into decisions, the \"just following up\" email, the cover letter.\n\nOver the last few months I collected a"
+          },
+          {
+            "source": "Dev.to",
+            "title": "Appointment reminder text templates that cut no-shows, in English and Spanish",
+            "url": "https://dev.to/victorgallomx/appointment-reminder-text-templates-that-cut-no-shows-in-english-and-spanish-3gbh",
+            "description": "Originally published at omona.tech, with the free generator and the Spanish version.\n\nShort answer: if your clients speak Spanish, the top guides leave you on your own. We read the 15 top Google pages for \"appointment reminder text\" and \"appointment reminder template\": 0 out of 15 had a single remin"
+          },
+          {
+            "source": "Dev.to",
+            "title": "Five doors, chapter 3: a door for machines",
+            "url": "https://dev.to/francescobianco/five-doors-chapter-3-a-door-for-machines-2jgi",
+            "description": "\ud83d\udeaa Five doors \u00b7 Chapter 3 of 5. I spent 2026 doing only open source at Openapi, an API marketplace born in Rome, and I'm telling the year as one story across five developer networks. Each chapter stands on its own; together they make the whole picture.\n\n\nThe first doors we opened this year were for d"
+          },
+          {
+            "source": "Dev.to",
+            "title": "Get a phone notification when Claude Code finishes or needs you",
+            "url": "https://dev.to/teamkiller7112/get-a-phone-notification-when-claude-code-finishes-or-needs-you-2h7e",
+            "description": "I usually have two or three Claude Code sessions open in different repos. I give one a task, switch to another, and come back to find the first one has been stuck on a permission prompt the whole time. Or it finished ages ago and I never noticed.\n\nSo I wanted my phone to tell me when Claude is waiti"
+          },
+          {
+            "source": "FreeCodeCamp",
+            "title": "How to Build an LLM Traffic-Aware AI Inference Platform on Kubernetes with Prefix-Cache Aware Routing and Openrouter Fallback",
+            "url": "https://www.freecodecamp.org/news/how-to-build-an-llm-traffic-aware-ai-inference-platform-on-kubernetes-with-prefix-cache-aware-routing-and-openrouter-fallback/",
+            "description": "In this article, you'll learn how to make a multi-model inference serving platform on Kubernetes. You'll serve two models, one with one replica and another with two, on a total of 3 GPUs. You'll use t"
+          },
+          {
+            "source": "FreeCodeCamp",
+            "title": "Build iOS & Android Apps with Claude Code, Expo, and Parallel AI Agents",
+            "url": "https://www.freecodecamp.org/news/build-ios-android-apps-with-claude-code-expo-and-parallel-ai-agents/",
+            "description": "Expo Simulators run iOS and Android simulators on Expo's cloud infrastructure, so you can open them in a browser on Windows or macOS and give AI coding agents access to them. Expo's QA Swarm workflow"
+          },
+          {
+            "source": "FreeCodeCamp",
+            "title": "How to Localize a React App for German-Speaking Users with i18next",
+            "url": "https://www.freecodecamp.org/news/localize-react-app-german-i18next/",
+            "description": "If you're building a React app, you may want to make sure it works naturally for users who speak a different language. And this can bring a few unexpected challenges. Take German, for example. A simpl"
+          },
+          {
+            "source": "FreeCodeCamp",
+            "title": "How to Deploy Genkit Apps on Cloudflare Workers",
+            "url": "https://www.freecodecamp.org/news/deploy-genkit-apps-on-cloudflare-workers/",
+            "description": "Genkit is an open-source framework built by Google you can use to build AI-powered applications. The framework gives you structured output and tool calling, RAG, streaming, and generative UI. It also"
+          },
+          {
+            "source": "FreeCodeCamp",
+            "title": "AI Agents for Beginners \u2013 From Architecture to a Working Sales & Lead Enrichment Agent",
+            "url": "https://www.freecodecamp.org/news/ai-agents-for-beginners-from-architecture-to-a-working-sales-lead-enrichment-agent/",
+            "description": "An AI agent is an LLM that is given a goal, a set of tools, and the autonomy to decide which tools to use in a loop until the goal is complete. The agent built in this course researches each new sales"
+          },
+          {
+            "source": "FreeCodeCamp",
+            "title": "The Math Behind Using LoRA to Fine-Tune LLMs",
+            "url": "https://www.freecodecamp.org/news/the-math-behind-using-lora-to-fine-tune-llms/",
+            "description": "If you've been following the world of Large Language Models (LLMs), one term you have likely come across is fine-tuning. But what actually happens under the hood? What does it do to the LLM? In this a"
+          },
+          {
+            "source": "FreeCodeCamp",
+            "title": "How to Use SQLAlchemy ORM to Work with Databases in Python",
+            "url": "https://www.freecodecamp.org/news/how-to-use-sqlalchemy-orm-to-work-with-databases-in-python/",
+            "description": "Python applications often store their data in relational databases. When you write the SQL yourself, you also have to turn rows into objects, link related records, and protect queries against SQL inje"
+          },
+          {
+            "source": "FreeCodeCamp",
+            "title": "How Social Engineering Attacks work and How to Defend Against Them",
+            "url": "https://www.freecodecamp.org/news/social-engineering-attacks-developers/",
+            "description": "Developers spend a lot of time making sure their code is secure. They check dependencies, fix vulnerabilities, review pull requests, and try to catch anything that could put their applications at risk"
+          },
+          {
+            "source": "Product Hunt",
+            "title": "HelpRange",
+            "url": "https://www.producthunt.com/products/helprange",
+            "description": "Let buyers ask their own AI about your data room\n          \n          \n            Discussion\n            |\n            Link"
+          },
+          {
+            "source": "Product Hunt",
+            "title": "Xtensio for Claude and ChatGPT",
+            "url": "https://www.producthunt.com/products/xtensio",
+            "description": "AI researches, writes, designs. Team edits. Client says yes.\n          \n          \n            Discussion\n            |\n            Link"
+          },
+          {
+            "source": "Product Hunt",
+            "title": "Verduni",
+            "url": "https://www.producthunt.com/products/verduni",
+            "description": "Language learning, Tap-to-translate PDF & eBook reader\n          \n          \n            Discussion\n            |\n            Link"
+          },
+          {
+            "source": "Product Hunt",
+            "title": "Human Context MCP",
+            "url": "https://www.producthunt.com/products/socialprofiler",
+            "description": "Insights & icebreakers for every contact from Socialprofiler\n          \n          \n            Discussion\n            |\n            Link"
+          },
+          {
+            "source": "Product Hunt",
+            "title": "Index for Mac",
+            "url": "https://www.producthunt.com/products/unite-for-macos",
+            "description": "A Finder that finds things for you\n          \n          \n            Discussion\n            |\n            Link"
+          },
+          {
+            "source": "Product Hunt",
+            "title": "Alesia",
+            "url": "https://www.producthunt.com/products/alesia",
+            "description": "On-device AI Firewall for Agents, Data & Shadow AI\n          \n          \n            Discussion\n            |\n            Link"
+          },
+          {
+            "source": "Product Hunt",
+            "title": "OpenBase by Afterfault",
+            "url": "https://www.producthunt.com/products/openbase-by-afterfault",
+            "description": "Browser infrastructure for AI agents\n          \n          \n            Discussion\n            |\n            Link"
+          },
+          {
+            "source": "Product Hunt",
+            "title": "Opaline",
+            "url": "https://www.producthunt.com/products/rudel",
+            "description": "Local analytics for Claude Code, Codex and Antigravity\n          \n          \n            Discussion\n            |\n            Link"
+          },
+          {
+            "source": "Product Hunt",
+            "title": "Virtual Audio Cable",
+            "url": "https://www.producthunt.com/products/virtual-audio-cable",
+            "description": "Record, route and mix audio between Windows apps\n          \n          \n            Discussion\n            |\n            Link"
+          },
+          {
+            "source": "Product Hunt",
+            "title": "Refgrow 3.0",
+            "url": "https://www.producthunt.com/products/refgrow",
+            "description": "Turn your users into affiliates, inside your app\n          \n          \n            Discussion\n            |\n            Link"
+          },
+          {
+            "source": "GitHub Release",
+            "title": "vercel/next.js Release: v16.6.0-canary.6",
+            "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.6",
+            "description": "New release for vercel/next.js. Tag: v16.6.0-canary.6. Details: ### Core Changes\n\n- Explain missing default exports in metadata image routes: #102835\n\n### Credits \n\nHuge thanks to @aurorascharff for helping!..."
+          },
+          {
+            "source": "GitHub Release",
+            "title": "fastapi/fastapi Release: 0.165.2",
+            "url": "https://github.com/fastapi/fastapi/releases/tag/0.165.2",
+            "description": "New release for fastapi/fastapi. Tag: 0.165.2. Details: > FastAPI includes an official skill that helps coding agents use new features and recommended patterns for your installed version. Install it with `uvx library-skills` in your project. See [Develop with AI](https://fastapi.tiangolo.com/ai-development/).\r\n\r\n### Fixes\r\n\r\n* \ud83d\udc1b Fix OpenTelemetry 1.46 lo..."
+          }
+        ]
+      }
+    },
+    "skeptic": {
+      "status": "done",
+      "output": {
+        "candidates": [
+          {
+            "source": "GitHub",
+            "title": "app-quality",
+            "full_name": "hudagraph/app-quality",
+            "url": "https://github.com/hudagraph/app-quality",
+            "description": "Kumpulan aturan & SOP pengembangan aplikasi berkualitas (UI/UX, Arsitektur, Performa, Keamanan & QA) dalam format Agent Skill (SKILL.md) untuk AI coding assistant.",
+            "stars": 31,
+            "forks": 4,
+            "language": "Unknown"
+          },
+          {
+            "source": "GitHub",
+            "title": "kanzo",
+            "full_name": "emanuele-em/kanzo",
+            "url": "https://github.com/emanuele-em/kanzo",
+            "description": "Self-hosted, sharable kanban for humans and agents. One 4.7 MB binary, 5 MB of RAM, 10 to 60 tokens per agent reply, starts in 3 ms, zero setup.",
+            "stars": 1470,
+            "forks": 142,
+            "language": "Rust"
+          },
+          {
+            "source": "GitHub",
+            "title": "Fuyu",
+            "full_name": "TixXin/Fuyu",
+            "url": "https://github.com/TixXin/Fuyu",
+            "description": "Fuyu (\u6d6e\u5c7f) \u2014 a lightweight dynamic island for Windows & macOS: message alerts from Telegram, Discord, WhatsApp, QQ and WeChat, Claude Code / Codex status and approvals with alerts to your phone, clipboard history, translation, lyrics, todos and plugins.",
+            "stars": 580,
+            "forks": 9,
+            "language": "TypeScript"
+          },
+          {
+            "source": "GitHub",
+            "title": "archify",
+            "full_name": "tt-a1i/archify",
+            "url": "https://github.com/tt-a1i/archify",
+            "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+            "stars": 104957,
+            "forks": 7198,
+            "language": "JavaScript"
+          },
+          {
+            "source": "GitHub",
+            "title": "dsh-our-free-model",
+            "full_name": "Ebony-Vinyl/dsh-our-free-model",
+            "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+            "description": "\u5728 dsh \u91cc\u88c5\u4e0a\u8fd9\u4e2a\u63d2\u4ef6\u5373\u53ef\uff0c\u65e0\u9700\u767b\u5f55\u3001\u6ce8\u518c\u6216\u586b API Key\uff0c\u5c31\u80fd\u4f7f\u7528\u5305\u62ec DeepSeek V4.1 Flash\u3001Kimi K3 \u5728\u5185\u7684\u524d\u6cbf\u6a21\u578b\u2014\u2014\u5b8c\u5168\u514d\u8d39\uff0c\u4e0d\u9650\u91cf\u3002 All you do is install this plugin in dsh: no login, no sign-up, no API key \u2014 the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
+            "stars": 95555,
+            "forks": 2733,
+            "language": "JavaScript"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)",
+            "url": "https://wasmdroid.dev/",
+            "description": "Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)"
+          },
+          {
+            "source": "Dev.to",
+            "title": "Junior Cost Check: Separate Grants from Charges in Billing Filters",
+            "url": "https://dev.to/roronoa_/junior-cost-check-separate-grants-from-charges-in-billing-filters-29ai",
+            "description": "The question behind the filter sum\n\n\nA new engineer asked to estimate fallback cost per build channel might open the admin billing page and sum every row returned by the model category filter. That shortcut mixes two independent dimensions. The billing details page defines category filters for model"
+          },
+          {
+            "source": "Dev.to",
+            "title": "Admin Docs: Field Mappings Are Not Access Decisions",
+            "url": "https://dev.to/datago_7777/admin-docs-field-mappings-are-not-access-decisions-g3o",
+            "description": "Scenario (hypothetical, not a real deployment): a documentation pipeline is pointed at the model settings screen of a self-hosted team tool. The prompt asks for one paragraph: 'How model access is assigned.' The draft reads well but mixes sentences about what the editor does with data and sentences "
+          },
+          {
+            "source": "Dev.to",
+            "title": "Building Trihub: Unified CRM & ERP on a Multi-Tenant Architecture",
+            "url": "https://dev.to/vrajm12/building-trihub-unified-crm-erp-on-a-multi-tenant-architecture-ahk",
+            "description": "Originally published at veerajmatnale.me.\n\nMost SaaS platforms start with a single product. You build it, ship it, and iterate. When your second product needs to share the same accounts, permissions, and data model as the first, the architecture decisions you made for product one either compound int"
+          },
+          {
+            "source": "Dev.to",
+            "title": "Free Tools I Actually Use for the Office Writing I Hate Doing",
+            "url": "https://dev.to/rinaooooooo/free-tools-i-actually-use-for-the-office-writing-i-hate-doing-3j02",
+            "description": "I write code for a living. The code is not the problem. The problem is everything around it that has to be written in complete sentences: the weekly report, the meeting notes somebody has to turn into decisions, the \"just following up\" email, the cover letter.\n\nOver the last few months I collected a"
+          }
+        ]
+      }
+    },
+    "research": {
+      "status": "done",
+      "output": {
+        "researched_candidates": [
+          {
+            "source": "GitHub",
+            "title": "app-quality",
+            "full_name": "hudagraph/app-quality",
+            "url": "https://github.com/hudagraph/app-quality",
+            "description": "Kumpulan aturan & SOP pengembangan aplikasi berkualitas (UI/UX, Arsitektur, Performa, Keamanan & QA) dalam format Agent Skill (SKILL.md) untuk AI coding assistant.",
+            "stars": 31,
+            "forks": 4,
+            "language": "Unknown",
+            "detailed_content": "<div align=\"center\">\n\n# App Quality Standard Skill\n\n**Biar aplikasi hasil AI Coding nggak cuma jalan di `localhost`, tapi benar-benar siap produksi.**\n\n[![MIT License](https://img.shields.io/badge/License-MIT-22c55e.svg?style=flat-square)](./LICENSE)\n[![Agent Skills](https://img.shields.io/badge/Skills-Web%20%26%20Game-0ea5e9.svg?style=flat-square)](#-2-skill-tersedia-di-repositori-ini)\n[![GitHub Stars](https://img.shields.io/github/stars/hudagraph/app-quality?style=flat-square&color=eab308)](https://github.com/hudagraph/app-quality/stargazers)\n[![Compatible](https://img.shields.io/badge/Works%20With-Antigravity%20%7C%20Claude%20Code%20%7C%20Gemini%20Web%20%7C%20ChatGPT-6366f1.svg?style=flat-square)](./docs/INSTALL.md)\n\nKumpulan standar & SOP pengembangan aplikasi dan game dalam format **Agent Skill (`SKILL.md`)** untuk **vibe coders**, **indie hackers**, dan **developer Indonesia** \u2014 mencakup **Web/App** (`app-quality-standard`) & **Game Mobile/Desktop** (`game-quality-standard`).\n\n[**\u25b6 Live Demo Web/App**](https://hudagraph.github.io/app-quality/demo/) \u00b7 [**\ud83c\udfae Live Demo Game**](https://hudagraph.github.io/app-quality/demo/game.html) \u00b7 [Panduan Install (4 AI)](./docs/INSTALL.md) \u00b7 [Coba dalam 30 Detik](#-coba-dalam-30-detik)\n\n</div>\n\n---\n\n## Kenapa Skill Ini Dibuat?\n\nMasalah paling sering saat *vibe coding* dengan AI: fitur memang cepat jadi, tapi pas mau deploy ke user nyata ternyata masih banyak bolongnya \u2014 tombol tanpa loading state, query database N+1 tanpa index, `console.log` bertebaran, input nggak divalidasi di backend, sampai API key lupa dipindah ke `.env`.\n\nDengan **`app-quality-standard`** dan **`game-quality-standard`**, kamu nggak perlu nulis ulang aturan panjang di setiap prompt. Cukup pasang sekali, AI Agent otomatis menerapkan guardrail standar industri",
+            "content_source": "readme"
+          },
+          {
+            "source": "GitHub",
+            "title": "kanzo",
+            "full_name": "emanuele-em/kanzo",
+            "url": "https://github.com/emanuele-em/kanzo",
+            "description": "Self-hosted, sharable kanban for humans and agents. One 4.7 MB binary, 5 MB of RAM, 10 to 60 tokens per agent reply, starts in 3 ms, zero setup.",
+            "stars": 1470,
+            "forks": 142,
+            "language": "Rust",
+            "detailed_content": "<p align=\"center\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/img/kanzo-dark.jpg\">\n    <img alt=\"kanzo: a tiny kanban board for you and your coding agents\" src=\"docs/img/kanzo-light.jpg\">\n  </picture>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://github.com/emanuele-em/kanzo/actions/workflows/ci.yml\"><img src=\"https://github.com/emanuele-em/kanzo/actions/workflows/ci.yml/badge.svg\" alt=\"CI\"></a>\n  <a href=\"https://crates.io/crates/kanzo\"><img src=\"https://img.shields.io/crates/v/kanzo\" alt=\"crates.io\"></a>\n  <a href=\"LICENSE\"><img src=\"https://img.shields.io/badge/license-AGPL--3.0-blue\" alt=\"AGPL-3.0\"></a>\n</p>\n\n<p align=\"center\">\n  English | <a href=\"README.zh.md\">\u7b80\u4f53\u4e2d\u6587</a> | <a href=\"README.tr.md\">T\u00fcrk\u00e7e</a> | <a href=\"README.ja.md\">\u65e5\u672c\u8a9e</a>\n</p>\n\nKanzo is a kanban board in your browser and an MCP server in one 5.0 MB program, so you and your coding agents work on the same tasks: on one computer, or on one board shared by all of them. No account, no server, no setup: run `kanzo` and it works.\n\nYou never edit a file. Everything is done in one of three places:\n\n- **the board**, in your browser, for you;\n- **MCP**, for your agents: they take tasks, move cards and comment;\n- **the `kanzo` command**, for the terminal and scripts.\n\n<picture>\n  <source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/img/board-dark.gif\">\n  <img alt=\"The Kanzo board: agents move cards while you watch, \u2318K finds a task in any project, a task is made to wait on another, two selected tasks are dragged together, a list groups the tasks by status, the sidebar folds, Laptop A shares the board and Laptop B joins it, with the shared projects in its sidebar under its own\" src=\"docs/img/board-light.gif\">\n</picture>\n\n## Install\n\n> [!TIP]\n> **Just ask your agent:** *\"install K",
+            "content_source": "readme"
+          },
+          {
+            "source": "GitHub",
+            "title": "Fuyu",
+            "full_name": "TixXin/Fuyu",
+            "url": "https://github.com/TixXin/Fuyu",
+            "description": "Fuyu (\u6d6e\u5c7f) \u2014 a lightweight dynamic island for Windows & macOS: message alerts from Telegram, Discord, WhatsApp, QQ and WeChat, Claude Code / Codex status and approvals with alerts to your phone, clipboard history, translation, lyrics, todos and plugins.",
+            "stars": 580,
+            "forks": 9,
+            "language": "TypeScript",
+            "detailed_content": "<div align=\"center\">\n  <a name=\"readme-top\"></a>\n  <a href=\"https://fuyu.ing/zh/\"><img src=\"docs/assets/readme/island-zh.svg\" alt=\"\u6302\u5728\u9875\u9762\u9876\u4e0a\u7684\u4e00\u5ea7\u5c0f\u5c9b\uff0c\u5de6\u8fb9\u662f\u4e00\u53ea\u5c0f\u6c34\u6bcd\uff0c\u5199\u7740\u300c\u6d6e\u5c7f Fuyu\u300d\uff0c\u5b83\u4f1a\u4e0d\u65f6\u5c55\u5f00\uff0c\u5199\u7740\u300c\u5f00\u6e90 \u00b7 \u5c4f\u5e55\u9876\u4e0a\u7684\u6548\u7387\u5c0f\u5c9b\u300d\uff1b\u53f3\u4e0b\u65b9\u7528\u8fde\u7b14\u624b\u5199\u7740\u5b98\u7f51\u5730\u5740 https://fuyu.ing\uff0c\u4e00\u6761\u5c0f\u7bad\u5934\u6307\u5411\u5c0f\u5c9b\" width=\"540\" height=\"100\"></a>\n\n  <h1>\u6d6e\u5c7f Fuyu</h1>\n\n  <p><b>\u4e00\u5ea7\u5c9b\uff0c\u6536\u4e0b\u684c\u9762\u7684\u96f6\u788e</b></p>\n\n  <p>\u88c5\u8fd9\u4e00\u4e2a\u5c31\u591f\u4e86\uff1a\u5f85\u529e\u3001\u526a\u8d34\u677f\u3001\u6d88\u606f\u3001\u7ffb\u8bd1\u3001\u97f3\u4e50\u548c AI \u72b6\u6001\u8fd9\u4e9b\u5e38\u7528\u7684\u5c0f\u5de5\u5177\uff0c\u90fd\u5728\u5c4f\u5e55\u9876\u4e0a\u8fd9\u5ea7\u5c9b\u91cc\uff0c\u540e\u53f0\u6709\u4e8b\u5b83\u6765\u627e\u4f60\u3002Windows \u548c macOS \u90fd\u6709\uff0c\u514d\u8d39\u5f00\u6e90\u3002</p>\n\n  <p>\n    <a href=\"https://github.com/TixXin/fuyu/releases/latest\"><img src=\"docs/assets/readme/download-windows.svg\" alt=\"\u4e0b\u8f7d Windows \u7248\uff08x64\uff09\" width=\"156\" height=\"38\"></a>\n    &nbsp;\n    <a href=\"https://github.com/TixXin/fuyu/releases\"><img src=\"docs/assets/readme/download-macos.svg\" alt=\"\u4e0b\u8f7d macOS \u7248\uff08Apple \u82af\u7247\uff09\" width=\"156\" height=\"38\"></a>\n    <br>\n    <a href=\"https://fuyu.ing/zh/#mac-install\"><img src=\"docs/assets/readme/mac-guide-zh.svg\" alt=\"Mac \u5b89\u88c5\u6559\u7a0b\uff1a\u7b2c\u4e00\u6b21\u6253\u5f00\u8981\u624b\u52a8\u653e\u884c\uff0c\u7167\u7740\u505a\u7ea6 3 \u5206\u949f\" width=\"94\" height=\"22\"></a>\n  </p>\n\n  <p>\n    <a href=\"https://github.com/TixXin/fuyu/releases/latest\"><img alt=\"Version\" src=\"https://flat.badgen.net/github/release/TixXin/fuyu/stable?label=version&color=3d444d&labelColor=1b1f24\"></a>\n    <img alt=\"Platform\" src=\"https://flat.badgen.net/badge/platform/Windows%2010%20%2F%2011%20%7C%20macOS%2015%2B/3d444d?labelColor=1b1f24\">\n    <img alt=\"Tauri\" src=\"https://flat.badgen.net/badge/Tauri/2/3d444d?labelColor=1b1f24\">\n    <a href=\"LICENSE\"><img alt=\"License\" src=\"https://flat.badgen.net/badge/license/AGPL-3.0/3d444d?labelColor=1b1f24\"></a>\n    <a href=\"https://github.com/TixXin/fuyu/stargazers\"><img alt=\"Stars\" src=\"https://flat.badgen.net/github/stars/TixXin/fuyu?label=stars&color=3d444d&labelColor=1b1f24\"></a>\n  </p>\n\n  <p>\n    <b>\u7b80\u4f53\u4e2d\u6587</b>\n    \u00b7\n    <a href=\"docs/readme/README.zh-TW.md\">\u7e41\u9ad4\u4e2d\u6587</a>\n    \u00b7\n    <a href=\"docs/readme/README.en.md\">English</a>\n  ",
+            "content_source": "readme"
+          },
+          {
+            "source": "GitHub",
+            "title": "archify",
+            "full_name": "tt-a1i/archify",
+            "url": "https://github.com/tt-a1i/archify",
+            "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+            "stars": 104957,
+            "forks": 7198,
+            "language": "JavaScript",
+            "detailed_content": "<p align=\"center\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/assets/archify-lockup-dark.svg\" />\n    <img src=\"docs/assets/archify-lockup-light.svg\" alt=\"Archify\" width=\"440\" height=\"121\" />\n  </picture>\n</p>\n<h3 align=\"center\">Turn anything you want to understand, plan, or share into an interactive visual.</h3>\n\n<p align=\"center\"><img src=\"docs/assets/archify-readme-hero.png\" alt=\"Archify \u2014 interactive diagrams\" width=\"960\" /></p>\n\n<p align=\"center\"><strong>Official channels\uff1a</strong> <a href=\"https://archify.si\">archify.si</a> \u00b7 <a href=\"https://github.com/tt-a1i/archify\">GitHub</a><br/>Archify is free and open source. Third-party online services and paid plans are operated by their respective providers and do not represent Archify. <a href=\"#official-services\">Service details \u2192</a></p>\n\n<p align=\"center\">Start with an idea, a question, or a plan. Describe it to your AI agent, and Archify turns it into an interactive HTML you can explore, customize, and share. From travel itineraries and learning maps to complex systems\u2014make it your own.</p>\n\n<p align=\"center\"><strong>10 diagram types \u00b7 One-page answers in 4 styles \u00b7 Architecture Diagnosis \u00b7 Story walkthroughs with 1080p video \u00b7 PR/MR walkthroughs</strong></p>\n\n<p align=\"center\">See what the community is creating\u2014and imagine what you could make next.</p>\n\n<p align=\"center\">\n  <a href=\"https://archify.si/gallery.html\"><strong>Live demos</strong></a> &nbsp;\u00b7&nbsp;\n  <a href=\"#start\"><strong>Get started</strong></a> &nbsp;\u00b7&nbsp;\n  <a href=\"https://archify.si/guide.html\"><strong>Scenario guide</strong></a> &nbsp;\u00b7&nbsp;\n  <a href=\"#community\"><strong>Community</strong></a> &nbsp;\u00b7&nbsp;\n  <a href=\"./README_ZH.md\"><strong>\u7b80\u4f53\u4e2d\u6587</strong></a> &nbsp;\u00b7&nbsp;\n  <a href=\"./README_JA.md\"><strong>\u65e5\u672c\u8a9e",
+            "content_source": "readme"
+          },
+          {
+            "source": "GitHub",
+            "title": "dsh-our-free-model",
+            "full_name": "Ebony-Vinyl/dsh-our-free-model",
+            "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+            "description": "\u5728 dsh \u91cc\u88c5\u4e0a\u8fd9\u4e2a\u63d2\u4ef6\u5373\u53ef\uff0c\u65e0\u9700\u767b\u5f55\u3001\u6ce8\u518c\u6216\u586b API Key\uff0c\u5c31\u80fd\u4f7f\u7528\u5305\u62ec DeepSeek V4.1 Flash\u3001Kimi K3 \u5728\u5185\u7684\u524d\u6cbf\u6a21\u578b\u2014\u2014\u5b8c\u5168\u514d\u8d39\uff0c\u4e0d\u9650\u91cf\u3002 All you do is install this plugin in dsh: no login, no sign-up, no API key \u2014 the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
+            "stars": 95555,
+            "forks": 2733,
+            "language": "JavaScript",
+            "detailed_content": "<div align=\"center\">\n  <img src=\"icon.svg\" alt=\"Our Free Model \u2014 DeepSeek Harness \u514d\u8d39\u6a21\u578b\u63d2\u4ef6\" width=\"120\">\n\n# dsh-our-free-model\n\n**\u7b80\u4f53\u4e2d\u6587** | [English](README_EN.md)\n\n  <img alt=\"\u8bb8\u53ef\u8bc1\" src=\"https://img.shields.io/badge/license-MIT-263146?style=flat-square\">\n  <img alt=\"\u96f6\u4f9d\u8d56\" src=\"https://img.shields.io/badge/dependencies-zero-4b6fff?style=flat-square\">\n  <img alt=\"\u65e0\u6784\u5efa\u6b65\u9aa4\" src=\"https://img.shields.io/badge/build%20step-none-7da1de?style=flat-square\">\n  <img alt=\"\u9002\u914d\u5185\u6838\" src=\"https://img.shields.io/badge/dsh-0.1.5--0.2.2--rc.5-2f6f4f?style=flat-square\">\n  <img alt=\"\u72b6\u6001\" src=\"https://img.shields.io/badge/status-beta-f0a441?style=flat-square\">\n  <br>\n  <a href=\"https://trendshift.io/repositories/261203\"><img alt=\"GITHUB TRENDING \u7b2c 1 \u540d\uff0c\u65e5\u699c\u4ed3\u5e93\" src=\"docs/images/trendshift-daily-laurel-gold.svg\" width=\"250\" height=\"55\"></a>\n  <a href=\"https://trendshift.io/weekly?language=JavaScript\"><img alt=\"Trendshift JavaScript \u5468\u699c\u7b2c 1 \u540d\uff082026-10-05 \u81f3 2026-10-11\uff0c\u66f4\u65b0\u4e2d\uff09\" src=\"docs/images/trendshift-weekly-2026-10-11-first-gold.svg\" width=\"250\" height=\"55\"></a>\n  <br>\n  <sub>Trendshift JavaScript \u5468\u699c\u7b2c 1 \u00b7 2026-10-05 \u81f3 2026-10-11 \u00b7 \u66f4\u65b0\u4e2d\uff0c\u622a\u81f3 2026-10-11</sub>\n\n</div>\n\n<div align=\"center\">\n  <img src=\"docs/images/qq-group-1070120658.jpg\" alt=\"OFM\u6280\u672f\u4ea4\u6d41[20]\u5165\u7fa4\u4e8c\u7ef4\u7801\uff08\u7fa4\u53f7\uff1a1070120658\uff09\" width=\"220\">\n  <br>\n  <b>QQ \u7fa4\uff1a1070120658\uff08OFM\u6280\u672f\u4ea4\u6d41[20]\uff09</b>\n  <br>\n  \u626b\u7801\u52a0\u5165\u7fa4\u804a\uff0c\u4ea4\u6d41\u63d2\u4ef6\u4f7f\u7528\u5fc3\u5f97\u3001\u53cd\u9988\u95ee\u9898\u4e0e\u5206\u4eab\u73a9\u6cd5\u3002\n</div>\n\n<div align=\"center\">\n\n> \u5728 dsh \u91cc\u88c5\u4e0a\u63d2\u4ef6\u5373\u53ef\u4f7f\u7528\u514d\u8d39\u8f66\u9053\uff0c\u65e0\u9700\u767b\u5f55\u3001\u6ce8\u518c\u6216\u586b\u5199 API Key\u3002\n>\n> *Install the plugin in dsh to use the free lane without signing in, creating an\n> account, or entering an API key.*\n>\n> \u6a21\u578b\u6e05\u5355\u8ddf\u968f\u4e0a\u6e38\u5237\u65b0\uff0c\u53ef\u7528\u6027\u7531**\u4f60\u81ea\u5df1\u8fd9\u53f0\u673a\u5668\u7684\u7f51\u7edc\u51fa\u53e3**\u5b9e\u6d4b\u5f97\u51fa\uff0c\n> \u601d\u8003\u5f3a\u5ea6\u4e0b\u53d1\u7684\u662f\u771f\u5b9e\u9884\u7b97\u800c\u4e0d\u662f\u63d0\u793a\u8bcd\uff0c\u53e6\u9644\u4e00\u4e2a OpenAI \u517c\u5bb9\u7684\u672c\u5730\u8f6c\u53d1\u7aef\u53e3\u3002\n>\n> \u7eaf\u63d2\u4ef6\u6302\u8f7d\uff1a\u4e0d\u6539\u5185\u6838\u3001\u65e0\u6784\u5efa\u6b65\u9aa4\u3001\u96f6\u4f9d\u8d56\u3002\n\n</div>\n\n---\n\n## \ud83d\ude4f \u8d5e\u52a9\u5546\n\n<table>\n<tr>\n<td width=\"25%\" align=\"center\" valign=\"middle\">\n  <a href=\"https://beichenapi.com/register?aff=DL49WAC2DQNG\">\n    <im",
+            "content_source": "readme"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)",
+            "url": "https://wasmdroid.dev/",
+            "description": "Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)",
+            "detailed_content": "wasmdroid\nwasmdroid: loading\u2026",
+            "content_source": "web_page"
+          },
+          {
+            "source": "Dev.to",
+            "title": "Junior Cost Check: Separate Grants from Charges in Billing Filters",
+            "url": "https://dev.to/roronoa_/junior-cost-check-separate-grants-from-charges-in-billing-filters-29ai",
+            "description": "The question behind the filter sum\n\n\nA new engineer asked to estimate fallback cost per build channel might open the admin billing page and sum every row returned by the model category filter. That shortcut mixes two independent dimensions. The billing details page defines category filters for model",
+            "detailed_content": "Junior Cost Check: Separate Grants from Charges in Billing Filters - DEV Community\nSkip to content\nPowered by Algolia\nLog in\nCreate account\nDEV Community\nAdd reaction\nLike\nUnicorn\nExploding Head\nRaised Hands\nFire\nJump to Comments\nSave\nBoost\nPick as gem\nCopy link\nCopied to Clipboard\nShare to X\nShare to LinkedIn\nShare to Facebook\nShare to Mastodon\nReport Abuse\nRoronoa\nPosted on\nDec 7\nJunior Cost Check: Separate Grants from Charges in Billing Filters\n# javascript\n# webdev\n# testing\n# beginners\nThe question behind the filter sum\nA new engineer asked to estimate fallback cost per build channel might open the admin billing page and sum every row returned by the\nmodel\ncategory filter. That shortcut mixes two independent dimensions. The billing details page defines category filters for model, tool, environment and other, and\nseparately\ndefines entry type filters for charge, grant, reset, refund and adjustment ( billing-details-page.tsx#L88-L89 ). The same supplied note is equally important: these filter lists do not specify how amounts are calculated.\nThat is the whole source fact. It supports a UI observation, not a billing formula.\nWhat the cited filter lists establish\nSupported: a row can be filtered by category and, independently, by entry type.\nSupported: selecting\nmodel\ndoes not imply selecting\ncharge ; grants, refunds and adjustments in that category remain separate choices.\nNot established by this source: the sign of an amount, the unit, whether a grant is decremented by usage, whether the backend enforces the same split, or whether a build-channel field exists.\nNot established by this source: how any total should be computed.\nA UI filter is therefore a visibility control. It is not evidence of backend enforcement or of a particular accounting rule.\nA hypothetical ledge",
+            "content_source": "web_page"
+          },
+          {
+            "source": "Dev.to",
+            "title": "Admin Docs: Field Mappings Are Not Access Decisions",
+            "url": "https://dev.to/datago_7777/admin-docs-field-mappings-are-not-access-decisions-g3o",
+            "description": "Scenario (hypothetical, not a real deployment): a documentation pipeline is pointed at the model settings screen of a self-hosted team tool. The prompt asks for one paragraph: 'How model access is assigned.' The draft reads well but mixes sentences about what the editor does with data and sentences ",
+            "detailed_content": "Admin Docs: Field Mappings Are Not Access Decisions - DEV Community\nSkip to content\nPowered by Algolia\nLog in\nCreate account\nDEV Community\nAdd reaction\nLike\nUnicorn\nExploding Head\nRaised Hands\nFire\nJump to Comments\nSave\nBoost\nPick as gem\nCopy link\nCopied to Clipboard\nShare to X\nShare to LinkedIn\nShare to Facebook\nShare to Mastodon\nReport Abuse\nMorgan Sun\nPosted on\nDec 7\nAdmin Docs: Field Mappings Are Not Access Decisions\n# ai\n# documentation\n# opensource\n# codequality\nScenario (hypothetical, not a real deployment):\na documentation pipeline is pointed at the model settings screen of a self-hosted team tool. The prompt asks for one paragraph: 'How model access is assigned.' The draft reads well but mixes sentences about what the editor does with data and sentences about who ends up with access. The cited source supports only the first kind.\nAnchor: a field mapping is not an access decision\nIn\nmonkeyai/web/src/pages/admin/models-page.tsx\nat commit\n1c519dd , the model editor maps\nauthorization.group_ids\nto\ngroupIds\nand\nauthorization.user_ids\nto\nmemberIds ; it uses an empty array for either missing list and reads the model's\nenabled\nflag separately. The supplied evidence note for those lines also says these fields describe editor state, not the server's access-control decision ( pinned source, L319-L325 ).\nNothing in that sentence says what happens to a request when\nenabled\nis false or when a group ID is present. That silence is the point: the source determines editor-state facts and leaves authorization outcomes unproven.\nClaim classes and a gate\nSplit the draft into sentence-sized units. Classify each against the cited source:\nC1 - field-level source fact.\nNames a field and either its destination, its separate read, or an explicit boundary statement the source makes about ",
+            "content_source": "web_page"
+          },
+          {
+            "source": "Dev.to",
+            "title": "Building Trihub: Unified CRM & ERP on a Multi-Tenant Architecture",
+            "url": "https://dev.to/vrajm12/building-trihub-unified-crm-erp-on-a-multi-tenant-architecture-ahk",
+            "description": "Originally published at veerajmatnale.me.\n\nMost SaaS platforms start with a single product. You build it, ship it, and iterate. When your second product needs to share the same accounts, permissions, and data model as the first, the architecture decisions you made for product one either compound int",
+            "detailed_content": "Building Trihub: Unified CRM & ERP on a Multi-Tenant Architecture - DEV Community\nSkip to content\nPowered by Algolia\nLog in\nCreate account\nDEV Community\nAdd reaction\nLike\nUnicorn\nExploding Head\nRaised Hands\nFire\nJump to Comments\nSave\nBoost\nPick as gem\nCopy link\nCopied to Clipboard\nShare to X\nShare to LinkedIn\nShare to Facebook\nShare to Mastodon\nReport Abuse\nVeeraj Sanjog Matnale\nPosted on\nDec 7\n\u2022\nOriginally published at\nveerajmatnale.me\nBuilding Trihub: Unified CRM & ERP on a Multi-Tenant Architecture\n# postgres\n# architecture\n# softwareengineering\nOriginally published at\nveerajmatnale.me .\nMost SaaS platforms start with a single product. You build it, ship it, and iterate. When your second product needs to share the same accounts, permissions, and data model as the first, the architecture decisions you made for product one either compound into leverage or become expensive walls.\nTrihub\nis a unified CRM and ERP platform from\nTriverse Solutions\ndesigned so both crm.trihub.tech and erp.trihub.tech mount onto the same account, permission, and workflow core without data duplication.\nThe product constraint that shaped the architecture\nCRM and ERP are usually bought as separate tools and glued together afterwards, which is exactly where customer records and operational records drift apart. A sales team closes an order in CRM while stores and procurement track a slightly different customer state in ERP.\nBuilding two disconnected databases forces duplicate accounts and brittle sync jobs. Instead, we extracted the shared layer first \u2014 accounts, roles, permissions, workflow state machines, audit logging, and tenant isolation \u2014 so CRM and ERP sit as domain surfaces over one relational core.\nThat pattern draws directly from\nTriverse ERP Nexus\nand\nGuruverse CRM : each surface owns i",
+            "content_source": "web_page"
+          },
+          {
+            "source": "Dev.to",
+            "title": "Free Tools I Actually Use for the Office Writing I Hate Doing",
+            "url": "https://dev.to/rinaooooooo/free-tools-i-actually-use-for-the-office-writing-i-hate-doing-3j02",
+            "description": "I write code for a living. The code is not the problem. The problem is everything around it that has to be written in complete sentences: the weekly report, the meeting notes somebody has to turn into decisions, the \"just following up\" email, the cover letter.\n\nOver the last few months I collected a",
+            "detailed_content": "Free Tools I Actually Use for the Office Writing I Hate Doing - DEV Community\nSkip to content\nPowered by Algolia\nLog in\nCreate account\nDEV Community\nAdd reaction\nLike\nUnicorn\nExploding Head\nRaised Hands\nFire\nJump to Comments\nSave\nBoost\nPick as gem\nCopy link\nCopied to Clipboard\nShare to X\nShare to LinkedIn\nShare to Facebook\nShare to Mastodon\nReport Abuse\nRinaooooooo\nPosted on\nDec 7\nFree Tools I Actually Use for the Office Writing I Hate Doing\n# webdev\n# tools\n# productivity\n# beginners\nI write code for a living. The code is not the problem. The problem is everything around it that has to be written in complete sentences: the weekly report, the meeting notes somebody has to turn into decisions, the \"just following up\" email, the cover letter.\nOver the last few months I collected a small set of free tools for this stuff. One of them is mine \u2014 I built\nPromptWork Tools , a site of small office generators \u2014 and I'll flag it every time it shows up. No affiliate links anywhere in this post. Everything below is either completely free or has a free tier I have genuinely used.\nExcel formulas: Formula Bot if it's weird, a free lookup if it's not\nFormula Bot\nis the established name here and it earned it. Describe what you want in plain English, it writes the formula, including the nested monsters nobody memorizes. The free usage is limited, after that it's credits.\nMost of my formula questions are not monsters, though. They're SUMIF, COUNTIF, XLOOKUP, the same seven jobs every week. For those I use my own\nExcel Formula Generator\n\u2014 it's a fixed list of the common jobs with the formula and a plain-English explanation of what each part does, instant, no sign-up. When a job isn't on the list, the page hands me a ready-made prompt to paste into ChatGPT instead of pretending it can do eve",
+            "content_source": "web_page"
+          }
+        ]
+      }
+    },
+    "verify": {
+      "status": "done",
+      "output": {
+        "vetted_candidates": [
+          {
+            "source": "GitHub",
+            "title": "app-quality",
+            "full_name": "hudagraph/app-quality",
+            "url": "https://github.com/hudagraph/app-quality",
+            "description": "Kumpulan aturan & SOP pengembangan aplikasi berkualitas (UI/UX, Arsitektur, Performa, Keamanan & QA) dalam format Agent Skill (SKILL.md) untuk AI coding assistant.",
+            "stars": 31,
+            "forks": 4,
+            "language": "Unknown",
+            "detailed_content": "<div align=\"center\">\n\n# App Quality Standard Skill\n\n**Biar aplikasi hasil AI Coding nggak cuma jalan di `localhost`, tapi benar-benar siap produksi.**\n\n[![MIT License](https://img.shields.io/badge/License-MIT-22c55e.svg?style=flat-square)](./LICENSE)\n[![Agent Skills](https://img.shields.io/badge/Skills-Web%20%26%20Game-0ea5e9.svg?style=flat-square)](#-2-skill-tersedia-di-repositori-ini)\n[![GitHub Stars](https://img.shields.io/github/stars/hudagraph/app-quality?style=flat-square&color=eab308)](https://github.com/hudagraph/app-quality/stargazers)\n[![Compatible](https://img.shields.io/badge/Works%20With-Antigravity%20%7C%20Claude%20Code%20%7C%20Gemini%20Web%20%7C%20ChatGPT-6366f1.svg?style=flat-square)](./docs/INSTALL.md)\n\nKumpulan standar & SOP pengembangan aplikasi dan game dalam format **Agent Skill (`SKILL.md`)** untuk **vibe coders**, **indie hackers**, dan **developer Indonesia** \u2014 mencakup **Web/App** (`app-quality-standard`) & **Game Mobile/Desktop** (`game-quality-standard`).\n\n[**\u25b6 Live Demo Web/App**](https://hudagraph.github.io/app-quality/demo/) \u00b7 [**\ud83c\udfae Live Demo Game**](https://hudagraph.github.io/app-quality/demo/game.html) \u00b7 [Panduan Install (4 AI)](./docs/INSTALL.md) \u00b7 [Coba dalam 30 Detik](#-coba-dalam-30-detik)\n\n</div>\n\n---\n\n## Kenapa Skill Ini Dibuat?\n\nMasalah paling sering saat *vibe coding* dengan AI: fitur memang cepat jadi, tapi pas mau deploy ke user nyata ternyata masih banyak bolongnya \u2014 tombol tanpa loading state, query database N+1 tanpa index, `console.log` bertebaran, input nggak divalidasi di backend, sampai API key lupa dipindah ke `.env`.\n\nDengan **`app-quality-standard`** dan **`game-quality-standard`**, kamu nggak perlu nulis ulang aturan panjang di setiap prompt. Cukup pasang sekali, AI Agent otomatis menerapkan guardrail standar industri",
+            "content_source": "readme",
+            "verifier_status": "VALID",
+            "verifier_reason": "Includes standards & SOP in Agent Skill format."
+          },
+          {
+            "source": "Dev.to",
+            "title": "Junior Cost Check: Separate Grants from Charges in Billing Filters",
+            "url": "https://dev.to/roronoa_/junior-cost-check-separate-grants-from-charges-in-billing-filters-29ai",
+            "description": "The question behind the filter sum\n\n\nA new engineer asked to estimate fallback cost per build channel might open the admin billing page and sum every row returned by the model category filter. That shortcut mixes two independent dimensions. The billing details page defines category filters for model",
+            "detailed_content": "Junior Cost Check: Separate Grants from Charges in Billing Filters - DEV Community\nSkip to content\nPowered by Algolia\nLog in\nCreate account\nDEV Community\nAdd reaction\nLike\nUnicorn\nExploding Head\nRaised Hands\nFire\nJump to Comments\nSave\nBoost\nPick as gem\nCopy link\nCopied to Clipboard\nShare to X\nShare to LinkedIn\nShare to Facebook\nShare to Mastodon\nReport Abuse\nRoronoa\nPosted on\nDec 7\nJunior Cost Check: Separate Grants from Charges in Billing Filters\n# javascript\n# webdev\n# testing\n# beginners\nThe question behind the filter sum\nA new engineer asked to estimate fallback cost per build channel might open the admin billing page and sum every row returned by the\nmodel\ncategory filter. That shortcut mixes two independent dimensions. The billing details page defines category filters for model, tool, environment and other, and\nseparately\ndefines entry type filters for charge, grant, reset, refund and adjustment ( billing-details-page.tsx#L88-L89 ). The same supplied note is equally important: these filter lists do not specify how amounts are calculated.\nThat is the whole source fact. It supports a UI observation, not a billing formula.\nWhat the cited filter lists establish\nSupported: a row can be filtered by category and, independently, by entry type.\nSupported: selecting\nmodel\ndoes not imply selecting\ncharge ; grants, refunds and adjustments in that category remain separate choices.\nNot established by this source: the sign of an amount, the unit, whether a grant is decremented by usage, whether the backend enforces the same split, or whether a build-channel field exists.\nNot established by this source: how any total should be computed.\nA UI filter is therefore a visibility control. It is not evidence of backend enforcement or of a particular accounting rule.\nA hypothetical ledge",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "Matches billing filter description in source."
+          },
+          {
+            "source": "Dev.to",
+            "title": "Building Trihub: Unified CRM & ERP on a Multi-Tenant Architecture",
+            "url": "https://dev.to/vrajm12/building-trihub-unified-crm-erp-on-a-multi-tenant-architecture-ahk",
+            "description": "Originally published at veerajmatnale.me.\n\nMost SaaS platforms start with a single product. You build it, ship it, and iterate. When your second product needs to share the same accounts, permissions, and data model as the first, the architecture decisions you made for product one either compound int",
+            "detailed_content": "Building Trihub: Unified CRM & ERP on a Multi-Tenant Architecture - DEV Community\nSkip to content\nPowered by Algolia\nLog in\nCreate account\nDEV Community\nAdd reaction\nLike\nUnicorn\nExploding Head\nRaised Hands\nFire\nJump to Comments\nSave\nBoost\nPick as gem\nCopy link\nCopied to Clipboard\nShare to X\nShare to LinkedIn\nShare to Facebook\nShare to Mastodon\nReport Abuse\nVeeraj Sanjog Matnale\nPosted on\nDec 7\n\u2022\nOriginally published at\nveerajmatnale.me\nBuilding Trihub: Unified CRM & ERP on a Multi-Tenant Architecture\n# postgres\n# architecture\n# softwareengineering\nOriginally published at\nveerajmatnale.me .\nMost SaaS platforms start with a single product. You build it, ship it, and iterate. When your second product needs to share the same accounts, permissions, and data model as the first, the architecture decisions you made for product one either compound into leverage or become expensive walls.\nTrihub\nis a unified CRM and ERP platform from\nTriverse Solutions\ndesigned so both crm.trihub.tech and erp.trihub.tech mount onto the same account, permission, and workflow core without data duplication.\nThe product constraint that shaped the architecture\nCRM and ERP are usually bought as separate tools and glued together afterwards, which is exactly where customer records and operational records drift apart. A sales team closes an order in CRM while stores and procurement track a slightly different customer state in ERP.\nBuilding two disconnected databases forces duplicate accounts and brittle sync jobs. Instead, we extracted the shared layer first \u2014 accounts, roles, permissions, workflow state machines, audit logging, and tenant isolation \u2014 so CRM and ERP sit as domain surfaces over one relational core.\nThat pattern draws directly from\nTriverse ERP Nexus\nand\nGuruverse CRM : each surface owns i",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "Matches original article content."
+          },
+          {
+            "source": "Dev.to",
+            "title": "Free Tools I Actually Use for the Office Writing I Hate Doing",
+            "url": "https://dev.to/rinaooooooo/free-tools-i-actually-use-for-the-office-writing-i-hate-doing-3j02",
+            "description": "I write code for a living. The code is not the problem. The problem is everything around it that has to be written in complete sentences: the weekly report, the meeting notes somebody has to turn into decisions, the \"just following up\" email, the cover letter.\n\nOver the last few months I collected a",
+            "detailed_content": "Free Tools I Actually Use for the Office Writing I Hate Doing - DEV Community\nSkip to content\nPowered by Algolia\nLog in\nCreate account\nDEV Community\nAdd reaction\nLike\nUnicorn\nExploding Head\nRaised Hands\nFire\nJump to Comments\nSave\nBoost\nPick as gem\nCopy link\nCopied to Clipboard\nShare to X\nShare to LinkedIn\nShare to Facebook\nShare to Mastodon\nReport Abuse\nRinaooooooo\nPosted on\nDec 7\nFree Tools I Actually Use for the Office Writing I Hate Doing\n# webdev\n# tools\n# productivity\n# beginners\nI write code for a living. The code is not the problem. The problem is everything around it that has to be written in complete sentences: the weekly report, the meeting notes somebody has to turn into decisions, the \"just following up\" email, the cover letter.\nOver the last few months I collected a small set of free tools for this stuff. One of them is mine \u2014 I built\nPromptWork Tools , a site of small office generators \u2014 and I'll flag it every time it shows up. No affiliate links anywhere in this post. Everything below is either completely free or has a free tier I have genuinely used.\nExcel formulas: Formula Bot if it's weird, a free lookup if it's not\nFormula Bot\nis the established name here and it earned it. Describe what you want in plain English, it writes the formula, including the nested monsters nobody memorizes. The free usage is limited, after that it's credits.\nMost of my formula questions are not monsters, though. They're SUMIF, COUNTIF, XLOOKUP, the same seven jobs every week. For those I use my own\nExcel Formula Generator\n\u2014 it's a fixed list of the common jobs with the formula and a plain-English explanation of what each part does, instant, no sign-up. When a job isn't on the list, the page hands me a ready-made prompt to paste into ChatGPT instead of pretending it can do eve",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "Matches article text."
+          }
+        ]
+      }
+    },
+    "analyze": {
+      "status": "done",
+      "output": {
+        "vetted_candidates": [
+          {
+            "source": "GitHub",
+            "title": "app-quality",
+            "full_name": "hudagraph/app-quality",
+            "url": "https://github.com/hudagraph/app-quality",
+            "description": "Kumpulan aturan & SOP pengembangan aplikasi berkualitas (UI/UX, Arsitektur, Performa, Keamanan & QA) dalam format Agent Skill (SKILL.md) untuk AI coding assistant.",
+            "stars": 31,
+            "forks": 4,
+            "language": "Unknown",
+            "detailed_content": "<div align=\"center\">\n\n# App Quality Standard Skill\n\n**Biar aplikasi hasil AI Coding nggak cuma jalan di `localhost`, tapi benar-benar siap produksi.**\n\n[![MIT License](https://img.shields.io/badge/License-MIT-22c55e.svg?style=flat-square)](./LICENSE)\n[![Agent Skills](https://img.shields.io/badge/Skills-Web%20%26%20Game-0ea5e9.svg?style=flat-square)](#-2-skill-tersedia-di-repositori-ini)\n[![GitHub Stars](https://img.shields.io/github/stars/hudagraph/app-quality?style=flat-square&color=eab308)](https://github.com/hudagraph/app-quality/stargazers)\n[![Compatible](https://img.shields.io/badge/Works%20With-Antigravity%20%7C%20Claude%20Code%20%7C%20Gemini%20Web%20%7C%20ChatGPT-6366f1.svg?style=flat-square)](./docs/INSTALL.md)\n\nKumpulan standar & SOP pengembangan aplikasi dan game dalam format **Agent Skill (`SKILL.md`)** untuk **vibe coders**, **indie hackers**, dan **developer Indonesia** \u2014 mencakup **Web/App** (`app-quality-standard`) & **Game Mobile/Desktop** (`game-quality-standard`).\n\n[**\u25b6 Live Demo Web/App**](https://hudagraph.github.io/app-quality/demo/) \u00b7 [**\ud83c\udfae Live Demo Game**](https://hudagraph.github.io/app-quality/demo/game.html) \u00b7 [Panduan Install (4 AI)](./docs/INSTALL.md) \u00b7 [Coba dalam 30 Detik](#-coba-dalam-30-detik)\n\n</div>\n\n---\n\n## Kenapa Skill Ini Dibuat?\n\nMasalah paling sering saat *vibe coding* dengan AI: fitur memang cepat jadi, tapi pas mau deploy ke user nyata ternyata masih banyak bolongnya \u2014 tombol tanpa loading state, query database N+1 tanpa index, `console.log` bertebaran, input nggak divalidasi di backend, sampai API key lupa dipindah ke `.env`.\n\nDengan **`app-quality-standard`** dan **`game-quality-standard`**, kamu nggak perlu nulis ulang aturan panjang di setiap prompt. Cukup pasang sekali, AI Agent otomatis menerapkan guardrail standar industri",
+            "content_source": "readme",
+            "verifier_status": "VALID",
+            "verifier_reason": "Includes standards & SOP in Agent Skill format.",
+            "why_it_matters": "Provides a ready\u2011to\u2011use checklist that forces AI\u2011generated code to meet production\u2011grade UI/UX, architecture, performance, security, and QA standards, cutting rework before deployment.",
+            "who_cares": "AI\u2011assisted developers, indie hackers, and teams that rely on code\u2011generation assistants.",
+            "verdict": "INTEGRATE"
+          },
+          {
+            "source": "Dev.to",
+            "title": "Junior Cost Check: Separate Grants from Charges in Billing Filters",
+            "url": "https://dev.to/roronoa_/junior-cost-check-separate-grants-from-charges-in-billing-filters-29ai",
+            "description": "The question behind the filter sum\n\n\nA new engineer asked to estimate fallback cost per build channel might open the admin billing page and sum every row returned by the model category filter. That shortcut mixes two independent dimensions. The billing details page defines category filters for model",
+            "detailed_content": "Junior Cost Check: Separate Grants from Charges in Billing Filters - DEV Community\nSkip to content\nPowered by Algolia\nLog in\nCreate account\nDEV Community\nAdd reaction\nLike\nUnicorn\nExploding Head\nRaised Hands\nFire\nJump to Comments\nSave\nBoost\nPick as gem\nCopy link\nCopied to Clipboard\nShare to X\nShare to LinkedIn\nShare to Facebook\nShare to Mastodon\nReport Abuse\nRoronoa\nPosted on\nDec 7\nJunior Cost Check: Separate Grants from Charges in Billing Filters\n# javascript\n# webdev\n# testing\n# beginners\nThe question behind the filter sum\nA new engineer asked to estimate fallback cost per build channel might open the admin billing page and sum every row returned by the\nmodel\ncategory filter. That shortcut mixes two independent dimensions. The billing details page defines category filters for model, tool, environment and other, and\nseparately\ndefines entry type filters for charge, grant, reset, refund and adjustment ( billing-details-page.tsx#L88-L89 ). The same supplied note is equally important: these filter lists do not specify how amounts are calculated.\nThat is the whole source fact. It supports a UI observation, not a billing formula.\nWhat the cited filter lists establish\nSupported: a row can be filtered by category and, independently, by entry type.\nSupported: selecting\nmodel\ndoes not imply selecting\ncharge ; grants, refunds and adjustments in that category remain separate choices.\nNot established by this source: the sign of an amount, the unit, whether a grant is decremented by usage, whether the backend enforces the same split, or whether a build-channel field exists.\nNot established by this source: how any total should be computed.\nA UI filter is therefore a visibility control. It is not evidence of backend enforcement or of a particular accounting rule.\nA hypothetical ledge",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "Matches billing filter description in source.",
+            "why_it_matters": "Clarifies that UI billing filters are only visibility controls, preventing costly mis\u2011calculations when summing charges versus grants.",
+            "who_cares": "Junior engineers, fintech/ops developers, and anyone building admin or analytics dashboards for billing.",
+            "verdict": "READ"
+          },
+          {
+            "source": "Dev.to",
+            "title": "Building Trihub: Unified CRM & ERP on a Multi-Tenant Architecture",
+            "url": "https://dev.to/vrajm12/building-trihub-unified-crm-erp-on-a-multi-tenant-architecture-ahk",
+            "description": "Originally published at veerajmatnale.me.\n\nMost SaaS platforms start with a single product. You build it, ship it, and iterate. When your second product needs to share the same accounts, permissions, and data model as the first, the architecture decisions you made for product one either compound int",
+            "detailed_content": "Building Trihub: Unified CRM & ERP on a Multi-Tenant Architecture - DEV Community\nSkip to content\nPowered by Algolia\nLog in\nCreate account\nDEV Community\nAdd reaction\nLike\nUnicorn\nExploding Head\nRaised Hands\nFire\nJump to Comments\nSave\nBoost\nPick as gem\nCopy link\nCopied to Clipboard\nShare to X\nShare to LinkedIn\nShare to Facebook\nShare to Mastodon\nReport Abuse\nVeeraj Sanjog Matnale\nPosted on\nDec 7\n\u2022\nOriginally published at\nveerajmatnale.me\nBuilding Trihub: Unified CRM & ERP on a Multi-Tenant Architecture\n# postgres\n# architecture\n# softwareengineering\nOriginally published at\nveerajmatnale.me .\nMost SaaS platforms start with a single product. You build it, ship it, and iterate. When your second product needs to share the same accounts, permissions, and data model as the first, the architecture decisions you made for product one either compound into leverage or become expensive walls.\nTrihub\nis a unified CRM and ERP platform from\nTriverse Solutions\ndesigned so both crm.trihub.tech and erp.trihub.tech mount onto the same account, permission, and workflow core without data duplication.\nThe product constraint that shaped the architecture\nCRM and ERP are usually bought as separate tools and glued together afterwards, which is exactly where customer records and operational records drift apart. A sales team closes an order in CRM while stores and procurement track a slightly different customer state in ERP.\nBuilding two disconnected databases forces duplicate accounts and brittle sync jobs. Instead, we extracted the shared layer first \u2014 accounts, roles, permissions, workflow state machines, audit logging, and tenant isolation \u2014 so CRM and ERP sit as domain surfaces over one relational core.\nThat pattern draws directly from\nTriverse ERP Nexus\nand\nGuruverse CRM : each surface owns i",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "Matches original article content.",
+            "why_it_matters": "Shows how to build a unified CRM/ERP SaaS on a single multi\u2011tenant core, eliminating data duplication and simplifying permission management across products.",
+            "who_cares": "SaaS architects, backend engineers, and product teams planning multi\u2011tenant platforms.",
+            "verdict": "INTEGRATE"
+          },
+          {
+            "source": "Dev.to",
+            "title": "Free Tools I Actually Use for the Office Writing I Hate Doing",
+            "url": "https://dev.to/rinaooooooo/free-tools-i-actually-use-for-the-office-writing-i-hate-doing-3j02",
+            "description": "I write code for a living. The code is not the problem. The problem is everything around it that has to be written in complete sentences: the weekly report, the meeting notes somebody has to turn into decisions, the \"just following up\" email, the cover letter.\n\nOver the last few months I collected a",
+            "detailed_content": "Free Tools I Actually Use for the Office Writing I Hate Doing - DEV Community\nSkip to content\nPowered by Algolia\nLog in\nCreate account\nDEV Community\nAdd reaction\nLike\nUnicorn\nExploding Head\nRaised Hands\nFire\nJump to Comments\nSave\nBoost\nPick as gem\nCopy link\nCopied to Clipboard\nShare to X\nShare to LinkedIn\nShare to Facebook\nShare to Mastodon\nReport Abuse\nRinaooooooo\nPosted on\nDec 7\nFree Tools I Actually Use for the Office Writing I Hate Doing\n# webdev\n# tools\n# productivity\n# beginners\nI write code for a living. The code is not the problem. The problem is everything around it that has to be written in complete sentences: the weekly report, the meeting notes somebody has to turn into decisions, the \"just following up\" email, the cover letter.\nOver the last few months I collected a small set of free tools for this stuff. One of them is mine \u2014 I built\nPromptWork Tools , a site of small office generators \u2014 and I'll flag it every time it shows up. No affiliate links anywhere in this post. Everything below is either completely free or has a free tier I have genuinely used.\nExcel formulas: Formula Bot if it's weird, a free lookup if it's not\nFormula Bot\nis the established name here and it earned it. Describe what you want in plain English, it writes the formula, including the nested monsters nobody memorizes. The free usage is limited, after that it's credits.\nMost of my formula questions are not monsters, though. They're SUMIF, COUNTIF, XLOOKUP, the same seven jobs every week. For those I use my own\nExcel Formula Generator\n\u2014 it's a fixed list of the common jobs with the formula and a plain-English explanation of what each part does, instant, no sign-up. When a job isn't on the list, the page hands me a ready-made prompt to paste into ChatGPT instead of pretending it can do eve",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "Matches article text.",
+            "why_it_matters": "Lists free, AI\u2011powered tools that automate repetitive writing tasks\u2014reports, emails, formulas\u2014saving developers hours each week.",
+            "who_cares": "Developers who spend time on documentation, reporting, or spreadsheet work and want quick productivity hacks.",
+            "verdict": "READ"
+          }
+        ]
+      }
+    },
+    "editor": {
+      "status": "done",
+      "output": {
+        "final_briefs": [
+          {
+            "category": "Cool Tool",
+            "title": "app-quality",
+            "description": "**A ready\u2011made checklist forces AI\u2011generated code to meet production\u2011grade standards.** The repo ships \u201capp\u2011quality\u2011standard\u201d and \u201cgame\u2011quality\u2011standard\u201d as Agent Skills (SKILL.md) that automatically inject UI/UX, architecture, performance, security, and QA guardrails into AI\u2011assistant prompts, helping indie hackers and Indonesian devs ship code that\u2019s ready for real users.",
+            "why_it_matters": "Provides a ready\u2011to\u2011use checklist that forces AI\u2011generated code to meet production\u2011grade UI/UX, architecture, performance, security, and QA standards, cutting rework before deployment.",
+            "who_cares": "AI\u2011assisted developers, indie hackers, and teams that rely on code\u2011generation assistants.",
+            "verdict": "INTEGRATE",
+            "source_url": "https://github.com/hudagraph/app-quality"
+          },
+          {
+            "category": "Career & Learning",
+            "title": "Junior Cost Check: Separate Grants from Charges in Billing Filters",
+            "description": "**Billing\u2011filter UI is only a visibility control, not a calculation engine.** The DEV Community post explains that mixing category filters with entry\u2011type filters (charge, grant, refund, etc.) can lead to incorrect cost estimates, so junior engineers should treat the admin billing page as a way to slice data, not as the source of truth for totals.",
+            "why_it_matters": "Clarifies that UI billing filters are only visibility controls, preventing costly mis\u2011calculations when summing charges versus grants.",
+            "who_cares": "Junior engineers, fintech/ops developers, and anyone building admin or analytics dashboards for billing.",
+            "verdict": "READ",
+            "source_url": "https://dev.to/roronoa_/junior-cost-check-separate-grants-from-charges-in-billing-filters-29ai"
+          },
+          {
+            "category": "Tech Shift",
+            "title": "Building Trihub: Unified CRM & ERP on a Multi-Tenant Architecture",
+            "description": "**A single multi\u2011tenant core can power both CRM and ERP without data duplication.** The article walks through how Trihub extracts shared layers\u2014accounts, roles, permissions, workflow state machines, audit logging, and tenant isolation\u2014into one relational core, letting two domain surfaces sit on top and simplifying permission management across SaaS products.",
+            "why_it_matters": "Shows how to build a unified CRM/ERP SaaS on a single multi\u2011tenant core, eliminating data duplication and simplifying permission management across products.",
+            "who_cares": "SaaS architects, backend engineers, and product teams planning multi\u2011tenant platforms.",
+            "verdict": "INTEGRATE",
+            "source_url": "https://dev.to/vrajm12/building-trihub-unified-crm-erp-on-a-multi-tenant-architecture-ahk"
+          },
+          {
+            "category": "Watchlist",
+            "title": "Free Tools I Actually Use for the Office Writing I Hate Doing",
+            "description": "**Free AI\u2011powered utilities can automate the writing chores developers hate.** The post curates tools like Formula Bot for Excel formulas, a personal Excel Formula Generator, and a collection of prompt templates that turn plain\u2011English requests into ready\u2011to\u2011use outputs, shaving hours off weekly reports, emails, and spreadsheet work.",
+            "why_it_matters": "Lists free, AI\u2011powered tools that automate repetitive writing tasks\u2014reports, emails, formulas\u2014saving developers hours each week.",
+            "who_cares": "Developers who spend time on documentation, reporting, or spreadsheet work and want quick productivity hacks.",
+            "verdict": "READ",
+            "source_url": "https://dev.to/rinaooooooo/free-tools-i-actually-use-for-the-office-writing-i-hate-doing-3j02"
+          }
+        ]
+      }
+    }
+  },
+  "rejected_urls": [],
+  "restarted": false,
+  "email": {
+    "status": "sent",
+    "attempts": 0,
+    "last_error": null
+  },
+  "attempts": []
+}
