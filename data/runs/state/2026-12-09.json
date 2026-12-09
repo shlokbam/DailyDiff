@@ -1,0 +1,859 @@
+{
+  "date": "2026-12-09",
+  "stages": {
+    "scout": {
+      "status": "done",
+      "output": {
+        "raw_signals": [
+          {
+            "source": "GitHub",
+            "title": "bento",
+            "full_name": "lhz56/bento",
+            "url": "https://github.com/lhz56/bento",
+            "description": "Ask anything, get a lesson you can run. Paste any GitHub repo, get its blueprint. Free Mac app that uses the Claude, ChatGPT, Gemini or Copilot plan you already have.",
+            "stars": 318,
+            "forks": 29,
+            "language": "JavaScript"
+          },
+          {
+            "source": "GitHub",
+            "title": "WebsiteBench",
+            "full_name": "TIGER-AI-Lab/WebsiteBench",
+            "url": "https://github.com/TIGER-AI-Lab/WebsiteBench",
+            "description": "Can AI agents rebuild websites through browser exploration?",
+            "stars": 1024,
+            "forks": 59,
+            "language": "Python"
+          },
+          {
+            "source": "GitHub",
+            "title": "app-quality",
+            "full_name": "hudagraph/app-quality",
+            "url": "https://github.com/hudagraph/app-quality",
+            "description": "Kumpulan aturan & SOP pengembangan aplikasi berkualitas (UI/UX, Arsitektur, Performa, Keamanan & QA) dalam format Agent Skill (SKILL.md) untuk AI coding assistant.",
+            "stars": 34,
+            "forks": 4,
+            "language": "HTML"
+          },
+          {
+            "source": "GitHub",
+            "title": "GSoC-Organizations",
+            "full_name": "rohanmalhotracodes/GSoC-Organizations",
+            "url": "https://github.com/rohanmalhotracodes/GSoC-Organizations",
+            "description": "A comprehensive directory of all Google Summer of Code (GSoC) organizations, helping aspiring open-source contributors discover projects, explore participation history, and find opportunities to contribute.",
+            "stars": 85,
+            "forks": 26,
+            "language": "TypeScript"
+          },
+          {
+            "source": "GitHub",
+            "title": "DeepSeekHarness",
+            "full_name": "adsorgcn/DeepSeekHarness",
+            "url": "https://github.com/adsorgcn/DeepSeekHarness",
+            "description": "iLang DSH \u5de5\u5177\u5305\uff1a\u9762\u5411 DeepSeek Harness \u7684\u5f00\u6e90\u5de5\u5177\u5305\uff0c\u63d0\u4f9b\u6301\u4e45\u672c\u5730\u8bb0\u5fc6\u3001\u65b0\u624b\u6559\u7a0b\u3001\u4e00\u952e\u5b89\u88c5\u548c\u6280\u80fd\u5e93\u3002\u652f\u6301 Windows\u3001macOS\u3001Linux\uff0c\u53ef\u8d70 Gitee \u56fd\u5185\u955c\u50cf\u3002\u57fa\u4e8e iLang \u4e0e Mem-Forever\u3002",
+            "stars": 24,
+            "forks": 4,
+            "language": "Python"
+          },
+          {
+            "source": "GitHub",
+            "title": "rustyfiles",
+            "full_name": "gelenmedya/rustyfiles",
+            "url": "https://github.com/gelenmedya/rustyfiles",
+            "description": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.",
+            "stars": 5248,
+            "forks": 324,
+            "language": "Rust"
+          },
+          {
+            "source": "GitHub",
+            "title": "xiaotang-daozai",
+            "full_name": "Renly1994/xiaotang-daozai",
+            "url": "https://github.com/Renly1994/xiaotang-daozai",
+            "description": "\u5c9b\u4ed4 Daozai \u662f\u4e00\u6b3e\u7528 Rust \u6784\u5efa\u7684 Windows \u684c\u9762\u4fe1\u606f\u5c9b\u3002\u62ac\u773c\u5c31\u80fd\u770b\u5929\u6c14\u3001\u7cfb\u7edf\u6027\u80fd\u3001\u84dd\u7259\u7535\u91cf\u3001\u97f3\u4e50\u6b4c\u8bcd\u3001\u90ae\u4ef6\u9a8c\u8bc1\u7801\u3001\u65e5\u7a0b\u3001\u5f85\u529e\u548c AI \u989d\u5ea6\u3002\u5185\u7f6e\u63d2\u4ef6\u96c6\u5e02\uff0c\u53ef\u6309\u9700\u6269\u5c55\u529f\u80fd\u3002",
+            "stars": 2515,
+            "forks": 384,
+            "language": "Rust"
+          },
+          {
+            "source": "GitHub",
+            "title": "snug",
+            "full_name": "zephyr4123/snug",
+            "url": "https://github.com/zephyr4123/snug",
+            "description": "\u8ba9\u8fdc\u7a0b Mac \u5728\u4efb\u610f\u8bbe\u5907\u4e0a\u83b7\u5f97\u539f\u751f\u7ea7\u4f53\u9a8c\u3002\u652f\u6301 UU\u8fdc\u7a0b\u3001CrossDesk\u3001\u8fde\u8fde\u63a7\u3001RustDesk\uff08\u81ea\u5efa\u670d\u52a1\u5668\uff09\u4e0e\u5411\u65e5\u8475\uff08\u5b98\u65b9\u9002\u914d\u7248\uff09\uff1a\u6bcf\u53f0\u8bbe\u5907\u4e13\u5c5e\u5c4f\u5e55\uff0c\u753b\u9762\u94fa\u6ee1\u65e0\u9ed1\u8fb9\uff1b\u89e6\u6478\u3001\u684c\u9762\u4e24\u79cd\u6a21\u5f0f\uff1b\u539f\u751f\u89e6\u5c4f\u624b\u52bf\uff0cApp \u8d44\u6e90\u5e93\u3002Make your remote Mac native on any device. Works with UU Remote, CrossDesk, AskLink, RustDesk (self-hosted) and Sunlogin (official port): a dedicated screen per device, touch and desktop modes, native touch gestures and an App Library.",
+            "stars": 1925,
+            "forks": 156,
+            "language": "Swift"
+          },
+          {
+            "source": "GitHub",
+            "title": "Fuyu",
+            "full_name": "TixXin/Fuyu",
+            "url": "https://github.com/TixXin/Fuyu",
+            "description": "Fuyu (\u6d6e\u5c7f) \u2014 a lightweight dynamic island for Windows & macOS: message alerts from Telegram, Discord, WhatsApp, QQ and WeChat, Claude Code / Codex status and approvals with alerts to your phone, clipboard history, translation, lyrics, todos and plugins.",
+            "stars": 588,
+            "forks": 11,
+            "language": "TypeScript"
+          },
+          {
+            "source": "GitHub",
+            "title": "sleepytoken",
+            "full_name": "erkamyaman/sleepytoken",
+            "url": "https://github.com/erkamyaman/sleepytoken",
+            "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
+            "stars": 453,
+            "forks": 42,
+            "language": "Rust"
+          },
+          {
+            "source": "GitHub",
+            "title": "graphify",
+            "full_name": "Graphify-Labs/graphify",
+            "url": "https://github.com/Graphify-Labs/graphify",
+            "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
+            "stars": 158986,
+            "forks": 15314,
+            "language": "Python"
+          },
+          {
+            "source": "GitHub",
+            "title": "archify",
+            "full_name": "tt-a1i/archify",
+            "url": "https://github.com/tt-a1i/archify",
+            "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+            "stars": 106736,
+            "forks": 7391,
+            "language": "JavaScript"
+          },
+          {
+            "source": "GitHub",
+            "title": "dsh-our-free-model",
+            "full_name": "Ebony-Vinyl/dsh-our-free-model",
+            "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+            "description": "\u5728 dsh \u91cc\u88c5\u4e0a\u8fd9\u4e2a\u63d2\u4ef6\u5373\u53ef\uff0c\u65e0\u9700\u767b\u5f55\u3001\u6ce8\u518c\u6216\u586b API Key\uff0c\u5c31\u80fd\u4f7f\u7528\u5305\u62ec DeepSeek V4.1 Flash\u3001Kimi K3 \u5728\u5185\u7684\u524d\u6cbf\u6a21\u578b\u2014\u2014\u5b8c\u5168\u514d\u8d39\uff0c\u4e0d\u9650\u91cf\u3002 All you do is install this plugin in dsh: no login, no sign-up, no API key \u2014 the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
+            "stars": 96411,
+            "forks": 2766,
+            "language": "JavaScript"
+          },
+          {
+            "source": "GitHub",
+            "title": "puppeteer",
+            "full_name": "puppeteer/puppeteer",
+            "url": "https://github.com/puppeteer/puppeteer",
+            "description": "JavaScript API for Chrome and Firefox",
+            "stars": 95953,
+            "forks": 9603,
+            "language": "TypeScript"
+          },
+          {
+            "source": "GitHub",
+            "title": "OpenHands",
+            "full_name": "OpenHands/OpenHands",
+            "url": "https://github.com/OpenHands/OpenHands",
+            "description": "\ud83d\ude4c OpenHands: AI-Driven Development",
+            "stars": 95223,
+            "forks": 12783,
+            "language": "TypeScript"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Theta. The first foundation model of neural networks",
+            "url": "https://weightspacelabs.ai/theta/",
+            "description": "Theta. The first foundation model of neural networks"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Anneal \u2013 Formal verification for Rust programs in Lean 4",
+            "url": "https://github.com/google/anneal",
+            "description": "Anneal \u2013 Formal verification for Rust programs in Lean 4"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Understanding the VP \u2260 VNP Proof",
+            "url": "https://www.daniellowengrub.com/blog/2026/11/29/vnp",
+            "description": "Understanding the VP \u2260 VNP Proof"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Hetzner threatened to lock out BetterStack",
+            "url": "https://betterstack.com/blog/hetzner-locks-our-servers/",
+            "description": "Hetzner threatened to lock out BetterStack"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Kodak Revives Microfilm for Long-Term Records Preservation",
+            "url": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
+            "description": "Kodak Revives Microfilm for Long-Term Records Preservation"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Nano Banana 3",
+            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+            "description": "Nano Banana 3"
+          },
+          {
+            "source": "Hacker News",
+            "title": "The 10 Levels of Shader Math",
+            "url": "https://fragcoord.xyz/t/tf1bv2g5",
+            "description": "The 10 Levels of Shader Math"
+          },
+          {
+            "source": "Hacker News",
+            "title": "On Donald Knuth\u2019s lecture \u201cClaude and The Art of Computer Programming\u201d",
+            "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+            "description": "On Donald Knuth\u2019s lecture \u201cClaude and The Art of Computer Programming\u201d"
+          },
+          {
+            "source": "Hacker News",
+            "title": "SwiftCrossUI",
+            "url": "https://swiftcrossui.dev",
+            "description": "SwiftCrossUI"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Un cri de C\u0153ur chiffr\u00e9: restricting LLM usage for cryptography research is bad",
+            "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+            "description": "Un cri de C\u0153ur chiffr\u00e9: restricting LLM usage for cryptography research is bad"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Moon Bounce Elint: The monitoring of Soviet radars by way of the moon [pdf]",
+            "url": "https://www.cia.gov/resources/csi/static/Moon-Bounce-Elint.pdf",
+            "description": "Moon Bounce Elint: The monitoring of Soviet radars by way of the moon [pdf]"
+          },
+          {
+            "source": "Hacker News",
+            "title": "The Intel 8087 chip: logarithm algorithms",
+            "url": "http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html",
+            "description": "The Intel 8087 chip: logarithm algorithms"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256",
+            "url": "https://twitter.com/paulmillr/status/2129049156719427881",
+            "description": "Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Solving the K8s-1M Problem",
+            "url": "https://kyle.cascade.family/posts/solving-the-k8s-1m-problem/",
+            "description": "Solving the K8s-1M Problem"
+          },
+          {
+            "source": "Dev.to",
+            "title": "Running Whisper and FFmpeg entirely in the browser: what I learned building FreeCrow",
+            "url": "https://dev.to/freecrow/running-whisper-and-ffmpeg-entirely-in-the-browser-what-i-learned-building-freecrow-p9j",
+            "description": "Most online transcription and conversion tools work the same way: you upload your file, wait, and hit a minutes cap unless you sign up. I wanted the opposite, so I built FreeCrow: audio and video tools where the file never leaves your device. It is open source (AGPL-3.0): github.com/freecrow-project"
+          },
+          {
+            "source": "Dev.to",
+            "title": "Godot 4 typewriter effect: RichTextLabel text that types letter by letter, with typing sounds that do not cut each other off",
+            "url": "https://dev.to/darrellbest/godot-4-typewriter-effect-richtextlabel-text-that-types-letter-by-letter-with-typing-sounds-that-3fjn",
+            "description": "A typewriter effect is one of those features that takes ten minutes to write and a week to stop noticing the bugs in. Letters appear one by one, a key clacks with each one, and the player leans in. Then a color tag shows up on screen as raw text for half a second, a word jumps to the next line while"
+          },
+          {
+            "source": "Dev.to",
+            "title": "Claude Fable 5.2 Effort Levels, Tested: 26 Runs vs Opus 5.5 and Fable 5.1",
+            "url": "https://dev.to/geekcoding101/claude-fable-52-effort-levels-tested-26-runs-vs-opus-55-and-fable-51-kjc",
+            "description": "Originally published at GeekCoding101.\n\nSo, on launch day I read two claims about Claude Fable 5.2 that can't both be right.\n\nAnthropic: at High effort, Fable 5.2 scores about the same as Opus 5.5's best score (45.3% vs. 45.5% on FrontierCode 2.0) \"for roughly half the cost per task.\"\n\nAn independen"
+          },
+          {
+            "source": "Dev.to",
+            "title": "What a Good Answer Actually Costs: Effective Cost Economics & Pareto Routing",
+            "url": "https://dev.to/folkbench/what-a-good-answer-actually-costs-effective-cost-economics-pareto-routing-19nf",
+            "description": "Originally published on Folkbench Research: https://research.folkbench.com/papers/study-03-effective-cost/\n\nCompanion video: https://youtu.be/6sfVbrBKDjE\n\nWhy 65%-off API relays cost up to 5.5\u00d7 more per verified answer, why multi-turn model cascading loses money above 30% escalation, and how to rout"
+          },
+          {
+            "source": "Dev.to",
+            "title": "Your Receipt Generator's Math Is Probably Wrong in One of These 4 Places",
+            "url": "https://dev.to/codermillat/your-receipt-generators-math-is-probably-wrong-in-one-of-these-4-places-2e7n",
+            "description": "I research and build receipt generators, so I did the unfriendly thing: I took 10 free invoice/receipt tools, entered the same order into each one by hand, and checked whether the printed numbers actually multiply. Several did not survive the test \u2014 including, in one configuration, my own. Here are "
+          },
+          {
+            "source": "Dev.to",
+            "title": "How to Cut Claude Opus/Sonnet 4.6 Costs by ~70% in SillyTavern Using Native Prompt Caching",
+            "url": "https://dev.to/lancer07773/how-to-cut-claude-opussonnet-46-costs-by-70-in-sillytavern-using-native-prompt-caching-4kih",
+            "description": "If you run long-context roleplay or creative writing sessions in SillyTavern with Claude Opus 4.6 or Claude Sonnet 4.6, you already know how fast costs escalate once your World Info / Lorebooks and chat history pass 50k\u2013100k tokens\u2014especially if you are paying 1:1 rates plus scaling service and Stri"
+          },
+          {
+            "source": "Dev.to",
+            "title": "Counting Nepali Words Is Harder Than It Looks: Devanagari, \u0905\u0915\u094d\u0937\u0930, and Dummy Text That Actually Tests Your Layout",
+            "url": "https://dev.to/wilxondosm/counting-nepali-words-is-harder-than-it-looks-devanagari-akssr-and-dummy-text-that-actually-5gb",
+            "description": "Most word counters are built for English: split on spaces, count the pieces, done. Nepali breaks that approach in several quiet ways, and the numbers you get back can be wrong enough to matter \u2014 for an essay with a word limit, a translation quote charged per word, or a layout that only breaks once r"
+          },
+          {
+            "source": "Dev.to",
+            "title": "Your Agent Memory Pipeline Is Throwing Away the Exact Signal You Paid to Store",
+            "url": "https://dev.to/albertomontagnese/your-agent-memory-pipeline-is-throwing-away-the-exact-signal-you-paid-to-store-125c",
+            "description": "Every production agent team eventually hits the same wall: context windows fill up, token bills climb, and tail latency degrades, so someone proposes adding a \"memory layer.\" Usually that means an ingest-time pipeline. After each conversation turn or job, a background LLM extracts \"atomic facts,\" up"
+          },
+          {
+            "source": "FreeCodeCamp",
+            "title": "How to Manage Context for Long-Running AI Agents",
+            "url": "https://www.freecodecamp.org/news/how-to-manage-context-for-long-running-ai-agents/",
+            "description": "If your agent has ever forgotten one of your earlier requirements, then you'll know how much of a pain it is to have to repeat yourself. You could just paste the instruction back into the chat to remi"
+          },
+          {
+            "source": "FreeCodeCamp",
+            "title": "Material and Cupertino Decoupling in Flutter: How to Migrate Without Breaking Your Dependencies",
+            "url": "https://www.freecodecamp.org/news/material-and-cupertino-decoupling-in-flutter-migrate-without-breaking-dependencies/",
+            "description": "Every Flutter app I have written starts the same way. The first import in almost every file is import 'package:flutter/material.dart';, and I've never thought twice about it. Then the Flutter team ann"
+          },
+          {
+            "source": "FreeCodeCamp",
+            "title": "How to Debug Scroll-Driven Animations with Chrome DevTools AI assistance",
+            "url": "https://www.freecodecamp.org/news/how-to-debug-scroll-driven-animations-with-chrome-devtools-ai-assistance/",
+            "description": "As a web developer, you've likely been asked if you can make certain elements animate as users scroll your website. In the past, you would normally use a JavaScript library to do this. But now you can"
+          },
+          {
+            "source": "FreeCodeCamp",
+            "title": "How to Build an Agentic Home Network Security System with A2A, A2UI, Flutter, Serverpod 4 and Antigravity",
+            "url": "https://www.freecodecamp.org/news/how-to-build-an-agentic-home-network-security-system/",
+            "description": "If you find it hard to imagine that you can build and deploy a full-stack app in 10 minutes with a working back-end, then this tutorial is for you. Here, we'll work through a practical example and bui"
+          },
+          {
+            "source": "FreeCodeCamp",
+            "title": "How to Build a Job Search Engine with PostgreSQL and pgvector",
+            "url": "https://www.freecodecamp.org/news/build-job-search-engine-postgresql-pgvector/",
+            "description": "Job boards allow you to search through their listings for a role that you like and want to apply for. They often do this with a plain old keyword search or the relatively new vector (semantic) search."
+          },
+          {
+            "source": "FreeCodeCamp",
+            "title": "How to Build a Container Runtime in Go",
+            "url": "https://www.freecodecamp.org/news/how-to-build-a-container-runtime-in-go/",
+            "description": "When you run docker run alpine sh, it feels like you just booted into a tiny virtual machine. You get a new hostname, a new filesystem, the shell is PID 1, and the rest of your system seems to have di"
+          },
+          {
+            "source": "FreeCodeCamp",
+            "title": "How to Build a Retro Dashboard with WebDataRocks, Highcharts, and Pure CSS",
+            "url": "https://www.freecodecamp.org/news/how-to-build-a-retro-dashboard-with-webdatarocks-highcharts-and-pure-css/",
+            "description": "Hi! I'm Daria, and I'm back with another data visualization pet project. In my previous tutorial, I built a university ranking dashboard that you can check out here. This time, I wanted to try somethi"
+          },
+          {
+            "source": "FreeCodeCamp",
+            "title": "What Changed in DMARC in 2026? How to Update Your Records for RFC 9989",
+            "url": "https://www.freecodecamp.org/news/dmarc-rfc-9989-changes/",
+            "description": "If you own a domain that sends email, whether it's for a company, an app that sends password resets and receipts, or a personal website, DMARC is one way to keep email that pretends to come from your"
+          },
+          {
+            "source": "Product Hunt",
+            "title": "Nano Banana 3",
+            "url": "https://www.producthunt.com/products/nano-banana-3-6",
+            "description": "Google's image model with 8K output, transparency and layers\n          \n          \n            Discussion\n            |\n            Link"
+          },
+          {
+            "source": "Product Hunt",
+            "title": "Solid",
+            "url": "https://www.producthunt.com/products/solid-3",
+            "description": "Autonomymaxxing your business.\n          \n          \n            Discussion\n            |\n            Link"
+          },
+          {
+            "source": "Product Hunt",
+            "title": "Career Visibility Report by Trove",
+            "url": "https://www.producthunt.com/products/career-visibility-report-by-trove",
+            "description": "See what AI tells people about you for free\n          \n          \n            Discussion\n            |\n            Link"
+          },
+          {
+            "source": "Product Hunt",
+            "title": "Fencer Intel",
+            "url": "https://www.producthunt.com/products/fencer-intel",
+            "description": "Find exploited vulnerabilities in your dependencies, free\n          \n          \n            Discussion\n            |\n            Link"
+          },
+          {
+            "source": "Product Hunt",
+            "title": "Viktor Jobs",
+            "url": "https://www.producthunt.com/products/viktor",
+            "description": "Delegate outcomes, not tasks\n          \n          \n            Discussion\n            |\n            Link"
+          },
+          {
+            "source": "Product Hunt",
+            "title": "kitvas",
+            "url": "https://www.producthunt.com/products/kitvas",
+            "description": "Prototype screens from your own design system in Claude Code\n          \n          \n            Discussion\n            |\n            Link"
+          },
+          {
+            "source": "Product Hunt",
+            "title": "hivemon",
+            "url": "https://www.producthunt.com/products/hivemon",
+            "description": "An agentic process monitor for your terminal\n          \n          \n            Discussion\n            |\n            Link"
+          },
+          {
+            "source": "Product Hunt",
+            "title": "Little Snitch 7",
+            "url": "https://www.producthunt.com/products/launchbar-6",
+            "description": "The #1 network monitor and application firewall for Mac\n          \n          \n            Discussion\n            |\n            Link"
+          },
+          {
+            "source": "Product Hunt",
+            "title": "Switch for Claude",
+            "url": "https://www.producthunt.com/products/switch-for-claude",
+            "description": "Every Claude account open at once, with live usage limits\n          \n          \n            Discussion\n            |\n            Link"
+          },
+          {
+            "source": "Product Hunt",
+            "title": "Doan",
+            "url": "https://www.producthunt.com/products/doan",
+            "description": "Design screens with your coding agent before it writes code\n          \n          \n            Discussion\n            |\n            Link"
+          },
+          {
+            "source": "GitHub Release",
+            "title": "vercel/next.js Release: v16.6.0-canary.10",
+            "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.10",
+            "description": "New release for vercel/next.js. Tag: v16.6.0-canary.10. Details: ### Core Changes\n\n- replace immediate queue with intrusive linked list: #103064\n- Omit sourcesContent from next-server runtime bundle source maps: #103079\n- Remove test-only HMR socket-close logs from dev hot reloaders: #103009\n- Don't drop server component changes made while there are compilation e..."
+          },
+          {
+            "source": "GitHub Release",
+            "title": "fastapi/fastapi Release: 0.166.0",
+            "url": "https://github.com/fastapi/fastapi/releases/tag/0.166.0",
+            "description": "New release for fastapi/fastapi. Tag: 0.166.0. Details: > FastAPI includes an official skill that helps coding agents use new features and recommended patterns for your installed version. Install it with `uvx library-skills` in your project. See [Develop with AI](https://fastapi.tiangolo.com/ai-development/).\n\n### Features\n\n* \u2728 Add lifespan dependencies...."
+          }
+        ]
+      }
+    },
+    "skeptic": {
+      "status": "done",
+      "output": {
+        "candidates": [
+          {
+            "source": "GitHub",
+            "title": "Fuyu",
+            "full_name": "TixXin/Fuyu",
+            "url": "https://github.com/TixXin/Fuyu",
+            "description": "Fuyu (\u6d6e\u5c7f) \u2014 a lightweight dynamic island for Windows & macOS: message alerts from Telegram, Discord, WhatsApp, QQ and WeChat, Claude Code / Codex status and approvals with alerts to your phone, clipboard history, translation, lyrics, todos and plugins.",
+            "stars": 588,
+            "forks": 11,
+            "language": "TypeScript"
+          },
+          {
+            "source": "GitHub",
+            "title": "sleepytoken",
+            "full_name": "erkamyaman/sleepytoken",
+            "url": "https://github.com/erkamyaman/sleepytoken",
+            "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
+            "stars": 453,
+            "forks": 42,
+            "language": "Rust"
+          },
+          {
+            "source": "GitHub",
+            "title": "archify",
+            "full_name": "tt-a1i/archify",
+            "url": "https://github.com/tt-a1i/archify",
+            "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+            "stars": 106736,
+            "forks": 7391,
+            "language": "JavaScript"
+          },
+          {
+            "source": "GitHub",
+            "title": "dsh-our-free-model",
+            "full_name": "Ebony-Vinyl/dsh-our-free-model",
+            "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+            "description": "\u5728 dsh \u91cc\u88c5\u4e0a\u8fd9\u4e2a\u63d2\u4ef6\u5373\u53ef\uff0c\u65e0\u9700\u767b\u5f55\u3001\u6ce8\u518c\u6216\u586b API Key\uff0c\u5c31\u80fd\u4f7f\u7528\u5305\u62ec DeepSeek V4.1 Flash\u3001Kimi K3 \u5728\u5185\u7684\u524d\u6cbf\u6a21\u578b\u2014\u2014\u5b8c\u5168\u514d\u8d39\uff0c\u4e0d\u9650\u91cf\u3002 All you do is install this plugin in dsh: no login, no sign-up, no API key \u2014 the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
+            "stars": 96411,
+            "forks": 2766,
+            "language": "JavaScript"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Anneal \u2013 Formal verification for Rust programs in Lean 4",
+            "url": "https://github.com/google/anneal",
+            "description": "Anneal \u2013 Formal verification for Rust programs in Lean 4"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Nano Banana 3",
+            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+            "description": "Nano Banana 3"
+          },
+          {
+            "source": "Hacker News",
+            "title": "The 10 Levels of Shader Math",
+            "url": "https://fragcoord.xyz/t/tf1bv2g5",
+            "description": "The 10 Levels of Shader Math"
+          },
+          {
+            "source": "Hacker News",
+            "title": "SwiftCrossUI",
+            "url": "https://swiftcrossui.dev",
+            "description": "SwiftCrossUI"
+          },
+          {
+            "source": "Dev.to",
+            "title": "Running Whisper and FFmpeg entirely in the browser: what I learned building FreeCrow",
+            "url": "https://dev.to/freecrow/running-whisper-and-ffmpeg-entirely-in-the-browser-what-i-learned-building-freecrow-p9j",
+            "description": "Most online transcription and conversion tools work the same way: you upload your file, wait, and hit a minutes cap unless you sign up. I wanted the opposite, so I built FreeCrow: audio and video tools where the file never leaves your device. It is open source (AGPL-3.0): github.com/freecrow-project"
+          },
+          {
+            "source": "Dev.to",
+            "title": "Godot 4 typewriter effect: RichTextLabel text that types letter by letter, with typing sounds that do not cut each other off",
+            "url": "https://dev.to/darrellbest/godot-4-typewriter-effect-richtextlabel-text-that-types-letter-by-letter-with-typing-sounds-that-3fjn",
+            "description": "A typewriter effect is one of those features that takes ten minutes to write and a week to stop noticing the bugs in. Letters appear one by one, a key clacks with each one, and the player leans in. Then a color tag shows up on screen as raw text for half a second, a word jumps to the next line while"
+          }
+        ]
+      }
+    },
+    "research": {
+      "status": "done",
+      "output": {
+        "researched_candidates": [
+          {
+            "source": "GitHub",
+            "title": "Fuyu",
+            "full_name": "TixXin/Fuyu",
+            "url": "https://github.com/TixXin/Fuyu",
+            "description": "Fuyu (\u6d6e\u5c7f) \u2014 a lightweight dynamic island for Windows & macOS: message alerts from Telegram, Discord, WhatsApp, QQ and WeChat, Claude Code / Codex status and approvals with alerts to your phone, clipboard history, translation, lyrics, todos and plugins.",
+            "stars": 588,
+            "forks": 11,
+            "language": "TypeScript",
+            "detailed_content": "<div align=\"center\">\n  <a name=\"readme-top\"></a>\n  <a href=\"https://fuyu.ing/zh/\"><img src=\"docs/assets/readme/island-zh.svg\" alt=\"\u6302\u5728\u9875\u9762\u9876\u4e0a\u7684\u4e00\u5ea7\u5c0f\u5c9b\uff0c\u5de6\u8fb9\u662f\u4e00\u53ea\u5c0f\u6c34\u6bcd\uff0c\u5199\u7740\u300c\u6d6e\u5c7f Fuyu\u300d\uff0c\u5b83\u4f1a\u4e0d\u65f6\u5c55\u5f00\uff0c\u5199\u7740\u300c\u5f00\u6e90 \u00b7 \u5c4f\u5e55\u9876\u4e0a\u7684\u6548\u7387\u5c0f\u5c9b\u300d\uff1b\u53f3\u4e0b\u65b9\u7528\u8fde\u7b14\u624b\u5199\u7740\u5b98\u7f51\u5730\u5740 https://fuyu.ing\uff0c\u4e00\u6761\u5c0f\u7bad\u5934\u6307\u5411\u5c0f\u5c9b\" width=\"540\" height=\"100\"></a>\n\n  <h1>\u6d6e\u5c7f Fuyu</h1>\n\n  <p><b>\u4e00\u5ea7\u5c9b\uff0c\u6536\u4e0b\u684c\u9762\u7684\u96f6\u788e</b></p>\n\n  <p>\u88c5\u8fd9\u4e00\u4e2a\u5c31\u591f\u4e86\uff1a\u5f85\u529e\u3001\u526a\u8d34\u677f\u3001\u6d88\u606f\u3001\u7ffb\u8bd1\u3001\u97f3\u4e50\u548c AI \u72b6\u6001\u8fd9\u4e9b\u5e38\u7528\u7684\u5c0f\u5de5\u5177\uff0c\u90fd\u5728\u5c4f\u5e55\u9876\u4e0a\u8fd9\u5ea7\u5c9b\u91cc\uff0c\u540e\u53f0\u6709\u4e8b\u5b83\u6765\u627e\u4f60\u3002Windows \u548c macOS \u90fd\u6709\uff0c\u514d\u8d39\u5f00\u6e90\u3002</p>\n\n  <p>\n    <a href=\"https://github.com/TixXin/fuyu/releases/latest\"><img src=\"docs/assets/readme/download-windows.svg\" alt=\"\u4e0b\u8f7d Windows \u7248\uff08x64\uff09\" width=\"156\" height=\"38\"></a>\n    &nbsp;\n    <a href=\"https://apps.microsoft.com/detail/9NBVDB94KX37\"><img src=\"docs/assets/readme/download-msstore.svg\" alt=\"\u4ece Microsoft Store \u83b7\u53d6\uff08Windows x64\uff09\" width=\"156\" height=\"38\"></a>\n    &nbsp;\n    <a href=\"https://github.com/TixXin/fuyu/releases\"><img src=\"docs/assets/readme/download-macos.svg\" alt=\"\u4e0b\u8f7d macOS \u7248\uff08Apple \u82af\u7247\uff09\" width=\"156\" height=\"38\"></a>\n    <br>\n    <a href=\"https://fuyu.ing/zh/#mac-install\"><img src=\"docs/assets/readme/mac-guide-zh.svg\" alt=\"Mac \u5b89\u88c5\u6559\u7a0b\uff1a\u7b2c\u4e00\u6b21\u6253\u5f00\u8981\u624b\u52a8\u653e\u884c\uff0c\u7167\u7740\u505a\u7ea6 3 \u5206\u949f\" width=\"94\" height=\"22\"></a>\n  </p>\n\n  <p>\n    <a href=\"https://github.com/TixXin/fuyu/releases/latest\"><img alt=\"Version\" src=\"https://flat.badgen.net/github/release/TixXin/fuyu/stable?label=version&color=3d444d&labelColor=1b1f24\"></a>\n    <img alt=\"Platform\" src=\"https://flat.badgen.net/badge/platform/Windows%2010%20%2F%2011%20%7C%20macOS%2015%2B/3d444d?labelColor=1b1f24\">\n    <img alt=\"Tauri\" src=\"https://flat.badgen.net/badge/Tauri/2/3d444d?labelColor=1b1f24\">\n    <a href=\"LICENSE\"><img alt=\"License\" src=\"https://flat.badgen.net/badge/license/AGPL-3.0/3d444d?labelColor=1b1f24\"></a>\n    <a href=\"https://github.com/TixXin/fuyu/stargazers\"><img alt=\"Stars\" src=\"https://flat.badgen.net/github/stars/TixXin/fuyu?lab",
+            "content_source": "readme"
+          },
+          {
+            "source": "GitHub",
+            "title": "sleepytoken",
+            "full_name": "erkamyaman/sleepytoken",
+            "url": "https://github.com/erkamyaman/sleepytoken",
+            "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
+            "stars": 453,
+            "forks": 42,
+            "language": "Rust",
+            "detailed_content": "<p align=\"center\">\n  <img src=\"docs/assets/logo.png\" width=\"300\" alt=\"The sleepy token: an orange coin asleep in a nightcap\">\n</p>\n\n<h1 align=\"center\">sleepytoken</h1>\n\n<p align=\"center\"><b>You sleep. Your agents don't.</b><br>\nYour AI usage resets at 3am with 40% still unused. sleepytoken spends it. It reads your notes and agent sessions, picks the ideas you never got to, and your coding agents build them overnight. No questions asked.</p>\n\n<p align=\"center\">\n  <img src=\"https://img.shields.io/badge/macOS%20\u00b7%20Linux%20\u00b7%20Windows-native-2563EB\" alt=\"Native binaries for macOS, Linux and Windows\">\n  <a href=\"LICENSE\"><img src=\"https://img.shields.io/badge/license-MIT-555\" alt=\"MIT license\"></a>\n  <a href=\"https://crates.io/crates/sleepytoken\"><img src=\"https://img.shields.io/crates/v/sleepytoken?color=E4703E&label=crates.io\" alt=\"crates.io version\"></a>\n  <a href=\"https://www.npmjs.com/package/sleepytoken\"><img src=\"https://img.shields.io/npm/v/sleepytoken?color=E4703E&label=npm\" alt=\"npm version\"></a>\n  <a href=\"https://github.com/erkamyaman/sleepytoken\"><img src=\"https://img.shields.io/github/stars/erkamyaman/sleepytoken?style=social\" alt=\"GitHub stars\"></a>\n</p>\n\n<p align=\"center\"><b><a href=\"#quick-start\">Install</a></b> \u00b7 <a href=\"https://github.com/erkamyaman/sleepytoken/releases\">Releases</a> \u00b7 <a href=\"#works-with\">Agents</a> \u00b7 <a href=\"#where-the-ideas-come-from\">Idea sources</a> \u00b7 <a href=\"#safety\">Safety</a><br>\nMade in T\u00fcrkiye \ud83c\uddf9\ud83c\uddf7 by <a href=\"https://github.com/erkamyaman\">erKam Yaman</a> \u00b7 <a href=\"https://github.com/sponsors/erkamyaman\">\u2764\ufe0f Sponsor me</a></p>\n\n<p align=\"center\">\n  <img src=\"docs/assets/night.gif\" alt=\"An example night: three agents grill ideas into specs, Codex and Claude hit their limits, their work is saved and another agent takes over, th",
+            "content_source": "readme"
+          },
+          {
+            "source": "GitHub",
+            "title": "archify",
+            "full_name": "tt-a1i/archify",
+            "url": "https://github.com/tt-a1i/archify",
+            "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+            "stars": 106736,
+            "forks": 7391,
+            "language": "JavaScript",
+            "detailed_content": "<p align=\"center\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/assets/archify-lockup-dark.svg\" />\n    <img src=\"docs/assets/archify-lockup-light.svg\" alt=\"Archify\" width=\"440\" height=\"121\" />\n  </picture>\n</p>\n<h3 align=\"center\">Turn anything you want to understand, plan, or share into an interactive visual.</h3>\n\n<p align=\"center\"><img src=\"docs/assets/archify-readme-hero.png\" alt=\"Archify \u2014 interactive diagrams\" width=\"960\" /></p>\n\n<p align=\"center\"><strong>Official channels\uff1a</strong> <a href=\"https://archify.si\">archify.si</a> \u00b7 <a href=\"https://github.com/tt-a1i/archify\">GitHub</a><br/>Archify is free and open source. Third-party online services and paid plans are operated by their respective providers and do not represent Archify. <a href=\"#official-services\">Service details \u2192</a></p>\n\n<p align=\"center\">Start with an idea, a question, or a plan. Describe it to your AI agent, and Archify turns it into an interactive HTML you can explore, customize, and share. From travel itineraries and learning maps to complex systems\u2014make it your own.</p>\n\n<p align=\"center\"><strong>10 diagram types \u00b7 One-page answers in 4 styles \u00b7 Architecture Diagnosis \u00b7 Story walkthroughs with 1080p video \u00b7 PR/MR walkthroughs</strong></p>\n\n<p align=\"center\">See what the community is creating\u2014and imagine what you could make next.</p>\n\n<p align=\"center\">\n  <a href=\"https://archify.si/gallery.html\"><strong>Live demos</strong></a> &nbsp;\u00b7&nbsp;\n  <a href=\"#start\"><strong>Get started</strong></a> &nbsp;\u00b7&nbsp;\n  <a href=\"https://archify.si/guide.html\"><strong>Scenario guide</strong></a> &nbsp;\u00b7&nbsp;\n  <a href=\"#community\"><strong>Community</strong></a> &nbsp;\u00b7&nbsp;\n  <a href=\"./README_ZH.md\"><strong>\u7b80\u4f53\u4e2d\u6587</strong></a> &nbsp;\u00b7&nbsp;\n  <a href=\"./README_JA.md\"><strong>\u65e5\u672c\u8a9e",
+            "content_source": "readme"
+          },
+          {
+            "source": "GitHub",
+            "title": "dsh-our-free-model",
+            "full_name": "Ebony-Vinyl/dsh-our-free-model",
+            "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+            "description": "\u5728 dsh \u91cc\u88c5\u4e0a\u8fd9\u4e2a\u63d2\u4ef6\u5373\u53ef\uff0c\u65e0\u9700\u767b\u5f55\u3001\u6ce8\u518c\u6216\u586b API Key\uff0c\u5c31\u80fd\u4f7f\u7528\u5305\u62ec DeepSeek V4.1 Flash\u3001Kimi K3 \u5728\u5185\u7684\u524d\u6cbf\u6a21\u578b\u2014\u2014\u5b8c\u5168\u514d\u8d39\uff0c\u4e0d\u9650\u91cf\u3002 All you do is install this plugin in dsh: no login, no sign-up, no API key \u2014 the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
+            "stars": 96411,
+            "forks": 2766,
+            "language": "JavaScript",
+            "detailed_content": "<div align=\"center\">\n  <img src=\"icon.svg\" alt=\"Our Free Model \u2014 DeepSeek Harness \u514d\u8d39\u6a21\u578b\u63d2\u4ef6\" width=\"120\">\n\n# dsh-our-free-model\n\n**\u7b80\u4f53\u4e2d\u6587** | [English](README_EN.md)\n\n  <img alt=\"\u8bb8\u53ef\u8bc1\" src=\"https://img.shields.io/badge/license-MIT-263146?style=flat-square\">\n  <img alt=\"\u96f6\u4f9d\u8d56\" src=\"https://img.shields.io/badge/dependencies-zero-4b6fff?style=flat-square\">\n  <img alt=\"\u65e0\u6784\u5efa\u6b65\u9aa4\" src=\"https://img.shields.io/badge/build%20step-none-7da1de?style=flat-square\">\n  <img alt=\"\u9002\u914d\u5185\u6838\" src=\"https://img.shields.io/badge/dsh-0.1.5--0.2.2--rc.5-2f6f4f?style=flat-square\">\n  <img alt=\"\u72b6\u6001\" src=\"https://img.shields.io/badge/status-beta-f0a441?style=flat-square\">\n  <br>\n  <a href=\"https://trendshift.io/repositories/261203\"><img alt=\"GITHUB TRENDING \u7b2c 1 \u540d\uff0c\u65e5\u699c\u4ed3\u5e93\" src=\"docs/images/trendshift-daily-laurel-gold.svg\" width=\"250\" height=\"55\"></a>\n  <a href=\"https://trendshift.io/weekly?language=JavaScript\"><img alt=\"Trendshift JavaScript \u5468\u699c\u7b2c 1 \u540d\uff082026-10-05 \u81f3 2026-10-11\uff0c\u66f4\u65b0\u4e2d\uff09\" src=\"docs/images/trendshift-weekly-2026-10-11-first-gold.svg\" width=\"250\" height=\"55\"></a>\n  <br>\n  <sub>Trendshift JavaScript \u5468\u699c\u7b2c 1 \u00b7 2026-10-05 \u81f3 2026-10-11 \u00b7 \u66f4\u65b0\u4e2d\uff0c\u622a\u81f3 2026-10-11</sub>\n\n</div>\n\n<div align=\"center\">\n  <img src=\"docs/images/qq-group-1073656316.jpg\" alt=\"OFM\u6280\u672f\u4ea4\u6d41[3\u7fa4]\u5165\u7fa4\u4e8c\u7ef4\u7801\uff08\u7fa4\u53f7\uff1a1073656316\uff09\" width=\"220\">\n  <br>\n  <b>QQ \u7fa4\uff1a1073656316\uff08OFM\u6280\u672f\u4ea4\u6d41[3\u7fa4]\uff09</b>\n  <br>\n  \u626b\u7801\u52a0\u5165\u7fa4\u804a\uff0c\u4ea4\u6d41\u63d2\u4ef6\u4f7f\u7528\u5fc3\u5f97\u3001\u53cd\u9988\u95ee\u9898\u4e0e\u5206\u4eab\u73a9\u6cd5\u3002\n</div>\n\n<div align=\"center\">\n\n> \u5728 dsh \u91cc\u88c5\u4e0a\u63d2\u4ef6\u5373\u53ef\u4f7f\u7528\u514d\u8d39\u8f66\u9053\uff0c\u65e0\u9700\u767b\u5f55\u3001\u6ce8\u518c\u6216\u586b\u5199 API Key\u3002\n>\n> *Install the plugin in dsh to use the free lane without signing in, creating an\n> account, or entering an API key.*\n>\n> \u6a21\u578b\u6e05\u5355\u8ddf\u968f\u4e0a\u6e38\u5237\u65b0\uff0c\u53ef\u7528\u6027\u7531**\u4f60\u81ea\u5df1\u8fd9\u53f0\u673a\u5668\u7684\u7f51\u7edc\u51fa\u53e3**\u5b9e\u6d4b\u5f97\u51fa\uff0c\n> \u601d\u8003\u5f3a\u5ea6\u4e0b\u53d1\u7684\u662f\u771f\u5b9e\u9884\u7b97\u800c\u4e0d\u662f\u63d0\u793a\u8bcd\uff0c\u53e6\u9644\u4e00\u4e2a OpenAI \u517c\u5bb9\u7684\u672c\u5730\u8f6c\u53d1\u7aef\u53e3\u3002\n>\n> \u7eaf\u63d2\u4ef6\u6302\u8f7d\uff1a\u4e0d\u6539\u5185\u6838\u3001\u65e0\u6784\u5efa\u6b65\u9aa4\u3001\u96f6\u4f9d\u8d56\u3002\n\n</div>\n\n---\n\n## \ud83d\ude4f \u8d5e\u52a9\u5546\n\n<table>\n<tr>\n<td width=\"25%\" align=\"center\" valign=\"middle\">\n  <a href=\"https://beichenapi.com/register?aff=DL49WAC2DQNG\">\n    <im",
+            "content_source": "readme"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Anneal \u2013 Formal verification for Rust programs in Lean 4",
+            "url": "https://github.com/google/anneal",
+            "description": "Anneal \u2013 Formal verification for Rust programs in Lean 4",
+            "detailed_content": "Skip to content\nNavigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers \u2014 talks, workshops, and what\u2019s next for GitHub. Pricing Search / Sign in Sign up Appearance settings\nYou signed in with another tab or window.\nReload\nto refresh your session.\nYou signed out in another tab or window.\nReload\nto refresh your session.\nYou switched accounts on another tab or window.\nReload\nto refresh your session.\nDismiss alert\ngoogle anneal Repository navigation Code Issue",
+            "content_source": "web_page"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Nano Banana 3",
+            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+            "description": "Nano Banana 3",
+            "detailed_content": "Introducing Nano Banana 3\nSkip to main content\nNano Banana 3 brings precise creative control to your images\nInnovation & AI\nProducts & platforms\nCompany news\nFeed\nNewsletter\nBack\nInnovation & AI\nSee all in Innovation & AI\nModels & Research\nGoogle DeepMind\nGoogle Research\nGoogle Labs\nGemini models\nQuantum computing\nSee all\nProducts\nDeveloper tools\nGemini app\nGemini Notebook\nSee all\nInfrastructure & cloud\nGlobal network\nGoogle Cloud\nSee all\nTechnology\nSafety & Security\nHealth\nSee all\nLearn more:\nGoogle DeepMind blog\nGoogle Research blog\nGoogle Developers blog\nGoogle Cloud blog\nBack\nProducts & platforms\nSee all in Products & platforms\nProducts\nSearch\nMaps\nChrome\nGoogle Photos\nGoogle Workspace\nLearning & Education\nShopping\nSee all\nPlatforms\nAndroid\nGoogle Play\nWear OS\nSee all\nDevices\nPixel\nGoogle Nest\nFitbit\nChromebook\nGooglebook\nSee all\nLearn more:\nGoogle Ads & Commerce blog\nWaze blog\nYouTube blog\nBack\nCompany news\nSee all in Company news\nOutreach & initiatives\nCreating opportunity\nSafety & security\nGoogle.org\nPublic policy\nSustainability\nHealth\nSee all\nLeadership\nSundar Pichai, CEO\nMore authors\nSee all\nInside Google\nAround the globe\nLife at Google\nSee all\nLearn more:\nGoogle Security blog\nInnovation & AI\nInnovation & AI\nSee all in Innovation & AI\nModels & Research\nGoogle DeepMind\nGoogle Research\nGoogle Labs\nGemini models\nQuantum computing\nSee all\nProducts\nDeveloper tools\nGemini app\nGemini Notebook\nSee all\nInfrastructure & cloud\nGlobal network\nGoogle Cloud\nSee all\nTechnology\nSafety & Security\nHealth\nSee all\nLearn more:\nGoogle DeepMind blog\nGoogle Research blog\nGoogle Developers blog\nGoogle Cloud blog\nProducts & platforms\nProducts & platforms\nSee all in Products & platforms\nProducts\nSearch\nMaps\nChrome\nGoogle Photos\nGoogle Workspace\nLearning & Education\nShopping\nSee all\nPlatf",
+            "content_source": "web_page"
+          },
+          {
+            "source": "Hacker News",
+            "title": "The 10 Levels of Shader Math",
+            "url": "https://fragcoord.xyz/t/tf1bv2g5",
+            "description": "The 10 Levels of Shader Math",
+            "detailed_content": "FragCoord.xyz",
+            "content_source": "web_page"
+          },
+          {
+            "source": "Hacker News",
+            "title": "SwiftCrossUI",
+            "url": "https://swiftcrossui.dev",
+            "description": "SwiftCrossUI",
+            "detailed_content": "SwiftCrossUI \u2014 SwiftUI-style native apps for every platform\nSwiftCrossUI\nPlatforms\nQuick start\nExamples\nDocs\nToggle theme\nGet started\nNative Swift apps.\nEverywhere.\nA SwiftUI-style framework for building native apps in Swift. Write your\nUI once and run it on macOS, Linux, Windows, iOS, Android and tvOS.\nGet started\nView on GitHub\n1,808\nGitHub stars\n26\ncontributors\nUsed in production by\nVideo Village\nmacOS Linux Windows\n+\niOS Android\nMobile\nDesktop\niOS\nAndroid\nMusicPlayerExample on macOS and iOS.\nMusicPlayerExample on iOS and Android.\nSwiftUI-style\nIf you know SwiftUI, you know SwiftCrossUI.\nSame\nApp ,\nScene\nand\nView\nstructure. Same state, layout and presentation patterns. SwiftCrossUI\nisn't a drop-in replacement, but there's very little new to learn.\nCounterApp.swift\nimport\nSwiftCrossUI\nimport\nDefaultBackend\n@main\nstruct\nCounterApp :\nApp\n{\n@State\nvar\ncount\n=\n0\nvar\nbody :\nsome\nScene\n{\nWindowGroup ( \"Counter\" ) {\nVStack ( spacing :\n16 ) {\nText ( \"Count: \\(count)\" )\n. font (. title )\nHStack ( spacing :\n12 ) {\nButton ( \"-\" ) {\ncount\n-=\n1\n}\nButton ( \"+\" ) {\ncount\n+=\n1\n}\n}\n}\n. padding ( 32 )\n}\n}\n}\nSwift 5.10+\nExplore the API\n1\nSame structure\nApp ,\nScene ,\nView\nand\nViewBuilder\nfollow the same structure you already\nuse.\n2\nSame state model\n@State ,\n@Binding ,\n@Environment\nand\n@AppStorage\nwork the\nway you expect.\n3\nSame layout and presentation\nVStack ,\nHStack , modifiers,\nNavigationStack\nand sheets are all familiar.\nNot every SwiftUI API carries over, but the core patterns do.\nPlatforms\nNative widgets everywhere.\nThe same MusicPlayerExample, rendered with each platform's own widgets.\nNo web view, no lookalike controls. On phones, split views collapse to a\nsingle column, sheets support detents, and safe areas are handled for\nyou.\nSee platform support\nmacOS\nAppKit\nWindows\nWinUI 3\nL",
+            "content_source": "web_page"
+          },
+          {
+            "source": "Dev.to",
+            "title": "Running Whisper and FFmpeg entirely in the browser: what I learned building FreeCrow",
+            "url": "https://dev.to/freecrow/running-whisper-and-ffmpeg-entirely-in-the-browser-what-i-learned-building-freecrow-p9j",
+            "description": "Most online transcription and conversion tools work the same way: you upload your file, wait, and hit a minutes cap unless you sign up. I wanted the opposite, so I built FreeCrow: audio and video tools where the file never leaves your device. It is open source (AGPL-3.0): github.com/freecrow-project",
+            "detailed_content": "Running Whisper and FFmpeg entirely in the browser: what I learned building FreeCrow - DEV Community\nSkip to content\nPowered by Algolia\nLog in\nCreate account\nDEV Community\nAdd reaction\nLike\nUnicorn\nExploding Head\nRaised Hands\nFire\nJump to Comments\nSave\nBoost\nPick as gem\nCopy link\nCopied to Clipboard\nShare to X\nShare to LinkedIn\nShare to Facebook\nShare to Mastodon\nReport Abuse\nfreecrow-project\nPosted on\nDec 9\n\u2022\nOriginally published at\nfreecrow.hashnode.dev\nRunning Whisper and FFmpeg entirely in the browser: what I learned building FreeCrow\n# webassembly\n# javascript\n# opensource\n# privacy\nMost online transcription and conversion tools work the same way: you upload your file, wait, and hit a minutes cap unless you sign up. I wanted the opposite, so I built\nFreeCrow : audio and video tools where the file never leaves your device. It is open source (AGPL-3.0):\ngithub.com/freecrow-project/freecrow-tools .\nThe stack\nTranscription and subtitles:\nWhisper (tiny, base and small) running locally with transformers.js on WebAssembly.\nEverything else\n(audio cutter, audio converter, video compressor, video to MP3): ffmpeg.wasm.\nFrontend:\na static Next.js export, so there is no server touching your files.\nOutput:\nTXT, SRT, VTT, JSON, CSV and DOCX. Results are stored in IndexedDB, in a \"My files\" view that only exists on your device.\nWhat worked\nDownload the model once, cache it.\nThe first transcription has to fetch the model. After that it comes from the browser cache.\nLetting the user pick the model size.\nTiny is fast and rough, small is slower and better. Hiding that trade-off would be dishonest, so it is a visible choice.\nStatic hosting.\nWith no backend there is nothing to scale and nothing to leak. Privacy stops being a policy and becomes something you can verify in the network tab",
+            "content_source": "web_page"
+          },
+          {
+            "source": "Dev.to",
+            "title": "Godot 4 typewriter effect: RichTextLabel text that types letter by letter, with typing sounds that do not cut each other off",
+            "url": "https://dev.to/darrellbest/godot-4-typewriter-effect-richtextlabel-text-that-types-letter-by-letter-with-typing-sounds-that-3fjn",
+            "description": "A typewriter effect is one of those features that takes ten minutes to write and a week to stop noticing the bugs in. Letters appear one by one, a key clacks with each one, and the player leans in. Then a color tag shows up on screen as raw text for half a second, a word jumps to the next line while",
+            "detailed_content": "Godot 4 typewriter effect: RichTextLabel text that types letter by letter, with typing sounds that do not cut each other off - DEV Community\nSkip to content\nPowered by Algolia\nLog in\nCreate account\nDEV Community\nAdd reaction\nLike\nUnicorn\nExploding Head\nRaised Hands\nFire\nJump to Comments\nSave\nBoost\nPick as gem\nCopy link\nCopied to Clipboard\nShare to X\nShare to LinkedIn\nShare to Facebook\nShare to Mastodon\nReport Abuse\nDarrell Best\nPosted on\nDec 9\nGodot 4 typewriter effect: RichTextLabel text that types letter by letter, with typing sounds that do not cut each other off\n# godot\n# gamedev\n# tutorial\n# gdscript\nA typewriter effect is one of those features that takes ten minutes to write and a week to stop noticing the bugs in. Letters appear one by one, a key clacks with each one, and the player leans in. Then a color tag shows up on screen as raw text for half a second, a word jumps to the next line while it is still being typed, and the clacking turns into a dull buzz.\nThis post builds a typewriter effect for\nRichTextLabel\nin Godot 4 that gets those details right. It reveals text letter by letter without ever showing a BBCode tag, keeps every word on its line, waits a moment after punctuation, runs at the same speed at any frame rate, and can be skipped. Then it adds typing sounds that sound like a typewriter instead of a machine gun.\nThe sounds come from\nAnalog Office SFX . Every code block below is copied from the files that ran, with tests on Godot 4.3, 4.4 and 4.7.2. The GIF and screenshots come from Godot's Movie Maker, and the waveforms from the audio it recorded alongside.\n0. Set up\nMake a Godot 4.3 or newer project. From the Godot download of the pack, copy the\nogg/\nand\ngodot/\nfolders side by side, for example to\nres://sfx/office/ogg/\nand\nres://sfx/office/godot/ . T",
+            "content_source": "web_page"
+          }
+        ]
+      }
+    },
+    "verify": {
+      "status": "done",
+      "output": {
+        "vetted_candidates": [
+          {
+            "source": "GitHub",
+            "title": "Fuyu",
+            "full_name": "TixXin/Fuyu",
+            "url": "https://github.com/TixXin/Fuyu",
+            "description": "Fuyu (\u6d6e\u5c7f) \u2014 a lightweight dynamic island for Windows & macOS: message alerts from Telegram, Discord, WhatsApp, QQ and WeChat, Claude Code / Codex status and approvals with alerts to your phone, clipboard history, translation, lyrics, todos and plugins.",
+            "stars": 588,
+            "forks": 11,
+            "language": "TypeScript",
+            "detailed_content": "<div align=\"center\">\n  <a name=\"readme-top\"></a>\n  <a href=\"https://fuyu.ing/zh/\"><img src=\"docs/assets/readme/island-zh.svg\" alt=\"\u6302\u5728\u9875\u9762\u9876\u4e0a\u7684\u4e00\u5ea7\u5c0f\u5c9b\uff0c\u5de6\u8fb9\u662f\u4e00\u53ea\u5c0f\u6c34\u6bcd\uff0c\u5199\u7740\u300c\u6d6e\u5c7f Fuyu\u300d\uff0c\u5b83\u4f1a\u4e0d\u65f6\u5c55\u5f00\uff0c\u5199\u7740\u300c\u5f00\u6e90 \u00b7 \u5c4f\u5e55\u9876\u4e0a\u7684\u6548\u7387\u5c0f\u5c9b\u300d\uff1b\u53f3\u4e0b\u65b9\u7528\u8fde\u7b14\u624b\u5199\u7740\u5b98\u7f51\u5730\u5740 https://fuyu.ing\uff0c\u4e00\u6761\u5c0f\u7bad\u5934\u6307\u5411\u5c0f\u5c9b\" width=\"540\" height=\"100\"></a>\n\n  <h1>\u6d6e\u5c7f Fuyu</h1>\n\n  <p><b>\u4e00\u5ea7\u5c9b\uff0c\u6536\u4e0b\u684c\u9762\u7684\u96f6\u788e</b></p>\n\n  <p>\u88c5\u8fd9\u4e00\u4e2a\u5c31\u591f\u4e86\uff1a\u5f85\u529e\u3001\u526a\u8d34\u677f\u3001\u6d88\u606f\u3001\u7ffb\u8bd1\u3001\u97f3\u4e50\u548c AI \u72b6\u6001\u8fd9\u4e9b\u5e38\u7528\u7684\u5c0f\u5de5\u5177\uff0c\u90fd\u5728\u5c4f\u5e55\u9876\u4e0a\u8fd9\u5ea7\u5c9b\u91cc\uff0c\u540e\u53f0\u6709\u4e8b\u5b83\u6765\u627e\u4f60\u3002Windows \u548c macOS \u90fd\u6709\uff0c\u514d\u8d39\u5f00\u6e90\u3002</p>\n\n  <p>\n    <a href=\"https://github.com/TixXin/fuyu/releases/latest\"><img src=\"docs/assets/readme/download-windows.svg\" alt=\"\u4e0b\u8f7d Windows \u7248\uff08x64\uff09\" width=\"156\" height=\"38\"></a>\n    &nbsp;\n    <a href=\"https://apps.microsoft.com/detail/9NBVDB94KX37\"><img src=\"docs/assets/readme/download-msstore.svg\" alt=\"\u4ece Microsoft Store \u83b7\u53d6\uff08Windows x64\uff09\" width=\"156\" height=\"38\"></a>\n    &nbsp;\n    <a href=\"https://github.com/TixXin/fuyu/releases\"><img src=\"docs/assets/readme/download-macos.svg\" alt=\"\u4e0b\u8f7d macOS \u7248\uff08Apple \u82af\u7247\uff09\" width=\"156\" height=\"38\"></a>\n    <br>\n    <a href=\"https://fuyu.ing/zh/#mac-install\"><img src=\"docs/assets/readme/mac-guide-zh.svg\" alt=\"Mac \u5b89\u88c5\u6559\u7a0b\uff1a\u7b2c\u4e00\u6b21\u6253\u5f00\u8981\u624b\u52a8\u653e\u884c\uff0c\u7167\u7740\u505a\u7ea6 3 \u5206\u949f\" width=\"94\" height=\"22\"></a>\n  </p>\n\n  <p>\n    <a href=\"https://github.com/TixXin/fuyu/releases/latest\"><img alt=\"Version\" src=\"https://flat.badgen.net/github/release/TixXin/fuyu/stable?label=version&color=3d444d&labelColor=1b1f24\"></a>\n    <img alt=\"Platform\" src=\"https://flat.badgen.net/badge/platform/Windows%2010%20%2F%2011%20%7C%20macOS%2015%2B/3d444d?labelColor=1b1f24\">\n    <img alt=\"Tauri\" src=\"https://flat.badgen.net/badge/Tauri/2/3d444d?labelColor=1b1f24\">\n    <a href=\"LICENSE\"><img alt=\"License\" src=\"https://flat.badgen.net/badge/license/AGPL-3.0/3d444d?labelColor=1b1f24\"></a>\n    <a href=\"https://github.com/TixXin/fuyu/stargazers\"><img alt=\"Stars\" src=\"https://flat.badgen.net/github/stars/TixXin/fuyu?lab",
+            "content_source": "readme",
+            "verifier_status": "VALID",
+            "verifier_reason": "Claims align with documentation features and platforms."
+          },
+          {
+            "source": "GitHub",
+            "title": "sleepytoken",
+            "full_name": "erkamyaman/sleepytoken",
+            "url": "https://github.com/erkamyaman/sleepytoken",
+            "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
+            "stars": 453,
+            "forks": 42,
+            "language": "Rust",
+            "detailed_content": "<p align=\"center\">\n  <img src=\"docs/assets/logo.png\" width=\"300\" alt=\"The sleepy token: an orange coin asleep in a nightcap\">\n</p>\n\n<h1 align=\"center\">sleepytoken</h1>\n\n<p align=\"center\"><b>You sleep. Your agents don't.</b><br>\nYour AI usage resets at 3am with 40% still unused. sleepytoken spends it. It reads your notes and agent sessions, picks the ideas you never got to, and your coding agents build them overnight. No questions asked.</p>\n\n<p align=\"center\">\n  <img src=\"https://img.shields.io/badge/macOS%20\u00b7%20Linux%20\u00b7%20Windows-native-2563EB\" alt=\"Native binaries for macOS, Linux and Windows\">\n  <a href=\"LICENSE\"><img src=\"https://img.shields.io/badge/license-MIT-555\" alt=\"MIT license\"></a>\n  <a href=\"https://crates.io/crates/sleepytoken\"><img src=\"https://img.shields.io/crates/v/sleepytoken?color=E4703E&label=crates.io\" alt=\"crates.io version\"></a>\n  <a href=\"https://www.npmjs.com/package/sleepytoken\"><img src=\"https://img.shields.io/npm/v/sleepytoken?color=E4703E&label=npm\" alt=\"npm version\"></a>\n  <a href=\"https://github.com/erkamyaman/sleepytoken\"><img src=\"https://img.shields.io/github/stars/erkamyaman/sleepytoken?style=social\" alt=\"GitHub stars\"></a>\n</p>\n\n<p align=\"center\"><b><a href=\"#quick-start\">Install</a></b> \u00b7 <a href=\"https://github.com/erkamyaman/sleepytoken/releases\">Releases</a> \u00b7 <a href=\"#works-with\">Agents</a> \u00b7 <a href=\"#where-the-ideas-come-from\">Idea sources</a> \u00b7 <a href=\"#safety\">Safety</a><br>\nMade in T\u00fcrkiye \ud83c\uddf9\ud83c\uddf7 by <a href=\"https://github.com/erkamyaman\">erKam Yaman</a> \u00b7 <a href=\"https://github.com/sponsors/erkamyaman\">\u2764\ufe0f Sponsor me</a></p>\n\n<p align=\"center\">\n  <img src=\"docs/assets/night.gif\" alt=\"An example night: three agents grill ideas into specs, Codex and Claude hit their limits, their work is saved and another agent takes over, th",
+            "content_source": "readme",
+            "verifier_status": "VALID",
+            "verifier_reason": "Claims accurately reflect the tool's purpose and mechanism."
+          },
+          {
+            "source": "GitHub",
+            "title": "archify",
+            "full_name": "tt-a1i/archify",
+            "url": "https://github.com/tt-a1i/archify",
+            "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+            "stars": 106736,
+            "forks": 7391,
+            "language": "JavaScript",
+            "detailed_content": "<p align=\"center\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/assets/archify-lockup-dark.svg\" />\n    <img src=\"docs/assets/archify-lockup-light.svg\" alt=\"Archify\" width=\"440\" height=\"121\" />\n  </picture>\n</p>\n<h3 align=\"center\">Turn anything you want to understand, plan, or share into an interactive visual.</h3>\n\n<p align=\"center\"><img src=\"docs/assets/archify-readme-hero.png\" alt=\"Archify \u2014 interactive diagrams\" width=\"960\" /></p>\n\n<p align=\"center\"><strong>Official channels\uff1a</strong> <a href=\"https://archify.si\">archify.si</a> \u00b7 <a href=\"https://github.com/tt-a1i/archify\">GitHub</a><br/>Archify is free and open source. Third-party online services and paid plans are operated by their respective providers and do not represent Archify. <a href=\"#official-services\">Service details \u2192</a></p>\n\n<p align=\"center\">Start with an idea, a question, or a plan. Describe it to your AI agent, and Archify turns it into an interactive HTML you can explore, customize, and share. From travel itineraries and learning maps to complex systems\u2014make it your own.</p>\n\n<p align=\"center\"><strong>10 diagram types \u00b7 One-page answers in 4 styles \u00b7 Architecture Diagnosis \u00b7 Story walkthroughs with 1080p video \u00b7 PR/MR walkthroughs</strong></p>\n\n<p align=\"center\">See what the community is creating\u2014and imagine what you could make next.</p>\n\n<p align=\"center\">\n  <a href=\"https://archify.si/gallery.html\"><strong>Live demos</strong></a> &nbsp;\u00b7&nbsp;\n  <a href=\"#start\"><strong>Get started</strong></a> &nbsp;\u00b7&nbsp;\n  <a href=\"https://archify.si/guide.html\"><strong>Scenario guide</strong></a> &nbsp;\u00b7&nbsp;\n  <a href=\"#community\"><strong>Community</strong></a> &nbsp;\u00b7&nbsp;\n  <a href=\"./README_ZH.md\"><strong>\u7b80\u4f53\u4e2d\u6587</strong></a> &nbsp;\u00b7&nbsp;\n  <a href=\"./README_JA.md\"><strong>\u65e5\u672c\u8a9e",
+            "content_source": "readme",
+            "verifier_status": "VALID",
+            "verifier_reason": "Features and agent support match the documentation."
+          },
+          {
+            "source": "Hacker News",
+            "title": "Nano Banana 3",
+            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+            "description": "Nano Banana 3",
+            "detailed_content": "Introducing Nano Banana 3\nSkip to main content\nNano Banana 3 brings precise creative control to your images\nInnovation & AI\nProducts & platforms\nCompany news\nFeed\nNewsletter\nBack\nInnovation & AI\nSee all in Innovation & AI\nModels & Research\nGoogle DeepMind\nGoogle Research\nGoogle Labs\nGemini models\nQuantum computing\nSee all\nProducts\nDeveloper tools\nGemini app\nGemini Notebook\nSee all\nInfrastructure & cloud\nGlobal network\nGoogle Cloud\nSee all\nTechnology\nSafety & Security\nHealth\nSee all\nLearn more:\nGoogle DeepMind blog\nGoogle Research blog\nGoogle Developers blog\nGoogle Cloud blog\nBack\nProducts & platforms\nSee all in Products & platforms\nProducts\nSearch\nMaps\nChrome\nGoogle Photos\nGoogle Workspace\nLearning & Education\nShopping\nSee all\nPlatforms\nAndroid\nGoogle Play\nWear OS\nSee all\nDevices\nPixel\nGoogle Nest\nFitbit\nChromebook\nGooglebook\nSee all\nLearn more:\nGoogle Ads & Commerce blog\nWaze blog\nYouTube blog\nBack\nCompany news\nSee all in Company news\nOutreach & initiatives\nCreating opportunity\nSafety & security\nGoogle.org\nPublic policy\nSustainability\nHealth\nSee all\nLeadership\nSundar Pichai, CEO\nMore authors\nSee all\nInside Google\nAround the globe\nLife at Google\nSee all\nLearn more:\nGoogle Security blog\nInnovation & AI\nInnovation & AI\nSee all in Innovation & AI\nModels & Research\nGoogle DeepMind\nGoogle Research\nGoogle Labs\nGemini models\nQuantum computing\nSee all\nProducts\nDeveloper tools\nGemini app\nGemini Notebook\nSee all\nInfrastructure & cloud\nGlobal network\nGoogle Cloud\nSee all\nTechnology\nSafety & Security\nHealth\nSee all\nLearn more:\nGoogle DeepMind blog\nGoogle Research blog\nGoogle Developers blog\nGoogle Cloud blog\nProducts & platforms\nProducts & platforms\nSee all in Products & platforms\nProducts\nSearch\nMaps\nChrome\nGoogle Photos\nGoogle Workspace\nLearning & Education\nShopping\nSee all\nPlatf",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "Title matches the blog post announcement."
+          },
+          {
+            "source": "Hacker News",
+            "title": "SwiftCrossUI",
+            "url": "https://swiftcrossui.dev",
+            "description": "SwiftCrossUI",
+            "detailed_content": "SwiftCrossUI \u2014 SwiftUI-style native apps for every platform\nSwiftCrossUI\nPlatforms\nQuick start\nExamples\nDocs\nToggle theme\nGet started\nNative Swift apps.\nEverywhere.\nA SwiftUI-style framework for building native apps in Swift. Write your\nUI once and run it on macOS, Linux, Windows, iOS, Android and tvOS.\nGet started\nView on GitHub\n1,808\nGitHub stars\n26\ncontributors\nUsed in production by\nVideo Village\nmacOS Linux Windows\n+\niOS Android\nMobile\nDesktop\niOS\nAndroid\nMusicPlayerExample on macOS and iOS.\nMusicPlayerExample on iOS and Android.\nSwiftUI-style\nIf you know SwiftUI, you know SwiftCrossUI.\nSame\nApp ,\nScene\nand\nView\nstructure. Same state, layout and presentation patterns. SwiftCrossUI\nisn't a drop-in replacement, but there's very little new to learn.\nCounterApp.swift\nimport\nSwiftCrossUI\nimport\nDefaultBackend\n@main\nstruct\nCounterApp :\nApp\n{\n@State\nvar\ncount\n=\n0\nvar\nbody :\nsome\nScene\n{\nWindowGroup ( \"Counter\" ) {\nVStack ( spacing :\n16 ) {\nText ( \"Count: \\(count)\" )\n. font (. title )\nHStack ( spacing :\n12 ) {\nButton ( \"-\" ) {\ncount\n-=\n1\n}\nButton ( \"+\" ) {\ncount\n+=\n1\n}\n}\n}\n. padding ( 32 )\n}\n}\n}\nSwift 5.10+\nExplore the API\n1\nSame structure\nApp ,\nScene ,\nView\nand\nViewBuilder\nfollow the same structure you already\nuse.\n2\nSame state model\n@State ,\n@Binding ,\n@Environment\nand\n@AppStorage\nwork the\nway you expect.\n3\nSame layout and presentation\nVStack ,\nHStack , modifiers,\nNavigationStack\nand sheets are all familiar.\nNot every SwiftUI API carries over, but the core patterns do.\nPlatforms\nNative widgets everywhere.\nThe same MusicPlayerExample, rendered with each platform's own widgets.\nNo web view, no lookalike controls. On phones, split views collapse to a\nsingle column, sheets support detents, and safe areas are handled for\nyou.\nSee platform support\nmacOS\nAppKit\nWindows\nWinUI 3\nL",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "Title matches the project description in documentation."
+          },
+          {
+            "source": "Dev.to",
+            "title": "Running Whisper and FFmpeg entirely in the browser: what I learned building FreeCrow",
+            "url": "https://dev.to/freecrow/running-whisper-and-ffmpeg-entirely-in-the-browser-what-i-learned-building-freecrow-p9j",
+            "description": "Most online transcription and conversion tools work the same way: you upload your file, wait, and hit a minutes cap unless you sign up. I wanted the opposite, so I built FreeCrow: audio and video tools where the file never leaves your device. It is open source (AGPL-3.0): github.com/freecrow-project",
+            "detailed_content": "Running Whisper and FFmpeg entirely in the browser: what I learned building FreeCrow - DEV Community\nSkip to content\nPowered by Algolia\nLog in\nCreate account\nDEV Community\nAdd reaction\nLike\nUnicorn\nExploding Head\nRaised Hands\nFire\nJump to Comments\nSave\nBoost\nPick as gem\nCopy link\nCopied to Clipboard\nShare to X\nShare to LinkedIn\nShare to Facebook\nShare to Mastodon\nReport Abuse\nfreecrow-project\nPosted on\nDec 9\n\u2022\nOriginally published at\nfreecrow.hashnode.dev\nRunning Whisper and FFmpeg entirely in the browser: what I learned building FreeCrow\n# webassembly\n# javascript\n# opensource\n# privacy\nMost online transcription and conversion tools work the same way: you upload your file, wait, and hit a minutes cap unless you sign up. I wanted the opposite, so I built\nFreeCrow : audio and video tools where the file never leaves your device. It is open source (AGPL-3.0):\ngithub.com/freecrow-project/freecrow-tools .\nThe stack\nTranscription and subtitles:\nWhisper (tiny, base and small) running locally with transformers.js on WebAssembly.\nEverything else\n(audio cutter, audio converter, video compressor, video to MP3): ffmpeg.wasm.\nFrontend:\na static Next.js export, so there is no server touching your files.\nOutput:\nTXT, SRT, VTT, JSON, CSV and DOCX. Results are stored in IndexedDB, in a \"My files\" view that only exists on your device.\nWhat worked\nDownload the model once, cache it.\nThe first transcription has to fetch the model. After that it comes from the browser cache.\nLetting the user pick the model size.\nTiny is fast and rough, small is slower and better. Hiding that trade-off would be dishonest, so it is a visible choice.\nStatic hosting.\nWith no backend there is nothing to scale and nothing to leak. Privacy stops being a policy and becomes something you can verify in the network tab",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "Claims match the article's description of FreeCrow."
+          },
+          {
+            "source": "Dev.to",
+            "title": "Godot 4 typewriter effect: RichTextLabel text that types letter by letter, with typing sounds that do not cut each other off",
+            "url": "https://dev.to/darrellbest/godot-4-typewriter-effect-richtextlabel-text-that-types-letter-by-letter-with-typing-sounds-that-3fjn",
+            "description": "A typewriter effect is one of those features that takes ten minutes to write and a week to stop noticing the bugs in. Letters appear one by one, a key clacks with each one, and the player leans in. Then a color tag shows up on screen as raw text for half a second, a word jumps to the next line while",
+            "detailed_content": "Godot 4 typewriter effect: RichTextLabel text that types letter by letter, with typing sounds that do not cut each other off - DEV Community\nSkip to content\nPowered by Algolia\nLog in\nCreate account\nDEV Community\nAdd reaction\nLike\nUnicorn\nExploding Head\nRaised Hands\nFire\nJump to Comments\nSave\nBoost\nPick as gem\nCopy link\nCopied to Clipboard\nShare to X\nShare to LinkedIn\nShare to Facebook\nShare to Mastodon\nReport Abuse\nDarrell Best\nPosted on\nDec 9\nGodot 4 typewriter effect: RichTextLabel text that types letter by letter, with typing sounds that do not cut each other off\n# godot\n# gamedev\n# tutorial\n# gdscript\nA typewriter effect is one of those features that takes ten minutes to write and a week to stop noticing the bugs in. Letters appear one by one, a key clacks with each one, and the player leans in. Then a color tag shows up on screen as raw text for half a second, a word jumps to the next line while it is still being typed, and the clacking turns into a dull buzz.\nThis post builds a typewriter effect for\nRichTextLabel\nin Godot 4 that gets those details right. It reveals text letter by letter without ever showing a BBCode tag, keeps every word on its line, waits a moment after punctuation, runs at the same speed at any frame rate, and can be skipped. Then it adds typing sounds that sound like a typewriter instead of a machine gun.\nThe sounds come from\nAnalog Office SFX . Every code block below is copied from the files that ran, with tests on Godot 4.3, 4.4 and 4.7.2. The GIF and screenshots come from Godot's Movie Maker, and the waveforms from the audio it recorded alongside.\n0. Set up\nMake a Godot 4.3 or newer project. From the Godot download of the pack, copy the\nogg/\nand\ngodot/\nfolders side by side, for example to\nres://sfx/office/ogg/\nand\nres://sfx/office/godot/ . T",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "Claims match the article's introduction and content."
+          }
+        ]
+      }
+    },
+    "analyze": {
+      "status": "done",
+      "output": {
+        "vetted_candidates": [
+          {
+            "source": "GitHub",
+            "title": "Fuyu",
+            "full_name": "TixXin/Fuyu",
+            "url": "https://github.com/TixXin/Fuyu",
+            "description": "Fuyu (\u6d6e\u5c7f) \u2014 a lightweight dynamic island for Windows & macOS: message alerts from Telegram, Discord, WhatsApp, QQ and WeChat, Claude Code / Codex status and approvals with alerts to your phone, clipboard history, translation, lyrics, todos and plugins.",
+            "stars": 588,
+            "forks": 11,
+            "language": "TypeScript",
+            "detailed_content": "<div align=\"center\">\n  <a name=\"readme-top\"></a>\n  <a href=\"https://fuyu.ing/zh/\"><img src=\"docs/assets/readme/island-zh.svg\" alt=\"\u6302\u5728\u9875\u9762\u9876\u4e0a\u7684\u4e00\u5ea7\u5c0f\u5c9b\uff0c\u5de6\u8fb9\u662f\u4e00\u53ea\u5c0f\u6c34\u6bcd\uff0c\u5199\u7740\u300c\u6d6e\u5c7f Fuyu\u300d\uff0c\u5b83\u4f1a\u4e0d\u65f6\u5c55\u5f00\uff0c\u5199\u7740\u300c\u5f00\u6e90 \u00b7 \u5c4f\u5e55\u9876\u4e0a\u7684\u6548\u7387\u5c0f\u5c9b\u300d\uff1b\u53f3\u4e0b\u65b9\u7528\u8fde\u7b14\u624b\u5199\u7740\u5b98\u7f51\u5730\u5740 https://fuyu.ing\uff0c\u4e00\u6761\u5c0f\u7bad\u5934\u6307\u5411\u5c0f\u5c9b\" width=\"540\" height=\"100\"></a>\n\n  <h1>\u6d6e\u5c7f Fuyu</h1>\n\n  <p><b>\u4e00\u5ea7\u5c9b\uff0c\u6536\u4e0b\u684c\u9762\u7684\u96f6\u788e</b></p>\n\n  <p>\u88c5\u8fd9\u4e00\u4e2a\u5c31\u591f\u4e86\uff1a\u5f85\u529e\u3001\u526a\u8d34\u677f\u3001\u6d88\u606f\u3001\u7ffb\u8bd1\u3001\u97f3\u4e50\u548c AI \u72b6\u6001\u8fd9\u4e9b\u5e38\u7528\u7684\u5c0f\u5de5\u5177\uff0c\u90fd\u5728\u5c4f\u5e55\u9876\u4e0a\u8fd9\u5ea7\u5c9b\u91cc\uff0c\u540e\u53f0\u6709\u4e8b\u5b83\u6765\u627e\u4f60\u3002Windows \u548c macOS \u90fd\u6709\uff0c\u514d\u8d39\u5f00\u6e90\u3002</p>\n\n  <p>\n    <a href=\"https://github.com/TixXin/fuyu/releases/latest\"><img src=\"docs/assets/readme/download-windows.svg\" alt=\"\u4e0b\u8f7d Windows \u7248\uff08x64\uff09\" width=\"156\" height=\"38\"></a>\n    &nbsp;\n    <a href=\"https://apps.microsoft.com/detail/9NBVDB94KX37\"><img src=\"docs/assets/readme/download-msstore.svg\" alt=\"\u4ece Microsoft Store \u83b7\u53d6\uff08Windows x64\uff09\" width=\"156\" height=\"38\"></a>\n    &nbsp;\n    <a href=\"https://github.com/TixXin/fuyu/releases\"><img src=\"docs/assets/readme/download-macos.svg\" alt=\"\u4e0b\u8f7d macOS \u7248\uff08Apple \u82af\u7247\uff09\" width=\"156\" height=\"38\"></a>\n    <br>\n    <a href=\"https://fuyu.ing/zh/#mac-install\"><img src=\"docs/assets/readme/mac-guide-zh.svg\" alt=\"Mac \u5b89\u88c5\u6559\u7a0b\uff1a\u7b2c\u4e00\u6b21\u6253\u5f00\u8981\u624b\u52a8\u653e\u884c\uff0c\u7167\u7740\u505a\u7ea6 3 \u5206\u949f\" width=\"94\" height=\"22\"></a>\n  </p>\n\n  <p>\n    <a href=\"https://github.com/TixXin/fuyu/releases/latest\"><img alt=\"Version\" src=\"https://flat.badgen.net/github/release/TixXin/fuyu/stable?label=version&color=3d444d&labelColor=1b1f24\"></a>\n    <img alt=\"Platform\" src=\"https://flat.badgen.net/badge/platform/Windows%2010%20%2F%2011%20%7C%20macOS%2015%2B/3d444d?labelColor=1b1f24\">\n    <img alt=\"Tauri\" src=\"https://flat.badgen.net/badge/Tauri/2/3d444d?labelColor=1b1f24\">\n    <a href=\"LICENSE\"><img alt=\"License\" src=\"https://flat.badgen.net/badge/license/AGPL-3.0/3d444d?labelColor=1b1f24\"></a>\n    <a href=\"https://github.com/TixXin/fuyu/stargazers\"><img alt=\"Stars\" src=\"https://flat.badgen.net/github/stars/TixXin/fuyu?lab",
+            "content_source": "readme",
+            "verifier_status": "VALID",
+            "verifier_reason": "Claims align with documentation features and platforms.",
+            "why_it_matters": "Keeps notifications, clipboard, translations and AI status on a persistent screen island, slashing context\u2011switches and boosting focus.",
+            "who_cares": "Desktop productivity tool builders and power users on Windows/macOS.",
+            "verdict": "INTEGRATE"
+          },
+          {
+            "source": "GitHub",
+            "title": "sleepytoken",
+            "full_name": "erkamyaman/sleepytoken",
+            "url": "https://github.com/erkamyaman/sleepytoken",
+            "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
+            "stars": 453,
+            "forks": 42,
+            "language": "Rust",
+            "detailed_content": "<p align=\"center\">\n  <img src=\"docs/assets/logo.png\" width=\"300\" alt=\"The sleepy token: an orange coin asleep in a nightcap\">\n</p>\n\n<h1 align=\"center\">sleepytoken</h1>\n\n<p align=\"center\"><b>You sleep. Your agents don't.</b><br>\nYour AI usage resets at 3am with 40% still unused. sleepytoken spends it. It reads your notes and agent sessions, picks the ideas you never got to, and your coding agents build them overnight. No questions asked.</p>\n\n<p align=\"center\">\n  <img src=\"https://img.shields.io/badge/macOS%20\u00b7%20Linux%20\u00b7%20Windows-native-2563EB\" alt=\"Native binaries for macOS, Linux and Windows\">\n  <a href=\"LICENSE\"><img src=\"https://img.shields.io/badge/license-MIT-555\" alt=\"MIT license\"></a>\n  <a href=\"https://crates.io/crates/sleepytoken\"><img src=\"https://img.shields.io/crates/v/sleepytoken?color=E4703E&label=crates.io\" alt=\"crates.io version\"></a>\n  <a href=\"https://www.npmjs.com/package/sleepytoken\"><img src=\"https://img.shields.io/npm/v/sleepytoken?color=E4703E&label=npm\" alt=\"npm version\"></a>\n  <a href=\"https://github.com/erkamyaman/sleepytoken\"><img src=\"https://img.shields.io/github/stars/erkamyaman/sleepytoken?style=social\" alt=\"GitHub stars\"></a>\n</p>\n\n<p align=\"center\"><b><a href=\"#quick-start\">Install</a></b> \u00b7 <a href=\"https://github.com/erkamyaman/sleepytoken/releases\">Releases</a> \u00b7 <a href=\"#works-with\">Agents</a> \u00b7 <a href=\"#where-the-ideas-come-from\">Idea sources</a> \u00b7 <a href=\"#safety\">Safety</a><br>\nMade in T\u00fcrkiye \ud83c\uddf9\ud83c\uddf7 by <a href=\"https://github.com/erkamyaman\">erKam Yaman</a> \u00b7 <a href=\"https://github.com/sponsors/erkamyaman\">\u2764\ufe0f Sponsor me</a></p>\n\n<p align=\"center\">\n  <img src=\"docs/assets/night.gif\" alt=\"An example night: three agents grill ideas into specs, Codex and Claude hit their limits, their work is saved and another agent takes over, th",
+            "content_source": "readme",
+            "verifier_status": "VALID",
+            "verifier_reason": "Claims accurately reflect the tool's purpose and mechanism.",
+            "why_it_matters": "Turns unused nightly AI token quotas into overnight code generation, extracting value from idle compute.",
+            "who_cares": "AI\u2011assisted developers and teams that run Claude, Codex or similar agents.",
+            "verdict": "WATCH"
+          },
+          {
+            "source": "GitHub",
+            "title": "archify",
+            "full_name": "tt-a1i/archify",
+            "url": "https://github.com/tt-a1i/archify",
+            "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+            "stars": 106736,
+            "forks": 7391,
+            "language": "JavaScript",
+            "detailed_content": "<p align=\"center\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/assets/archify-lockup-dark.svg\" />\n    <img src=\"docs/assets/archify-lockup-light.svg\" alt=\"Archify\" width=\"440\" height=\"121\" />\n  </picture>\n</p>\n<h3 align=\"center\">Turn anything you want to understand, plan, or share into an interactive visual.</h3>\n\n<p align=\"center\"><img src=\"docs/assets/archify-readme-hero.png\" alt=\"Archify \u2014 interactive diagrams\" width=\"960\" /></p>\n\n<p align=\"center\"><strong>Official channels\uff1a</strong> <a href=\"https://archify.si\">archify.si</a> \u00b7 <a href=\"https://github.com/tt-a1i/archify\">GitHub</a><br/>Archify is free and open source. Third-party online services and paid plans are operated by their respective providers and do not represent Archify. <a href=\"#official-services\">Service details \u2192</a></p>\n\n<p align=\"center\">Start with an idea, a question, or a plan. Describe it to your AI agent, and Archify turns it into an interactive HTML you can explore, customize, and share. From travel itineraries and learning maps to complex systems\u2014make it your own.</p>\n\n<p align=\"center\"><strong>10 diagram types \u00b7 One-page answers in 4 styles \u00b7 Architecture Diagnosis \u00b7 Story walkthroughs with 1080p video \u00b7 PR/MR walkthroughs</strong></p>\n\n<p align=\"center\">See what the community is creating\u2014and imagine what you could make next.</p>\n\n<p align=\"center\">\n  <a href=\"https://archify.si/gallery.html\"><strong>Live demos</strong></a> &nbsp;\u00b7&nbsp;\n  <a href=\"#start\"><strong>Get started</strong></a> &nbsp;\u00b7&nbsp;\n  <a href=\"https://archify.si/guide.html\"><strong>Scenario guide</strong></a> &nbsp;\u00b7&nbsp;\n  <a href=\"#community\"><strong>Community</strong></a> &nbsp;\u00b7&nbsp;\n  <a href=\"./README_ZH.md\"><strong>\u7b80\u4f53\u4e2d\u6587</strong></a> &nbsp;\u00b7&nbsp;\n  <a href=\"./README_JA.md\"><strong>\u65e5\u672c\u8a9e",
+            "content_source": "readme",
+            "verifier_status": "VALID",
+            "verifier_reason": "Features and agent support match the documentation.",
+            "why_it_matters": "Auto\u2011generates interactive diagrams and one\u2011page architecture overviews from plain text, accelerating design reviews and documentation.",
+            "who_cares": "Software architects, tech writers, and dev leads who need quick visualizations.",
+            "verdict": "INTEGRATE"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Nano Banana 3",
+            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+            "description": "Nano Banana 3",
+            "detailed_content": "Introducing Nano Banana 3\nSkip to main content\nNano Banana 3 brings precise creative control to your images\nInnovation & AI\nProducts & platforms\nCompany news\nFeed\nNewsletter\nBack\nInnovation & AI\nSee all in Innovation & AI\nModels & Research\nGoogle DeepMind\nGoogle Research\nGoogle Labs\nGemini models\nQuantum computing\nSee all\nProducts\nDeveloper tools\nGemini app\nGemini Notebook\nSee all\nInfrastructure & cloud\nGlobal network\nGoogle Cloud\nSee all\nTechnology\nSafety & Security\nHealth\nSee all\nLearn more:\nGoogle DeepMind blog\nGoogle Research blog\nGoogle Developers blog\nGoogle Cloud blog\nBack\nProducts & platforms\nSee all in Products & platforms\nProducts\nSearch\nMaps\nChrome\nGoogle Photos\nGoogle Workspace\nLearning & Education\nShopping\nSee all\nPlatforms\nAndroid\nGoogle Play\nWear OS\nSee all\nDevices\nPixel\nGoogle Nest\nFitbit\nChromebook\nGooglebook\nSee all\nLearn more:\nGoogle Ads & Commerce blog\nWaze blog\nYouTube blog\nBack\nCompany news\nSee all in Company news\nOutreach & initiatives\nCreating opportunity\nSafety & security\nGoogle.org\nPublic policy\nSustainability\nHealth\nSee all\nLeadership\nSundar Pichai, CEO\nMore authors\nSee all\nInside Google\nAround the globe\nLife at Google\nSee all\nLearn more:\nGoogle Security blog\nInnovation & AI\nInnovation & AI\nSee all in Innovation & AI\nModels & Research\nGoogle DeepMind\nGoogle Research\nGoogle Labs\nGemini models\nQuantum computing\nSee all\nProducts\nDeveloper tools\nGemini app\nGemini Notebook\nSee all\nInfrastructure & cloud\nGlobal network\nGoogle Cloud\nSee all\nTechnology\nSafety & Security\nHealth\nSee all\nLearn more:\nGoogle DeepMind blog\nGoogle Research blog\nGoogle Developers blog\nGoogle Cloud blog\nProducts & platforms\nProducts & platforms\nSee all in Products & platforms\nProducts\nSearch\nMaps\nChrome\nGoogle Photos\nGoogle Workspace\nLearning & Education\nShopping\nSee all\nPlatf",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "Title matches the blog post announcement.",
+            "why_it_matters": "Provides fine\u2011grained creative control over image generation, enabling precise visual tweaks without massive models.",
+            "who_cares": "ML artists, generative\u2011AI researchers, and developers building image\u2011centric apps.",
+            "verdict": "READ"
+          },
+          {
+            "source": "Hacker News",
+            "title": "SwiftCrossUI",
+            "url": "https://swiftcrossui.dev",
+            "description": "SwiftCrossUI",
+            "detailed_content": "SwiftCrossUI \u2014 SwiftUI-style native apps for every platform\nSwiftCrossUI\nPlatforms\nQuick start\nExamples\nDocs\nToggle theme\nGet started\nNative Swift apps.\nEverywhere.\nA SwiftUI-style framework for building native apps in Swift. Write your\nUI once and run it on macOS, Linux, Windows, iOS, Android and tvOS.\nGet started\nView on GitHub\n1,808\nGitHub stars\n26\ncontributors\nUsed in production by\nVideo Village\nmacOS Linux Windows\n+\niOS Android\nMobile\nDesktop\niOS\nAndroid\nMusicPlayerExample on macOS and iOS.\nMusicPlayerExample on iOS and Android.\nSwiftUI-style\nIf you know SwiftUI, you know SwiftCrossUI.\nSame\nApp ,\nScene\nand\nView\nstructure. Same state, layout and presentation patterns. SwiftCrossUI\nisn't a drop-in replacement, but there's very little new to learn.\nCounterApp.swift\nimport\nSwiftCrossUI\nimport\nDefaultBackend\n@main\nstruct\nCounterApp :\nApp\n{\n@State\nvar\ncount\n=\n0\nvar\nbody :\nsome\nScene\n{\nWindowGroup ( \"Counter\" ) {\nVStack ( spacing :\n16 ) {\nText ( \"Count: \\(count)\" )\n. font (. title )\nHStack ( spacing :\n12 ) {\nButton ( \"-\" ) {\ncount\n-=\n1\n}\nButton ( \"+\" ) {\ncount\n+=\n1\n}\n}\n}\n. padding ( 32 )\n}\n}\n}\nSwift 5.10+\nExplore the API\n1\nSame structure\nApp ,\nScene ,\nView\nand\nViewBuilder\nfollow the same structure you already\nuse.\n2\nSame state model\n@State ,\n@Binding ,\n@Environment\nand\n@AppStorage\nwork the\nway you expect.\n3\nSame layout and presentation\nVStack ,\nHStack , modifiers,\nNavigationStack\nand sheets are all familiar.\nNot every SwiftUI API carries over, but the core patterns do.\nPlatforms\nNative widgets everywhere.\nThe same MusicPlayerExample, rendered with each platform's own widgets.\nNo web view, no lookalike controls. On phones, split views collapse to a\nsingle column, sheets support detents, and safe areas are handled for\nyou.\nSee platform support\nmacOS\nAppKit\nWindows\nWinUI 3\nL",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "Title matches the project description in documentation.",
+            "why_it_matters": "Write SwiftUI\u2011style UI once and deploy native apps to macOS, Windows, Linux, iOS, Android and more, cutting duplicate UI code.",
+            "who_cares": "Swift developers targeting multiple platforms and teams seeking a unified UI layer.",
+            "verdict": "INTEGRATE"
+          },
+          {
+            "source": "Dev.to",
+            "title": "Running Whisper and FFmpeg entirely in the browser: what I learned building FreeCrow",
+            "url": "https://dev.to/freecrow/running-whisper-and-ffmpeg-entirely-in-the-browser-what-i-learned-building-freecrow-p9j",
+            "description": "Most online transcription and conversion tools work the same way: you upload your file, wait, and hit a minutes cap unless you sign up. I wanted the opposite, so I built FreeCrow: audio and video tools where the file never leaves your device. It is open source (AGPL-3.0): github.com/freecrow-project",
+            "detailed_content": "Running Whisper and FFmpeg entirely in the browser: what I learned building FreeCrow - DEV Community\nSkip to content\nPowered by Algolia\nLog in\nCreate account\nDEV Community\nAdd reaction\nLike\nUnicorn\nExploding Head\nRaised Hands\nFire\nJump to Comments\nSave\nBoost\nPick as gem\nCopy link\nCopied to Clipboard\nShare to X\nShare to LinkedIn\nShare to Facebook\nShare to Mastodon\nReport Abuse\nfreecrow-project\nPosted on\nDec 9\n\u2022\nOriginally published at\nfreecrow.hashnode.dev\nRunning Whisper and FFmpeg entirely in the browser: what I learned building FreeCrow\n# webassembly\n# javascript\n# opensource\n# privacy\nMost online transcription and conversion tools work the same way: you upload your file, wait, and hit a minutes cap unless you sign up. I wanted the opposite, so I built\nFreeCrow : audio and video tools where the file never leaves your device. It is open source (AGPL-3.0):\ngithub.com/freecrow-project/freecrow-tools .\nThe stack\nTranscription and subtitles:\nWhisper (tiny, base and small) running locally with transformers.js on WebAssembly.\nEverything else\n(audio cutter, audio converter, video compressor, video to MP3): ffmpeg.wasm.\nFrontend:\na static Next.js export, so there is no server touching your files.\nOutput:\nTXT, SRT, VTT, JSON, CSV and DOCX. Results are stored in IndexedDB, in a \"My files\" view that only exists on your device.\nWhat worked\nDownload the model once, cache it.\nThe first transcription has to fetch the model. After that it comes from the browser cache.\nLetting the user pick the model size.\nTiny is fast and rough, small is slower and better. Hiding that trade-off would be dishonest, so it is a visible choice.\nStatic hosting.\nWith no backend there is nothing to scale and nothing to leak. Privacy stops being a policy and becomes something you can verify in the network tab",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "Claims match the article's description of FreeCrow.",
+            "why_it_matters": "Runs Whisper transcription and FFmpeg conversion fully in the browser via WebAssembly, guaranteeing privacy and zero\u2011server cost.",
+            "who_cares": "Web developers building client\u2011side media tools and privacy\u2011first applications.",
+            "verdict": "INTEGRATE"
+          },
+          {
+            "source": "Dev.to",
+            "title": "Godot 4 typewriter effect: RichTextLabel text that types letter by letter, with typing sounds that do not cut each other off",
+            "url": "https://dev.to/darrellbest/godot-4-typewriter-effect-richtextlabel-text-that-types-letter-by-letter-with-typing-sounds-that-3fjn",
+            "description": "A typewriter effect is one of those features that takes ten minutes to write and a week to stop noticing the bugs in. Letters appear one by one, a key clacks with each one, and the player leans in. Then a color tag shows up on screen as raw text for half a second, a word jumps to the next line while",
+            "detailed_content": "Godot 4 typewriter effect: RichTextLabel text that types letter by letter, with typing sounds that do not cut each other off - DEV Community\nSkip to content\nPowered by Algolia\nLog in\nCreate account\nDEV Community\nAdd reaction\nLike\nUnicorn\nExploding Head\nRaised Hands\nFire\nJump to Comments\nSave\nBoost\nPick as gem\nCopy link\nCopied to Clipboard\nShare to X\nShare to LinkedIn\nShare to Facebook\nShare to Mastodon\nReport Abuse\nDarrell Best\nPosted on\nDec 9\nGodot 4 typewriter effect: RichTextLabel text that types letter by letter, with typing sounds that do not cut each other off\n# godot\n# gamedev\n# tutorial\n# gdscript\nA typewriter effect is one of those features that takes ten minutes to write and a week to stop noticing the bugs in. Letters appear one by one, a key clacks with each one, and the player leans in. Then a color tag shows up on screen as raw text for half a second, a word jumps to the next line while it is still being typed, and the clacking turns into a dull buzz.\nThis post builds a typewriter effect for\nRichTextLabel\nin Godot 4 that gets those details right. It reveals text letter by letter without ever showing a BBCode tag, keeps every word on its line, waits a moment after punctuation, runs at the same speed at any frame rate, and can be skipped. Then it adds typing sounds that sound like a typewriter instead of a machine gun.\nThe sounds come from\nAnalog Office SFX . Every code block below is copied from the files that ran, with tests on Godot 4.3, 4.4 and 4.7.2. The GIF and screenshots come from Godot's Movie Maker, and the waveforms from the audio it recorded alongside.\n0. Set up\nMake a Godot 4.3 or newer project. From the Godot download of the pack, copy the\nogg/\nand\ngodot/\nfolders side by side, for example to\nres://sfx/office/ogg/\nand\nres://sfx/office/godot/ . T",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "Claims match the article's introduction and content.",
+            "why_it_matters": "A ready\u2011to\u2011use typewriter effect for Godot 4\u2019s RichTextLabel that handles BBCode, pacing and sound without bugs.",
+            "who_cares": "Game developers using Godot who need polished text UI quickly.",
+            "verdict": "READ"
+          }
+        ]
+      }
+    },
+    "editor": {
+      "status": "done",
+      "output": {
+        "final_briefs": [
+          {
+            "category": "Cool Tool",
+            "title": "Fuyu",
+            "description": "**A lightweight dynamic\u2011island\u2011style overlay that keeps your notifications, clipboard, translations and AI status in one place.** Fuyu lives at the top of your screen on Windows\u202f10/11 and macOS\u202f15+, showing alerts from Telegram, Discord, WhatsApp, QQ, WeChat and Claude\u202fCode/Codex, plus a clipboard history, translation widget, lyrics, todos and extensible plugins. It\u2019s built with Tauri\u202f2, released under AGPL\u20113.0, and can be installed from the GitHub releases page, Microsoft Store or directly for Apple\u2011silicon Macs.",
+            "why_it_matters": "Keeps notifications, clipboard, translations and AI status on a persistent screen island, slashing context\u2011switches and boosting focus.",
+            "who_cares": "Desktop productivity tool builders and power users on Windows/macOS.",
+            "verdict": "INTEGRATE",
+            "source_url": "https://github.com/TixXin/Fuyu"
+          },
+          {
+            "category": "Ecosystem Update",
+            "title": "archify",
+            "description": "**Turn any idea, plan or codebase into an interactive diagram or one\u2011page answer with a single prompt.** archify supports 10 diagram types, Architecture Diagnosis, story\u2011walkthrough videos and PR/MR walkthroughs. You describe what you want to understand to an AI agent and archify generates a shareable HTML visual you can explore and customise. The project is free, open\u2011source and integrates with Claude\u202fCode, Codex, Cursor and other agents.",
+            "why_it_matters": "Auto\u2011generates interactive diagrams and one\u2011page architecture overviews from plain text, accelerating design reviews and documentation.",
+            "who_cares": "Software architects, tech writers, and dev leads who need quick visualizations.",
+            "verdict": "INTEGRATE",
+            "source_url": "https://github.com/tt-a1i/archify"
+          },
+          {
+            "category": "Tech Shift",
+            "title": "SwiftCrossUI",
+            "description": "**Write SwiftUI\u2011style code once and ship native apps to macOS, Linux, Windows, iOS, Android and tvOS.** SwiftCrossUI mirrors SwiftUI\u2019s App, Scene and View structure, state model (@State, @Binding, @Environment) and layout primitives (VStack, HStack, modifiers). It compiles to each platform\u2019s native widget set (AppKit, WinUI\u202f3, etc.) without a web view, letting developers target every major OS from a single Swift codebase.",
+            "why_it_matters": "Write SwiftUI\u2011style UI once and deploy native apps to macOS, Windows, Linux, iOS, Android and more, cutting duplicate UI code.",
+            "who_cares": "Swift developers targeting multiple platforms and teams seeking a unified UI layer.",
+            "verdict": "INTEGRATE",
+            "source_url": "https://swiftcrossui.dev"
+          },
+          {
+            "category": "Career & Learning",
+            "title": "Running Whisper and FFmpeg entirely in the browser: what I learned building FreeCrow",
+            "description": "**A fully client\u2011side media toolbox that runs Whisper transcription and FFmpeg conversion in the browser via WebAssembly.** FreeCrow downloads Whisper models (tiny, base, small) once, caches them, and uses transformers.js for on\u2011device transcription. All other media tasks (audio cut, conversion, video compression, video\u2011to\u2011MP3) are powered by ffmpeg.wasm. The UI is a static Next.js export, so no server ever touches user files, and results are stored locally in IndexedDB.",
+            "why_it_matters": "Runs Whisper transcription and FFmpeg conversion fully in the browser via WebAssembly, guaranteeing privacy and zero\u2011server cost.",
+            "who_cares": "Web developers building client\u2011side media tools and privacy\u2011first applications.",
+            "verdict": "INTEGRATE",
+            "source_url": "https://dev.to/freecrow/running-whisper-and-ffmpeg-entirely-in-the-browser-what-i-learned-building-freecrow-p9j"
+          },
+          {
+            "category": "Watchlist",
+            "title": "sleepytoken",
+            "description": "**Turns your unused nightly AI token quota into overnight code generation.** sleepytoken reads your notes and agent sessions at 3\u202fam, picks ideas you haven\u2019t tackled, and lets coding agents (Claude, Codex, etc.) build them while you sleep. It ships native binaries for macOS, Linux and Windows, is MIT\u2011licensed, and is available on crates.io and npm.",
+            "why_it_matters": "Turns unused nightly AI token quotas into overnight code generation, extracting value from idle compute.",
+            "who_cares": "AI\u2011assisted developers and teams that run Claude, Codex or similar agents.",
+            "verdict": "WATCH",
+            "source_url": "https://github.com/erkamyaman/sleepytoken"
+          }
+        ]
+      }
+    }
+  },
+  "rejected_urls": [],
+  "restarted": false,
+  "email": {
+    "status": "sent",
+    "attempts": 0,
+    "last_error": null
+  },
+  "attempts": []
+}

@@ -3094,5 +3094,47 @@
         "source_url": "https://dev.to/rinaooooooo/free-tools-i-actually-use-for-the-office-writing-i-hate-doing-3j02"
       }
     ]
+  },
+  {
+    "date": "2026-12-09",
+    "published_at": "2026-12-09T17:16:11.113389+00:00",
+    "briefs": [
+      {
+        "category": "Ecosystem Update",
+        "title": "archify",
+        "description": "**Turn any idea, plan or codebase into an interactive diagram or one\u2011page answer with a single prompt.** archify supports 10 diagram types, Architecture Diagnosis, story\u2011walkthrough videos and PR/MR walkthroughs. You describe what you want to understand to an AI agent and archify generates a shareable HTML visual you can explore and customise. The project is free, open\u2011source and integrates with Claude\u202fCode, Codex, Cursor and other agents.",
+        "why_it_matters": "Auto\u2011generates interactive diagrams and one\u2011page architecture overviews from plain text, accelerating design reviews and documentation.",
+        "who_cares": "Software architects, tech writers, and dev leads who need quick visualizations.",
+        "verdict": "INTEGRATE",
+        "source_url": "https://github.com/tt-a1i/archify"
+      },
+      {
+        "category": "Tech Shift",
+        "title": "SwiftCrossUI",
+        "description": "**Write SwiftUI\u2011style code once and ship native apps to macOS, Linux, Windows, iOS, Android and tvOS.** SwiftCrossUI mirrors SwiftUI\u2019s App, Scene and View structure, state model (@State, @Binding, @Environment) and layout primitives (VStack, HStack, modifiers). It compiles to each platform\u2019s native widget set (AppKit, WinUI\u202f3, etc.) without a web view, letting developers target every major OS from a single Swift codebase.",
+        "why_it_matters": "Write SwiftUI\u2011style UI once and deploy native apps to macOS, Windows, Linux, iOS, Android and more, cutting duplicate UI code.",
+        "who_cares": "Swift developers targeting multiple platforms and teams seeking a unified UI layer.",
+        "verdict": "INTEGRATE",
+        "source_url": "https://swiftcrossui.dev"
+      },
+      {
+        "category": "Career & Learning",
+        "title": "Running Whisper and FFmpeg entirely in the browser: what I learned building FreeCrow",
+        "description": "**A fully client\u2011side media toolbox that runs Whisper transcription and FFmpeg conversion in the browser via WebAssembly.** FreeCrow downloads Whisper models (tiny, base, small) once, caches them, and uses transformers.js for on\u2011device transcription. All other media tasks (audio cut, conversion, video compression, video\u2011to\u2011MP3) are powered by ffmpeg.wasm. The UI is a static Next.js export, so no server ever touches user files, and results are stored locally in IndexedDB.",
+        "why_it_matters": "Runs Whisper transcription and FFmpeg conversion fully in the browser via WebAssembly, guaranteeing privacy and zero\u2011server cost.",
+        "who_cares": "Web developers building client\u2011side media tools and privacy\u2011first applications.",
+        "verdict": "INTEGRATE",
+        "source_url": "https://dev.to/freecrow/running-whisper-and-ffmpeg-entirely-in-the-browser-what-i-learned-building-freecrow-p9j"
+      },
+      {
+        "category": "Watchlist",
+        "title": "sleepytoken",
+        "description": "**Turns your unused nightly AI token quota into overnight code generation.** sleepytoken reads your notes and agent sessions at 3\u202fam, picks ideas you haven\u2019t tackled, and lets coding agents (Claude, Codex, etc.) build them while you sleep. It ships native binaries for macOS, Linux and Windows, is MIT\u2011licensed, and is available on crates.io and npm.",
+        "why_it_matters": "Turns unused nightly AI token quotas into overnight code generation, extracting value from idle compute.",
+        "who_cares": "AI\u2011assisted developers and teams that run Claude, Codex or similar agents.",
+        "verdict": "WATCH",
+        "source_url": "https://github.com/erkamyaman/sleepytoken"
+      }
+    ]
   }
 ]
