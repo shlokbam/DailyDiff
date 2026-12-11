@@ -147,6 +147,8 @@ flowchart TD
   5. No generic filler text.
   6. Every version, multiplier (`10x`), percentage, `k/m/b` count, or `N+` figure in the title, description, or why_it_matters appears in the source evidence (title + description + scraped text).
 - **Run-level decision**: briefs that fail are dropped, duplicate categories are removed, and at most 5 are kept. Publication is **blocked** (degraded snapshot, exit code 1) if any node failed, if every brief was dropped, or if fewer than `MIN_BRIEFS` (default 3) survive. If the pipeline produced nothing *and* nothing errored, the run is treated as a quiet day and an empty edition is recorded.
+- **On-time trigger**: [cron-job.org](https://cron-job.org) starts the workflow through GitHub's `workflow_dispatch` API at 09:00, 11:00 and 13:00 IST (Mon/Wed/Fri), because GitHub's own `schedule` trigger ran 10–23 hours late. The GitHub crons stay as a backup.
+- **Editions are named by the IST date**: a run on a day that isn't Mon/Wed/Fri in IST (for example a retry that slips past midnight) logs "not an edition day" and exits without doing anything, so an edition can never be published twice or on the wrong day. A manual run can force a specific edition with the `edition_date` input (`EDITION_DATE` env var).
 - **Same-day retries**: the workflow runs at 09:00 IST, then again at 11:00 and 13:00 IST. Each run first checks whether today's edition is already published, and stops if it is (or only resends a pending email). Progress is saved per step in `data/runs/state/YYYY-MM-DD.json`, so a retry continues where the last run stopped:
 
   | What happened | Next run starts at |
@@ -278,6 +280,7 @@ RESEND_API_KEY=your_resend_api_key
 # Optional: pipeline tuning
 # MIN_BRIEFS=3
 # SKIP_PIPELINE_PAUSE=1
+# EDITION_DATE=2026-12-09   # force a specific edition (default: today in IST, Mon/Wed/Fri only)
 
 # Optional: LangSmith tracing
 # LANGCHAIN_TRACING_V2=true
@@ -345,7 +348,7 @@ Open **`http://localhost:5173/`**. On `localhost` the app calls `http://localhos
 
 | Workflow | Trigger | What it does |
 |:---|:---|:---|
-| [`thrice_weekly_brief.yml`](../.github/workflows/thrice_weekly_brief.yml) | Cron `30 3`, `30 5`, `30 7 * * 1,3,5` (09:00, 11:00, 13:00 IST, Mon/Wed/Fri) and manual dispatch | Installs deps with `uv`, runs `backend/run_agent.py`, then commits and pushes any changes under `data/` (including the day's state file), even when the run is blocked. The two later runs exit immediately once the day is done. |
+| [`thrice_weekly_brief.yml`](../.github/workflows/thrice_weekly_brief.yml) | `workflow_dispatch` from cron-job.org at 09:00, 11:00, 13:00 IST (Mon/Wed/Fri); GitHub cron `30 3`, `30 5`, `30 7 * * 1,3,5` kept as a backup; manual dispatch with optional `edition_date` | Installs deps with `uv`, runs `backend/run_agent.py`, then commits and pushes any changes under `data/` (including the day's state file), even when the run is blocked. The two later runs exit immediately once the day is done, and any run on a non-edition IST day exits without doing anything. |
 | [`evals.yml`](../.github/workflows/evals.yml) | Pull requests | Runs the offline test suite (`pytest tests -m "not live"`). |
 
 ---

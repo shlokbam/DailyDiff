@@ -76,6 +76,7 @@ def test_gate_blocks_on_hard_failure(tmp_path):
         "GROQ_API_KEY": "test-key",
         "BACKEND_API_URL": "",
         "MIN_BRIEFS": "3",
+        "EDITION_DATE": "2026-12-09",  # a Wednesday; main() skips non-edition days
     }
 
     with patch.dict(os.environ, env_overrides):
@@ -127,6 +128,7 @@ def test_gate_publishes_when_one_item_dropped(tmp_path):
         "GROQ_API_KEY": "test-key",
         "BACKEND_API_URL": "",
         "MIN_BRIEFS": "3",
+        "EDITION_DATE": "2026-12-09",  # a Wednesday; main() skips non-edition days
     }
 
     with patch.dict(os.environ, env_overrides):
@@ -167,6 +169,7 @@ def test_quiet_day_publishes(tmp_path):
         "GROQ_API_KEY": "test-key",
         "BACKEND_API_URL": "",
         "MIN_BRIEFS": "3",
+        "EDITION_DATE": "2026-12-09",  # a Wednesday; main() skips non-edition days
     }
 
     with patch.dict(os.environ, env_overrides):
@@ -204,6 +207,7 @@ def test_fewer_than_min_briefs_blocks(tmp_path):
         "GROQ_API_KEY": "test-key",
         "BACKEND_API_URL": "",
         "MIN_BRIEFS": "3",
+        "EDITION_DATE": "2026-12-09",  # a Wednesday; main() skips non-edition days
     }
 
     with patch.dict(os.environ, env_overrides):

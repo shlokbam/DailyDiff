@@ -53,7 +53,6 @@ def test_graph_unknown_start_raises():
 # ---------------------------------------------------------------------------
 
 import os
-from datetime import datetime, timezone
 from types import SimpleNamespace
 
 from app.run_health import health
@@ -63,8 +62,11 @@ from run_agent import main as run_agent_main
 CATS = ["Tech Shift", "Cool Tool", "Career & Learning", "Ecosystem Update", "Watchlist"]
 
 
+EDITION = "2026-12-09"  # a Wednesday; pinned via EDITION_DATE so main() runs on any day
+
+
 def _today() -> str:
-    return datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    return EDITION
 
 
 def _cand(i: int) -> dict:
@@ -119,7 +121,7 @@ def env(tmp_path):
     (data / "archive").mkdir(parents=True)
     history = data / "history.json"
     history.write_text("[]", encoding="utf-8")
-    with patch.dict(os.environ, {"GROQ_API_KEY": "test-key", "BACKEND_API_URL": "", "MIN_BRIEFS": "3"}), \
+    with patch.dict(os.environ, {"GROQ_API_KEY": "test-key", "BACKEND_API_URL": "", "MIN_BRIEFS": "3", "EDITION_DATE": EDITION}), \
          patch("run_agent.init_db"), \
          patch("run_agent.DATA_DIR", data), \
          patch("run_agent.ARCHIVE_DIR", data / "archive"), \

@@ -9,7 +9,7 @@ import json
 import logging
 import subprocess
 import time
-from datetime import datetime, timezone
+from datetime import datetime, timezone, timedelta
 from pathlib import Path
 from typing import Callable, Optional, Tuple
 import httpx
@@ -28,6 +28,10 @@ from app.run_state import (
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s [%(levelname)s] %(name)s: %(message)s")
 logger = logging.getLogger("DailyDiff.runner")
+
+# Editions are named by the date in India (fixed UTC+05:30) and published Mon/Wed/Fri only
+IST = timezone(timedelta(hours=5, minutes=30))
+EDITION_WEEKDAYS = {0, 2, 4}
 
 # Backend wake-up before notifying subscribers (Render cold start takes 30-50s)
 WAKE_TIMEOUT_SECONDS = 120
@@ -258,8 +262,21 @@ def deliver_email(run_state: dict, state_dir: Path, entry: dict) -> bool:
     save_state(state_dir, run_state)
     return ok
 
+def resolve_edition_date(now: datetime, override: Optional[str]) -> Optional[str]:
+    """Edition this run belongs to: the override if given (YYYY-MM-DD, raises ValueError if malformed),
+    else today's IST date when it is Mon/Wed/Fri, else None (not an edition day)."""
+    if override:
+        # Normalise ("2026-12-9" -> "2026-12-09") so a hand-typed date names the same edition
+        return datetime.strptime(override, "%Y-%m-%d").strftime("%Y-%m-%d")
+    today = now.astimezone(IST)
+    return today.strftime("%Y-%m-%d") if today.weekday() in EDITION_WEEKDAYS else None
+
 def main():
-    date_str = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    date_str = resolve_edition_date(datetime.now(timezone.utc), os.getenv("EDITION_DATE"))
+    if date_str is None:
+        today = datetime.now(timezone.utc).astimezone(IST).strftime("%Y-%m-%d")
+        logger.info(f"{today} is not an edition day (Mon/Wed/Fri IST). Nothing to do.")
+        return
     init_db()
     init_history_file()
     health.reset()
