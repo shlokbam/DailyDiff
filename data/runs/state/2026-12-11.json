@@ -1,0 +1,813 @@
+{
+  "date": "2026-12-11",
+  "stages": {
+    "scout": {
+      "status": "done",
+      "output": {
+        "raw_signals": [
+          {
+            "source": "GitHub",
+            "title": "bento",
+            "full_name": "lhz56/bento",
+            "url": "https://github.com/lhz56/bento",
+            "description": "Ask anything, get a lesson you can run. Paste any GitHub repo, get its blueprint. Free Mac app that uses the Claude, ChatGPT, Gemini or Copilot plan you already have.",
+            "stars": 342,
+            "forks": 31,
+            "language": "JavaScript"
+          },
+          {
+            "source": "GitHub",
+            "title": "DeepSeekHarness",
+            "full_name": "adsorgcn/DeepSeekHarness",
+            "url": "https://github.com/adsorgcn/DeepSeekHarness",
+            "description": "iLang DSH \u5de5\u5177\u5305\uff1a\u9762\u5411 DeepSeek Harness \u7684\u5f00\u6e90\u5de5\u5177\u5305\uff0c\u63d0\u4f9b\u6301\u4e45\u672c\u5730\u8bb0\u5fc6\u3001\u65b0\u624b\u6559\u7a0b\u3001\u4e00\u952e\u5b89\u88c5\u548c\u6280\u80fd\u5e93\u3002\u652f\u6301 Windows\u3001macOS\u3001Linux\uff0c\u53ef\u8d70 Gitee \u56fd\u5185\u955c\u50cf\u3002\u57fa\u4e8e iLang \u4e0e Mem-Forever\u3002",
+            "stars": 24,
+            "forks": 5,
+            "language": "Python"
+          },
+          {
+            "source": "GitHub",
+            "title": "rustyfiles",
+            "full_name": "gelenmedya/rustyfiles",
+            "url": "https://github.com/gelenmedya/rustyfiles",
+            "description": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.",
+            "stars": 6113,
+            "forks": 388,
+            "language": "Rust"
+          },
+          {
+            "source": "GitHub",
+            "title": "xiaotang-daozai",
+            "full_name": "Renly1994/xiaotang-daozai",
+            "url": "https://github.com/Renly1994/xiaotang-daozai",
+            "description": "\u5c9b\u4ed4 Daozai \u662f\u4e00\u6b3e\u7528 Rust \u6784\u5efa\u7684 Windows \u684c\u9762\u4fe1\u606f\u5c9b\u3002\u62ac\u773c\u5c31\u80fd\u770b\u5929\u6c14\u3001\u7cfb\u7edf\u6027\u80fd\u3001\u84dd\u7259\u7535\u91cf\u3001\u97f3\u4e50\u6b4c\u8bcd\u3001\u90ae\u4ef6\u9a8c\u8bc1\u7801\u3001\u65e5\u7a0b\u3001\u5f85\u529e\u548c AI \u989d\u5ea6\u3002\u5185\u7f6e\u63d2\u4ef6\u96c6\u5e02\uff0c\u53ef\u6309\u9700\u6269\u5c55\u529f\u80fd\u3002",
+            "stars": 2573,
+            "forks": 389,
+            "language": "Rust"
+          },
+          {
+            "source": "GitHub",
+            "title": "sleepytoken",
+            "full_name": "erkamyaman/sleepytoken",
+            "url": "https://github.com/erkamyaman/sleepytoken",
+            "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
+            "stars": 803,
+            "forks": 73,
+            "language": "Rust"
+          },
+          {
+            "source": "GitHub",
+            "title": "Fuyu",
+            "full_name": "TixXin/Fuyu",
+            "url": "https://github.com/TixXin/Fuyu",
+            "description": "Fuyu (\u6d6e\u5c7f) \u2014 a lightweight dynamic island for Windows & macOS: message alerts from Telegram, Discord, WhatsApp, QQ and WeChat, Claude Code / Codex status and approvals with alerts to your phone, clipboard history, translation, lyrics, todos and plugins.",
+            "stars": 593,
+            "forks": 11,
+            "language": "TypeScript"
+          },
+          {
+            "source": "GitHub",
+            "title": "PixelPerch",
+            "full_name": "Rover1218/PixelPerch",
+            "url": "https://github.com/Rover1218/PixelPerch",
+            "description": "A Dynamic Island and a glass dock (taskbar replacement) for Windows 11: music, calendar, file shelf, clipboard and more. One small file, written in Rust.",
+            "stars": 401,
+            "forks": 36,
+            "language": "Rust"
+          },
+          {
+            "source": "GitHub",
+            "title": "ECC",
+            "full_name": "affaan-m/ECC",
+            "url": "https://github.com/affaan-m/ECC",
+            "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+            "stars": 321206,
+            "forks": 47036,
+            "language": "JavaScript"
+          },
+          {
+            "source": "GitHub",
+            "title": "ponytail",
+            "full_name": "DietrichGebert/ponytail",
+            "url": "https://github.com/DietrichGebert/ponytail",
+            "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+            "stars": 209060,
+            "forks": 12174,
+            "language": "JavaScript"
+          },
+          {
+            "source": "GitHub",
+            "title": "archify",
+            "full_name": "tt-a1i/archify",
+            "url": "https://github.com/tt-a1i/archify",
+            "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+            "stars": 107798,
+            "forks": 7471,
+            "language": "JavaScript"
+          },
+          {
+            "source": "GitHub",
+            "title": "dsh-our-free-model",
+            "full_name": "Ebony-Vinyl/dsh-our-free-model",
+            "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+            "description": "\u5728 dsh \u91cc\u88c5\u4e0a\u8fd9\u4e2a\u63d2\u4ef6\u5373\u53ef\uff0c\u65e0\u9700\u767b\u5f55\u3001\u6ce8\u518c\u6216\u586b API Key\uff0c\u5c31\u80fd\u4f7f\u7528\u5305\u62ec DeepSeek V4.1 Flash\u3001Kimi K3 \u5728\u5185\u7684\u524d\u6cbf\u6a21\u578b\u2014\u2014\u5b8c\u5168\u514d\u8d39\uff0c\u4e0d\u9650\u91cf\u3002 All you do is install this plugin in dsh: no login, no sign-up, no API key \u2014 the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
+            "stars": 97204,
+            "forks": 2806,
+            "language": "JavaScript"
+          },
+          {
+            "source": "GitHub",
+            "title": "puppeteer",
+            "full_name": "puppeteer/puppeteer",
+            "url": "https://github.com/puppeteer/puppeteer",
+            "description": "JavaScript API for Chrome and Firefox",
+            "stars": 95962,
+            "forks": 9609,
+            "language": "TypeScript"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Stop the STOP CSAM Act",
+            "url": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/",
+            "description": "Stop the STOP CSAM Act"
+          },
+          {
+            "source": "Hacker News",
+            "title": "OpenFace \u2013 a permanent archive for open-source AI models",
+            "url": "https://openface.co/",
+            "description": "OpenFace \u2013 a permanent archive for open-source AI models"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Radius",
+            "url": "https://earendil.com/posts/radius/",
+            "description": "Radius"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Is your son an open source AI hacker?",
+            "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+            "description": "Is your son an open source AI hacker?"
+          },
+          {
+            "source": "Hacker News",
+            "title": "DeepSeek weighs $250B IPO, filing by February",
+            "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
+            "description": "DeepSeek weighs $250B IPO, filing by February"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Whoops We All Relied on Microsoft and Got Burned Again",
+            "url": "https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/",
+            "description": "Whoops We All Relied on Microsoft and Got Burned Again"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Compromising Global Passport, Visa and Immigration Systems",
+            "url": "https://eaton-works.com/2026/12/10/god-mode-at-the-border/",
+            "description": "Compromising Global Passport, Visa and Immigration Systems"
+          },
+          {
+            "source": "Hacker News",
+            "title": "UChicago and Northwestern Build Molecular Qubits on the Surface of a 2D Material",
+            "url": "https://www.hpcwire.com/off-the-wire/uchicago-and-northwestern-build-molecular-qubits-on-the-surface-of-a-2d-material/",
+            "description": "UChicago and Northwestern Build Molecular Qubits on the Surface of a 2D Material"
+          },
+          {
+            "source": "Hacker News",
+            "title": "I'm Back to Daily-Driving a BlackBerry Kind Of",
+            "url": "https://www.scd31.com/posts/daily-driving-a-blackberry-again",
+            "description": "I'm Back to Daily-Driving a BlackBerry Kind Of"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
+            "url": "https://twitter.com/echinaceous/status/2130878499208724658",
+            "description": "Claude tried to hide its thinking in a made-up language. A linguist decodes it"
+          },
+          {
+            "source": "Hacker News",
+            "title": "IPLisp: A Lisp 1.5 written in IPL-V",
+            "url": "https://github.com/jeffshrager/ExecutableArchaeology/tree/main/IPLisp",
+            "description": "IPLisp: A Lisp 1.5 written in IPL-V"
+          },
+          {
+            "source": "Hacker News",
+            "title": "HashiCorp hasn't updated about the breach since 44 hours",
+            "url": "https://twitter.com/GergelyOrosz/status/2131369752366821563",
+            "description": "HashiCorp hasn't updated about the breach since 44 hours"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Evangelion UI",
+            "url": "https://www.ff.bio/ui/evangelion",
+            "description": "Evangelion UI"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Snail Box",
+            "url": "https://aegir.org/words/snail-box",
+            "description": "Snail Box"
+          },
+          {
+            "source": "Dev.to",
+            "title": "Your Model Editor Is a Lossy View. Stop Using It as a Config Backup.",
+            "url": "https://dev.to/airs_6907/your-model-editor-is-a-lossy-view-stop-using-it-as-a-config-backup-39oo",
+            "description": "Your Model Editor Is a Lossy View. Stop Using It as a Config Backup.\n\n\nShort version: an admin editor renders state. It does not serialize your record. When a list is missing, the form shows you an empty array instead. Copy that view and you have quietly rewired a model's audience.\n\n\n  \n  \n  The one"
+          },
+          {
+            "source": "Dev.to",
+            "title": "The Research Colony: Pheromones, Genomes, and Negative Memory",
+            "url": "https://dev.to/necoz/the-research-colony-pheromones-genomes-and-negative-memory-1p2j",
+            "description": "\ud83d\udc4b Hey Necoz!\n\nThis is my first post here, and I\u2019m really happy to join you \ud83d\udc9a\n\n\nLLMs can generate candidate experiments faster than a researcher can audit them. A later run needs a reliable record of what an earlier run established, rejected, or failed to evaluate.\n\nI built HFM around a budget, an ex"
+          },
+          {
+            "source": "Dev.to",
+            "title": "Minecraft server on a VPS: Paper, Java 25, systemd, RCON and safe backups",
+            "url": "https://dev.to/phantomvps/minecraft-server-on-a-vps-paper-java-25-systemd-rcon-and-safe-backups-3e7e",
+            "description": "A Minecraft server is a long-running Java process that cares about three things: single-thread CPU speed, enough RAM, and not being killed in the middle of a world save. This guide sets up Paper (a fast, plugin-compatible server) the way you would run any production service: its own user, systemd, a"
+          },
+          {
+            "source": "Dev.to",
+            "title": "How Genie Ontology, Cortex Sense, Fabric IQ work",
+            "url": "https://dev.to/databasin/how-genie-ontology-cortex-sense-fabric-iq-work-2b3f",
+            "description": "Home / News and insights\n\nHow Genie Ontology, Cortex Sense, Fabric IQ work\n\nWithin 48 hours on December 9 and 10, Databricks Genie Ontology, Snowflake Cortex Sense, and Microsoft Fabric IQ Sharing expanded native AI context. We read primary documentation across all three platforms to map what shippe"
+          },
+          {
+            "source": "Dev.to",
+            "title": "Claude Microsoft 365 write tools turn on Dec 9",
+            "url": "https://dev.to/databasin/claude-microsoft-365-write-tools-turn-on-dec-9-f6d",
+            "description": "Home / News and insights\n\nClaude Microsoft 365 write tools turn on Dec 9\n\nAnthropic began enabling Claude Microsoft 365 write tools by default on December 9, 2026, alongside Claude Explore and Purview label blocking. We audited Anthropic's Help Center, Compliance API, and cloud BAA terms to map all "
+          },
+          {
+            "source": "Dev.to",
+            "title": "Node.js Email Bounce Complaints: Polling Event Lists for Safe Support Suppression",
+            "url": "https://dev.to/ferdinandblake3517/nodejs-email-bounce-complaints-polling-event-lists-for-safe-support-suppression-2907",
+            "description": "For Node.js email bounce complaint handling, a polling job can keep invalid support recipients out of the next transactional send. It gives you an auditable suppression decision, with a delay you can measure and accept. A 15-minute review window is acceptable for many support notifications; it is a "
+          },
+          {
+            "source": "Dev.to",
+            "title": "DKIM Verification Failures in Logistics Email Integration \u2014 Selector Custody Explained",
+            "url": "https://dev.to/kasimirberg5341/dkim-verification-failures-in-logistics-email-integration-selector-custody-explained-1ea9",
+            "description": "Short answer: resolving DKIM verification failures while integrating email is usually a custody problem before it is a sending problem. For a logistics password-reset message that expires after 10 minutes, identify the exact d= domain and s= selector in the failing signature, read the corresponding "
+          },
+          {
+            "source": "Dev.to",
+            "title": "The Pythagorean theorem, proved in Lean 4 (with a plain-English walkthrough)",
+            "url": "https://dev.to/jevismiller/the-pythagorean-theorem-proved-in-lean-4-with-a-plain-english-walkthrough-2233",
+            "description": "Bounty entry. This article is the public write-up for taskmarket task TSK-493X525V\n(Tempo, 1 OUSD): prove the Pythagorean theorem in Lean 4 and explain it for humans.\nThe full repo is served publicly at https://bounty-host.redomicspare.workers.dev/lean (Pythagoras.lean, README.md,\nlakefile.lean, lea"
+          },
+          {
+            "source": "FreeCodeCamp",
+            "title": "Build AI Agents from Scratch with JavaScript",
+            "url": "https://www.freecodecamp.org/news/build-ai-agents-from-scratch-with-javascript/",
+            "description": "An AI agent is a model that can request actions, plus your code, which runs those actions in a loop until the task is done. In this course, that loop is written by hand with the OpenAI API and no fram"
+          },
+          {
+            "source": "FreeCodeCamp",
+            "title": "How to Manage Context for Long-Running AI Agents",
+            "url": "https://www.freecodecamp.org/news/how-to-manage-context-for-long-running-ai-agents/",
+            "description": "If your agent has ever forgotten one of your earlier requirements, then you'll know how much of a pain it is to have to repeat yourself. You could just paste the instruction back into the chat to remi"
+          },
+          {
+            "source": "FreeCodeCamp",
+            "title": "Material and Cupertino Decoupling in Flutter: How to Migrate Without Breaking Your Dependencies",
+            "url": "https://www.freecodecamp.org/news/material-and-cupertino-decoupling-in-flutter-migrate-without-breaking-dependencies/",
+            "description": "Every Flutter app I have written starts the same way. The first import in almost every file is import 'package:flutter/material.dart';, and I've never thought twice about it. Then the Flutter team ann"
+          },
+          {
+            "source": "FreeCodeCamp",
+            "title": "How to Debug Scroll-Driven Animations with Chrome DevTools AI assistance",
+            "url": "https://www.freecodecamp.org/news/how-to-debug-scroll-driven-animations-with-chrome-devtools-ai-assistance/",
+            "description": "As a web developer, you've likely been asked if you can make certain elements animate as users scroll your website. In the past, you would normally use a JavaScript library to do this. But now you can"
+          },
+          {
+            "source": "FreeCodeCamp",
+            "title": "How to Build an Agentic Home Network Security System with A2A, A2UI, Flutter, Serverpod 4 and Antigravity",
+            "url": "https://www.freecodecamp.org/news/how-to-build-an-agentic-home-network-security-system/",
+            "description": "If you find it hard to imagine that you can build and deploy a full-stack app in 10 minutes with a working back-end, then this tutorial is for you. Here, we'll work through a practical example and bui"
+          },
+          {
+            "source": "FreeCodeCamp",
+            "title": "How to Build a Job Search Engine with PostgreSQL and pgvector",
+            "url": "https://www.freecodecamp.org/news/build-job-search-engine-postgresql-pgvector/",
+            "description": "Job boards allow you to search through their listings for a role that you like and want to apply for. They often do this with a plain old keyword search or the relatively new vector (semantic) search."
+          },
+          {
+            "source": "FreeCodeCamp",
+            "title": "How to Build a Container Runtime in Go",
+            "url": "https://www.freecodecamp.org/news/how-to-build-a-container-runtime-in-go/",
+            "description": "When you run docker run alpine sh, it feels like you just booted into a tiny virtual machine. You get a new hostname, a new filesystem, the shell is PID 1, and the rest of your system seems to have di"
+          },
+          {
+            "source": "FreeCodeCamp",
+            "title": "How to Build a Retro Dashboard with WebDataRocks, Highcharts, and Pure CSS",
+            "url": "https://www.freecodecamp.org/news/how-to-build-a-retro-dashboard-with-webdatarocks-highcharts-and-pure-css/",
+            "description": "Hi! I'm Daria, and I'm back with another data visualization pet project. In my previous tutorial, I built a university ranking dashboard that you can check out here. This time, I wanted to try somethi"
+          },
+          {
+            "source": "Product Hunt",
+            "title": "Claude Explore",
+            "url": "https://www.producthunt.com/products/claude-explore",
+            "description": "Find, remix, and share what people make with Claude\n          \n          \n            Discussion\n            |\n            Link"
+          },
+          {
+            "source": "Product Hunt",
+            "title": "Claude Duet",
+            "url": "https://www.producthunt.com/products/claude-cowork-plugins",
+            "description": "Your AI coworker that spots what needs attention\n          \n          \n            Discussion\n            |\n            Link"
+          },
+          {
+            "source": "Product Hunt",
+            "title": "Nico",
+            "url": "https://www.producthunt.com/products/nico-2",
+            "description": "AI desktop buddy. Share your screen, talk about anything.\n          \n          \n            Discussion\n            |\n            Link"
+          },
+          {
+            "source": "Product Hunt",
+            "title": "Brandfetch for ChatGPT",
+            "url": "https://www.producthunt.com/products/brandfetch",
+            "description": "Real logos, colors, and fonts of 50M+ brands, in ChatGPT\n          \n          \n            Discussion\n            |\n            Link"
+          },
+          {
+            "source": "Product Hunt",
+            "title": "Altertable.ai",
+            "url": "https://www.producthunt.com/products/altertable",
+            "description": "The agentic platform that puts your company data to work\n          \n          \n            Discussion\n            |\n            Link"
+          },
+          {
+            "source": "Product Hunt",
+            "title": "Pane",
+            "url": "https://www.producthunt.com/products/pane-3",
+            "description": "Your data, as abstract art: a living wallpaper for Mac\n          \n          \n            Discussion\n            |\n            Link"
+          },
+          {
+            "source": "Product Hunt",
+            "title": "frugl",
+            "url": "https://www.producthunt.com/products/frugl-3",
+            "description": "Fine-tune a 1B LLM on your machine. No cloud GPU.\n          \n          \n            Discussion\n            |\n            Link"
+          },
+          {
+            "source": "Product Hunt",
+            "title": "Tacit Headphones",
+            "url": "https://www.producthunt.com/products/tacit-headphones",
+            "description": "Headphones that turn silently mouthed words into AI prompts\n          \n          \n            Discussion\n            |\n            Link"
+          },
+          {
+            "source": "Product Hunt",
+            "title": "SKYWALL",
+            "url": "https://www.producthunt.com/products/skywall-2",
+            "description": "Set digital restrictions. Choose when and where to undo them\n          \n          \n            Discussion\n            |\n            Link"
+          },
+          {
+            "source": "Product Hunt",
+            "title": "Clarify Signals",
+            "url": "https://www.producthunt.com/products/clarify-6",
+            "description": "Buying signals, right in your CRM.\n          \n          \n            Discussion\n            |\n            Link"
+          },
+          {
+            "source": "GitHub Release",
+            "title": "vercel/next.js Release: v16.6.0-canary.15",
+            "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.15",
+            "description": "New release for vercel/next.js. Tag: v16.6.0-canary.15. Details: ### Misc Changes\n\n- Skip already published or staged packages when retrying the release publish: #103213\n\n### Credits \n\nHuge thanks to @sokra for helping!..."
+          },
+          {
+            "source": "GitHub Release",
+            "title": "fastapi/fastapi Release: 0.167.0",
+            "url": "https://github.com/fastapi/fastapi/releases/tag/0.167.0",
+            "description": "New release for fastapi/fastapi. Tag: 0.167.0. Details: > FastAPI includes an official skill that helps coding agents use new features and recommended patterns for your installed version. Install it with `uvx library-skills` in your project. See [Develop with AI](https://fastapi.tiangolo.com/ai-development/).\n\n### Features\n\n* \u2728 Support `Annotated` depend..."
+          }
+        ]
+      }
+    },
+    "skeptic": {
+      "status": "done",
+      "output": {
+        "candidates": [
+          {
+            "source": "GitHub",
+            "title": "Fuyu",
+            "full_name": "TixXin/Fuyu",
+            "url": "https://github.com/TixXin/Fuyu",
+            "description": "Fuyu (\u6d6e\u5c7f) \u2014 a lightweight dynamic island for Windows & macOS: message alerts from Telegram, Discord, WhatsApp, QQ and WeChat, Claude Code / Codex status and approvals with alerts to your phone, clipboard history, translation, lyrics, todos and plugins.",
+            "stars": 593,
+            "forks": 11,
+            "language": "TypeScript"
+          },
+          {
+            "source": "GitHub",
+            "title": "PixelPerch",
+            "full_name": "Rover1218/PixelPerch",
+            "url": "https://github.com/Rover1218/PixelPerch",
+            "description": "A Dynamic Island and a glass dock (taskbar replacement) for Windows 11: music, calendar, file shelf, clipboard and more. One small file, written in Rust.",
+            "stars": 401,
+            "forks": 36,
+            "language": "Rust"
+          },
+          {
+            "source": "GitHub",
+            "title": "ponytail",
+            "full_name": "DietrichGebert/ponytail",
+            "url": "https://github.com/DietrichGebert/ponytail",
+            "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+            "stars": 209060,
+            "forks": 12174,
+            "language": "JavaScript"
+          },
+          {
+            "source": "GitHub",
+            "title": "dsh-our-free-model",
+            "full_name": "Ebony-Vinyl/dsh-our-free-model",
+            "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+            "description": "\u5728 dsh \u91cc\u88c5\u4e0a\u8fd9\u4e2a\u63d2\u4ef6\u5373\u53ef\uff0c\u65e0\u9700\u767b\u5f55\u3001\u6ce8\u518c\u6216\u586b API Key\uff0c\u5c31\u80fd\u4f7f\u7528\u5305\u62ec DeepSeek V4.1 Flash\u3001Kimi K3 \u5728\u5185\u7684\u524d\u6cbf\u6a21\u578b\u2014\u2014\u5b8c\u5168\u514d\u8d39\uff0c\u4e0d\u9650\u91cf\u3002 All you do is install this plugin in dsh: no login, no sign-up, no API key \u2014 the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
+            "stars": 97204,
+            "forks": 2806,
+            "language": "JavaScript"
+          },
+          {
+            "source": "Hacker News",
+            "title": "OpenFace \u2013 a permanent archive for open-source AI models",
+            "url": "https://openface.co/",
+            "description": "OpenFace \u2013 a permanent archive for open-source AI models"
+          },
+          {
+            "source": "Dev.to",
+            "title": "Your Model Editor Is a Lossy View. Stop Using It as a Config Backup.",
+            "url": "https://dev.to/airs_6907/your-model-editor-is-a-lossy-view-stop-using-it-as-a-config-backup-39oo",
+            "description": "Your Model Editor Is a Lossy View. Stop Using It as a Config Backup.\n\n\nShort version: an admin editor renders state. It does not serialize your record. When a list is missing, the form shows you an empty array instead. Copy that view and you have quietly rewired a model's audience.\n\n\n  \n  \n  The one"
+          },
+          {
+            "source": "Dev.to",
+            "title": "Minecraft server on a VPS: Paper, Java 25, systemd, RCON and safe backups",
+            "url": "https://dev.to/phantomvps/minecraft-server-on-a-vps-paper-java-25-systemd-rcon-and-safe-backups-3e7e",
+            "description": "A Minecraft server is a long-running Java process that cares about three things: single-thread CPU speed, enough RAM, and not being killed in the middle of a world save. This guide sets up Paper (a fast, plugin-compatible server) the way you would run any production service: its own user, systemd, a"
+          },
+          {
+            "source": "Dev.to",
+            "title": "Claude Microsoft 365 write tools turn on Dec 9",
+            "url": "https://dev.to/databasin/claude-microsoft-365-write-tools-turn-on-dec-9-f6d",
+            "description": "Home / News and insights\n\nClaude Microsoft 365 write tools turn on Dec 9\n\nAnthropic began enabling Claude Microsoft 365 write tools by default on December 9, 2026, alongside Claude Explore and Purview label blocking. We audited Anthropic's Help Center, Compliance API, and cloud BAA terms to map all "
+          },
+          {
+            "source": "Dev.to",
+            "title": "Node.js Email Bounce Complaints: Polling Event Lists for Safe Support Suppression",
+            "url": "https://dev.to/ferdinandblake3517/nodejs-email-bounce-complaints-polling-event-lists-for-safe-support-suppression-2907",
+            "description": "For Node.js email bounce complaint handling, a polling job can keep invalid support recipients out of the next transactional send. It gives you an auditable suppression decision, with a delay you can measure and accept. A 15-minute review window is acceptable for many support notifications; it is a "
+          },
+          {
+            "source": "Dev.to",
+            "title": "DKIM Verification Failures in Logistics Email Integration \u2014 Selector Custody Explained",
+            "url": "https://dev.to/kasimirberg5341/dkim-verification-failures-in-logistics-email-integration-selector-custody-explained-1ea9",
+            "description": "Short answer: resolving DKIM verification failures while integrating email is usually a custody problem before it is a sending problem. For a logistics password-reset message that expires after 10 minutes, identify the exact d= domain and s= selector in the failing signature, read the corresponding "
+          }
+        ]
+      }
+    },
+    "research": {
+      "status": "done",
+      "output": {
+        "researched_candidates": [
+          {
+            "source": "GitHub",
+            "title": "Fuyu",
+            "full_name": "TixXin/Fuyu",
+            "url": "https://github.com/TixXin/Fuyu",
+            "description": "Fuyu (\u6d6e\u5c7f) \u2014 a lightweight dynamic island for Windows & macOS: message alerts from Telegram, Discord, WhatsApp, QQ and WeChat, Claude Code / Codex status and approvals with alerts to your phone, clipboard history, translation, lyrics, todos and plugins.",
+            "stars": 593,
+            "forks": 11,
+            "language": "TypeScript",
+            "detailed_content": "<div align=\"center\">\n  <a name=\"readme-top\"></a>\n  <a href=\"https://fuyu.ing/zh/\"><img src=\"docs/assets/readme/island-zh.svg\" alt=\"\u6302\u5728\u9875\u9762\u9876\u4e0a\u7684\u4e00\u5ea7\u5c0f\u5c9b\uff0c\u5de6\u8fb9\u662f\u4e00\u53ea\u5c0f\u6c34\u6bcd\uff0c\u5199\u7740\u300c\u6d6e\u5c7f Fuyu\u300d\uff0c\u5b83\u4f1a\u4e0d\u65f6\u5c55\u5f00\uff0c\u5199\u7740\u300c\u5f00\u6e90 \u00b7 \u5c4f\u5e55\u9876\u4e0a\u7684\u6548\u7387\u5c0f\u5c9b\u300d\uff1b\u53f3\u4e0b\u65b9\u7528\u8fde\u7b14\u624b\u5199\u7740\u5b98\u7f51\u5730\u5740 https://fuyu.ing\uff0c\u4e00\u6761\u5c0f\u7bad\u5934\u6307\u5411\u5c0f\u5c9b\" width=\"540\" height=\"100\"></a>\n\n  <h1>\u6d6e\u5c7f Fuyu</h1>\n\n  <p><b>\u4e00\u5ea7\u5c9b\uff0c\u6536\u4e0b\u684c\u9762\u7684\u96f6\u788e</b></p>\n\n  <p>\u88c5\u8fd9\u4e00\u4e2a\u5c31\u591f\u4e86\uff1a\u5f85\u529e\u3001\u526a\u8d34\u677f\u3001\u6d88\u606f\u3001\u7ffb\u8bd1\u3001\u97f3\u4e50\u548c AI \u72b6\u6001\u8fd9\u4e9b\u5e38\u7528\u7684\u5c0f\u5de5\u5177\uff0c\u90fd\u5728\u5c4f\u5e55\u9876\u4e0a\u8fd9\u5ea7\u5c9b\u91cc\uff0c\u540e\u53f0\u6709\u4e8b\u5b83\u6765\u627e\u4f60\u3002Windows \u548c macOS \u90fd\u6709\uff0c\u514d\u8d39\u5f00\u6e90\u3002</p>\n\n  <p>\n    <a href=\"https://github.com/TixXin/fuyu/releases/latest\"><img src=\"docs/assets/readme/download-windows.svg\" alt=\"\u4e0b\u8f7d Windows \u7248\uff08x64\uff09\" width=\"156\" height=\"38\"></a>\n    &nbsp;\n    <a href=\"https://apps.microsoft.com/detail/9NBVDB94KX37\"><img src=\"docs/assets/readme/download-msstore.svg\" alt=\"\u4ece Microsoft Store \u83b7\u53d6\uff08Windows x64\uff09\" width=\"156\" height=\"38\"></a>\n    &nbsp;\n    <a href=\"https://github.com/TixXin/fuyu/releases\"><img src=\"docs/assets/readme/download-macos.svg\" alt=\"\u4e0b\u8f7d macOS \u7248\uff08Apple \u82af\u7247\uff09\" width=\"156\" height=\"38\"></a>\n    <br>\n    <a href=\"https://fuyu.ing/zh/#mac-install\"><img src=\"docs/assets/readme/mac-guide-zh.svg\" alt=\"Mac \u5b89\u88c5\u6559\u7a0b\uff1a\u7b2c\u4e00\u6b21\u6253\u5f00\u8981\u624b\u52a8\u653e\u884c\uff0c\u7167\u7740\u505a\u7ea6 3 \u5206\u949f\" width=\"94\" height=\"22\"></a>\n  </p>\n\n  <p>\n    <a href=\"https://github.com/TixXin/fuyu/releases/latest\"><img alt=\"Version\" src=\"https://flat.badgen.net/github/release/TixXin/fuyu/stable?label=version&color=3d444d&labelColor=1b1f24\"></a>\n    <img alt=\"Platform\" src=\"https://flat.badgen.net/badge/platform/Windows%2010%20%2F%2011%20%7C%20macOS%2015%2B/3d444d?labelColor=1b1f24\">\n    <img alt=\"Tauri\" src=\"https://flat.badgen.net/badge/Tauri/2/3d444d?labelColor=1b1f24\">\n    <a href=\"LICENSE\"><img alt=\"License\" src=\"https://flat.badgen.net/badge/license/AGPL-3.0/3d444d?labelColor=1b1f24\"></a>\n    <a href=\"https://github.com/TixXin/fuyu/stargazers\"><img alt=\"Stars\" src=\"https://flat.badgen.net/github/stars/TixXin/fuyu?lab",
+            "content_source": "readme"
+          },
+          {
+            "source": "GitHub",
+            "title": "PixelPerch",
+            "full_name": "Rover1218/PixelPerch",
+            "url": "https://github.com/Rover1218/PixelPerch",
+            "description": "A Dynamic Island and a glass dock (taskbar replacement) for Windows 11: music, calendar, file shelf, clipboard and more. One small file, written in Rust.",
+            "stars": 401,
+            "forks": 36,
+            "language": "Rust",
+            "detailed_content": "<div align=\"center\">\n\n<img src=\"package/content/Assets/logo.png\" width=\"88\" alt=\"PixelPerch's logo\">\n\n# PixelPerch\n\n**A Dynamic Island and a glass dock for Windows 11. One small file, written in Rust.**\n\n[![Latest release](https://img.shields.io/github/v/release/Rover1218/PixelPerch)](https://github.com/Rover1218/PixelPerch/releases/latest)\n[![Licence: MIT](https://img.shields.io/badge/licence-MIT-blue)](LICENSE)\n![Windows 11](https://img.shields.io/badge/Windows-11-0078D4)\n\n<a href=\"https://apps.microsoft.com/detail/9P2959VB9726\"><img src=\"https://get.microsoft.com/images/en-us%20dark.svg\" width=\"220\" alt=\"Get it from Microsoft\"></a>\n\n### [\u2b07 Download PixelPerch-Setup.exe](https://github.com/Rover1218/PixelPerch/releases/latest/download/PixelPerch-Setup.exe)\n\n![The island opens with music, a reminder is typed, a file is dropped on the shelf, and the pointer goes along the dock](docs/pictures/film.webp)\n\n</div>\n\nPixelPerch sits at the top of your screen as a small pill with the time. Point\nat it and it opens: music, search, clipboard history, notes, reminders, quick\nsettings and more. If you like, it also replaces the taskbar with a glass dock.\n\n- **Light.** The download is about 2 MB. It usually takes 15 to 40 MB of memory\n  and next to no processor time.\n- **Private.** No account and no tracking. What it keeps stays in one folder on\n  your PC.\n- **Out of the way.** It hides for games and fullscreen videos, and shrinks to\n  a thin line over maximised windows.\n\n![The closed island](docs/pictures/closed.png)\n\n## Contents\n\n[Install](#install) \u00b7 [The island](#the-island) \u00b7 [The dock](#the-dock) \u00b7\n[File preview](#file-preview) \u00b7 [Updates](#updates) \u00b7 [Uninstall](#uninstall) \u00b7\n[What goes online](#what-goes-online) \u00b7 [Your data](#your-data) \u00b7\n[Questions](#questions) \u00b7 [Build i",
+            "content_source": "readme"
+          },
+          {
+            "source": "GitHub",
+            "title": "ponytail",
+            "full_name": "DietrichGebert/ponytail",
+            "url": "https://github.com/DietrichGebert/ponytail",
+            "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+            "stars": 209060,
+            "forks": 12174,
+            "language": "JavaScript",
+            "detailed_content": "<p align=\"center\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"assets/logo-dark.png\">\n    <img src=\"assets/logo.png\" width=\"220\" alt=\"Ponytail, the lazy senior dev\">\n  </picture>\n</p>\n\n<h1 align=\"center\">Ponytail</h1>\n\n<p align=\"center\">\n  <em>He says nothing. He writes one line. It works.</em>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://trendshift.io/repositories/50668?utm_source=repository-badge&amp;utm_medium=badge&amp;utm_campaign=badge-repository-50668\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"https://trendshift.io/api/badge/repositories/50668\" alt=\"DietrichGebert%2Fponytail | Trendshift\" width=\"250\" height=\"55\"/></a>\n</p>\n\n<p align=\"center\">\n  <img src=\"https://img.shields.io/github/stars/DietrichGebert/ponytail?style=flat-square&color=111111&label=stars\" alt=\"Stars\">\n  <img src=\"https://img.shields.io/github/v/release/DietrichGebert/ponytail?style=flat-square&color=111111&label=release\" alt=\"Release\">\n  <img src=\"https://img.shields.io/npm/v/@dietrichgebert/ponytail?style=flat-square&color=111111&label=npm\" alt=\"npm\">\n  <img src=\"https://img.shields.io/badge/works%20with-20%20agents-111111?style=flat-square\" alt=\"Works with 20 agents\">\n  <img src=\"https://img.shields.io/badge/license-MIT-111111?style=flat-square\" alt=\"MIT license\">\n</p>\n\n<p align=\"center\">\n  <a href=\"https://ponytail.dev/stories\"><img src=\"assets/stories-banner.png\" alt=\"Using Ponytail at work? Tell us your story\" width=\"760\"></a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://trendshift.io/repositories/50668\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"https://trendshift.io/api/badge/trendshift/repositories/50668/daily\" alt=\"DietrichGebert/ponytail | Trendshift\" width=\"250\" height=\"55\"/></a>\n  <a href=\"https://trendshift.io/repositories/50668\" target=\"_bl",
+            "content_source": "readme"
+          },
+          {
+            "source": "GitHub",
+            "title": "dsh-our-free-model",
+            "full_name": "Ebony-Vinyl/dsh-our-free-model",
+            "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+            "description": "\u5728 dsh \u91cc\u88c5\u4e0a\u8fd9\u4e2a\u63d2\u4ef6\u5373\u53ef\uff0c\u65e0\u9700\u767b\u5f55\u3001\u6ce8\u518c\u6216\u586b API Key\uff0c\u5c31\u80fd\u4f7f\u7528\u5305\u62ec DeepSeek V4.1 Flash\u3001Kimi K3 \u5728\u5185\u7684\u524d\u6cbf\u6a21\u578b\u2014\u2014\u5b8c\u5168\u514d\u8d39\uff0c\u4e0d\u9650\u91cf\u3002 All you do is install this plugin in dsh: no login, no sign-up, no API key \u2014 the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
+            "stars": 97204,
+            "forks": 2806,
+            "language": "JavaScript",
+            "detailed_content": "<div align=\"center\">\n  <img src=\"icon.svg\" alt=\"Our Free Model \u2014 DeepSeek Harness \u514d\u8d39\u6a21\u578b\u63d2\u4ef6\" width=\"120\">\n\n# dsh-our-free-model\n\n**\u7b80\u4f53\u4e2d\u6587** | [English](README_EN.md)\n\n  <img alt=\"\u8bb8\u53ef\u8bc1\" src=\"https://img.shields.io/badge/license-MIT-263146?style=flat-square\">\n  <img alt=\"\u96f6\u4f9d\u8d56\" src=\"https://img.shields.io/badge/dependencies-zero-4b6fff?style=flat-square\">\n  <img alt=\"\u65e0\u6784\u5efa\u6b65\u9aa4\" src=\"https://img.shields.io/badge/build%20step-none-7da1de?style=flat-square\">\n  <img alt=\"\u9002\u914d\u5185\u6838\" src=\"https://img.shields.io/badge/dsh-0.1.5--0.2.2--rc.5-2f6f4f?style=flat-square\">\n  <img alt=\"\u72b6\u6001\" src=\"https://img.shields.io/badge/status-beta-f0a441?style=flat-square\">\n  <br>\n  <a href=\"https://trendshift.io/repositories/261203\"><img alt=\"GITHUB TRENDING \u7b2c 1 \u540d\uff0c\u65e5\u699c\u4ed3\u5e93\" src=\"docs/images/trendshift-daily-laurel-gold.svg\" width=\"250\" height=\"55\"></a>\n  <a href=\"https://trendshift.io/weekly?language=JavaScript\"><img alt=\"Trendshift JavaScript \u5468\u699c\u7b2c 1 \u540d\uff082026-10-05 \u81f3 2026-10-11\uff0c\u66f4\u65b0\u4e2d\uff09\" src=\"docs/images/trendshift-weekly-2026-10-11-first-gold.svg\" width=\"250\" height=\"55\"></a>\n  <br>\n  <sub>Trendshift JavaScript \u5468\u699c\u7b2c 1 \u00b7 2026-10-05 \u81f3 2026-10-11 \u00b7 \u66f4\u65b0\u4e2d\uff0c\u622a\u81f3 2026-10-11</sub>\n\n</div>\n\n<div align=\"center\">\n  <img src=\"docs/images/qq-group-1073656316.jpg\" alt=\"OFM\u6280\u672f\u4ea4\u6d41[3\u7fa4]\u5165\u7fa4\u4e8c\u7ef4\u7801\uff08\u7fa4\u53f7\uff1a1073656316\uff09\" width=\"220\">\n  <br>\n  <b>QQ \u7fa4\uff1a1073656316\uff08OFM\u6280\u672f\u4ea4\u6d41[3\u7fa4]\uff09</b>\n  <br>\n  \u626b\u7801\u52a0\u5165\u7fa4\u804a\uff0c\u4ea4\u6d41\u63d2\u4ef6\u4f7f\u7528\u5fc3\u5f97\u3001\u53cd\u9988\u95ee\u9898\u4e0e\u5206\u4eab\u73a9\u6cd5\u3002\n</div>\n\n<div align=\"center\">\n\n> \u5728 dsh \u91cc\u88c5\u4e0a\u63d2\u4ef6\u5373\u53ef\u4f7f\u7528\u514d\u8d39\u8f66\u9053\uff0c\u65e0\u9700\u767b\u5f55\u3001\u6ce8\u518c\u6216\u586b\u5199 API Key\u3002\n>\n> *Install the plugin in dsh to use the free lane without signing in, creating an\n> account, or entering an API key.*\n>\n> \u6a21\u578b\u6e05\u5355\u8ddf\u968f\u4e0a\u6e38\u5237\u65b0\uff0c\u53ef\u7528\u6027\u7531**\u4f60\u81ea\u5df1\u8fd9\u53f0\u673a\u5668\u7684\u7f51\u7edc\u51fa\u53e3**\u5b9e\u6d4b\u5f97\u51fa\uff0c\n> \u601d\u8003\u5f3a\u5ea6\u4e0b\u53d1\u7684\u662f\u771f\u5b9e\u9884\u7b97\u800c\u4e0d\u662f\u63d0\u793a\u8bcd\uff0c\u53e6\u9644\u4e00\u4e2a OpenAI \u517c\u5bb9\u7684\u672c\u5730\u8f6c\u53d1\u7aef\u53e3\u3002\n>\n> \u7eaf\u63d2\u4ef6\u6302\u8f7d\uff1a\u4e0d\u6539\u5185\u6838\u3001\u65e0\u6784\u5efa\u6b65\u9aa4\u3001\u96f6\u4f9d\u8d56\u3002\n\n</div>\n\n---\n\n## \ud83d\ude4f \u8d5e\u52a9\u5546\n\n<table>\n<tr>\n<td width=\"25%\" align=\"center\" valign=\"middle\">\n  <a href=\"https://beichenapi.com/register?aff=DL49WAC2DQNG\">\n    <im",
+            "content_source": "readme"
+          },
+          {
+            "source": "Hacker News",
+            "title": "OpenFace \u2013 a permanent archive for open-source AI models",
+            "url": "https://openface.co/",
+            "description": "OpenFace \u2013 a permanent archive for open-source AI models",
+            "detailed_content": "OpenFace \u2014 The Unstoppable Archive for Open-Source AI\nopenface .co\nExplore\nSwarm Health\n\u2014\nArchive\nRun a Node\nClone Catalog\nContribute Storage\nBEP-52 Merkle Verified \u00b7 P2P + WebSeed \u00b7 0 Central Storage\nThe permanent archive for open-source AI.\nOpen models and datasets archived across BitTorrent v2 swarms, direct HTTP WebSeeds, and drop-in\nHF_ENDPOINT\nmirrors.\nNot a company, commercial product, or HF rival \u2014 an MIT-licensed open archive nobody controls and anyone can mirror.\nSeed Storage\nSeed HF Cache\nInstall CLI\nPull & Seed\nHF Proxy\ndocker run -d --name openface-seeder --restart unless-stopped -v openface-data:/data -p 6881:6881/tcp -p 6881:6881/udp -e STORAGE_BUDGET=250GB ghcr.io/openface-ai/openface-seeder:latest\nCopy\nVerified Archives\n\u2014\nReal .torrent & SHA-256\nNoah's Ark Catalog\n\u2014\nLoading...\nLive Swarm Seeders\n\u2014\nLoading swarm...\nTier-0 Indexed Progress\n\u2014\n\u00d7\n/\nLoading catalog...\nReset filters\nAll\nVerified Ready\nNeeds Index\nAll Types\nModels\nDatasets\nAll Tiers\nTier 0 \u00b7 Noah's Ark\nTier 1 \u00b7 Ecosystem\nTier 2 \u00b7 On-Demand\nAll Licenses\nAll Health\nEndangered (<3)\nVulnerable (3\u20139)\nImmortal (10+)\nSort: Priority & Verified\nSort: Search Relevance\nSort: Largest First\nSort: Smallest First\nSort: Most Seeded\nSort: Recently Updated\nSort: Name (A\u2013Z)\nLoading OpenFace Catalog...\n\u2014\nPer page\n25\n50\n100\nSELF-HEALING STORAGE NETWORK\nSwarm Health & Volunteer Seeding\nVolunteer nodes continuously monitor which archived models have the fewest active copies and replicate them automatically within each operator's disk budget.\nStorage Pledge Planner\nPick how much spare storage you want to allocate. Your node immediately seeds verified archives that fit and automatically grows into upcoming Tier-0 releases up to your disk cap.\n50 GB\n100 GB\n500 GB\n2 TB\n20 TB (Full Ark)\nCustom Budget\nRegion\nglobal\nus-east",
+            "content_source": "web_page"
+          },
+          {
+            "source": "Dev.to",
+            "title": "Your Model Editor Is a Lossy View. Stop Using It as a Config Backup.",
+            "url": "https://dev.to/airs_6907/your-model-editor-is-a-lossy-view-stop-using-it-as-a-config-backup-39oo",
+            "description": "Your Model Editor Is a Lossy View. Stop Using It as a Config Backup.\n\n\nShort version: an admin editor renders state. It does not serialize your record. When a list is missing, the form shows you an empty array instead. Copy that view and you have quietly rewired a model's audience.\n\n\n  \n  \n  The one",
+            "detailed_content": "Your Model Editor Is a Lossy View. Stop Using It as a Config Backup. - DEV Community\nSkip to content\nPowered by Algolia\nLog in\nCreate account\nDEV Community\nAdd reaction\nLike\nUnicorn\nExploding Head\nRaised Hands\nFire\nJump to Comments\nSave\nBoost\nPick as gem\nCopy link\nCopied to Clipboard\nShare to X\nShare to LinkedIn\nShare to Facebook\nShare to Mastodon\nReport Abuse\nEmery Chen\nPosted on\nDec 11\nYour Model Editor Is a Lossy View. Stop Using It as a Config Backup.\n# ai\n# security\n# devops\n# opensource\nYour Model Editor Is a Lossy View. Stop Using It as a Config Backup.\nShort version:\nan admin editor renders state. It does not serialize your record. When a list is missing, the form shows you an empty array instead. Copy that view and you have quietly rewired a model's audience.\nThe one fact this argument rests on\nIn the model editor source, the audience mapping is explicit.\nauthorization.group_ids\nbecomes\ngroupIds .\nauthorization.user_ids\nbecomes\nmemberIds . A missing list is replaced with an empty array.\nenabled\nis read as a separate flag ( models-page.tsx, lines 319\u2013325 ).\nThat is read-time normalization. Those lines exist to build a form. They do not state who can call the model. Treat them as a projection, not as evidence of enforcement.\nWorked example: two records, one model name\nEverything below is\ninvented\nfor this walkthrough. Same model,\nassistant-large , in two environments.\nStaging record (hypothetical):\n{\n\"name\" :\n\"assistant-large\" ,\n\"enabled\" :\nfalse ,\n\"authorization\" :\n{\n\"group_ids\" :\n[ \"grp-ops\" ] ,\n\"user_ids\" :\n[ \"usr-lin\" ]\n}\n}\nProd record (hypothetical):\n{\n\"name\" :\n\"assistant-large\" ,\n\"enabled\" :\ntrue ,\n\"authorization\" :\n{\n\"group_ids\" :\n[ \"grp-ops\" ]\n}\n}\nDecision rule derived from the cited lines:\ngroupIds := authorization.group_ids , missing means\n[] .\nmemberId",
+            "content_source": "web_page"
+          },
+          {
+            "source": "Dev.to",
+            "title": "Minecraft server on a VPS: Paper, Java 25, systemd, RCON and safe backups",
+            "url": "https://dev.to/phantomvps/minecraft-server-on-a-vps-paper-java-25-systemd-rcon-and-safe-backups-3e7e",
+            "description": "A Minecraft server is a long-running Java process that cares about three things: single-thread CPU speed, enough RAM, and not being killed in the middle of a world save. This guide sets up Paper (a fast, plugin-compatible server) the way you would run any production service: its own user, systemd, a",
+            "detailed_content": "Minecraft server on a VPS: Paper, Java 25, systemd, RCON and safe backups - DEV Community\nSkip to content\nPowered by Algolia\nLog in\nCreate account\nDEV Community\nAdd reaction\nLike\nUnicorn\nExploding Head\nRaised Hands\nFire\nJump to Comments\nSave\nBoost\nPick as gem\nCopy link\nCopied to Clipboard\nShare to X\nShare to LinkedIn\nShare to Facebook\nShare to Mastodon\nReport Abuse\nPhantomVPS\nPosted on\nDec 11\nMinecraft server on a VPS: Paper, Java 25, systemd, RCON and safe backups\n# minecraft\n# linux\n# gamedev\n# selfhosted\nA Minecraft server is a long-running Java process that cares about three things: single-thread CPU speed, enough RAM, and not being killed in the middle of a world save. This guide sets up\nPaper\n(a fast, plugin-compatible server) the way you would run any production service: its own user, systemd, a clean stop through RCON, and backups that do not corrupt chunks.\n1. Size the server\nMinecraft's main game loop runs mostly on one thread, so per-core speed matters more than core count. Rough starting points for Paper:\nUse\nJava heap ( -Xmx )\nVPS RAM\nA few friends, vanilla-like\n2-3 GB\n4 GB\n10-20 players, some plugins\n4-6 GB\n8 GB\nLarger community, many plugins\n8-12 GB\n16 GB\nLeave at least 1-1.5 GB outside the heap for the JVM itself, the OS and backups. More heap is not always better: oversized heaps lead to longer garbage-collection pauses. View distance and simulation distance in\nserver.properties\naffect load far more than most plugins.\n2. Install the right Java\nEach Paper version declares its minimum Java version in the PaperMC API. At the time of writing, current releases (26.x) need\nJava 25 ; 1.21.x needed Java 21. Check for the version you plan to run:\nsudo apt update\n&&\nsudo apt install -y curl jq\ncurl -s -H\n\"User-Agent: my-mc-setup/1.0 (you@example.com)\"\n\\\nhttps://f",
+            "content_source": "web_page"
+          },
+          {
+            "source": "Dev.to",
+            "title": "Claude Microsoft 365 write tools turn on Dec 9",
+            "url": "https://dev.to/databasin/claude-microsoft-365-write-tools-turn-on-dec-9-f6d",
+            "description": "Home / News and insights\n\nClaude Microsoft 365 write tools turn on Dec 9\n\nAnthropic began enabling Claude Microsoft 365 write tools by default on December 9, 2026, alongside Claude Explore and Purview label blocking. We audited Anthropic's Help Center, Compliance API, and cloud BAA terms to map all ",
+            "detailed_content": "Claude Microsoft 365 write tools turn on Dec 9 - DEV Community\nSkip to content\nPowered by Algolia\nLog in\nCreate account\nDEV Community\nAdd reaction\nLike\nUnicorn\nExploding Head\nRaised Hands\nFire\nJump to Comments\nSave\nBoost\nPick as gem\nCopy link\nCopied to Clipboard\nShare to X\nShare to LinkedIn\nShare to Facebook\nShare to Mastodon\nReport Abuse\nDatabasin News\nPosted on\nDec 11\n\u2022\nOriginally published at\ndatabasin.ai\nClaude Microsoft 365 write tools turn on Dec 9\n# ai\n# claude\n# microsoft\n# news\nHome\n/\nNews and insights\nClaude Microsoft 365 write tools turn on Dec 9\nAnthropic began enabling Claude Microsoft 365 write tools by default on December 9, 2026, alongside Claude Explore and Purview label blocking. We audited Anthropic's Help Center, Compliance API, and cloud BAA terms to map all 35 write tools, every Purview and HIPAA exclusion, and your Entra controls.\nDatabasin \u00b7 December 10, 2026\nClaude M365 Dec 9 audit Dec 10, 2026 Write tools 35 total \u00b7 11 lifted Default flip log 0 Activity events Purview block Enterprise \u00b7 No HIPAA Teams & Cal Not label-checked Team Explore ON \u00b7 All artifacts Connector BAA Excluded\nAudited from Anthropic Help Center, Compliance API, and cloud BAA docs.\nWhat we found\nin short\n35 tools Microsoft 365 connector write tools across Outlook, Calendar, OneDrive, SharePoint, and Teams; 11 lose per-use confirmation limits on Dec 9\n0 events Compliance API Activity Feed entries logged when Anthropic flips a default setting (unless an admin saves a change)\n49% Organizations reporting an AI data exposure incident in Box's June 2026 enterprise survey; only 23% govern data and AI in one framework\nUnblocked M365 write tools flip to\nAlways ask\nstarting December 9.\nFor Team and Enterprise orgs that first added the connector before November 9, 2026, default-off write",
+            "content_source": "web_page"
+          },
+          {
+            "source": "Dev.to",
+            "title": "Node.js Email Bounce Complaints: Polling Event Lists for Safe Support Suppression",
+            "url": "https://dev.to/ferdinandblake3517/nodejs-email-bounce-complaints-polling-event-lists-for-safe-support-suppression-2907",
+            "description": "For Node.js email bounce complaint handling, a polling job can keep invalid support recipients out of the next transactional send. It gives you an auditable suppression decision, with a delay you can measure and accept. A 15-minute review window is acceptable for many support notifications; it is a ",
+            "detailed_content": "Node.js Email Bounce Complaints: Polling Event Lists for Safe Support Suppression - DEV Community\nSkip to content\nPowered by Algolia\nLog in\nCreate account\nDEV Community\nAdd reaction\nLike\nUnicorn\nExploding Head\nRaised Hands\nFire\nJump to Comments\nSave\nBoost\nPick as gem\nCopy link\nCopied to Clipboard\nShare to X\nShare to LinkedIn\nShare to Facebook\nShare to Mastodon\nReport Abuse\nFerdinandBlake3517\nPosted on\nDec 11\nNode.js Email Bounce Complaints: Polling Event Lists for Safe Support Suppression\n# emaildeliverability\n# customersupport\n# suppression\n# backend\nFor Node.js email bounce complaint handling, a polling job can keep invalid support recipients out of the next transactional send. It gives you an auditable suppression decision, with a delay you can measure and accept. A 15-minute review window is acceptable for many support notifications; it is a poor fit for a reputation incident that must stop immediately.\nShort answer: pay for the retention decision, not another sender\nModel the bill as three terms: messages sent, engineering time spent maintaining the integration, and the downstream cost of repeatedly sending to addresses that should have been suppressed. The third term is usually the one teams forget. A poller that records the last event it processed, checks the message status before retrying, and writes hard-bounce or complaint recipients to your own suppression table can reduce that repeat-send exposure without introducing a webhook service.\nInfrai is a reasonable first trial for this narrow loop: its REST contract lets you swap the backend behind the event cursor and suppression decision, while its public discovery pages describe the available email operations. The recommendation is for teams that value a replaceable adapter and already have a scheduler; a webhoo",
+            "content_source": "web_page"
+          },
+          {
+            "source": "Dev.to",
+            "title": "DKIM Verification Failures in Logistics Email Integration \u2014 Selector Custody Explained",
+            "url": "https://dev.to/kasimirberg5341/dkim-verification-failures-in-logistics-email-integration-selector-custody-explained-1ea9",
+            "description": "Short answer: resolving DKIM verification failures while integrating email is usually a custody problem before it is a sending problem. For a logistics password-reset message that expires after 10 minutes, identify the exact d= domain and s= selector in the failing signature, read the corresponding ",
+            "detailed_content": "DKIM Verification Failures in Logistics Email Integration \u2014 Selector Custody Explained - DEV Community\nSkip to content\nPowered by Algolia\nLog in\nCreate account\nDEV Community\nAdd reaction\nLike\nUnicorn\nExploding Head\nRaised Hands\nFire\nJump to Comments\nSave\nBoost\nPick as gem\nCopy link\nCopied to Clipboard\nShare to X\nShare to LinkedIn\nShare to Facebook\nShare to Mastodon\nReport Abuse\nKasimirBerg5341\nPosted on\nDec 11\nDKIM Verification Failures in Logistics Email Integration \u2014 Selector Custody Explained\n# emaildeliverability\n# dkim\n# dns\n# logistics\nShort answer: resolving DKIM verification failures while integrating email is usually a custody problem before it is a sending problem. For a logistics password-reset message that expires after 10 minutes, identify the exact\nd=\ndomain and\ns=\nselector in the failing signature, read the corresponding TXT record from public DNS, and compare the published key with the signer that built the message. Keep the reset template and its signing configuration under one clearly named owner; a valid key attached to the wrong template is still an outage for the recipient.\nWhat does the recipient actually verify?\nDKIM signs selected message headers and a body hash. The receiver takes the selector ( s ) and signing domain ( d ) from the\nDKIM-Signature\nheader, then looks up a TXT record at\n<selector>._domainkey.<domain> . RFC 6376 defines that lookup and the signature validation steps. The visible From address is a separate concern: DMARC can require alignment between the From domain and the authenticated signing domain. SPF may pass while DKIM fails, because SPF authenticates the SMTP envelope path rather than the message signature.\nThat distinction matters in a reset flow. A queue can retry a message after a key rotation, and a template renderer ca",
+            "content_source": "web_page"
+          }
+        ]
+      }
+    },
+    "verify": {
+      "status": "done",
+      "output": {
+        "vetted_candidates": [
+          {
+            "source": "GitHub",
+            "title": "ponytail",
+            "full_name": "DietrichGebert/ponytail",
+            "url": "https://github.com/DietrichGebert/ponytail",
+            "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+            "stars": 209060,
+            "forks": 12174,
+            "language": "JavaScript",
+            "detailed_content": "<p align=\"center\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"assets/logo-dark.png\">\n    <img src=\"assets/logo.png\" width=\"220\" alt=\"Ponytail, the lazy senior dev\">\n  </picture>\n</p>\n\n<h1 align=\"center\">Ponytail</h1>\n\n<p align=\"center\">\n  <em>He says nothing. He writes one line. It works.</em>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://trendshift.io/repositories/50668?utm_source=repository-badge&amp;utm_medium=badge&amp;utm_campaign=badge-repository-50668\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"https://trendshift.io/api/badge/repositories/50668\" alt=\"DietrichGebert%2Fponytail | Trendshift\" width=\"250\" height=\"55\"/></a>\n</p>\n\n<p align=\"center\">\n  <img src=\"https://img.shields.io/github/stars/DietrichGebert/ponytail?style=flat-square&color=111111&label=stars\" alt=\"Stars\">\n  <img src=\"https://img.shields.io/github/v/release/DietrichGebert/ponytail?style=flat-square&color=111111&label=release\" alt=\"Release\">\n  <img src=\"https://img.shields.io/npm/v/@dietrichgebert/ponytail?style=flat-square&color=111111&label=npm\" alt=\"npm\">\n  <img src=\"https://img.shields.io/badge/works%20with-20%20agents-111111?style=flat-square\" alt=\"Works with 20 agents\">\n  <img src=\"https://img.shields.io/badge/license-MIT-111111?style=flat-square\" alt=\"MIT license\">\n</p>\n\n<p align=\"center\">\n  <a href=\"https://ponytail.dev/stories\"><img src=\"assets/stories-banner.png\" alt=\"Using Ponytail at work? Tell us your story\" width=\"760\"></a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://trendshift.io/repositories/50668\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"https://trendshift.io/api/badge/trendshift/repositories/50668/daily\" alt=\"DietrichGebert/ponytail | Trendshift\" width=\"250\" height=\"55\"/></a>\n  <a href=\"https://trendshift.io/repositories/50668\" target=\"_bl",
+            "content_source": "readme",
+            "verifier_status": "VALID",
+            "verifier_reason": "Matches description"
+          },
+          {
+            "source": "Hacker News",
+            "title": "OpenFace \u2013 a permanent archive for open-source AI models",
+            "url": "https://openface.co/",
+            "description": "OpenFace \u2013 a permanent archive for open-source AI models",
+            "detailed_content": "OpenFace \u2014 The Unstoppable Archive for Open-Source AI\nopenface .co\nExplore\nSwarm Health\n\u2014\nArchive\nRun a Node\nClone Catalog\nContribute Storage\nBEP-52 Merkle Verified \u00b7 P2P + WebSeed \u00b7 0 Central Storage\nThe permanent archive for open-source AI.\nOpen models and datasets archived across BitTorrent v2 swarms, direct HTTP WebSeeds, and drop-in\nHF_ENDPOINT\nmirrors.\nNot a company, commercial product, or HF rival \u2014 an MIT-licensed open archive nobody controls and anyone can mirror.\nSeed Storage\nSeed HF Cache\nInstall CLI\nPull & Seed\nHF Proxy\ndocker run -d --name openface-seeder --restart unless-stopped -v openface-data:/data -p 6881:6881/tcp -p 6881:6881/udp -e STORAGE_BUDGET=250GB ghcr.io/openface-ai/openface-seeder:latest\nCopy\nVerified Archives\n\u2014\nReal .torrent & SHA-256\nNoah's Ark Catalog\n\u2014\nLoading...\nLive Swarm Seeders\n\u2014\nLoading swarm...\nTier-0 Indexed Progress\n\u2014\n\u00d7\n/\nLoading catalog...\nReset filters\nAll\nVerified Ready\nNeeds Index\nAll Types\nModels\nDatasets\nAll Tiers\nTier 0 \u00b7 Noah's Ark\nTier 1 \u00b7 Ecosystem\nTier 2 \u00b7 On-Demand\nAll Licenses\nAll Health\nEndangered (<3)\nVulnerable (3\u20139)\nImmortal (10+)\nSort: Priority & Verified\nSort: Search Relevance\nSort: Largest First\nSort: Smallest First\nSort: Most Seeded\nSort: Recently Updated\nSort: Name (A\u2013Z)\nLoading OpenFace Catalog...\n\u2014\nPer page\n25\n50\n100\nSELF-HEALING STORAGE NETWORK\nSwarm Health & Volunteer Seeding\nVolunteer nodes continuously monitor which archived models have the fewest active copies and replicate them automatically within each operator's disk budget.\nStorage Pledge Planner\nPick how much spare storage you want to allocate. Your node immediately seeds verified archives that fit and automatically grows into upcoming Tier-0 releases up to your disk cap.\n50 GB\n100 GB\n500 GB\n2 TB\n20 TB (Full Ark)\nCustom Budget\nRegion\nglobal\nus-east",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "Matches description"
+          },
+          {
+            "source": "Dev.to",
+            "title": "Your Model Editor Is a Lossy View. Stop Using It as a Config Backup.",
+            "url": "https://dev.to/airs_6907/your-model-editor-is-a-lossy-view-stop-using-it-as-a-config-backup-39oo",
+            "description": "Your Model Editor Is a Lossy View. Stop Using It as a Config Backup.\n\n\nShort version: an admin editor renders state. It does not serialize your record. When a list is missing, the form shows you an empty array instead. Copy that view and you have quietly rewired a model's audience.\n\n\n  \n  \n  The one",
+            "detailed_content": "Your Model Editor Is a Lossy View. Stop Using It as a Config Backup. - DEV Community\nSkip to content\nPowered by Algolia\nLog in\nCreate account\nDEV Community\nAdd reaction\nLike\nUnicorn\nExploding Head\nRaised Hands\nFire\nJump to Comments\nSave\nBoost\nPick as gem\nCopy link\nCopied to Clipboard\nShare to X\nShare to LinkedIn\nShare to Facebook\nShare to Mastodon\nReport Abuse\nEmery Chen\nPosted on\nDec 11\nYour Model Editor Is a Lossy View. Stop Using It as a Config Backup.\n# ai\n# security\n# devops\n# opensource\nYour Model Editor Is a Lossy View. Stop Using It as a Config Backup.\nShort version:\nan admin editor renders state. It does not serialize your record. When a list is missing, the form shows you an empty array instead. Copy that view and you have quietly rewired a model's audience.\nThe one fact this argument rests on\nIn the model editor source, the audience mapping is explicit.\nauthorization.group_ids\nbecomes\ngroupIds .\nauthorization.user_ids\nbecomes\nmemberIds . A missing list is replaced with an empty array.\nenabled\nis read as a separate flag ( models-page.tsx, lines 319\u2013325 ).\nThat is read-time normalization. Those lines exist to build a form. They do not state who can call the model. Treat them as a projection, not as evidence of enforcement.\nWorked example: two records, one model name\nEverything below is\ninvented\nfor this walkthrough. Same model,\nassistant-large , in two environments.\nStaging record (hypothetical):\n{\n\"name\" :\n\"assistant-large\" ,\n\"enabled\" :\nfalse ,\n\"authorization\" :\n{\n\"group_ids\" :\n[ \"grp-ops\" ] ,\n\"user_ids\" :\n[ \"usr-lin\" ]\n}\n}\nProd record (hypothetical):\n{\n\"name\" :\n\"assistant-large\" ,\n\"enabled\" :\ntrue ,\n\"authorization\" :\n{\n\"group_ids\" :\n[ \"grp-ops\" ]\n}\n}\nDecision rule derived from the cited lines:\ngroupIds := authorization.group_ids , missing means\n[] .\nmemberId",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "Title matches"
+          },
+          {
+            "source": "Dev.to",
+            "title": "Minecraft server on a VPS: Paper, Java 25, systemd, RCON and safe backups",
+            "url": "https://dev.to/phantomvps/minecraft-server-on-a-vps-paper-java-25-systemd-rcon-and-safe-backups-3e7e",
+            "description": "A Minecraft server is a long-running Java process that cares about three things: single-thread CPU speed, enough RAM, and not being killed in the middle of a world save. This guide sets up Paper (a fast, plugin-compatible server) the way you would run any production service: its own user, systemd, a",
+            "detailed_content": "Minecraft server on a VPS: Paper, Java 25, systemd, RCON and safe backups - DEV Community\nSkip to content\nPowered by Algolia\nLog in\nCreate account\nDEV Community\nAdd reaction\nLike\nUnicorn\nExploding Head\nRaised Hands\nFire\nJump to Comments\nSave\nBoost\nPick as gem\nCopy link\nCopied to Clipboard\nShare to X\nShare to LinkedIn\nShare to Facebook\nShare to Mastodon\nReport Abuse\nPhantomVPS\nPosted on\nDec 11\nMinecraft server on a VPS: Paper, Java 25, systemd, RCON and safe backups\n# minecraft\n# linux\n# gamedev\n# selfhosted\nA Minecraft server is a long-running Java process that cares about three things: single-thread CPU speed, enough RAM, and not being killed in the middle of a world save. This guide sets up\nPaper\n(a fast, plugin-compatible server) the way you would run any production service: its own user, systemd, a clean stop through RCON, and backups that do not corrupt chunks.\n1. Size the server\nMinecraft's main game loop runs mostly on one thread, so per-core speed matters more than core count. Rough starting points for Paper:\nUse\nJava heap ( -Xmx )\nVPS RAM\nA few friends, vanilla-like\n2-3 GB\n4 GB\n10-20 players, some plugins\n4-6 GB\n8 GB\nLarger community, many plugins\n8-12 GB\n16 GB\nLeave at least 1-1.5 GB outside the heap for the JVM itself, the OS and backups. More heap is not always better: oversized heaps lead to longer garbage-collection pauses. View distance and simulation distance in\nserver.properties\naffect load far more than most plugins.\n2. Install the right Java\nEach Paper version declares its minimum Java version in the PaperMC API. At the time of writing, current releases (26.x) need\nJava 25 ; 1.21.x needed Java 21. Check for the version you plan to run:\nsudo apt update\n&&\nsudo apt install -y curl jq\ncurl -s -H\n\"User-Agent: my-mc-setup/1.0 (you@example.com)\"\n\\\nhttps://f",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "Matches opening"
+          },
+          {
+            "source": "Dev.to",
+            "title": "Claude Microsoft 365 write tools turn on Dec 9",
+            "url": "https://dev.to/databasin/claude-microsoft-365-write-tools-turn-on-dec-9-f6d",
+            "description": "Home / News and insights\n\nClaude Microsoft 365 write tools turn on Dec 9\n\nAnthropic began enabling Claude Microsoft 365 write tools by default on December 9, 2026, alongside Claude Explore and Purview label blocking. We audited Anthropic's Help Center, Compliance API, and cloud BAA terms to map all ",
+            "detailed_content": "Claude Microsoft 365 write tools turn on Dec 9 - DEV Community\nSkip to content\nPowered by Algolia\nLog in\nCreate account\nDEV Community\nAdd reaction\nLike\nUnicorn\nExploding Head\nRaised Hands\nFire\nJump to Comments\nSave\nBoost\nPick as gem\nCopy link\nCopied to Clipboard\nShare to X\nShare to LinkedIn\nShare to Facebook\nShare to Mastodon\nReport Abuse\nDatabasin News\nPosted on\nDec 11\n\u2022\nOriginally published at\ndatabasin.ai\nClaude Microsoft 365 write tools turn on Dec 9\n# ai\n# claude\n# microsoft\n# news\nHome\n/\nNews and insights\nClaude Microsoft 365 write tools turn on Dec 9\nAnthropic began enabling Claude Microsoft 365 write tools by default on December 9, 2026, alongside Claude Explore and Purview label blocking. We audited Anthropic's Help Center, Compliance API, and cloud BAA terms to map all 35 write tools, every Purview and HIPAA exclusion, and your Entra controls.\nDatabasin \u00b7 December 10, 2026\nClaude M365 Dec 9 audit Dec 10, 2026 Write tools 35 total \u00b7 11 lifted Default flip log 0 Activity events Purview block Enterprise \u00b7 No HIPAA Teams & Cal Not label-checked Team Explore ON \u00b7 All artifacts Connector BAA Excluded\nAudited from Anthropic Help Center, Compliance API, and cloud BAA docs.\nWhat we found\nin short\n35 tools Microsoft 365 connector write tools across Outlook, Calendar, OneDrive, SharePoint, and Teams; 11 lose per-use confirmation limits on Dec 9\n0 events Compliance API Activity Feed entries logged when Anthropic flips a default setting (unless an admin saves a change)\n49% Organizations reporting an AI data exposure incident in Box's June 2026 enterprise survey; only 23% govern data and AI in one framework\nUnblocked M365 write tools flip to\nAlways ask\nstarting December 9.\nFor Team and Enterprise orgs that first added the connector before November 9, 2026, default-off write",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "Matches opening"
+          },
+          {
+            "source": "Dev.to",
+            "title": "Node.js Email Bounce Complaints: Polling Event Lists for Safe Support Suppression",
+            "url": "https://dev.to/ferdinandblake3517/nodejs-email-bounce-complaints-polling-event-lists-for-safe-support-suppression-2907",
+            "description": "For Node.js email bounce complaint handling, a polling job can keep invalid support recipients out of the next transactional send. It gives you an auditable suppression decision, with a delay you can measure and accept. A 15-minute review window is acceptable for many support notifications; it is a ",
+            "detailed_content": "Node.js Email Bounce Complaints: Polling Event Lists for Safe Support Suppression - DEV Community\nSkip to content\nPowered by Algolia\nLog in\nCreate account\nDEV Community\nAdd reaction\nLike\nUnicorn\nExploding Head\nRaised Hands\nFire\nJump to Comments\nSave\nBoost\nPick as gem\nCopy link\nCopied to Clipboard\nShare to X\nShare to LinkedIn\nShare to Facebook\nShare to Mastodon\nReport Abuse\nFerdinandBlake3517\nPosted on\nDec 11\nNode.js Email Bounce Complaints: Polling Event Lists for Safe Support Suppression\n# emaildeliverability\n# customersupport\n# suppression\n# backend\nFor Node.js email bounce complaint handling, a polling job can keep invalid support recipients out of the next transactional send. It gives you an auditable suppression decision, with a delay you can measure and accept. A 15-minute review window is acceptable for many support notifications; it is a poor fit for a reputation incident that must stop immediately.\nShort answer: pay for the retention decision, not another sender\nModel the bill as three terms: messages sent, engineering time spent maintaining the integration, and the downstream cost of repeatedly sending to addresses that should have been suppressed. The third term is usually the one teams forget. A poller that records the last event it processed, checks the message status before retrying, and writes hard-bounce or complaint recipients to your own suppression table can reduce that repeat-send exposure without introducing a webhook service.\nInfrai is a reasonable first trial for this narrow loop: its REST contract lets you swap the backend behind the event cursor and suppression decision, while its public discovery pages describe the available email operations. The recommendation is for teams that value a replaceable adapter and already have a scheduler; a webhoo",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "Matches opening"
+          },
+          {
+            "source": "Dev.to",
+            "title": "DKIM Verification Failures in Logistics Email Integration \u2014 Selector Custody Explained",
+            "url": "https://dev.to/kasimirberg5341/dkim-verification-failures-in-logistics-email-integration-selector-custody-explained-1ea9",
+            "description": "Short answer: resolving DKIM verification failures while integrating email is usually a custody problem before it is a sending problem. For a logistics password-reset message that expires after 10 minutes, identify the exact d= domain and s= selector in the failing signature, read the corresponding ",
+            "detailed_content": "DKIM Verification Failures in Logistics Email Integration \u2014 Selector Custody Explained - DEV Community\nSkip to content\nPowered by Algolia\nLog in\nCreate account\nDEV Community\nAdd reaction\nLike\nUnicorn\nExploding Head\nRaised Hands\nFire\nJump to Comments\nSave\nBoost\nPick as gem\nCopy link\nCopied to Clipboard\nShare to X\nShare to LinkedIn\nShare to Facebook\nShare to Mastodon\nReport Abuse\nKasimirBerg5341\nPosted on\nDec 11\nDKIM Verification Failures in Logistics Email Integration \u2014 Selector Custody Explained\n# emaildeliverability\n# dkim\n# dns\n# logistics\nShort answer: resolving DKIM verification failures while integrating email is usually a custody problem before it is a sending problem. For a logistics password-reset message that expires after 10 minutes, identify the exact\nd=\ndomain and\ns=\nselector in the failing signature, read the corresponding TXT record from public DNS, and compare the published key with the signer that built the message. Keep the reset template and its signing configuration under one clearly named owner; a valid key attached to the wrong template is still an outage for the recipient.\nWhat does the recipient actually verify?\nDKIM signs selected message headers and a body hash. The receiver takes the selector ( s ) and signing domain ( d ) from the\nDKIM-Signature\nheader, then looks up a TXT record at\n<selector>._domainkey.<domain> . RFC 6376 defines that lookup and the signature validation steps. The visible From address is a separate concern: DMARC can require alignment between the From domain and the authenticated signing domain. SPF may pass while DKIM fails, because SPF authenticates the SMTP envelope path rather than the message signature.\nThat distinction matters in a reset flow. A queue can retry a message after a key rotation, and a template renderer ca",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "Matches opening"
+          }
+        ]
+      }
+    },
+    "analyze": {
+      "status": "done",
+      "output": {
+        "vetted_candidates": [
+          {
+            "source": "GitHub",
+            "title": "ponytail",
+            "full_name": "DietrichGebert/ponytail",
+            "url": "https://github.com/DietrichGebert/ponytail",
+            "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+            "stars": 209060,
+            "forks": 12174,
+            "language": "JavaScript",
+            "detailed_content": "<p align=\"center\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"assets/logo-dark.png\">\n    <img src=\"assets/logo.png\" width=\"220\" alt=\"Ponytail, the lazy senior dev\">\n  </picture>\n</p>\n\n<h1 align=\"center\">Ponytail</h1>\n\n<p align=\"center\">\n  <em>He says nothing. He writes one line. It works.</em>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://trendshift.io/repositories/50668?utm_source=repository-badge&amp;utm_medium=badge&amp;utm_campaign=badge-repository-50668\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"https://trendshift.io/api/badge/repositories/50668\" alt=\"DietrichGebert%2Fponytail | Trendshift\" width=\"250\" height=\"55\"/></a>\n</p>\n\n<p align=\"center\">\n  <img src=\"https://img.shields.io/github/stars/DietrichGebert/ponytail?style=flat-square&color=111111&label=stars\" alt=\"Stars\">\n  <img src=\"https://img.shields.io/github/v/release/DietrichGebert/ponytail?style=flat-square&color=111111&label=release\" alt=\"Release\">\n  <img src=\"https://img.shields.io/npm/v/@dietrichgebert/ponytail?style=flat-square&color=111111&label=npm\" alt=\"npm\">\n  <img src=\"https://img.shields.io/badge/works%20with-20%20agents-111111?style=flat-square\" alt=\"Works with 20 agents\">\n  <img src=\"https://img.shields.io/badge/license-MIT-111111?style=flat-square\" alt=\"MIT license\">\n</p>\n\n<p align=\"center\">\n  <a href=\"https://ponytail.dev/stories\"><img src=\"assets/stories-banner.png\" alt=\"Using Ponytail at work? Tell us your story\" width=\"760\"></a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://trendshift.io/repositories/50668\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"https://trendshift.io/api/badge/trendshift/repositories/50668/daily\" alt=\"DietrichGebert/ponytail | Trendshift\" width=\"250\" height=\"55\"/></a>\n  <a href=\"https://trendshift.io/repositories/50668\" target=\"_bl",
+            "content_source": "readme",
+            "verifier_status": "VALID",
+            "verifier_reason": "Matches description",
+            "why_it_matters": "Ponytail promises to generate a single line of production\u2011ready code by mimicking a senior dev who never writes anything himself, cutting down on boilerplate and iteration time.",
+            "who_cares": "AI\u2011assisted coding tool builders and developers who want rapid prototyping without hand\u2011crafting boilerplate.",
+            "verdict": "WATCH"
+          },
+          {
+            "source": "Hacker News",
+            "title": "OpenFace \u2013 a permanent archive for open-source AI models",
+            "url": "https://openface.co/",
+            "description": "OpenFace \u2013 a permanent archive for open-source AI models",
+            "detailed_content": "OpenFace \u2014 The Unstoppable Archive for Open-Source AI\nopenface .co\nExplore\nSwarm Health\n\u2014\nArchive\nRun a Node\nClone Catalog\nContribute Storage\nBEP-52 Merkle Verified \u00b7 P2P + WebSeed \u00b7 0 Central Storage\nThe permanent archive for open-source AI.\nOpen models and datasets archived across BitTorrent v2 swarms, direct HTTP WebSeeds, and drop-in\nHF_ENDPOINT\nmirrors.\nNot a company, commercial product, or HF rival \u2014 an MIT-licensed open archive nobody controls and anyone can mirror.\nSeed Storage\nSeed HF Cache\nInstall CLI\nPull & Seed\nHF Proxy\ndocker run -d --name openface-seeder --restart unless-stopped -v openface-data:/data -p 6881:6881/tcp -p 6881:6881/udp -e STORAGE_BUDGET=250GB ghcr.io/openface-ai/openface-seeder:latest\nCopy\nVerified Archives\n\u2014\nReal .torrent & SHA-256\nNoah's Ark Catalog\n\u2014\nLoading...\nLive Swarm Seeders\n\u2014\nLoading swarm...\nTier-0 Indexed Progress\n\u2014\n\u00d7\n/\nLoading catalog...\nReset filters\nAll\nVerified Ready\nNeeds Index\nAll Types\nModels\nDatasets\nAll Tiers\nTier 0 \u00b7 Noah's Ark\nTier 1 \u00b7 Ecosystem\nTier 2 \u00b7 On-Demand\nAll Licenses\nAll Health\nEndangered (<3)\nVulnerable (3\u20139)\nImmortal (10+)\nSort: Priority & Verified\nSort: Search Relevance\nSort: Largest First\nSort: Smallest First\nSort: Most Seeded\nSort: Recently Updated\nSort: Name (A\u2013Z)\nLoading OpenFace Catalog...\n\u2014\nPer page\n25\n50\n100\nSELF-HEALING STORAGE NETWORK\nSwarm Health & Volunteer Seeding\nVolunteer nodes continuously monitor which archived models have the fewest active copies and replicate them automatically within each operator's disk budget.\nStorage Pledge Planner\nPick how much spare storage you want to allocate. Your node immediately seeds verified archives that fit and automatically grows into upcoming Tier-0 releases up to your disk cap.\n50 GB\n100 GB\n500 GB\n2 TB\n20 TB (Full Ark)\nCustom Budget\nRegion\nglobal\nus-east",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "Matches description",
+            "why_it_matters": "OpenFace creates a decentralized, BitTorrent\u2011backed archive for open\u2011source models, guaranteeing availability even if central registries go down and lowering hosting costs.",
+            "who_cares": "Machine\u2011learning engineers, data\u2011science platform teams, and infra engineers responsible for model storage and distribution.",
+            "verdict": "INTEGRATE"
+          },
+          {
+            "source": "Dev.to",
+            "title": "Your Model Editor Is a Lossy View. Stop Using It as a Config Backup.",
+            "url": "https://dev.to/airs_6907/your-model-editor-is-a-lossy-view-stop-using-it-as-a-config-backup-39oo",
+            "description": "Your Model Editor Is a Lossy View. Stop Using It as a Config Backup.\n\n\nShort version: an admin editor renders state. It does not serialize your record. When a list is missing, the form shows you an empty array instead. Copy that view and you have quietly rewired a model's audience.\n\n\n  \n  \n  The one",
+            "detailed_content": "Your Model Editor Is a Lossy View. Stop Using It as a Config Backup. - DEV Community\nSkip to content\nPowered by Algolia\nLog in\nCreate account\nDEV Community\nAdd reaction\nLike\nUnicorn\nExploding Head\nRaised Hands\nFire\nJump to Comments\nSave\nBoost\nPick as gem\nCopy link\nCopied to Clipboard\nShare to X\nShare to LinkedIn\nShare to Facebook\nShare to Mastodon\nReport Abuse\nEmery Chen\nPosted on\nDec 11\nYour Model Editor Is a Lossy View. Stop Using It as a Config Backup.\n# ai\n# security\n# devops\n# opensource\nYour Model Editor Is a Lossy View. Stop Using It as a Config Backup.\nShort version:\nan admin editor renders state. It does not serialize your record. When a list is missing, the form shows you an empty array instead. Copy that view and you have quietly rewired a model's audience.\nThe one fact this argument rests on\nIn the model editor source, the audience mapping is explicit.\nauthorization.group_ids\nbecomes\ngroupIds .\nauthorization.user_ids\nbecomes\nmemberIds . A missing list is replaced with an empty array.\nenabled\nis read as a separate flag ( models-page.tsx, lines 319\u2013325 ).\nThat is read-time normalization. Those lines exist to build a form. They do not state who can call the model. Treat them as a projection, not as evidence of enforcement.\nWorked example: two records, one model name\nEverything below is\ninvented\nfor this walkthrough. Same model,\nassistant-large , in two environments.\nStaging record (hypothetical):\n{\n\"name\" :\n\"assistant-large\" ,\n\"enabled\" :\nfalse ,\n\"authorization\" :\n{\n\"group_ids\" :\n[ \"grp-ops\" ] ,\n\"user_ids\" :\n[ \"usr-lin\" ]\n}\n}\nProd record (hypothetical):\n{\n\"name\" :\n\"assistant-large\" ,\n\"enabled\" :\ntrue ,\n\"authorization\" :\n{\n\"group_ids\" :\n[ \"grp-ops\" ]\n}\n}\nDecision rule derived from the cited lines:\ngroupIds := authorization.group_ids , missing means\n[] .\nmemberId",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "Title matches",
+            "why_it_matters": "The article shows that UI\u2011based model editors are only projections of state; using them as a source of truth can silently corrupt configuration and security policies.",
+            "who_cares": "ML\u2011ops engineers, platform engineers, and anyone who manages model deployment pipelines.",
+            "verdict": "READ"
+          },
+          {
+            "source": "Dev.to",
+            "title": "Minecraft server on a VPS: Paper, Java 25, systemd, RCON and safe backups",
+            "url": "https://dev.to/phantomvps/minecraft-server-on-a-vps-paper-java-25-systemd-rcon-and-safe-backups-3e7e",
+            "description": "A Minecraft server is a long-running Java process that cares about three things: single-thread CPU speed, enough RAM, and not being killed in the middle of a world save. This guide sets up Paper (a fast, plugin-compatible server) the way you would run any production service: its own user, systemd, a",
+            "detailed_content": "Minecraft server on a VPS: Paper, Java 25, systemd, RCON and safe backups - DEV Community\nSkip to content\nPowered by Algolia\nLog in\nCreate account\nDEV Community\nAdd reaction\nLike\nUnicorn\nExploding Head\nRaised Hands\nFire\nJump to Comments\nSave\nBoost\nPick as gem\nCopy link\nCopied to Clipboard\nShare to X\nShare to LinkedIn\nShare to Facebook\nShare to Mastodon\nReport Abuse\nPhantomVPS\nPosted on\nDec 11\nMinecraft server on a VPS: Paper, Java 25, systemd, RCON and safe backups\n# minecraft\n# linux\n# gamedev\n# selfhosted\nA Minecraft server is a long-running Java process that cares about three things: single-thread CPU speed, enough RAM, and not being killed in the middle of a world save. This guide sets up\nPaper\n(a fast, plugin-compatible server) the way you would run any production service: its own user, systemd, a clean stop through RCON, and backups that do not corrupt chunks.\n1. Size the server\nMinecraft's main game loop runs mostly on one thread, so per-core speed matters more than core count. Rough starting points for Paper:\nUse\nJava heap ( -Xmx )\nVPS RAM\nA few friends, vanilla-like\n2-3 GB\n4 GB\n10-20 players, some plugins\n4-6 GB\n8 GB\nLarger community, many plugins\n8-12 GB\n16 GB\nLeave at least 1-1.5 GB outside the heap for the JVM itself, the OS and backups. More heap is not always better: oversized heaps lead to longer garbage-collection pauses. View distance and simulation distance in\nserver.properties\naffect load far more than most plugins.\n2. Install the right Java\nEach Paper version declares its minimum Java version in the PaperMC API. At the time of writing, current releases (26.x) need\nJava 25 ; 1.21.x needed Java 21. Check for the version you plan to run:\nsudo apt update\n&&\nsudo apt install -y curl jq\ncurl -s -H\n\"User-Agent: my-mc-setup/1.0 (you@example.com)\"\n\\\nhttps://f",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "Matches opening",
+            "why_it_matters": "A step\u2011by\u2011step production\u2011grade setup for a Java\u2011based Minecraft server teaches best practices\u2014systemd service files, proper heap sizing, graceful shutdown, and safe backups\u2014that apply to any long\u2011running Java service.",
+            "who_cares": "Game developers, Java backend engineers, and sysadmins who run stateful services on VPS or cloud VMs.",
+            "verdict": "READ"
+          },
+          {
+            "source": "Dev.to",
+            "title": "Claude Microsoft 365 write tools turn on Dec 9",
+            "url": "https://dev.to/databasin/claude-microsoft-365-write-tools-turn-on-dec-9-f6d",
+            "description": "Home / News and insights\n\nClaude Microsoft 365 write tools turn on Dec 9\n\nAnthropic began enabling Claude Microsoft 365 write tools by default on December 9, 2026, alongside Claude Explore and Purview label blocking. We audited Anthropic's Help Center, Compliance API, and cloud BAA terms to map all ",
+            "detailed_content": "Claude Microsoft 365 write tools turn on Dec 9 - DEV Community\nSkip to content\nPowered by Algolia\nLog in\nCreate account\nDEV Community\nAdd reaction\nLike\nUnicorn\nExploding Head\nRaised Hands\nFire\nJump to Comments\nSave\nBoost\nPick as gem\nCopy link\nCopied to Clipboard\nShare to X\nShare to LinkedIn\nShare to Facebook\nShare to Mastodon\nReport Abuse\nDatabasin News\nPosted on\nDec 11\n\u2022\nOriginally published at\ndatabasin.ai\nClaude Microsoft 365 write tools turn on Dec 9\n# ai\n# claude\n# microsoft\n# news\nHome\n/\nNews and insights\nClaude Microsoft 365 write tools turn on Dec 9\nAnthropic began enabling Claude Microsoft 365 write tools by default on December 9, 2026, alongside Claude Explore and Purview label blocking. We audited Anthropic's Help Center, Compliance API, and cloud BAA terms to map all 35 write tools, every Purview and HIPAA exclusion, and your Entra controls.\nDatabasin \u00b7 December 10, 2026\nClaude M365 Dec 9 audit Dec 10, 2026 Write tools 35 total \u00b7 11 lifted Default flip log 0 Activity events Purview block Enterprise \u00b7 No HIPAA Teams & Cal Not label-checked Team Explore ON \u00b7 All artifacts Connector BAA Excluded\nAudited from Anthropic Help Center, Compliance API, and cloud BAA docs.\nWhat we found\nin short\n35 tools Microsoft 365 connector write tools across Outlook, Calendar, OneDrive, SharePoint, and Teams; 11 lose per-use confirmation limits on Dec 9\n0 events Compliance API Activity Feed entries logged when Anthropic flips a default setting (unless an admin saves a change)\n49% Organizations reporting an AI data exposure incident in Box's June 2026 enterprise survey; only 23% govern data and AI in one framework\nUnblocked M365 write tools flip to\nAlways ask\nstarting December 9.\nFor Team and Enterprise orgs that first added the connector before November 9, 2026, default-off write",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "Matches opening",
+            "why_it_matters": "Anthropic\u2019s Claude is now enabled to write directly into Microsoft\u202f365 apps, raising both productivity opportunities and compliance/security considerations for enterprise AI deployments.",
+            "who_cares": "Enterprise software engineers, security/compliance officers, and AI product teams integrating large\u2011language models with Office productivity suites.",
+            "verdict": "WATCH"
+          },
+          {
+            "source": "Dev.to",
+            "title": "Node.js Email Bounce Complaints: Polling Event Lists for Safe Support Suppression",
+            "url": "https://dev.to/ferdinandblake3517/nodejs-email-bounce-complaints-polling-event-lists-for-safe-support-suppression-2907",
+            "description": "For Node.js email bounce complaint handling, a polling job can keep invalid support recipients out of the next transactional send. It gives you an auditable suppression decision, with a delay you can measure and accept. A 15-minute review window is acceptable for many support notifications; it is a ",
+            "detailed_content": "Node.js Email Bounce Complaints: Polling Event Lists for Safe Support Suppression - DEV Community\nSkip to content\nPowered by Algolia\nLog in\nCreate account\nDEV Community\nAdd reaction\nLike\nUnicorn\nExploding Head\nRaised Hands\nFire\nJump to Comments\nSave\nBoost\nPick as gem\nCopy link\nCopied to Clipboard\nShare to X\nShare to LinkedIn\nShare to Facebook\nShare to Mastodon\nReport Abuse\nFerdinandBlake3517\nPosted on\nDec 11\nNode.js Email Bounce Complaints: Polling Event Lists for Safe Support Suppression\n# emaildeliverability\n# customersupport\n# suppression\n# backend\nFor Node.js email bounce complaint handling, a polling job can keep invalid support recipients out of the next transactional send. It gives you an auditable suppression decision, with a delay you can measure and accept. A 15-minute review window is acceptable for many support notifications; it is a poor fit for a reputation incident that must stop immediately.\nShort answer: pay for the retention decision, not another sender\nModel the bill as three terms: messages sent, engineering time spent maintaining the integration, and the downstream cost of repeatedly sending to addresses that should have been suppressed. The third term is usually the one teams forget. A poller that records the last event it processed, checks the message status before retrying, and writes hard-bounce or complaint recipients to your own suppression table can reduce that repeat-send exposure without introducing a webhook service.\nInfrai is a reasonable first trial for this narrow loop: its REST contract lets you swap the backend behind the event cursor and suppression decision, while its public discovery pages describe the available email operations. The recommendation is for teams that value a replaceable adapter and already have a scheduler; a webhoo",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "Matches opening",
+            "why_it_matters": "Polling the email provider\u2019s event list to build a local suppression table gives a deterministic, auditable way to stop sending to hard\u2011bounces and complaints without relying on fragile webhooks.",
+            "who_cares": "Node.js backend developers, email deliverability engineers, and anyone building transactional\u2011email pipelines.",
+            "verdict": "READ"
+          },
+          {
+            "source": "Dev.to",
+            "title": "DKIM Verification Failures in Logistics Email Integration \u2014 Selector Custody Explained",
+            "url": "https://dev.to/kasimirberg5341/dkim-verification-failures-in-logistics-email-integration-selector-custody-explained-1ea9",
+            "description": "Short answer: resolving DKIM verification failures while integrating email is usually a custody problem before it is a sending problem. For a logistics password-reset message that expires after 10 minutes, identify the exact d= domain and s= selector in the failing signature, read the corresponding ",
+            "detailed_content": "DKIM Verification Failures in Logistics Email Integration \u2014 Selector Custody Explained - DEV Community\nSkip to content\nPowered by Algolia\nLog in\nCreate account\nDEV Community\nAdd reaction\nLike\nUnicorn\nExploding Head\nRaised Hands\nFire\nJump to Comments\nSave\nBoost\nPick as gem\nCopy link\nCopied to Clipboard\nShare to X\nShare to LinkedIn\nShare to Facebook\nShare to Mastodon\nReport Abuse\nKasimirBerg5341\nPosted on\nDec 11\nDKIM Verification Failures in Logistics Email Integration \u2014 Selector Custody Explained\n# emaildeliverability\n# dkim\n# dns\n# logistics\nShort answer: resolving DKIM verification failures while integrating email is usually a custody problem before it is a sending problem. For a logistics password-reset message that expires after 10 minutes, identify the exact\nd=\ndomain and\ns=\nselector in the failing signature, read the corresponding TXT record from public DNS, and compare the published key with the signer that built the message. Keep the reset template and its signing configuration under one clearly named owner; a valid key attached to the wrong template is still an outage for the recipient.\nWhat does the recipient actually verify?\nDKIM signs selected message headers and a body hash. The receiver takes the selector ( s ) and signing domain ( d ) from the\nDKIM-Signature\nheader, then looks up a TXT record at\n<selector>._domainkey.<domain> . RFC 6376 defines that lookup and the signature validation steps. The visible From address is a separate concern: DMARC can require alignment between the From domain and the authenticated signing domain. SPF may pass while DKIM fails, because SPF authenticates the SMTP envelope path rather than the message signature.\nThat distinction matters in a reset flow. A queue can retry a message after a key rotation, and a template renderer ca",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "Matches opening",
+            "why_it_matters": "DKIM failures often stem from key\u2011ownership mismatches; the guide walks through selector\u2011based DNS lookups and proper key custody to keep critical transactional emails from being rejected.",
+            "who_cares": "DevOps, email infrastructure engineers, and developers integrating email\u2011based flows (e.g., password resets) into logistics or SaaS products.",
+            "verdict": "READ"
+          }
+        ]
+      }
+    },
+    "editor": {
+      "status": "done",
+      "output": {
+        "final_briefs": [
+          {
+            "category": "Cool Tool",
+            "title": "ponytail",
+            "description": "**Ponytail lets an AI agent generate a single line of production\u2011ready code by mimicking a senior dev who never writes anything himself.** The project advertises \u201cHe says nothing. He writes one line. It works.\u201d and claims to cut boilerplate and iteration time by producing code you never wrote. It works with 20 agents, is MIT\u2011licensed, and is published on npm as\u202f@dietrichgebert/ponytail.",
+            "why_it_matters": "Ponytail promises to generate a single line of production\u2011ready code by mimicking a senior dev who never writes anything himself, cutting down on boilerplate and iteration time.",
+            "who_cares": "AI\u2011assisted coding tool builders and developers who want rapid prototyping without hand\u2011crafting boilerplate.",
+            "verdict": "WATCH",
+            "source_url": "https://github.com/DietrichGebert/ponytail"
+          },
+          {
+            "category": "Ecosystem Update",
+            "title": "OpenFace \u2013 a permanent archive for open-source AI models",
+            "description": "**OpenFace provides a decentralized, BitTorrent\u2011backed archive that guarantees long\u2011term availability of open\u2011source AI models without a central host.** The service uses BitTorrent v2 swarms, HTTP WebSeeds, and optional HF_ENDPOINT mirrors, offering verified archives with real .torrent and SHA\u2011256 checksums. It includes a self\u2011healing storage network that automatically replicates scarce copies, and users can pledge storage ranging from 50\u202fGB to 20\u202fTB.",
+            "why_it_matters": "OpenFace creates a decentralized, BitTorrent\u2011backed archive for open\u2011source models, guaranteeing availability even if central registries go down and lowering hosting costs.",
+            "who_cares": "Machine\u2011learning engineers, data\u2011science platform teams, and infra engineers responsible for model storage and distribution.",
+            "verdict": "INTEGRATE",
+            "source_url": "https://openface.co/"
+          },
+          {
+            "category": "Career & Learning",
+            "title": "Your Model Editor Is a Lossy View. Stop Using It as a Config Backup.",
+            "description": "**Model editors in admin consoles only show a projection of the underlying record, so treating them as the source of truth can silently break your configuration.** The article explains that the editor renders state (e.g., missing lists become empty arrays) and performs read\u2011time normalization, which does not enforce actual authorization rules. Relying on this view can unintentionally rewire a model\u2019s audience.",
+            "why_it_matters": "The article shows that UI\u2011based model editors are only projections of state; using them as a source of truth can silently corrupt configuration and security policies.",
+            "who_cares": "ML\u2011ops engineers, platform engineers, and anyone who manages model deployment pipelines.",
+            "verdict": "READ",
+            "source_url": "https://dev.to/airs_6907/your-model-editor-is-a-lossy-view-stop-using-it-as-a-config-backup-39oo"
+          },
+          {
+            "category": "Tech Shift",
+            "title": "Claude Microsoft 365 write tools turn on Dec 9",
+            "description": "**Anthropic has turned on Claude\u2019s ability to write directly into Microsoft\u202f365 apps for all customers as of Dec\u202f9\u202f2026.** The rollout includes 35 write tools across Outlook, Calendar, OneDrive, SharePoint, and Teams, with 11 tools losing per\u2011use confirmation limits. The change raises both productivity possibilities and compliance/security considerations for enterprises integrating large\u2011language models with Office suites.",
+            "why_it_matters": "Anthropic\u2019s Claude is now enabled to write directly into Microsoft\u202f365 apps, raising both productivity opportunities and compliance/security considerations for enterprise AI deployments.",
+            "who_cares": "Enterprise software engineers, security/compliance officers, and AI product teams integrating large\u2011language models with Office productivity suites.",
+            "verdict": "WATCH",
+            "source_url": "https://dev.to/databasin/claude-microsoft-365-write-tools-turn-on-dec-9-f6d"
+          },
+          {
+            "category": "Watchlist",
+            "title": "Minecraft server on a VPS: Paper, Java 25, systemd, RCON and safe backups",
+            "description": "**Running a Minecraft server on a VPS can be treated like any production Java service with systemd, proper heap sizing, and safe backup routines.** The guide walks through sizing the server based on single\u2011thread CPU speed, installing the required Java version (e.g., Java\u202f25 for current Paper releases), creating a dedicated user, configuring a systemd service, using RCON for graceful shutdowns, and implementing backups that avoid corrupting world chunks.",
+            "why_it_matters": "A step\u2011by\u2011step production\u2011grade setup for a Java\u2011based Minecraft server teaches best practices\u2014systemd service files, proper heap sizing, graceful shutdown, and safe backups\u2014that apply to any long\u2011running Java service.",
+            "who_cares": "Game developers, Java backend engineers, and sysadmins who run stateful services on VPS or cloud VMs.",
+            "verdict": "READ",
+            "source_url": "https://dev.to/phantomvps/minecraft-server-on-a-vps-paper-java-25-systemd-rcon-and-safe-backups-3e7e"
+          }
+        ]
+      }
+    }
+  },
+  "rejected_urls": [],
+  "restarted": false,
+  "email": {
+    "status": "sent",
+    "attempts": 0,
+    "last_error": null
+  },
+  "attempts": []
+}
