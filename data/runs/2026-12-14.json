@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-14",
+  "timestamp": "2026-12-14T03:32:57.059109+00:00",
+  "git_sha": "d41148e2cc41d5136aed14b343a9730be8c4bb50",
+  "counts": {
+    "raw_signals": 56,
+    "after_dedup": 45,
+    "skeptic_passed": 10,
+    "researched": 10,
+    "verified": 8,
+    "analyzed": 8,
+    "final": 5
+  },
+  "content_sources": {
+    "https://github.com/Rover1218/PixelPerch": "readme",
+    "https://github.com/nimbra-mail/desktop": "readme",
+    "https://github.com/Ebony-Vinyl/dsh-our-free-model": "readme",
+    "https://nvd.nist.gov/vuln/detail/cve-2026-146431": "web_page",
+    "https://gravitylinux.org/blog/m4-release/": "web_page",
+    "https://darrelherbst.com/post/be-sure-to-clean-up-your-spf-records-when-moving-hosts/": "web_page",
+    "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/": "web_page",
+    "https://stass.github.io/webcadr/": "web_page",
+    "https://dev.to/powerhouseconsulting/hybrid-inference-economics-on-prem-vllm-vs-cloud-apis-4025": "web_page",
+    "https://dev.to/felvieira/how-to-pass-context-between-coding-agents-without-copying-chat-logs-2i12": "web_page"
+  },
+  "models_used": {
+    "openai/gpt-oss-120b": 3,
+    "qwen/qwen3.8-27b": 1
+  },
+  "llm_calls": 4,
+  "durations_seconds": {
+    "skeptic": 4.47,
+    "verifier": 3.33,
+    "analyst": 1.96,
+    "editor": 5.78
+  },
+  "hard_failures": [],
+  "warnings": [],
+  "final_briefs": [
+    {
+      "category": "Cool Tool",
+      "title": "PixelPerch",
+      "description": "**A tiny Rust\u2011written Dynamic Island and glass dock revamps Windows\u202f11 without the bloat.** PixelPerch sits at the top of the screen as a pill showing the time; hovering opens music, calendar, clipboard, notes, quick settings and more, and can replace the taskbar with a translucent dock. The whole app is a single ~2\u202fMB file, uses 15\u201140\u202fMB RAM, leaves no trace on the network and hides itself during games or fullscreen video.",
+      "why_it_matters": "Demonstrates the efficiency of Rust for lightweight, low\u2011latency desktop UIs that replace heavy native components without sacrificing performance.",
+      "who_cares": "Windows developers and systems engineers interested in high\u2011performance UI tooling.",
+      "verdict": "WATCH",
+      "source_url": "https://github.com/Rover1218/PixelPerch"
+    },
+    {
+      "category": "Ecosystem Update",
+      "title": "Gravity Linux for M4 Macs with Vulkan\u202f1.4",
+      "description": "**Gravity Linux now runs on Apple\u2011silicon M4 Macs with Vulkan\u202f1.4, bringing desktop Linux gaming to the Mac ecosystem.** The alpha release supports all M4 class devices and the new MacBook\u202fNeo, offering KDE, GNOME or Sway desktops, USB\u2011C external monitors and a revamped audio stack. Installation is a one\u2011liner curl script, though hardware features like fingerprint readers and Thunderbolt\u202f4 tunneling are still gated behind a developer\u2011mode flag.",
+      "why_it_matters": "Highlights the rapid maturation of Linux on Apple Silicon, including Vulkan\u202f1.4 support, which expands the viable hardware landscape for Linux\u2011based development and gaming.",
+      "who_cares": "Linux enthusiasts, Mac users seeking alternative OSes, and game developers targeting cross\u2011platform Linux.",
+      "verdict": "READ",
+      "source_url": "https://gravitylinux.org/blog/m4-release/"
+    },
+    {
+      "category": "Career & Learning",
+      "title": "Be sure to clean up your SPF records when moving hosts",
+      "description": "**Stale SPF records can turn a routine host migration into a spoofing nightmare.** The post shows how an old `include:_spf.example.com` left in a domain\u2019s SPF after moving from `example.com` to `newhost.com` let attackers send forged mail that passed SPF checks. The author urges teams to audit and clean up SPF entries whenever they change email\u2011sending hosts.",
+      "why_it_matters": "Identifies a critical security gap where stale SPF records enable domain spoofing, emphasizing the need for rigorous DNS hygiene during infrastructure migrations.",
+      "who_cares": "DevOps engineers, security teams, and IT administrators managing email infrastructure.",
+      "verdict": "READ",
+      "source_url": "https://darrelherbst.com/post/be-sure-to-clean-up-your-spf-records-when-moving-hosts/"
+    },
+    {
+      "category": "Tech Shift",
+      "title": "Hybrid Inference Economics: On\u2011Prem vLLM vs Cloud APIs",
+      "description": "**Split your LLM workload between on\u2011prem vLLM farms and cloud APIs to slash inference costs.** Using 2026 GPU rental prices and Gartner spending data, the article demonstrates that predictable, high\u2011volume inference is cheapest on a self\u2011hosted vLLM fleet, while bursty, frontier\u2011model or latency\u2011critical requests belong in the cloud. It provides a break\u2011even formula that platform teams can apply to their own workloads.",
+      "why_it_matters": "Offers a data\u2011driven framework for optimizing LLM inference costs by strategically splitting workloads between on\u2011prem vLLM and cloud APIs based on utilization and latency needs.",
+      "who_cares": "Platform engineers, AI architects, and CTOs managing LLM infrastructure costs.",
+      "verdict": "INTEGRATE",
+      "source_url": "https://dev.to/powerhouseconsulting/hybrid-inference-economics-on-prem-vllm-vs-cloud-apis-4025"
+    },
+    {
+      "category": "Watchlist",
+      "title": "MIT CADR Lisp Machine Emulator in the Browser",
+      "description": "**A full\u2011blown MIT CADR Lisp machine now runs in your browser thanks to WebAssembly.** The webcadr project emulates the original 16\u2011bit macro\u2011instruction set, boot PROM, microcode and disk images of System\u202f100/304, letting you type Lisp code, edit with Zmacs and use the historic window system\u2014all compiled to WASM and executed one micro\u2011instruction at a time.",
+      "why_it_matters": "Demonstrates the power of WebAssembly to run complex, historical microprogrammed architectures in the browser, offering insights into low\u2011level emulation and WASM capabilities.",
+      "who_cares": "Computer architecture students, retro\u2011computing enthusiasts, and WASM developers.",
+      "verdict": "READ",
+      "source_url": "https://stass.github.io/webcadr/"
+    }
+  ],
+  "status": "healthy"
+}

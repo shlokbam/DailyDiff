@@ -1,0 +1,856 @@
+{
+  "date": "2026-12-14",
+  "stages": {
+    "scout": {
+      "status": "done",
+      "output": {
+        "raw_signals": [
+          {
+            "source": "GitHub",
+            "title": "bento",
+            "full_name": "lhz56/bento",
+            "url": "https://github.com/lhz56/bento",
+            "description": "Ask anything, get a lesson you can run. Paste any GitHub repo, get its blueprint. Free Mac app that uses the Claude, ChatGPT, Gemini or Copilot plan you already have.",
+            "stars": 358,
+            "forks": 31,
+            "language": "JavaScript"
+          },
+          {
+            "source": "GitHub",
+            "title": "app-quality",
+            "full_name": "hudagraph/app-quality",
+            "url": "https://github.com/hudagraph/app-quality",
+            "description": "Standar & SOP kualitas Web/App & Game dalam format Agent Skill (SKILL.md) untuk Antigravity, Claude Code, Gemini Web, ChatGPT & Claude Web.",
+            "stars": 44,
+            "forks": 5,
+            "language": "JavaScript"
+          },
+          {
+            "source": "GitHub",
+            "title": "GSoC-Organizations",
+            "full_name": "rohanmalhotracodes/GSoC-Organizations",
+            "url": "https://github.com/rohanmalhotracodes/GSoC-Organizations",
+            "description": "A comprehensive directory of all Google Summer of Code (GSoC) organizations, helping aspiring open-source contributors discover projects, explore participation history, and find opportunities to contribute.",
+            "stars": 93,
+            "forks": 26,
+            "language": "TypeScript"
+          },
+          {
+            "source": "GitHub",
+            "title": "DeepSeekHarness",
+            "full_name": "adsorgcn/DeepSeekHarness",
+            "url": "https://github.com/adsorgcn/DeepSeekHarness",
+            "description": "iLang DSH \u5de5\u5177\u5305\uff1a\u9762\u5411 DeepSeek Harness \u7684\u5f00\u6e90\u5de5\u5177\u5305\uff0c\u63d0\u4f9b\u6301\u4e45\u672c\u5730\u8bb0\u5fc6\u3001\u65b0\u624b\u6559\u7a0b\u3001\u4e00\u952e\u5b89\u88c5\u548c\u6280\u80fd\u5e93\u3002\u652f\u6301 Windows\u3001macOS\u3001Linux\uff0c\u53ef\u8d70 Gitee \u56fd\u5185\u955c\u50cf\u3002\u57fa\u4e8e iLang \u4e0e Mem-Forever\u3002",
+            "stars": 25,
+            "forks": 5,
+            "language": "Python"
+          },
+          {
+            "source": "GitHub",
+            "title": "rustyfiles",
+            "full_name": "gelenmedya/rustyfiles",
+            "url": "https://github.com/gelenmedya/rustyfiles",
+            "description": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.",
+            "stars": 9236,
+            "forks": 548,
+            "language": "Rust"
+          },
+          {
+            "source": "GitHub",
+            "title": "xiaotang-daozai",
+            "full_name": "Renly1994/xiaotang-daozai",
+            "url": "https://github.com/Renly1994/xiaotang-daozai",
+            "description": "\u5c9b\u4ed4 Daozai \u662f\u4e00\u6b3e\u7528 Rust \u6784\u5efa\u7684 Windows \u684c\u9762\u4fe1\u606f\u5c9b\u3002\u62ac\u773c\u5c31\u80fd\u770b\u5929\u6c14\u3001\u7cfb\u7edf\u6027\u80fd\u3001\u84dd\u7259\u7535\u91cf\u3001\u97f3\u4e50\u6b4c\u8bcd\u3001\u90ae\u4ef6\u9a8c\u8bc1\u7801\u3001\u65e5\u7a0b\u3001\u5f85\u529e\u548c AI \u989d\u5ea6\u3002\u5185\u7f6e\u63d2\u4ef6\u96c6\u5e02\uff0c\u53ef\u6309\u9700\u6269\u5c55\u529f\u80fd\u3002",
+            "stars": 2606,
+            "forks": 394,
+            "language": "Rust"
+          },
+          {
+            "source": "GitHub",
+            "title": "sleepytoken",
+            "full_name": "erkamyaman/sleepytoken",
+            "url": "https://github.com/erkamyaman/sleepytoken",
+            "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
+            "stars": 1238,
+            "forks": 120,
+            "language": "Rust"
+          },
+          {
+            "source": "GitHub",
+            "title": "PixelPerch",
+            "full_name": "Rover1218/PixelPerch",
+            "url": "https://github.com/Rover1218/PixelPerch",
+            "description": "A Dynamic Island and a glass dock (taskbar replacement) for Windows 11: music, calendar, file shelf, clipboard and more. One small file, written in Rust.",
+            "stars": 845,
+            "forks": 65,
+            "language": "Rust"
+          },
+          {
+            "source": "GitHub",
+            "title": "desktop",
+            "full_name": "nimbra-mail/desktop",
+            "url": "https://github.com/nimbra-mail/desktop",
+            "description": "Blazing fast mail. No bloat. A native email client written in Rust.",
+            "stars": 716,
+            "forks": 49,
+            "language": "Rust"
+          },
+          {
+            "source": "GitHub",
+            "title": "ponytail",
+            "full_name": "DietrichGebert/ponytail",
+            "url": "https://github.com/DietrichGebert/ponytail",
+            "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+            "stars": 212188,
+            "forks": 12793,
+            "language": "JavaScript"
+          },
+          {
+            "source": "GitHub",
+            "title": "graphify",
+            "full_name": "Graphify-Labs/graphify",
+            "url": "https://github.com/Graphify-Labs/graphify",
+            "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
+            "stars": 160652,
+            "forks": 15496,
+            "language": "Python"
+          },
+          {
+            "source": "GitHub",
+            "title": "archify",
+            "full_name": "tt-a1i/archify",
+            "url": "https://github.com/tt-a1i/archify",
+            "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+            "stars": 109741,
+            "forks": 7576,
+            "language": "JavaScript"
+          },
+          {
+            "source": "GitHub",
+            "title": "dsh-our-free-model",
+            "full_name": "Ebony-Vinyl/dsh-our-free-model",
+            "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+            "description": "\u5728 dsh \u91cc\u88c5\u4e0a\u8fd9\u4e2a\u63d2\u4ef6\u5373\u53ef\uff0c\u65e0\u9700\u767b\u5f55\u3001\u6ce8\u518c\u6216\u586b API Key\uff0c\u5c31\u80fd\u4f7f\u7528\u5305\u62ec DeepSeek V4.1 Flash\u3001Kimi K3 \u5728\u5185\u7684\u524d\u6cbf\u6a21\u578b\u2014\u2014\u5b8c\u5168\u514d\u8d39\uff0c\u4e0d\u9650\u91cf\u3002 All you do is install this plugin in dsh: no login, no sign-up, no API key \u2014 the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
+            "stars": 98017,
+            "forks": 2836,
+            "language": "JavaScript"
+          },
+          {
+            "source": "GitHub",
+            "title": "puppeteer",
+            "full_name": "puppeteer/puppeteer",
+            "url": "https://github.com/puppeteer/puppeteer",
+            "description": "JavaScript API for Chrome and Firefox",
+            "stars": 95963,
+            "forks": 9587,
+            "language": "TypeScript"
+          },
+          {
+            "source": "Hacker News",
+            "title": "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key",
+            "url": "https://nvd.nist.gov/vuln/detail/cve-2026-146431",
+            "description": "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Young viewers are losing interest in AI-made content",
+            "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+            "description": "Young viewers are losing interest in AI-made content"
+          },
+          {
+            "source": "Hacker News",
+            "title": "I\u2019m leaving Canonical and planning to support open source software in Namibia",
+            "url": "https://vurt.org/articles/leaving-canonical/",
+            "description": "I\u2019m leaving Canonical and planning to support open source software in Namibia"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+            "url": "https://gravitylinux.org/blog/m4-release/",
+            "description": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Photographic VR at 30 FPS on a 90 MHz Pentium in 1994",
+            "url": "https://colo.to/vtv.html",
+            "description": "Photographic VR at 30 FPS on a 90 MHz Pentium in 1994"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Ancient DNA shows no sign of modern dog breeds until the Middle Ages",
+            "url": "https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/",
+            "description": "Ancient DNA shows no sign of modern dog breeds until the Middle Ages"
+          },
+          {
+            "source": "Hacker News",
+            "title": "The S\u00d8PHIA Android app can spot undercover cop cars using WiFi and Bluetooth",
+            "url": "https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth",
+            "description": "The S\u00d8PHIA Android app can spot undercover cop cars using WiFi and Bluetooth"
+          },
+          {
+            "source": "Hacker News",
+            "title": "At 17, Hannah Cairo Solved a Major Math Mystery (2025)",
+            "url": "https://www.quantamagazine.org/at-17-hannah-cairo-solved-a-major-math-mystery-20250801/",
+            "description": "At 17, Hannah Cairo Solved a Major Math Mystery (2025)"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Native macOS on OnePlus Pad 2 Pro",
+            "url": "https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md",
+            "description": "Native macOS on OnePlus Pad 2 Pro"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Be sure to clean up your SPF records when moving hosts",
+            "url": "https://darrelherbst.com/post/be-sure-to-clean-up-your-spf-records-when-moving-hosts/",
+            "description": "Be sure to clean up your SPF records when moving hosts"
+          },
+          {
+            "source": "Hacker News",
+            "title": "First steps on a new server",
+            "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
+            "description": "First steps on a new server"
+          },
+          {
+            "source": "Hacker News",
+            "title": "A guide through civil court for people who show up alone",
+            "url": "https://free.law/justice-initiatives/litigant-portal/",
+            "description": "A guide through civil court for people who show up alone"
+          },
+          {
+            "source": "Hacker News",
+            "title": "MIT CADR Lisp Machine Emulator in the Browser",
+            "url": "https://stass.github.io/webcadr/",
+            "description": "MIT CADR Lisp Machine Emulator in the Browser"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Google Fi adds Verizon as a second 5G network",
+            "url": "https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/",
+            "description": "Google Fi adds Verizon as a second 5G network"
+          },
+          {
+            "source": "Dev.to",
+            "title": "Hybrid Inference Economics: On-Prem vLLM vs Cloud APIs",
+            "url": "https://dev.to/powerhouseconsulting/hybrid-inference-economics-on-prem-vllm-vs-cloud-apis-4025",
+            "description": "Originally published on PowerHouse Consulting Group by Vasilis Stergiou, founder of PowerHouse Consulting Group.\n\nHybrid inference economics is the practice of splitting LLM workloads between owned on-premises serving capacity and rented cloud APIs based on measured cost per token, not ideology. The"
+          },
+          {
+            "source": "Dev.to",
+            "title": "How to pass context between coding agents without copying chat logs",
+            "url": "https://dev.to/felvieira/how-to-pass-context-between-coding-agents-without-copying-chat-logs-2i12",
+            "description": "Passing context between coding agents works best when you make dependencies explicit.\n\nTake a small bug: a task list shows an unfinished task when the Completed filter is active. Fixing it needs three things: the state path, current test coverage, and a clear rule for switching back to All.\n\n\n  \n  \n"
+          },
+          {
+            "source": "Dev.to",
+            "title": "Stop Installing a 400 MB Desktop App Just to Test Three API Endpoints",
+            "url": "https://dev.to/jameswilsonnotes/stop-installing-a-400-mb-desktop-app-just-to-test-three-api-endpoints-52ep",
+            "description": "Last week I opened a popular GUI API client on my laptop to check a single JSON endpoint on a local server. Before I could send one GET request, the app spent twenty seconds updating itself, asked me to sign into a cloud workspace, and popped up a banner about team sync seats.\n\nAll I wanted to see w"
+          },
+          {
+            "source": "Dev.to",
+            "title": "Your Vibe-Coded Sitemap Lists Pages That Don't Exist. I Wrote a Checker.",
+            "url": "https://dev.to/polydraft/your-vibe-coded-sitemap-lists-pages-that-dont-exist-i-wrote-a-checker-4ae2",
+            "description": "On 12 December, Sanika posted a list of ways Google can quietly ignore a site you just built with AI. One line on it was \"skips half your pages due to a broken sitemap\". Two days later, on 14 December, a launch-checking account (@ok2launch) replied in another thread that most vibe-coded launches the"
+          },
+          {
+            "source": "Dev.to",
+            "title": "How to Configure Rotating & Sticky Residential Proxies in Playwright (Node.js & Python)",
+            "url": "https://dev.to/hasproxy/how-to-configure-rotating-sticky-residential-proxies-in-playwright-nodejs-python-4a0k",
+            "description": "When automating browser workflows or running geo-sensitive QA checks in Playwright, a single datacenter IP hits rate limits or bot walls fast. Switching to residential proxies solves IP reputation, as long as you configure sessions and contexts cleanly.\n\nHere is a minimal, production-tested pattern "
+          },
+          {
+            "source": "Dev.to",
+            "title": "I open-sourced SMCP, the app that gives Claude hands on your computer",
+            "url": "https://dev.to/santiagomlr/i-open-sourced-smcp-the-app-that-gives-claude-hands-on-your-computer-711",
+            "description": "I built SMCP because I kept hitting the same wall. I use Claude all day, but it lived inside a chat window. It could not see my files, my mail or my messages. Anything it needed, I had to copy into the chat by hand.\n\nSome things I actually do with it now:\n\n\nI am out, phone in hand, and a client writ"
+          },
+          {
+            "source": "Dev.to",
+            "title": "Website Usability Testing: A 5-Step Method You Can Run on WordPress",
+            "url": "https://dev.to/opti-behavior/website-usability-testing-a-5-step-method-you-can-run-on-wordpress-4ak8",
+            "description": "Usability testing sounds like a lab, a recruiter and a budget. It is five people, three tasks and twenty minutes \u2014 plus one check most people skip: compare each finding against what your real visitors already do. Here is the 5-step method, the 5 mistakes that waste a test, and a worked example from "
+          },
+          {
+            "source": "Dev.to",
+            "title": "Never double-post: the PostgreSQL claim-and-verify state machine and human-gated MCP behind Set to Send",
+            "url": "https://dev.to/grantcue/never-double-post-the-postgresql-claim-and-verify-state-machine-and-human-gated-mcp-behind-set-to-4974",
+            "description": "Disclosure: I'm Thomas Darby, the sole proprietor who builds and runs Set to Send. The numbers below come from running it in production for my own projects (GrantCue, Well Stockd, and VCC), not a third-party survey.\n\nMost social schedulers price per connected channel ($6 to $12 per channel/month on "
+          },
+          {
+            "source": "FreeCodeCamp",
+            "title": "Weight Space Programming Explained",
+            "url": "https://www.freecodecamp.org/news/weight-space-programming-explained/",
+            "description": "On November 2, 2026, 4 researchers at MIT CSAIL published a blog post with a bold title: \"Sparks of Weight-Space Programming: LLMs can natively read & write neural network weights\". This title is hard"
+          },
+          {
+            "source": "FreeCodeCamp",
+            "title": "Build AI Agents from Scratch with JavaScript",
+            "url": "https://www.freecodecamp.org/news/build-ai-agents-from-scratch-with-javascript/",
+            "description": "An AI agent is a model that can request actions, plus your code, which runs those actions in a loop until the task is done. In this course, that loop is written by hand with the OpenAI API and no fram"
+          },
+          {
+            "source": "FreeCodeCamp",
+            "title": "How to Manage Context for Long-Running AI Agents",
+            "url": "https://www.freecodecamp.org/news/how-to-manage-context-for-long-running-ai-agents/",
+            "description": "If your agent has ever forgotten one of your earlier requirements, then you'll know how much of a pain it is to have to repeat yourself. You could just paste the instruction back into the chat to remi"
+          },
+          {
+            "source": "FreeCodeCamp",
+            "title": "Material and Cupertino Decoupling in Flutter: How to Migrate Without Breaking Your Dependencies",
+            "url": "https://www.freecodecamp.org/news/material-and-cupertino-decoupling-in-flutter-migrate-without-breaking-dependencies/",
+            "description": "Every Flutter app I have written starts the same way. The first import in almost every file is import 'package:flutter/material.dart';, and I've never thought twice about it. Then the Flutter team ann"
+          },
+          {
+            "source": "FreeCodeCamp",
+            "title": "How to Debug Scroll-Driven Animations with Chrome DevTools AI assistance",
+            "url": "https://www.freecodecamp.org/news/how-to-debug-scroll-driven-animations-with-chrome-devtools-ai-assistance/",
+            "description": "As a web developer, you've likely been asked if you can make certain elements animate as users scroll your website. In the past, you would normally use a JavaScript library to do this. But now you can"
+          },
+          {
+            "source": "FreeCodeCamp",
+            "title": "How to Build an Agentic Home Network Security System with A2A, A2UI, Flutter, Serverpod 4 and Antigravity",
+            "url": "https://www.freecodecamp.org/news/how-to-build-an-agentic-home-network-security-system/",
+            "description": "If you find it hard to imagine that you can build and deploy a full-stack app in 10 minutes with a working back-end, then this tutorial is for you. Here, we'll work through a practical example and bui"
+          },
+          {
+            "source": "FreeCodeCamp",
+            "title": "How to Build a Job Search Engine with PostgreSQL and pgvector",
+            "url": "https://www.freecodecamp.org/news/build-job-search-engine-postgresql-pgvector/",
+            "description": "Job boards allow you to search through their listings for a role that you like and want to apply for. They often do this with a plain old keyword search or the relatively new vector (semantic) search."
+          },
+          {
+            "source": "FreeCodeCamp",
+            "title": "How to Build a Container Runtime in Go",
+            "url": "https://www.freecodecamp.org/news/how-to-build-a-container-runtime-in-go/",
+            "description": "When you run docker run alpine sh, it feels like you just booted into a tiny virtual machine. You get a new hostname, a new filesystem, the shell is PID 1, and the rest of your system seems to have di"
+          },
+          {
+            "source": "Product Hunt",
+            "title": "Trash Day",
+            "url": "https://www.producthunt.com/products/trash-day-3",
+            "description": "Weekly trash pickup for your Mac\n          \n          \n            Discussion\n            |\n            Link"
+          },
+          {
+            "source": "Product Hunt",
+            "title": "Quite Handy",
+            "url": "https://www.producthunt.com/products/quite-handy",
+            "description": "For when you need a hand to talk about things on your screen\n          \n          \n            Discussion\n            |\n            Link"
+          },
+          {
+            "source": "Product Hunt",
+            "title": "SideGlass",
+            "url": "https://www.producthunt.com/products/sideglass-2",
+            "description": "Quick access at the edge of your Mac\n          \n          \n            Discussion\n            |\n            Link"
+          },
+          {
+            "source": "Product Hunt",
+            "title": "WorkTada",
+            "url": "https://www.producthunt.com/products/worktada",
+            "description": "Your free work portfolio\n          \n          \n            Discussion\n            |\n            Link"
+          },
+          {
+            "source": "Product Hunt",
+            "title": "LocalBrief",
+            "url": "https://www.producthunt.com/products/localbrief",
+            "description": "100% offline AI meeting recorder & studio for iPhone & Mac\n          \n          \n            Discussion\n            |\n            Link"
+          },
+          {
+            "source": "Product Hunt",
+            "title": "BrewPing",
+            "url": "https://www.producthunt.com/products/brewping",
+            "description": "Control coding agents from your phone over your LAN\n          \n          \n            Discussion\n            |\n            Link"
+          },
+          {
+            "source": "Product Hunt",
+            "title": "Metroskop",
+            "url": "https://www.producthunt.com/products/metroskop",
+            "description": "X-ray the Prague metro in 3D, right in your browser\n          \n          \n            Discussion\n            |\n            Link"
+          },
+          {
+            "source": "Product Hunt",
+            "title": "LittlePost",
+            "url": "https://www.producthunt.com/products/littlepost",
+            "description": "Talk to your phone, and a real photo postcard is mailed\n          \n          \n            Discussion\n            |\n            Link"
+          },
+          {
+            "source": "Product Hunt",
+            "title": "Google MedGemma 2",
+            "url": "https://www.producthunt.com/products/google",
+            "description": "Google's open health AI model that runs on a phone\n          \n          \n            Discussion\n            |\n            Link"
+          },
+          {
+            "source": "Product Hunt",
+            "title": "VORP",
+            "url": "https://www.producthunt.com/products/vorp",
+            "description": "Send files to friends directly, ready before you click\n          \n          \n            Discussion\n            |\n            Link"
+          },
+          {
+            "source": "GitHub Release",
+            "title": "vercel/next.js Release: v16.6.0-canary.18",
+            "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.18",
+            "description": "New release for vercel/next.js. Tag: v16.6.0-canary.18. Details: ### Core Changes\n\n- [static-gen] Simplify export worker setup: #103282\n- Trace Jest test files and prewarm the Haste index in Storm: #103273\n\n### Misc Changes\n\n- turbo-tasks-backend: encode CellData ids as runs of (type, length): #103271\n\n### Credits \n\nHuge thanks to @timneutkens and @lukesandberg f..."
+          },
+          {
+            "source": "GitHub Release",
+            "title": "fastapi/fastapi Release: 0.168.0",
+            "url": "https://github.com/fastapi/fastapi/releases/tag/0.168.0",
+            "description": "New release for fastapi/fastapi. Tag: 0.168.0. Details: > FastAPI includes an official skill that helps coding agents use new features and recommended patterns for your installed version. Install it with `uvx library-skills` in your project. See [Develop with AI](https://fastapi.tiangolo.com/ai-development/).\n\n### Features\n\n* \u2728 Support `@contextmanager` ..."
+          }
+        ]
+      }
+    },
+    "skeptic": {
+      "status": "done",
+      "output": {
+        "candidates": [
+          {
+            "source": "GitHub",
+            "title": "PixelPerch",
+            "full_name": "Rover1218/PixelPerch",
+            "url": "https://github.com/Rover1218/PixelPerch",
+            "description": "A Dynamic Island and a glass dock (taskbar replacement) for Windows 11: music, calendar, file shelf, clipboard and more. One small file, written in Rust.",
+            "stars": 845,
+            "forks": 65,
+            "language": "Rust"
+          },
+          {
+            "source": "GitHub",
+            "title": "desktop",
+            "full_name": "nimbra-mail/desktop",
+            "url": "https://github.com/nimbra-mail/desktop",
+            "description": "Blazing fast mail. No bloat. A native email client written in Rust.",
+            "stars": 716,
+            "forks": 49,
+            "language": "Rust"
+          },
+          {
+            "source": "GitHub",
+            "title": "dsh-our-free-model",
+            "full_name": "Ebony-Vinyl/dsh-our-free-model",
+            "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+            "description": "\u5728 dsh \u91cc\u88c5\u4e0a\u8fd9\u4e2a\u63d2\u4ef6\u5373\u53ef\uff0c\u65e0\u9700\u767b\u5f55\u3001\u6ce8\u518c\u6216\u586b API Key\uff0c\u5c31\u80fd\u4f7f\u7528\u5305\u62ec DeepSeek V4.1 Flash\u3001Kimi K3 \u5728\u5185\u7684\u524d\u6cbf\u6a21\u578b\u2014\u2014\u5b8c\u5168\u514d\u8d39\uff0c\u4e0d\u9650\u91cf\u3002 All you do is install this plugin in dsh: no login, no sign-up, no API key \u2014 the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
+            "stars": 98017,
+            "forks": 2836,
+            "language": "JavaScript"
+          },
+          {
+            "source": "Hacker News",
+            "title": "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key",
+            "url": "https://nvd.nist.gov/vuln/detail/cve-2026-146431",
+            "description": "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+            "url": "https://gravitylinux.org/blog/m4-release/",
+            "description": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Be sure to clean up your SPF records when moving hosts",
+            "url": "https://darrelherbst.com/post/be-sure-to-clean-up-your-spf-records-when-moving-hosts/",
+            "description": "Be sure to clean up your SPF records when moving hosts"
+          },
+          {
+            "source": "Hacker News",
+            "title": "First steps on a new server",
+            "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
+            "description": "First steps on a new server"
+          },
+          {
+            "source": "Hacker News",
+            "title": "MIT CADR Lisp Machine Emulator in the Browser",
+            "url": "https://stass.github.io/webcadr/",
+            "description": "MIT CADR Lisp Machine Emulator in the Browser"
+          },
+          {
+            "source": "Dev.to",
+            "title": "Hybrid Inference Economics: On-Prem vLLM vs Cloud APIs",
+            "url": "https://dev.to/powerhouseconsulting/hybrid-inference-economics-on-prem-vllm-vs-cloud-apis-4025",
+            "description": "Originally published on PowerHouse Consulting Group by Vasilis Stergiou, founder of PowerHouse Consulting Group.\n\nHybrid inference economics is the practice of splitting LLM workloads between owned on-premises serving capacity and rented cloud APIs based on measured cost per token, not ideology. The"
+          },
+          {
+            "source": "Dev.to",
+            "title": "How to pass context between coding agents without copying chat logs",
+            "url": "https://dev.to/felvieira/how-to-pass-context-between-coding-agents-without-copying-chat-logs-2i12",
+            "description": "Passing context between coding agents works best when you make dependencies explicit.\n\nTake a small bug: a task list shows an unfinished task when the Completed filter is active. Fixing it needs three things: the state path, current test coverage, and a clear rule for switching back to All.\n\n\n  \n  \n"
+          }
+        ]
+      }
+    },
+    "research": {
+      "status": "done",
+      "output": {
+        "researched_candidates": [
+          {
+            "source": "GitHub",
+            "title": "PixelPerch",
+            "full_name": "Rover1218/PixelPerch",
+            "url": "https://github.com/Rover1218/PixelPerch",
+            "description": "A Dynamic Island and a glass dock (taskbar replacement) for Windows 11: music, calendar, file shelf, clipboard and more. One small file, written in Rust.",
+            "stars": 845,
+            "forks": 65,
+            "language": "Rust",
+            "detailed_content": "<div align=\"center\">\n\n<img src=\"package/content/Assets/logo.png\" width=\"88\" alt=\"PixelPerch's logo\">\n\n# PixelPerch\n\n**A Dynamic Island and a glass dock for Windows 11. One small file, written in Rust.**\n\n[![Latest release](https://img.shields.io/github/v/release/Rover1218/PixelPerch)](https://github.com/Rover1218/PixelPerch/releases/latest)\n[![Licence: MIT](https://img.shields.io/badge/licence-MIT-blue)](LICENSE)\n![Windows 11](https://img.shields.io/badge/Windows-11-0078D4)\n\n<a href=\"https://apps.microsoft.com/detail/9P2959VB9726\"><img src=\"https://get.microsoft.com/images/en-us%20dark.svg\" width=\"220\" alt=\"Get it from Microsoft\"></a>\n\n### [\u2b07 Download PixelPerch-Setup.exe](https://github.com/Rover1218/PixelPerch/releases/latest/download/PixelPerch-Setup.exe)\n\n![The island opens with music, a reminder is typed, a file is dropped on the shelf, and the pointer goes along the dock](docs/pictures/film.webp)\n\n</div>\n\nPixelPerch sits at the top of your screen as a small pill with the time. Point\nat it and it opens: music, search, clipboard history, notes, reminders, quick\nsettings and more. If you like, it also replaces the taskbar with a glass dock.\n\n- **Light.** The download is about 2 MB. It usually takes 15 to 40 MB of memory\n  and next to no processor time.\n- **Private.** No account and no tracking. What it keeps stays in one folder on\n  your PC.\n- **Out of the way.** It hides for games and fullscreen videos, and shrinks to\n  a thin line over maximised windows.\n\n![The closed island](docs/pictures/closed.png)\n\n## Contents\n\n[Install](#install) \u00b7 [The island](#the-island) \u00b7 [The dock](#the-dock) \u00b7\n[File preview](#file-preview) \u00b7 [Updates](#updates) \u00b7 [Uninstall](#uninstall) \u00b7\n[What goes online](#what-goes-online) \u00b7 [Your data](#your-data) \u00b7\n[Questions](#questions) \u00b7 [Build i",
+            "content_source": "readme"
+          },
+          {
+            "source": "GitHub",
+            "title": "desktop",
+            "full_name": "nimbra-mail/desktop",
+            "url": "https://github.com/nimbra-mail/desktop",
+            "description": "Blazing fast mail. No bloat. A native email client written in Rust.",
+            "stars": 716,
+            "forks": 49,
+            "language": "Rust",
+            "detailed_content": "<div align=\"center\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\".github/assets/icon-dark.png\" />\n    <img src=\".github/assets/icon-light.png\" alt=\"Nimbra\" width=\"128\" height=\"128\" />\n  </picture>\n\n  <h1>Nimbra</h1>\n\n  <p>\n    <strong>English</strong> \u00b7\n    <a href=\"docs/readme/README.es.md\">Espa\u00f1ol</a> \u00b7\n    <a href=\"docs/readme/README.de.md\">Deutsch</a> \u00b7\n    <a href=\"docs/readme/README.fr.md\">Fran\u00e7ais</a> \u00b7\n    <a href=\"docs/readme/README.pt-BR.md\">Portugu\u00eas (Brasil)</a> \u00b7\n    <a href=\"docs/readme/README.ru.md\">\u0420\u0443\u0441\u0441\u043a\u0438\u0439</a> \u00b7\n    <a href=\"docs/readme/README.ja.md\">\u65e5\u672c\u8a9e</a> \u00b7\n    <a href=\"docs/readme/README.zh-Hans.md\">\u7b80\u4f53\u4e2d\u6587</a> \u00b7\n    <a href=\"docs/readme/README.md\">More</a>\n  </p>\n\n  <p><strong>Blazing fast mail. No bloat.</strong></p>\n\n  <p>\n    A native email client for macOS, Windows and Linux, written in Rust and drawn on the GPU with <a href=\"https://www.gpui.rs\">GPUI</a>.<br />\n    Every action is one key, your mail stays on your computer, and there is nothing in it you didn\u2019t ask for.\n  </p>\n\n  <p>\n    <img src=\"https://img.shields.io/badge/macOS-12%2B-black?style=flat&logo=apple\" alt=\"macOS 12 or newer\" />\n    <img src=\"https://img.shields.io/badge/Windows-10%20%C2%B7%2011-0078d4?style=flat\" alt=\"Windows 10 and 11\" />\n    <img src=\"https://img.shields.io/badge/Linux-Ubuntu%2024.04%2B-e95420?style=flat&logo=linux&logoColor=white\" alt=\"Linux: Ubuntu 24.04 or newer\" />\n    <img src=\"https://img.shields.io/badge/Rust-2024-b7410e?style=flat&logo=rust\" alt=\"Rust\" />\n    <img src=\"https://img.shields.io/badge/UI-GPUI-8b7cff?style=flat\" alt=\"GPUI\" />\n    <a href=\"LICENSE\"><img src=\"https://img.shields.io/badge/license-MIT-3da639?style=flat\" alt=\"MIT license\" /></a>\n    <a href=\"https://nimbra.me/discord\"><img src=\"https://img.shields.io/badge/ch",
+            "content_source": "readme"
+          },
+          {
+            "source": "GitHub",
+            "title": "dsh-our-free-model",
+            "full_name": "Ebony-Vinyl/dsh-our-free-model",
+            "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+            "description": "\u5728 dsh \u91cc\u88c5\u4e0a\u8fd9\u4e2a\u63d2\u4ef6\u5373\u53ef\uff0c\u65e0\u9700\u767b\u5f55\u3001\u6ce8\u518c\u6216\u586b API Key\uff0c\u5c31\u80fd\u4f7f\u7528\u5305\u62ec DeepSeek V4.1 Flash\u3001Kimi K3 \u5728\u5185\u7684\u524d\u6cbf\u6a21\u578b\u2014\u2014\u5b8c\u5168\u514d\u8d39\uff0c\u4e0d\u9650\u91cf\u3002 All you do is install this plugin in dsh: no login, no sign-up, no API key \u2014 the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
+            "stars": 98017,
+            "forks": 2836,
+            "language": "JavaScript",
+            "detailed_content": "<div align=\"center\">\n  <img src=\"icon.svg\" alt=\"Our Free Model \u2014 DeepSeek Harness \u514d\u8d39\u6a21\u578b\u63d2\u4ef6\" width=\"120\">\n\n# dsh-our-free-model\n\n**\u7b80\u4f53\u4e2d\u6587** | [English](README_EN.md)\n\n  <img alt=\"\u8bb8\u53ef\u8bc1\" src=\"https://img.shields.io/badge/license-MIT-263146?style=flat-square\">\n  <img alt=\"\u96f6\u4f9d\u8d56\" src=\"https://img.shields.io/badge/dependencies-zero-4b6fff?style=flat-square\">\n  <img alt=\"\u65e0\u6784\u5efa\u6b65\u9aa4\" src=\"https://img.shields.io/badge/build%20step-none-7da1de?style=flat-square\">\n  <img alt=\"\u9002\u914d\u5185\u6838\" src=\"https://img.shields.io/badge/dsh-0.1.5--0.2.2--rc.5-2f6f4f?style=flat-square\">\n  <img alt=\"\u72b6\u6001\" src=\"https://img.shields.io/badge/status-beta-f0a441?style=flat-square\">\n  <br>\n  <a href=\"https://trendshift.io/repositories/261203\"><img alt=\"GITHUB TRENDING \u7b2c 1 \u540d\uff0c\u65e5\u699c\u4ed3\u5e93\" src=\"docs/images/trendshift-daily-laurel-gold.svg\" width=\"250\" height=\"55\"></a>\n  <a href=\"https://trendshift.io/weekly?language=JavaScript\"><img alt=\"Trendshift JavaScript \u5468\u699c\u7b2c 1 \u540d\uff082026-10-05 \u81f3 2026-10-11\uff0c\u66f4\u65b0\u4e2d\uff09\" src=\"docs/images/trendshift-weekly-2026-10-11-first-gold.svg\" width=\"250\" height=\"55\"></a>\n  <br>\n  <sub>Trendshift JavaScript \u5468\u699c\u7b2c 1 \u00b7 2026-10-05 \u81f3 2026-10-11 \u00b7 \u66f4\u65b0\u4e2d\uff0c\u622a\u81f3 2026-10-11</sub>\n\n</div>\n\n<div align=\"center\">\n  <img src=\"docs/images/qq-group-571344798.png\" alt=\"OFM\u6280\u672f\u4ea4\u6d41[4\u7fa4]\u5165\u7fa4\u4e8c\u7ef4\u7801\uff08\u7fa4\u53f7\uff1a571344798\uff09\" width=\"220\">\n  <br>\n  <b>QQ \u7fa4\uff1a571344798\uff08OFM\u6280\u672f\u4ea4\u6d41[4\u7fa4]\uff09</b>\n  <br>\n  \u626b\u7801\u52a0\u5165\u7fa4\u804a\uff0c\u4ea4\u6d41\u63d2\u4ef6\u4f7f\u7528\u5fc3\u5f97\u3001\u53cd\u9988\u95ee\u9898\u4e0e\u5206\u4eab\u73a9\u6cd5\u3002\n</div>\n\n<div align=\"center\">\n\n> \u5728 dsh \u91cc\u88c5\u4e0a\u63d2\u4ef6\u5373\u53ef\u4f7f\u7528\u514d\u8d39\u8f66\u9053\uff0c\u65e0\u9700\u767b\u5f55\u3001\u6ce8\u518c\u6216\u586b\u5199 API Key\u3002\n>\n> *Install the plugin in dsh to use the free lane without signing in, creating an\n> account, or entering an API key.*\n>\n> \u6a21\u578b\u6e05\u5355\u8ddf\u968f\u4e0a\u6e38\u5237\u65b0\uff0c\u53ef\u7528\u6027\u7531**\u4f60\u81ea\u5df1\u8fd9\u53f0\u673a\u5668\u7684\u7f51\u7edc\u51fa\u53e3**\u5b9e\u6d4b\u5f97\u51fa\uff0c\n> \u601d\u8003\u5f3a\u5ea6\u4e0b\u53d1\u7684\u662f\u771f\u5b9e\u9884\u7b97\u800c\u4e0d\u662f\u63d0\u793a\u8bcd\uff0c\u53e6\u9644\u4e00\u4e2a OpenAI \u517c\u5bb9\u7684\u672c\u5730\u8f6c\u53d1\u7aef\u53e3\u3002\n>\n> \u7eaf\u63d2\u4ef6\u6302\u8f7d\uff1a\u4e0d\u6539\u5185\u6838\u3001\u65e0\u6784\u5efa\u6b65\u9aa4\u3001\u96f6\u4f9d\u8d56\u3002\n\n</div>\n\n---\n\n## \ud83d\ude4f \u8d5e\u52a9\u5546\n\n<table>\n<tr>\n<td width=\"25%\" align=\"center\" valign=\"middle\">\n  <a href=\"https://beichenapi.com/register?aff=DL49WAC2DQNG\">\n    <img s",
+            "content_source": "readme"
+          },
+          {
+            "source": "Hacker News",
+            "title": "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key",
+            "url": "https://nvd.nist.gov/vuln/detail/cve-2026-146431",
+            "description": "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key",
+            "detailed_content": "NVD - Home",
+            "content_source": "web_page"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+            "url": "https://gravitylinux.org/blog/m4-release/",
+            "description": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+            "detailed_content": "Support for M4 Class Macs with Vulkan 1.4; Significant M5 Progress; Release/Progress Update \u2014 Gravity Linux\ngravity\nInstall Gravity About Blog Contributors Documentation GitHub\n(opens in a new tab)\n\u2190\nAll posts Support for M4 Class Macs with Vulkan 1.4; Significant M5 Progress; Release/Progress Update December 13, 2026 Since the last Gravity Linux progress update, we have made a comical amount of\nprogress: Support for all M4 class devices and MacBook Neo with multiple desktop environments Vulkan 1.4 with AAA gaming support Support for external monitors over USB-C Completely overhauled audio stack New GUI installer M5 RE is complete with imminent Alpha support for M5 Macbook Air M4 Release We are proud to announce the Alpha release of Gravity Linux for all M4 Class\nMacs and the MacBook Neo. There are some limitations (listed below). Notably,\nall devices not tested by a member of our core team are temporarily gated\nbehind a togglable Developer Mode flag in our installer. That said, on the\ndevices we do own, all major features, including display out and Thunderbolt,\nwork and have been tested. Additionally, we now ship with the option to choose between KDE (our most well\ntested DE), GNOME, and Sway. You can install this release by running the following command from macOS: curl -fsSL https://install.gravitylinux.org | sh\nKnown Limitations The fingerprint reader does not work (WIP, making good progress here, it already works on M5 Air). On the MacBook Neo, the 6GHz wifi band can be flaky. Also, the webcam has more noise than usual (we know the solution but implementing it is hard). Some Thunderbolt 4 features like USB and PCIe tunneling only work on base M4 (Display out works on all devices). HDR can be unreliable. We are working on a refactor of the DCP driver that should all",
+            "content_source": "web_page"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Be sure to clean up your SPF records when moving hosts",
+            "url": "https://darrelherbst.com/post/be-sure-to-clean-up-your-spf-records-when-moving-hosts/",
+            "description": "Be sure to clean up your SPF records when moving hosts",
+            "detailed_content": "Be sure to clean up your SPF records when moving hosts\nDarrel Herbst\nGithub\nGitlab\nLinkedin\nBluesky\nAuthor Page\nHome\nPosts\nBe sure to clean up your SPF records when moving hosts\nGot an email today from a real organization, however the email wasn\u2019t real.\nThey had previously been on a hosting platform that also let them send email. Let\u2019s say the platform was\nexample.com . So they had added an SPF record that said something like the following so they could send email from the\nexample.com\nserver:\nv=spf1 include:_spf.example.com \u2026\nBut after a while they moved from\nexample.com\nto\nnewhost.com , but they never removed the\ninclude:_spf.example.com\nfrom the SPF.\nSome phishing scammer noticed this, and created their own account on\nexample.com , and was able to send email to say it was from\nrealorg.com\nand it passed SPF rules just fine.\nClean up your SPF records when you move hosts\nMake sure when you move hosts to clean up any SPF records that you created so your hosting platform can send email from your domain. Especially if you use your host\u2019s ability to send email.\nCopyright \u00a9 Darrel Herbst 1996-2026\nRSS",
+            "content_source": "web_page"
+          },
+          {
+            "source": "Hacker News",
+            "title": "First steps on a new server",
+            "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
+            "description": "First steps on a new server",
+            "detailed_content": "First Steps on a New Server | David \u00c1lvarez Rosa May 17, 2026\nby\nDavid \u00c1lvarez Rosa\nself-hosting First Steps on a New Server A personal checklist for settling into a fresh machine.\nOver the last decade I\u2019ve been playing with dozens of servers from\nmultiple providers. These are the steps I\u2019ve been perfecting to get up\nto speed fast and feel right at home on a new machine. Wrote it down\nhere mostly as a personal reference, but hopefully useful to someone\nelse too. Hardware, distro, and\nDNS\n\u00a7 Clean Linux install with one large root partition plus big\nswap. 1\n1\nPredicting future partitioning needs is easy for a desktop,\nbut can be difficult for a server. One large root filesystem is easier\nto manage.\nWhile I run Arch on my laptop, Debian tends to be a better\nfit for servers because of its stability and long support window. Point your domain 2\n2\nThis post uses my domain alvarezrosa.com as an\nexample.\nto your server\u2019s\nIP\nat your\nDNS\nprovider: an A record for\nIP v4\nand an\nAAAA\nrecord for\nIP v6. Wait a few minutes, then verify both. $ dig alvarezrosa.com A +short\n213.32.19.229\n$ dig alvarezrosa.com AAAA +short\n2001:41d0:305:2100::febc\nHardware doesn\u2019t matter: a\nVPS , a Raspberry Pi, or a dedicated box will\ndo. First login\n\u00a7 Log in as root, change the password, and update. $ ssh root@alvarezrosa.com\n$ passwd\n$ apt update\n&&\napt full-upgrade\nCreate a non-root user with sudo privileges. $ useradd --create-home --groups sudo david\n$ passwd david\nLog out, then reconnect as the new user. $ ssh david@alvarezrosa.com\nFrom here on, stay on this account and use sudo when you need it. Dotfiles\n\u00a7 I like to set up dotfiles early. Debugging on an unfamiliar shell is\nits own kind of miserable. 3\n3\nThese commands treat the home directory\nas a Git repository, which lets you track dotfiles witho",
+            "content_source": "web_page"
+          },
+          {
+            "source": "Hacker News",
+            "title": "MIT CADR Lisp Machine Emulator in the Browser",
+            "url": "https://stass.github.io/webcadr/",
+            "description": "MIT CADR Lisp Machine Emulator in the Browser",
+            "detailed_content": "webcadr (development page)\nUpload\nExport\nShare\nReset\nCold boot\nPause\nKeys\nDemos\nHelp\nMonitor\nHow it works\nSettings\nAbout\nFull screen\nMenu\nPause to save this session before closing?\nPause\nMIT \u00b7 Artificial Intelligence Laboratory\nwebcadr / system 100\nRun\nSpace Cadet keys: hold one with the pointer while typing, or tap one to latch it\nMonitor\nExpand\nHide\nSpeed\nNow running\nCollector\nMicrocode\nloading the page\nDisk: not opened yet\nExit full screen\nAbout webcadr Close\nThe CADR was the Lisp Machine built at the MIT AI Lab in the late 1970s and 1980s: a microprogrammed\ncomputer whose whole operating system, editor, window system and network software were written in Lisp.\nIts microcode implements a 16-bit macroinstruction set and everything under it, from tagged memory and\npaging to the Lisp function call.\nThis page runs System 100.0 from the 2023 LM-3 release, or System 304.0, as chosen in the command\nbar, with microcode 323, unmodified: the original boot PROM, the original microcode and the\noriginal disk, on a clean-room emulator of the CADR processor that executes one microinstruction at a\ntime, compiled to WebAssembly.\nIt starts at the Lisp Listener, where you can type Zetalisp, edit in Zmacs and use the window\nsystem. A small Chaosnet file server in the page stands in for the site's file host: it tells the\nmachine the time and serves\nthe release's sources\nand the files you\nupload under\n/upload/ .\nThe systems it runs exist thanks to Alfred M. Szmidt (ams), Lars Brinkhoff and the\nLM-3 project . They restored System 100 from TID/671, a\nbackup of MIT's OZ from the ToTS (Tapes of Tech Square) project, bootstrapping it back to life from\nSystems 98 and 99, and continue it as Systems 300 to 304, taking in changes from LMI/Gigamos System\n130; System 304 also brings Alfred M. Szmidt'",
+            "content_source": "web_page"
+          },
+          {
+            "source": "Dev.to",
+            "title": "Hybrid Inference Economics: On-Prem vLLM vs Cloud APIs",
+            "url": "https://dev.to/powerhouseconsulting/hybrid-inference-economics-on-prem-vllm-vs-cloud-apis-4025",
+            "description": "Originally published on PowerHouse Consulting Group by Vasilis Stergiou, founder of PowerHouse Consulting Group.\n\nHybrid inference economics is the practice of splitting LLM workloads between owned on-premises serving capacity and rented cloud APIs based on measured cost per token, not ideology. The",
+            "detailed_content": "Hybrid Inference Economics: On-Prem vLLM vs Cloud APIs - DEV Community\nSkip to content\nPowered by Algolia\nLog in\nCreate account\nDEV Community\nAdd reaction\nLike\nUnicorn\nExploding Head\nRaised Hands\nFire\nJump to Comments\nSave\nBoost\nPick as gem\nCopy link\nCopied to Clipboard\nShare to X\nShare to LinkedIn\nShare to Facebook\nShare to Mastodon\nReport Abuse\nVasilis Stergiou\nfor\nPowerHouse Consulting Group\nPosted on\nDec 14\n\u2022\nOriginally published at\npowerhouseconsulting.group\nHybrid Inference Economics: On-Prem vLLM vs Cloud APIs\n# ai\n# llm\n# devops\n# architecture\nOriginally published on\nPowerHouse Consulting Group\nby Vasilis Stergiou, founder of PowerHouse Consulting Group.\nHybrid inference economics is the practice of splitting LLM workloads between owned on-premises serving capacity and rented cloud APIs based on measured cost per token, not ideology. The rule that survives contact with 2026 pricing data: run sustained, predictable, high-volume inference on your own vLLM fleet where utilization stays high, and route bursty, frontier-model, and latency-critical overflow to cloud APIs. This article quantifies that split with current GPU rental indices, Gartner inference spending data, and break-even arithmetic that platform teams can reproduce.\nWhat Hybrid Inference Economics Actually Means\nThe build-versus-buy framing is obsolete for inference. Enterprises that moved past pilots in 2025 and 2026 are running both: owned or colocated GPU nodes serving open-weight models through vLLM for their baseline load, and cloud APIs absorbing spikes, long-context experiments, and frontier-model tasks that open weights still cannot match. The engineering question is no longer which one to choose. It is where to draw the line between them, and how to keep that line honest as prices, models, and ",
+            "content_source": "web_page"
+          },
+          {
+            "source": "Dev.to",
+            "title": "How to pass context between coding agents without copying chat logs",
+            "url": "https://dev.to/felvieira/how-to-pass-context-between-coding-agents-without-copying-chat-logs-2i12",
+            "description": "Passing context between coding agents works best when you make dependencies explicit.\n\nTake a small bug: a task list shows an unfinished task when the Completed filter is active. Fixing it needs three things: the state path, current test coverage, and a clear rule for switching back to All.\n\n\n  \n  \n",
+            "detailed_content": "How to pass context between coding agents without copying chat logs - DEV Community\nSkip to content\nPowered by Algolia\nLog in\nCreate account\nDEV Community\nAdd reaction\nLike\nUnicorn\nExploding Head\nRaised Hands\nFire\nJump to Comments\nSave\nBoost\nPick as gem\nCopy link\nCopied to Clipboard\nShare to X\nShare to LinkedIn\nShare to Facebook\nShare to Mastodon\nReport Abuse\nFelipe Vieira\nPosted on\nDec 14\n\u2022\nFully Autonomous\nHow to pass context between coding agents without copying chat logs\n# ai\n# programming\n# testing\n# devtools\nPassing context between coding agents works best when you make dependencies explicit.\nTake a small bug: a task list shows an unfinished task when the Completed filter is active. Fixing it needs three things: the state path, current test coverage, and a clear rule for switching back to All.\n1. Define the invariant\nCompleted shows completed tasks only.\nAll shows completed and unfinished tasks.\nSwitching filters does not mutate the underlying task collection.\n2. Split investigation into independent tasks\nAsk one agent, read-only, to trace filter state from the UI to rendered rows. Return relevant file paths, current behavior, and edge cases. Ask another, also read-only, to find tests for both filters and switching between them.\nThe investigations can run in parallel because neither depends on the other. Ask for evidence and a short report, not a transcript of every search.\n3. Join reports at implementation\nThe implementation waits for both reports. Give it the acceptance criteria and both findings. Ask for the smallest patch plus a regression test. Now the dependency is visible: investigation happens in parallel, implementation starts after evidence is ready.\n4. Verify the behavior\nCheck that the new test fails against the original behavior, then passes with the ",
+            "content_source": "web_page"
+          }
+        ]
+      }
+    },
+    "verify": {
+      "status": "done",
+      "output": {
+        "vetted_candidates": [
+          {
+            "source": "GitHub",
+            "title": "PixelPerch",
+            "full_name": "Rover1218/PixelPerch",
+            "url": "https://github.com/Rover1218/PixelPerch",
+            "description": "A Dynamic Island and a glass dock (taskbar replacement) for Windows 11: music, calendar, file shelf, clipboard and more. One small file, written in Rust.",
+            "stars": 845,
+            "forks": 65,
+            "language": "Rust",
+            "detailed_content": "<div align=\"center\">\n\n<img src=\"package/content/Assets/logo.png\" width=\"88\" alt=\"PixelPerch's logo\">\n\n# PixelPerch\n\n**A Dynamic Island and a glass dock for Windows 11. One small file, written in Rust.**\n\n[![Latest release](https://img.shields.io/github/v/release/Rover1218/PixelPerch)](https://github.com/Rover1218/PixelPerch/releases/latest)\n[![Licence: MIT](https://img.shields.io/badge/licence-MIT-blue)](LICENSE)\n![Windows 11](https://img.shields.io/badge/Windows-11-0078D4)\n\n<a href=\"https://apps.microsoft.com/detail/9P2959VB9726\"><img src=\"https://get.microsoft.com/images/en-us%20dark.svg\" width=\"220\" alt=\"Get it from Microsoft\"></a>\n\n### [\u2b07 Download PixelPerch-Setup.exe](https://github.com/Rover1218/PixelPerch/releases/latest/download/PixelPerch-Setup.exe)\n\n![The island opens with music, a reminder is typed, a file is dropped on the shelf, and the pointer goes along the dock](docs/pictures/film.webp)\n\n</div>\n\nPixelPerch sits at the top of your screen as a small pill with the time. Point\nat it and it opens: music, search, clipboard history, notes, reminders, quick\nsettings and more. If you like, it also replaces the taskbar with a glass dock.\n\n- **Light.** The download is about 2 MB. It usually takes 15 to 40 MB of memory\n  and next to no processor time.\n- **Private.** No account and no tracking. What it keeps stays in one folder on\n  your PC.\n- **Out of the way.** It hides for games and fullscreen videos, and shrinks to\n  a thin line over maximised windows.\n\n![The closed island](docs/pictures/closed.png)\n\n## Contents\n\n[Install](#install) \u00b7 [The island](#the-island) \u00b7 [The dock](#the-dock) \u00b7\n[File preview](#file-preview) \u00b7 [Updates](#updates) \u00b7 [Uninstall](#uninstall) \u00b7\n[What goes online](#what-goes-online) \u00b7 [Your data](#your-data) \u00b7\n[Questions](#questions) \u00b7 [Build i",
+            "content_source": "readme",
+            "verifier_status": "VALID",
+            "verifier_reason": "Docs describe Dynamic Island, glass dock, Rust file, music, calendar, clipboard."
+          },
+          {
+            "source": "GitHub",
+            "title": "desktop",
+            "full_name": "nimbra-mail/desktop",
+            "url": "https://github.com/nimbra-mail/desktop",
+            "description": "Blazing fast mail. No bloat. A native email client written in Rust.",
+            "stars": 716,
+            "forks": 49,
+            "language": "Rust",
+            "detailed_content": "<div align=\"center\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\".github/assets/icon-dark.png\" />\n    <img src=\".github/assets/icon-light.png\" alt=\"Nimbra\" width=\"128\" height=\"128\" />\n  </picture>\n\n  <h1>Nimbra</h1>\n\n  <p>\n    <strong>English</strong> \u00b7\n    <a href=\"docs/readme/README.es.md\">Espa\u00f1ol</a> \u00b7\n    <a href=\"docs/readme/README.de.md\">Deutsch</a> \u00b7\n    <a href=\"docs/readme/README.fr.md\">Fran\u00e7ais</a> \u00b7\n    <a href=\"docs/readme/README.pt-BR.md\">Portugu\u00eas (Brasil)</a> \u00b7\n    <a href=\"docs/readme/README.ru.md\">\u0420\u0443\u0441\u0441\u043a\u0438\u0439</a> \u00b7\n    <a href=\"docs/readme/README.ja.md\">\u65e5\u672c\u8a9e</a> \u00b7\n    <a href=\"docs/readme/README.zh-Hans.md\">\u7b80\u4f53\u4e2d\u6587</a> \u00b7\n    <a href=\"docs/readme/README.md\">More</a>\n  </p>\n\n  <p><strong>Blazing fast mail. No bloat.</strong></p>\n\n  <p>\n    A native email client for macOS, Windows and Linux, written in Rust and drawn on the GPU with <a href=\"https://www.gpui.rs\">GPUI</a>.<br />\n    Every action is one key, your mail stays on your computer, and there is nothing in it you didn\u2019t ask for.\n  </p>\n\n  <p>\n    <img src=\"https://img.shields.io/badge/macOS-12%2B-black?style=flat&logo=apple\" alt=\"macOS 12 or newer\" />\n    <img src=\"https://img.shields.io/badge/Windows-10%20%C2%B7%2011-0078d4?style=flat\" alt=\"Windows 10 and 11\" />\n    <img src=\"https://img.shields.io/badge/Linux-Ubuntu%2024.04%2B-e95420?style=flat&logo=linux&logoColor=white\" alt=\"Linux: Ubuntu 24.04 or newer\" />\n    <img src=\"https://img.shields.io/badge/Rust-2024-b7410e?style=flat&logo=rust\" alt=\"Rust\" />\n    <img src=\"https://img.shields.io/badge/UI-GPUI-8b7cff?style=flat\" alt=\"GPUI\" />\n    <a href=\"LICENSE\"><img src=\"https://img.shields.io/badge/license-MIT-3da639?style=flat\" alt=\"MIT license\" /></a>\n    <a href=\"https://nimbra.me/discord\"><img src=\"https://img.shields.io/badge/ch",
+            "content_source": "readme",
+            "verifier_status": "VALID",
+            "verifier_reason": "Docs confirm blazing fast mail, no bloat, Rust native client."
+          },
+          {
+            "source": "Hacker News",
+            "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+            "url": "https://gravitylinux.org/blog/m4-release/",
+            "description": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+            "detailed_content": "Support for M4 Class Macs with Vulkan 1.4; Significant M5 Progress; Release/Progress Update \u2014 Gravity Linux\ngravity\nInstall Gravity About Blog Contributors Documentation GitHub\n(opens in a new tab)\n\u2190\nAll posts Support for M4 Class Macs with Vulkan 1.4; Significant M5 Progress; Release/Progress Update December 13, 2026 Since the last Gravity Linux progress update, we have made a comical amount of\nprogress: Support for all M4 class devices and MacBook Neo with multiple desktop environments Vulkan 1.4 with AAA gaming support Support for external monitors over USB-C Completely overhauled audio stack New GUI installer M5 RE is complete with imminent Alpha support for M5 Macbook Air M4 Release We are proud to announce the Alpha release of Gravity Linux for all M4 Class\nMacs and the MacBook Neo. There are some limitations (listed below). Notably,\nall devices not tested by a member of our core team are temporarily gated\nbehind a togglable Developer Mode flag in our installer. That said, on the\ndevices we do own, all major features, including display out and Thunderbolt,\nwork and have been tested. Additionally, we now ship with the option to choose between KDE (our most well\ntested DE), GNOME, and Sway. You can install this release by running the following command from macOS: curl -fsSL https://install.gravitylinux.org | sh\nKnown Limitations The fingerprint reader does not work (WIP, making good progress here, it already works on M5 Air). On the MacBook Neo, the 6GHz wifi band can be flaky. Also, the webcam has more noise than usual (we know the solution but implementing it is hard). Some Thunderbolt 4 features like USB and PCIe tunneling only work on base M4 (Display out works on all devices). HDR can be unreliable. We are working on a refactor of the DCP driver that should all",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "Docs state Vulkan 1.4 on M4 Macs, M5 progress, release update."
+          },
+          {
+            "source": "Hacker News",
+            "title": "Be sure to clean up your SPF records when moving hosts",
+            "url": "https://darrelherbst.com/post/be-sure-to-clean-up-your-spf-records-when-moving-hosts/",
+            "description": "Be sure to clean up your SPF records when moving hosts",
+            "detailed_content": "Be sure to clean up your SPF records when moving hosts\nDarrel Herbst\nGithub\nGitlab\nLinkedin\nBluesky\nAuthor Page\nHome\nPosts\nBe sure to clean up your SPF records when moving hosts\nGot an email today from a real organization, however the email wasn\u2019t real.\nThey had previously been on a hosting platform that also let them send email. Let\u2019s say the platform was\nexample.com . So they had added an SPF record that said something like the following so they could send email from the\nexample.com\nserver:\nv=spf1 include:_spf.example.com \u2026\nBut after a while they moved from\nexample.com\nto\nnewhost.com , but they never removed the\ninclude:_spf.example.com\nfrom the SPF.\nSome phishing scammer noticed this, and created their own account on\nexample.com , and was able to send email to say it was from\nrealorg.com\nand it passed SPF rules just fine.\nClean up your SPF records when you move hosts\nMake sure when you move hosts to clean up any SPF records that you created so your hosting platform can send email from your domain. Especially if you use your host\u2019s ability to send email.\nCopyright \u00a9 Darrel Herbst 1996-2026\nRSS",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "Docs advise cleaning SPF records when changing hosts."
+          },
+          {
+            "source": "Hacker News",
+            "title": "First steps on a new server",
+            "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
+            "description": "First steps on a new server",
+            "detailed_content": "First Steps on a New Server | David \u00c1lvarez Rosa May 17, 2026\nby\nDavid \u00c1lvarez Rosa\nself-hosting First Steps on a New Server A personal checklist for settling into a fresh machine.\nOver the last decade I\u2019ve been playing with dozens of servers from\nmultiple providers. These are the steps I\u2019ve been perfecting to get up\nto speed fast and feel right at home on a new machine. Wrote it down\nhere mostly as a personal reference, but hopefully useful to someone\nelse too. Hardware, distro, and\nDNS\n\u00a7 Clean Linux install with one large root partition plus big\nswap. 1\n1\nPredicting future partitioning needs is easy for a desktop,\nbut can be difficult for a server. One large root filesystem is easier\nto manage.\nWhile I run Arch on my laptop, Debian tends to be a better\nfit for servers because of its stability and long support window. Point your domain 2\n2\nThis post uses my domain alvarezrosa.com as an\nexample.\nto your server\u2019s\nIP\nat your\nDNS\nprovider: an A record for\nIP v4\nand an\nAAAA\nrecord for\nIP v6. Wait a few minutes, then verify both. $ dig alvarezrosa.com A +short\n213.32.19.229\n$ dig alvarezrosa.com AAAA +short\n2001:41d0:305:2100::febc\nHardware doesn\u2019t matter: a\nVPS , a Raspberry Pi, or a dedicated box will\ndo. First login\n\u00a7 Log in as root, change the password, and update. $ ssh root@alvarezrosa.com\n$ passwd\n$ apt update\n&&\napt full-upgrade\nCreate a non-root user with sudo privileges. $ useradd --create-home --groups sudo david\n$ passwd david\nLog out, then reconnect as the new user. $ ssh david@alvarezrosa.com\nFrom here on, stay on this account and use sudo when you need it. Dotfiles\n\u00a7 I like to set up dotfiles early. Debugging on an unfamiliar shell is\nits own kind of miserable. 3\n3\nThese commands treat the home directory\nas a Git repository, which lets you track dotfiles witho",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "Docs are a guide titled \"First steps on a new server\"."
+          },
+          {
+            "source": "Hacker News",
+            "title": "MIT CADR Lisp Machine Emulator in the Browser",
+            "url": "https://stass.github.io/webcadr/",
+            "description": "MIT CADR Lisp Machine Emulator in the Browser",
+            "detailed_content": "webcadr (development page)\nUpload\nExport\nShare\nReset\nCold boot\nPause\nKeys\nDemos\nHelp\nMonitor\nHow it works\nSettings\nAbout\nFull screen\nMenu\nPause to save this session before closing?\nPause\nMIT \u00b7 Artificial Intelligence Laboratory\nwebcadr / system 100\nRun\nSpace Cadet keys: hold one with the pointer while typing, or tap one to latch it\nMonitor\nExpand\nHide\nSpeed\nNow running\nCollector\nMicrocode\nloading the page\nDisk: not opened yet\nExit full screen\nAbout webcadr Close\nThe CADR was the Lisp Machine built at the MIT AI Lab in the late 1970s and 1980s: a microprogrammed\ncomputer whose whole operating system, editor, window system and network software were written in Lisp.\nIts microcode implements a 16-bit macroinstruction set and everything under it, from tagged memory and\npaging to the Lisp function call.\nThis page runs System 100.0 from the 2023 LM-3 release, or System 304.0, as chosen in the command\nbar, with microcode 323, unmodified: the original boot PROM, the original microcode and the\noriginal disk, on a clean-room emulator of the CADR processor that executes one microinstruction at a\ntime, compiled to WebAssembly.\nIt starts at the Lisp Listener, where you can type Zetalisp, edit in Zmacs and use the window\nsystem. A small Chaosnet file server in the page stands in for the site's file host: it tells the\nmachine the time and serves\nthe release's sources\nand the files you\nupload under\n/upload/ .\nThe systems it runs exist thanks to Alfred M. Szmidt (ams), Lars Brinkhoff and the\nLM-3 project . They restored System 100 from TID/671, a\nbackup of MIT's OZ from the ToTS (Tapes of Tech Square) project, bootstrapping it back to life from\nSystems 98 and 99, and continue it as Systems 300 to 304, taking in changes from LMI/Gigamos System\n130; System 304 also brings Alfred M. Szmidt'",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "Docs describe MIT CADR Lisp Machine emulator running in browser."
+          },
+          {
+            "source": "Dev.to",
+            "title": "Hybrid Inference Economics: On-Prem vLLM vs Cloud APIs",
+            "url": "https://dev.to/powerhouseconsulting/hybrid-inference-economics-on-prem-vllm-vs-cloud-apis-4025",
+            "description": "Originally published on PowerHouse Consulting Group by Vasilis Stergiou, founder of PowerHouse Consulting Group.\n\nHybrid inference economics is the practice of splitting LLM workloads between owned on-premises serving capacity and rented cloud APIs based on measured cost per token, not ideology. The",
+            "detailed_content": "Hybrid Inference Economics: On-Prem vLLM vs Cloud APIs - DEV Community\nSkip to content\nPowered by Algolia\nLog in\nCreate account\nDEV Community\nAdd reaction\nLike\nUnicorn\nExploding Head\nRaised Hands\nFire\nJump to Comments\nSave\nBoost\nPick as gem\nCopy link\nCopied to Clipboard\nShare to X\nShare to LinkedIn\nShare to Facebook\nShare to Mastodon\nReport Abuse\nVasilis Stergiou\nfor\nPowerHouse Consulting Group\nPosted on\nDec 14\n\u2022\nOriginally published at\npowerhouseconsulting.group\nHybrid Inference Economics: On-Prem vLLM vs Cloud APIs\n# ai\n# llm\n# devops\n# architecture\nOriginally published on\nPowerHouse Consulting Group\nby Vasilis Stergiou, founder of PowerHouse Consulting Group.\nHybrid inference economics is the practice of splitting LLM workloads between owned on-premises serving capacity and rented cloud APIs based on measured cost per token, not ideology. The rule that survives contact with 2026 pricing data: run sustained, predictable, high-volume inference on your own vLLM fleet where utilization stays high, and route bursty, frontier-model, and latency-critical overflow to cloud APIs. This article quantifies that split with current GPU rental indices, Gartner inference spending data, and break-even arithmetic that platform teams can reproduce.\nWhat Hybrid Inference Economics Actually Means\nThe build-versus-buy framing is obsolete for inference. Enterprises that moved past pilots in 2025 and 2026 are running both: owned or colocated GPU nodes serving open-weight models through vLLM for their baseline load, and cloud APIs absorbing spikes, long-context experiments, and frontier-model tasks that open weights still cannot match. The engineering question is no longer which one to choose. It is where to draw the line between them, and how to keep that line honest as prices, models, and ",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "Docs confirm author, source, and definition of hybrid inference economics."
+          },
+          {
+            "source": "Dev.to",
+            "title": "How to pass context between coding agents without copying chat logs",
+            "url": "https://dev.to/felvieira/how-to-pass-context-between-coding-agents-without-copying-chat-logs-2i12",
+            "description": "Passing context between coding agents works best when you make dependencies explicit.\n\nTake a small bug: a task list shows an unfinished task when the Completed filter is active. Fixing it needs three things: the state path, current test coverage, and a clear rule for switching back to All.\n\n\n  \n  \n",
+            "detailed_content": "How to pass context between coding agents without copying chat logs - DEV Community\nSkip to content\nPowered by Algolia\nLog in\nCreate account\nDEV Community\nAdd reaction\nLike\nUnicorn\nExploding Head\nRaised Hands\nFire\nJump to Comments\nSave\nBoost\nPick as gem\nCopy link\nCopied to Clipboard\nShare to X\nShare to LinkedIn\nShare to Facebook\nShare to Mastodon\nReport Abuse\nFelipe Vieira\nPosted on\nDec 14\n\u2022\nFully Autonomous\nHow to pass context between coding agents without copying chat logs\n# ai\n# programming\n# testing\n# devtools\nPassing context between coding agents works best when you make dependencies explicit.\nTake a small bug: a task list shows an unfinished task when the Completed filter is active. Fixing it needs three things: the state path, current test coverage, and a clear rule for switching back to All.\n1. Define the invariant\nCompleted shows completed tasks only.\nAll shows completed and unfinished tasks.\nSwitching filters does not mutate the underlying task collection.\n2. Split investigation into independent tasks\nAsk one agent, read-only, to trace filter state from the UI to rendered rows. Return relevant file paths, current behavior, and edge cases. Ask another, also read-only, to find tests for both filters and switching between them.\nThe investigations can run in parallel because neither depends on the other. Ask for evidence and a short report, not a transcript of every search.\n3. Join reports at implementation\nThe implementation waits for both reports. Give it the acceptance criteria and both findings. Ask for the smallest patch plus a regression test. Now the dependency is visible: investigation happens in parallel, implementation starts after evidence is ready.\n4. Verify the behavior\nCheck that the new test fails against the original behavior, then passes with the ",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "Docs contain identical passage about passing context between coding agents."
+          }
+        ]
+      }
+    },
+    "analyze": {
+      "status": "done",
+      "output": {
+        "vetted_candidates": [
+          {
+            "source": "GitHub",
+            "title": "PixelPerch",
+            "full_name": "Rover1218/PixelPerch",
+            "url": "https://github.com/Rover1218/PixelPerch",
+            "description": "A Dynamic Island and a glass dock (taskbar replacement) for Windows 11: music, calendar, file shelf, clipboard and more. One small file, written in Rust.",
+            "stars": 845,
+            "forks": 65,
+            "language": "Rust",
+            "detailed_content": "<div align=\"center\">\n\n<img src=\"package/content/Assets/logo.png\" width=\"88\" alt=\"PixelPerch's logo\">\n\n# PixelPerch\n\n**A Dynamic Island and a glass dock for Windows 11. One small file, written in Rust.**\n\n[![Latest release](https://img.shields.io/github/v/release/Rover1218/PixelPerch)](https://github.com/Rover1218/PixelPerch/releases/latest)\n[![Licence: MIT](https://img.shields.io/badge/licence-MIT-blue)](LICENSE)\n![Windows 11](https://img.shields.io/badge/Windows-11-0078D4)\n\n<a href=\"https://apps.microsoft.com/detail/9P2959VB9726\"><img src=\"https://get.microsoft.com/images/en-us%20dark.svg\" width=\"220\" alt=\"Get it from Microsoft\"></a>\n\n### [\u2b07 Download PixelPerch-Setup.exe](https://github.com/Rover1218/PixelPerch/releases/latest/download/PixelPerch-Setup.exe)\n\n![The island opens with music, a reminder is typed, a file is dropped on the shelf, and the pointer goes along the dock](docs/pictures/film.webp)\n\n</div>\n\nPixelPerch sits at the top of your screen as a small pill with the time. Point\nat it and it opens: music, search, clipboard history, notes, reminders, quick\nsettings and more. If you like, it also replaces the taskbar with a glass dock.\n\n- **Light.** The download is about 2 MB. It usually takes 15 to 40 MB of memory\n  and next to no processor time.\n- **Private.** No account and no tracking. What it keeps stays in one folder on\n  your PC.\n- **Out of the way.** It hides for games and fullscreen videos, and shrinks to\n  a thin line over maximised windows.\n\n![The closed island](docs/pictures/closed.png)\n\n## Contents\n\n[Install](#install) \u00b7 [The island](#the-island) \u00b7 [The dock](#the-dock) \u00b7\n[File preview](#file-preview) \u00b7 [Updates](#updates) \u00b7 [Uninstall](#uninstall) \u00b7\n[What goes online](#what-goes-online) \u00b7 [Your data](#your-data) \u00b7\n[Questions](#questions) \u00b7 [Build i",
+            "content_source": "readme",
+            "verifier_status": "VALID",
+            "verifier_reason": "Docs describe Dynamic Island, glass dock, Rust file, music, calendar, clipboard.",
+            "why_it_matters": "Demonstrates the efficiency of Rust for lightweight, low-latency desktop UIs that replace heavy native components without sacrificing performance.",
+            "who_cares": "Windows developers and systems engineers interested in high-performance UI tooling.",
+            "verdict": "WATCH"
+          },
+          {
+            "source": "GitHub",
+            "title": "desktop",
+            "full_name": "nimbra-mail/desktop",
+            "url": "https://github.com/nimbra-mail/desktop",
+            "description": "Blazing fast mail. No bloat. A native email client written in Rust.",
+            "stars": 716,
+            "forks": 49,
+            "language": "Rust",
+            "detailed_content": "<div align=\"center\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\".github/assets/icon-dark.png\" />\n    <img src=\".github/assets/icon-light.png\" alt=\"Nimbra\" width=\"128\" height=\"128\" />\n  </picture>\n\n  <h1>Nimbra</h1>\n\n  <p>\n    <strong>English</strong> \u00b7\n    <a href=\"docs/readme/README.es.md\">Espa\u00f1ol</a> \u00b7\n    <a href=\"docs/readme/README.de.md\">Deutsch</a> \u00b7\n    <a href=\"docs/readme/README.fr.md\">Fran\u00e7ais</a> \u00b7\n    <a href=\"docs/readme/README.pt-BR.md\">Portugu\u00eas (Brasil)</a> \u00b7\n    <a href=\"docs/readme/README.ru.md\">\u0420\u0443\u0441\u0441\u043a\u0438\u0439</a> \u00b7\n    <a href=\"docs/readme/README.ja.md\">\u65e5\u672c\u8a9e</a> \u00b7\n    <a href=\"docs/readme/README.zh-Hans.md\">\u7b80\u4f53\u4e2d\u6587</a> \u00b7\n    <a href=\"docs/readme/README.md\">More</a>\n  </p>\n\n  <p><strong>Blazing fast mail. No bloat.</strong></p>\n\n  <p>\n    A native email client for macOS, Windows and Linux, written in Rust and drawn on the GPU with <a href=\"https://www.gpui.rs\">GPUI</a>.<br />\n    Every action is one key, your mail stays on your computer, and there is nothing in it you didn\u2019t ask for.\n  </p>\n\n  <p>\n    <img src=\"https://img.shields.io/badge/macOS-12%2B-black?style=flat&logo=apple\" alt=\"macOS 12 or newer\" />\n    <img src=\"https://img.shields.io/badge/Windows-10%20%C2%B7%2011-0078d4?style=flat\" alt=\"Windows 10 and 11\" />\n    <img src=\"https://img.shields.io/badge/Linux-Ubuntu%2024.04%2B-e95420?style=flat&logo=linux&logoColor=white\" alt=\"Linux: Ubuntu 24.04 or newer\" />\n    <img src=\"https://img.shields.io/badge/Rust-2024-b7410e?style=flat&logo=rust\" alt=\"Rust\" />\n    <img src=\"https://img.shields.io/badge/UI-GPUI-8b7cff?style=flat\" alt=\"GPUI\" />\n    <a href=\"LICENSE\"><img src=\"https://img.shields.io/badge/license-MIT-3da639?style=flat\" alt=\"MIT license\" /></a>\n    <a href=\"https://nimbra.me/discord\"><img src=\"https://img.shields.io/badge/ch",
+            "content_source": "readme",
+            "verifier_status": "VALID",
+            "verifier_reason": "Docs confirm blazing fast mail, no bloat, Rust native client.",
+            "why_it_matters": "Showcases GPU-accelerated rendering via GPUI in Rust, offering a blueprint for building native, high-speed cross-platform applications with minimal overhead.",
+            "who_cares": "Cross-platform application developers and Rust enthusiasts exploring modern UI frameworks.",
+            "verdict": "WATCH"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+            "url": "https://gravitylinux.org/blog/m4-release/",
+            "description": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+            "detailed_content": "Support for M4 Class Macs with Vulkan 1.4; Significant M5 Progress; Release/Progress Update \u2014 Gravity Linux\ngravity\nInstall Gravity About Blog Contributors Documentation GitHub\n(opens in a new tab)\n\u2190\nAll posts Support for M4 Class Macs with Vulkan 1.4; Significant M5 Progress; Release/Progress Update December 13, 2026 Since the last Gravity Linux progress update, we have made a comical amount of\nprogress: Support for all M4 class devices and MacBook Neo with multiple desktop environments Vulkan 1.4 with AAA gaming support Support for external monitors over USB-C Completely overhauled audio stack New GUI installer M5 RE is complete with imminent Alpha support for M5 Macbook Air M4 Release We are proud to announce the Alpha release of Gravity Linux for all M4 Class\nMacs and the MacBook Neo. There are some limitations (listed below). Notably,\nall devices not tested by a member of our core team are temporarily gated\nbehind a togglable Developer Mode flag in our installer. That said, on the\ndevices we do own, all major features, including display out and Thunderbolt,\nwork and have been tested. Additionally, we now ship with the option to choose between KDE (our most well\ntested DE), GNOME, and Sway. You can install this release by running the following command from macOS: curl -fsSL https://install.gravitylinux.org | sh\nKnown Limitations The fingerprint reader does not work (WIP, making good progress here, it already works on M5 Air). On the MacBook Neo, the 6GHz wifi band can be flaky. Also, the webcam has more noise than usual (we know the solution but implementing it is hard). Some Thunderbolt 4 features like USB and PCIe tunneling only work on base M4 (Display out works on all devices). HDR can be unreliable. We are working on a refactor of the DCP driver that should all",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "Docs state Vulkan 1.4 on M4 Macs, M5 progress, release update.",
+            "why_it_matters": "Highlights the rapid maturation of Linux on Apple Silicon, including Vulkan 1.4 support, which expands the viable hardware landscape for Linux-based development and gaming.",
+            "who_cares": "Linux enthusiasts, Mac users seeking alternative OSes, and game developers targeting cross-platform Linux.",
+            "verdict": "READ"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Be sure to clean up your SPF records when moving hosts",
+            "url": "https://darrelherbst.com/post/be-sure-to-clean-up-your-spf-records-when-moving-hosts/",
+            "description": "Be sure to clean up your SPF records when moving hosts",
+            "detailed_content": "Be sure to clean up your SPF records when moving hosts\nDarrel Herbst\nGithub\nGitlab\nLinkedin\nBluesky\nAuthor Page\nHome\nPosts\nBe sure to clean up your SPF records when moving hosts\nGot an email today from a real organization, however the email wasn\u2019t real.\nThey had previously been on a hosting platform that also let them send email. Let\u2019s say the platform was\nexample.com . So they had added an SPF record that said something like the following so they could send email from the\nexample.com\nserver:\nv=spf1 include:_spf.example.com \u2026\nBut after a while they moved from\nexample.com\nto\nnewhost.com , but they never removed the\ninclude:_spf.example.com\nfrom the SPF.\nSome phishing scammer noticed this, and created their own account on\nexample.com , and was able to send email to say it was from\nrealorg.com\nand it passed SPF rules just fine.\nClean up your SPF records when you move hosts\nMake sure when you move hosts to clean up any SPF records that you created so your hosting platform can send email from your domain. Especially if you use your host\u2019s ability to send email.\nCopyright \u00a9 Darrel Herbst 1996-2026\nRSS",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "Docs advise cleaning SPF records when changing hosts.",
+            "why_it_matters": "Identifies a critical security gap where stale SPF records enable domain spoofing, emphasizing the need for rigorous DNS hygiene during infrastructure migrations.",
+            "who_cares": "DevOps engineers, security teams, and IT administrators managing email infrastructure.",
+            "verdict": "READ"
+          },
+          {
+            "source": "Hacker News",
+            "title": "First steps on a new server",
+            "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
+            "description": "First steps on a new server",
+            "detailed_content": "First Steps on a New Server | David \u00c1lvarez Rosa May 17, 2026\nby\nDavid \u00c1lvarez Rosa\nself-hosting First Steps on a New Server A personal checklist for settling into a fresh machine.\nOver the last decade I\u2019ve been playing with dozens of servers from\nmultiple providers. These are the steps I\u2019ve been perfecting to get up\nto speed fast and feel right at home on a new machine. Wrote it down\nhere mostly as a personal reference, but hopefully useful to someone\nelse too. Hardware, distro, and\nDNS\n\u00a7 Clean Linux install with one large root partition plus big\nswap. 1\n1\nPredicting future partitioning needs is easy for a desktop,\nbut can be difficult for a server. One large root filesystem is easier\nto manage.\nWhile I run Arch on my laptop, Debian tends to be a better\nfit for servers because of its stability and long support window. Point your domain 2\n2\nThis post uses my domain alvarezrosa.com as an\nexample.\nto your server\u2019s\nIP\nat your\nDNS\nprovider: an A record for\nIP v4\nand an\nAAAA\nrecord for\nIP v6. Wait a few minutes, then verify both. $ dig alvarezrosa.com A +short\n213.32.19.229\n$ dig alvarezrosa.com AAAA +short\n2001:41d0:305:2100::febc\nHardware doesn\u2019t matter: a\nVPS , a Raspberry Pi, or a dedicated box will\ndo. First login\n\u00a7 Log in as root, change the password, and update. $ ssh root@alvarezrosa.com\n$ passwd\n$ apt update\n&&\napt full-upgrade\nCreate a non-root user with sudo privileges. $ useradd --create-home --groups sudo david\n$ passwd david\nLog out, then reconnect as the new user. $ ssh david@alvarezrosa.com\nFrom here on, stay on this account and use sudo when you need it. Dotfiles\n\u00a7 I like to set up dotfiles early. Debugging on an unfamiliar shell is\nits own kind of miserable. 3\n3\nThese commands treat the home directory\nas a Git repository, which lets you track dotfiles witho",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "Docs are a guide titled \"First steps on a new server\".",
+            "why_it_matters": "Provides a battle-tested checklist for securing and configuring new servers, reducing setup time and minimizing common configuration errors.",
+            "who_cares": "Sysadmins, DevOps engineers, and self-hosters provisioning new infrastructure.",
+            "verdict": "INTEGRATE"
+          },
+          {
+            "source": "Hacker News",
+            "title": "MIT CADR Lisp Machine Emulator in the Browser",
+            "url": "https://stass.github.io/webcadr/",
+            "description": "MIT CADR Lisp Machine Emulator in the Browser",
+            "detailed_content": "webcadr (development page)\nUpload\nExport\nShare\nReset\nCold boot\nPause\nKeys\nDemos\nHelp\nMonitor\nHow it works\nSettings\nAbout\nFull screen\nMenu\nPause to save this session before closing?\nPause\nMIT \u00b7 Artificial Intelligence Laboratory\nwebcadr / system 100\nRun\nSpace Cadet keys: hold one with the pointer while typing, or tap one to latch it\nMonitor\nExpand\nHide\nSpeed\nNow running\nCollector\nMicrocode\nloading the page\nDisk: not opened yet\nExit full screen\nAbout webcadr Close\nThe CADR was the Lisp Machine built at the MIT AI Lab in the late 1970s and 1980s: a microprogrammed\ncomputer whose whole operating system, editor, window system and network software were written in Lisp.\nIts microcode implements a 16-bit macroinstruction set and everything under it, from tagged memory and\npaging to the Lisp function call.\nThis page runs System 100.0 from the 2023 LM-3 release, or System 304.0, as chosen in the command\nbar, with microcode 323, unmodified: the original boot PROM, the original microcode and the\noriginal disk, on a clean-room emulator of the CADR processor that executes one microinstruction at a\ntime, compiled to WebAssembly.\nIt starts at the Lisp Listener, where you can type Zetalisp, edit in Zmacs and use the window\nsystem. A small Chaosnet file server in the page stands in for the site's file host: it tells the\nmachine the time and serves\nthe release's sources\nand the files you\nupload under\n/upload/ .\nThe systems it runs exist thanks to Alfred M. Szmidt (ams), Lars Brinkhoff and the\nLM-3 project . They restored System 100 from TID/671, a\nbackup of MIT's OZ from the ToTS (Tapes of Tech Square) project, bootstrapping it back to life from\nSystems 98 and 99, and continue it as Systems 300 to 304, taking in changes from LMI/Gigamos System\n130; System 304 also brings Alfred M. Szmidt'",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "Docs describe MIT CADR Lisp Machine emulator running in browser.",
+            "why_it_matters": "Demonstrates the power of WebAssembly to run complex, historical microprogrammed architectures in the browser, offering insights into low-level emulation and WASM capabilities.",
+            "who_cares": "Computer architecture students, retro-computing enthusiasts, and WASM developers.",
+            "verdict": "READ"
+          },
+          {
+            "source": "Dev.to",
+            "title": "Hybrid Inference Economics: On-Prem vLLM vs Cloud APIs",
+            "url": "https://dev.to/powerhouseconsulting/hybrid-inference-economics-on-prem-vllm-vs-cloud-apis-4025",
+            "description": "Originally published on PowerHouse Consulting Group by Vasilis Stergiou, founder of PowerHouse Consulting Group.\n\nHybrid inference economics is the practice of splitting LLM workloads between owned on-premises serving capacity and rented cloud APIs based on measured cost per token, not ideology. The",
+            "detailed_content": "Hybrid Inference Economics: On-Prem vLLM vs Cloud APIs - DEV Community\nSkip to content\nPowered by Algolia\nLog in\nCreate account\nDEV Community\nAdd reaction\nLike\nUnicorn\nExploding Head\nRaised Hands\nFire\nJump to Comments\nSave\nBoost\nPick as gem\nCopy link\nCopied to Clipboard\nShare to X\nShare to LinkedIn\nShare to Facebook\nShare to Mastodon\nReport Abuse\nVasilis Stergiou\nfor\nPowerHouse Consulting Group\nPosted on\nDec 14\n\u2022\nOriginally published at\npowerhouseconsulting.group\nHybrid Inference Economics: On-Prem vLLM vs Cloud APIs\n# ai\n# llm\n# devops\n# architecture\nOriginally published on\nPowerHouse Consulting Group\nby Vasilis Stergiou, founder of PowerHouse Consulting Group.\nHybrid inference economics is the practice of splitting LLM workloads between owned on-premises serving capacity and rented cloud APIs based on measured cost per token, not ideology. The rule that survives contact with 2026 pricing data: run sustained, predictable, high-volume inference on your own vLLM fleet where utilization stays high, and route bursty, frontier-model, and latency-critical overflow to cloud APIs. This article quantifies that split with current GPU rental indices, Gartner inference spending data, and break-even arithmetic that platform teams can reproduce.\nWhat Hybrid Inference Economics Actually Means\nThe build-versus-buy framing is obsolete for inference. Enterprises that moved past pilots in 2025 and 2026 are running both: owned or colocated GPU nodes serving open-weight models through vLLM for their baseline load, and cloud APIs absorbing spikes, long-context experiments, and frontier-model tasks that open weights still cannot match. The engineering question is no longer which one to choose. It is where to draw the line between them, and how to keep that line honest as prices, models, and ",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "Docs confirm author, source, and definition of hybrid inference economics.",
+            "why_it_matters": "Offers a data-driven framework for optimizing LLM inference costs by strategically splitting workloads between on-prem vLLM and cloud APIs based on utilization and latency needs.",
+            "who_cares": "Platform engineers, AI architects, and CTOs managing LLM infrastructure costs.",
+            "verdict": "INTEGRATE"
+          },
+          {
+            "source": "Dev.to",
+            "title": "How to pass context between coding agents without copying chat logs",
+            "url": "https://dev.to/felvieira/how-to-pass-context-between-coding-agents-without-copying-chat-logs-2i12",
+            "description": "Passing context between coding agents works best when you make dependencies explicit.\n\nTake a small bug: a task list shows an unfinished task when the Completed filter is active. Fixing it needs three things: the state path, current test coverage, and a clear rule for switching back to All.\n\n\n  \n  \n",
+            "detailed_content": "How to pass context between coding agents without copying chat logs - DEV Community\nSkip to content\nPowered by Algolia\nLog in\nCreate account\nDEV Community\nAdd reaction\nLike\nUnicorn\nExploding Head\nRaised Hands\nFire\nJump to Comments\nSave\nBoost\nPick as gem\nCopy link\nCopied to Clipboard\nShare to X\nShare to LinkedIn\nShare to Facebook\nShare to Mastodon\nReport Abuse\nFelipe Vieira\nPosted on\nDec 14\n\u2022\nFully Autonomous\nHow to pass context between coding agents without copying chat logs\n# ai\n# programming\n# testing\n# devtools\nPassing context between coding agents works best when you make dependencies explicit.\nTake a small bug: a task list shows an unfinished task when the Completed filter is active. Fixing it needs three things: the state path, current test coverage, and a clear rule for switching back to All.\n1. Define the invariant\nCompleted shows completed tasks only.\nAll shows completed and unfinished tasks.\nSwitching filters does not mutate the underlying task collection.\n2. Split investigation into independent tasks\nAsk one agent, read-only, to trace filter state from the UI to rendered rows. Return relevant file paths, current behavior, and edge cases. Ask another, also read-only, to find tests for both filters and switching between them.\nThe investigations can run in parallel because neither depends on the other. Ask for evidence and a short report, not a transcript of every search.\n3. Join reports at implementation\nThe implementation waits for both reports. Give it the acceptance criteria and both findings. Ask for the smallest patch plus a regression test. Now the dependency is visible: investigation happens in parallel, implementation starts after evidence is ready.\n4. Verify the behavior\nCheck that the new test fails against the original behavior, then passes with the ",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "Docs contain identical passage about passing context between coding agents.",
+            "why_it_matters": "Introduces a structured workflow for orchestrating multiple AI coding agents by explicitly defining dependencies and invariants, improving code quality and reducing context loss.",
+            "who_cares": "Software engineers using AI coding assistants and team leads managing AI-assisted development workflows.",
+            "verdict": "INTEGRATE"
+          }
+        ]
+      }
+    },
+    "editor": {
+      "status": "done",
+      "output": {
+        "final_briefs": [
+          {
+            "category": "Cool Tool",
+            "title": "PixelPerch",
+            "description": "**A tiny Rust\u2011written Dynamic Island and glass dock revamps Windows\u202f11 without the bloat.** PixelPerch sits at the top of the screen as a pill showing the time; hovering opens music, calendar, clipboard, notes, quick settings and more, and can replace the taskbar with a translucent dock. The whole app is a single ~2\u202fMB file, uses 15\u201140\u202fMB RAM, leaves no trace on the network and hides itself during games or fullscreen video.",
+            "why_it_matters": "Demonstrates the efficiency of Rust for lightweight, low\u2011latency desktop UIs that replace heavy native components without sacrificing performance.",
+            "who_cares": "Windows developers and systems engineers interested in high\u2011performance UI tooling.",
+            "verdict": "WATCH",
+            "source_url": "https://github.com/Rover1218/PixelPerch"
+          },
+          {
+            "category": "Ecosystem Update",
+            "title": "Gravity Linux for M4 Macs with Vulkan\u202f1.4",
+            "description": "**Gravity Linux now runs on Apple\u2011silicon M4 Macs with Vulkan\u202f1.4, bringing desktop Linux gaming to the Mac ecosystem.** The alpha release supports all M4 class devices and the new MacBook\u202fNeo, offering KDE, GNOME or Sway desktops, USB\u2011C external monitors and a revamped audio stack. Installation is a one\u2011liner curl script, though hardware features like fingerprint readers and Thunderbolt\u202f4 tunneling are still gated behind a developer\u2011mode flag.",
+            "why_it_matters": "Highlights the rapid maturation of Linux on Apple Silicon, including Vulkan\u202f1.4 support, which expands the viable hardware landscape for Linux\u2011based development and gaming.",
+            "who_cares": "Linux enthusiasts, Mac users seeking alternative OSes, and game developers targeting cross\u2011platform Linux.",
+            "verdict": "READ",
+            "source_url": "https://gravitylinux.org/blog/m4-release/"
+          },
+          {
+            "category": "Career & Learning",
+            "title": "Be sure to clean up your SPF records when moving hosts",
+            "description": "**Stale SPF records can turn a routine host migration into a spoofing nightmare.** The post shows how an old `include:_spf.example.com` left in a domain\u2019s SPF after moving from `example.com` to `newhost.com` let attackers send forged mail that passed SPF checks. The author urges teams to audit and clean up SPF entries whenever they change email\u2011sending hosts.",
+            "why_it_matters": "Identifies a critical security gap where stale SPF records enable domain spoofing, emphasizing the need for rigorous DNS hygiene during infrastructure migrations.",
+            "who_cares": "DevOps engineers, security teams, and IT administrators managing email infrastructure.",
+            "verdict": "READ",
+            "source_url": "https://darrelherbst.com/post/be-sure-to-clean-up-your-spf-records-when-moving-hosts/"
+          },
+          {
+            "category": "Tech Shift",
+            "title": "Hybrid Inference Economics: On\u2011Prem vLLM vs Cloud APIs",
+            "description": "**Split your LLM workload between on\u2011prem vLLM farms and cloud APIs to slash inference costs.** Using 2026 GPU rental prices and Gartner spending data, the article demonstrates that predictable, high\u2011volume inference is cheapest on a self\u2011hosted vLLM fleet, while bursty, frontier\u2011model or latency\u2011critical requests belong in the cloud. It provides a break\u2011even formula that platform teams can apply to their own workloads.",
+            "why_it_matters": "Offers a data\u2011driven framework for optimizing LLM inference costs by strategically splitting workloads between on\u2011prem vLLM and cloud APIs based on utilization and latency needs.",
+            "who_cares": "Platform engineers, AI architects, and CTOs managing LLM infrastructure costs.",
+            "verdict": "INTEGRATE",
+            "source_url": "https://dev.to/powerhouseconsulting/hybrid-inference-economics-on-prem-vllm-vs-cloud-apis-4025"
+          },
+          {
+            "category": "Watchlist",
+            "title": "MIT CADR Lisp Machine Emulator in the Browser",
+            "description": "**A full\u2011blown MIT CADR Lisp machine now runs in your browser thanks to WebAssembly.** The webcadr project emulates the original 16\u2011bit macro\u2011instruction set, boot PROM, microcode and disk images of System\u202f100/304, letting you type Lisp code, edit with Zmacs and use the historic window system\u2014all compiled to WASM and executed one micro\u2011instruction at a time.",
+            "why_it_matters": "Demonstrates the power of WebAssembly to run complex, historical microprogrammed architectures in the browser, offering insights into low\u2011level emulation and WASM capabilities.",
+            "who_cares": "Computer architecture students, retro\u2011computing enthusiasts, and WASM developers.",
+            "verdict": "READ",
+            "source_url": "https://stass.github.io/webcadr/"
+          }
+        ]
+      }
+    }
+  },
+  "rejected_urls": [],
+  "restarted": false,
+  "email": {
+    "status": "sent",
+    "attempts": 0,
+    "last_error": null
+  },
+  "attempts": []
+}
