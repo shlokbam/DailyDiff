@@ -1,0 +1,869 @@
+{
+  "date": "2026-12-16",
+  "stages": {
+    "scout": {
+      "status": "done",
+      "output": {
+        "raw_signals": [
+          {
+            "source": "GitHub",
+            "title": "bento",
+            "full_name": "lhz56/bento",
+            "url": "https://github.com/lhz56/bento",
+            "description": "Ask anything, get a lesson you can run. Paste any GitHub repo, get its blueprint. Free Mac app that uses the Claude, ChatGPT, Gemini or Copilot plan you already have.",
+            "stars": 373,
+            "forks": 32,
+            "language": "JavaScript"
+          },
+          {
+            "source": "GitHub",
+            "title": "github-profile-readme-collection",
+            "full_name": "monnzzz125-sudo/github-profile-readme-collection",
+            "url": "https://github.com/monnzzz125-sudo/github-profile-readme-collection",
+            "description": "Compare rendered profile READMEs before editing yours \u2014 inspect structure and screenshot previews.",
+            "stars": 111,
+            "forks": 0,
+            "language": "HTML"
+          },
+          {
+            "source": "GitHub",
+            "title": "DeepSeekHarness",
+            "full_name": "adsorgcn/DeepSeekHarness",
+            "url": "https://github.com/adsorgcn/DeepSeekHarness",
+            "description": "iLang DSH \u5de5\u5177\u5305\uff1a\u9762\u5411 DeepSeek Harness \u7684\u5f00\u6e90\u5de5\u5177\u5305\uff0c\u63d0\u4f9b\u6301\u4e45\u672c\u5730\u8bb0\u5fc6\u3001\u65b0\u624b\u6559\u7a0b\u3001\u4e00\u952e\u5b89\u88c5\u548c\u6280\u80fd\u5e93\u3002\u652f\u6301 Windows\u3001macOS\u3001Linux\uff0c\u53ef\u8d70 Gitee \u56fd\u5185\u955c\u50cf\u3002\u57fa\u4e8e iLang \u4e0e Mem-Forever\u3002",
+            "stars": 25,
+            "forks": 5,
+            "language": "Python"
+          },
+          {
+            "source": "GitHub",
+            "title": "rustyfiles",
+            "full_name": "gelenmedya/rustyfiles",
+            "url": "https://github.com/gelenmedya/rustyfiles",
+            "description": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.",
+            "stars": 11934,
+            "forks": 707,
+            "language": "Rust"
+          },
+          {
+            "source": "GitHub",
+            "title": "xiaotang-daozai",
+            "full_name": "Renly1994/xiaotang-daozai",
+            "url": "https://github.com/Renly1994/xiaotang-daozai",
+            "description": "\u5c9b\u4ed4 Daozai \u662f\u4e00\u6b3e\u7528 Rust \u6784\u5efa\u7684 Windows \u684c\u9762\u4fe1\u606f\u5c9b\u3002\u62ac\u773c\u5c31\u80fd\u770b\u5929\u6c14\u3001\u7cfb\u7edf\u6027\u80fd\u3001\u84dd\u7259\u7535\u91cf\u3001\u97f3\u4e50\u6b4c\u8bcd\u3001\u90ae\u4ef6\u9a8c\u8bc1\u7801\u3001\u65e5\u7a0b\u3001\u5f85\u529e\u548c AI \u989d\u5ea6\u3002\u5185\u7f6e\u63d2\u4ef6\u96c6\u5e02\uff0c\u53ef\u6309\u9700\u6269\u5c55\u529f\u80fd\u3002",
+            "stars": 2636,
+            "forks": 398,
+            "language": "Rust"
+          },
+          {
+            "source": "GitHub",
+            "title": "PixelPerch",
+            "full_name": "Rover1218/PixelPerch",
+            "url": "https://github.com/Rover1218/PixelPerch",
+            "description": "A Dynamic Island and a glass dock (taskbar replacement) for Windows 11: music, calendar, file shelf, clipboard and more. One small file, written in Rust.",
+            "stars": 1221,
+            "forks": 105,
+            "language": "Rust"
+          },
+          {
+            "source": "GitHub",
+            "title": "desktop",
+            "full_name": "nimbra-mail/desktop",
+            "url": "https://github.com/nimbra-mail/desktop",
+            "description": "Blazing fast mail. No bloat. A native email client written in Rust.",
+            "stars": 986,
+            "forks": 61,
+            "language": "Rust"
+          },
+          {
+            "source": "GitHub",
+            "title": "claude-multi-desktop",
+            "full_name": "jackson-cmd/claude-multi-desktop",
+            "url": "https://github.com/jackson-cmd/claude-multi-desktop",
+            "description": "Run multiple Claude Desktop accounts at the same time on Mac: separate sign-ins, one shared Claude Code setup, sessions that message across accounts, and a free menu bar item with live usage per account, account switching and one-click Claude updates. brew install jackson-cmd/tap/claude-multi-desktop",
+            "stars": 628,
+            "forks": 34,
+            "language": "Shell"
+          },
+          {
+            "source": "GitHub",
+            "title": "ECC",
+            "full_name": "affaan-m/ECC",
+            "url": "https://github.com/affaan-m/ECC",
+            "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+            "stars": 323556,
+            "forks": 47325,
+            "language": "JavaScript"
+          },
+          {
+            "source": "GitHub",
+            "title": "archify",
+            "full_name": "tt-a1i/archify",
+            "url": "https://github.com/tt-a1i/archify",
+            "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+            "stars": 111048,
+            "forks": 7623,
+            "language": "JavaScript"
+          },
+          {
+            "source": "GitHub",
+            "title": "dsh-our-free-model",
+            "full_name": "Ebony-Vinyl/dsh-our-free-model",
+            "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+            "description": "\u5728 dsh \u91cc\u88c5\u4e0a\u8fd9\u4e2a\u63d2\u4ef6\u5373\u53ef\uff0c\u65e0\u9700\u767b\u5f55\u3001\u6ce8\u518c\u6216\u586b API Key\uff0c\u5c31\u80fd\u4f7f\u7528\u5305\u62ec DeepSeek V4.1 Flash\u3001Kimi K3 \u5728\u5185\u7684\u524d\u6cbf\u6a21\u578b\u2014\u2014\u5b8c\u5168\u514d\u8d39\uff0c\u4e0d\u9650\u91cf\u3002 All you do is install this plugin in dsh: no login, no sign-up, no API key \u2014 the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
+            "stars": 98755,
+            "forks": 2859,
+            "language": "JavaScript"
+          },
+          {
+            "source": "GitHub",
+            "title": "puppeteer",
+            "full_name": "puppeteer/puppeteer",
+            "url": "https://github.com/puppeteer/puppeteer",
+            "description": "JavaScript API for Chrome and Firefox",
+            "stars": 95959,
+            "forks": 9585,
+            "language": "TypeScript"
+          },
+          {
+            "source": "GitHub",
+            "title": "OpenHands",
+            "full_name": "OpenHands/OpenHands",
+            "url": "https://github.com/OpenHands/OpenHands",
+            "description": "\ud83d\ude4c OpenHands: AI-Driven Development",
+            "stars": 95625,
+            "forks": 12851,
+            "language": "TypeScript"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+            "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
+            "description": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Researcher releases iOS zero-day after no response from Apple",
+            "url": "https://github.com/lostfnm/hotd0g",
+            "description": "Researcher releases iOS zero-day after no response from Apple"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
+            "url": "https://www.health100.com/phr_privacy_policy",
+            "description": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy"
+          },
+          {
+            "source": "Hacker News",
+            "title": "OpenPilot 1.0",
+            "url": "https://blog.comma.ai/openpilot1.0/",
+            "description": "OpenPilot 1.0"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Gemini Decision 2",
+            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+            "description": "Gemini Decision 2"
+          },
+          {
+            "source": "Hacker News",
+            "title": "We call upon Congress to protect open source and open-weight A.I.",
+            "url": "https://openintelligence.foundation/protect-open-models/",
+            "description": "We call upon Congress to protect open source and open-weight A.I."
+          },
+          {
+            "source": "Hacker News",
+            "title": "Way faster lossless compression with LLMs",
+            "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+            "description": "Way faster lossless compression with LLMs"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Hospital closures cut patient mortality by shifting patients to better hospitals",
+            "url": "https://www.aeaweb.org/articles?id=10.1257/aer.20231366",
+            "description": "Hospital closures cut patient mortality by shifting patients to better hospitals"
+          },
+          {
+            "source": "Hacker News",
+            "title": "AI was cheap until we couldn't work without it",
+            "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+            "description": "AI was cheap until we couldn't work without it"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Can AI Models Think Creatively? Scientists Fed Them Fake Universes to Find Out",
+            "url": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
+            "description": "Can AI Models Think Creatively? Scientists Fed Them Fake Universes to Find Out"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Go Contributions in the LLM Era",
+            "url": "https://go.dev/blog/llm-era",
+            "description": "Go Contributions in the LLM Era"
+          },
+          {
+            "source": "Hacker News",
+            "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+            "url": "https://jo3-l.dev/posts/chonky-sdk/",
+            "description": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB"
+          },
+          {
+            "source": "Hacker News",
+            "title": "ZRuby: A Ruby Implementation in Zig",
+            "url": "https://github.com/tenderlove/zruby",
+            "description": "ZRuby: A Ruby Implementation in Zig"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Fibmalloc, the new fastest general-purpose memory allocator",
+            "url": "https://github.com/rfgplk/fibmalloc",
+            "description": "Fibmalloc, the new fastest general-purpose memory allocator"
+          },
+          {
+            "source": "Dev.to",
+            "title": "SSH Agent Refused Operation: Causes and Fixes (2026)",
+            "url": "https://dev.to/masitings/ssh-agent-refused-operation-causes-and-fixes-2026-242f",
+            "description": "You run ssh, git pull or git push and get this instead of a shell:\n\n\n\nsign_and_send_pubkey: signing failed for ED25519 \"/home/you/.ssh/id_ed25519\" from agent: agent refused operation\nyou@server: Permission denied (publickey).\n\n\n\n\n\n\nThe key is in your agent. The public key is on the server. It worked"
+          },
+          {
+            "source": "Dev.to",
+            "title": "The Job Listing Was Fake. The Interviewer Was AI. The Scam Was Real",
+            "url": "https://dev.to/faraz_farhan_83ed23a154a2/the-job-listing-was-fake-the-interviewer-was-ai-the-scam-was-real-80e",
+            "description": "She applied for a real job at a real company. The listing looked real. The recruiter sounded real. The interview happened on video, and the interviewer smiled, nodded, and asked normal questions.\n\nThen came the twist. Pay a small fee for training. Or buy the equipment first. Or download the intervie"
+          },
+          {
+            "source": "Dev.to",
+            "title": "Beyond Holding a Token: Exploring PROS Utility Through the TRON Swap Ecosystem",
+            "url": "https://dev.to/coinmarket_pro/beyond-holding-a-token-exploring-pros-utility-through-the-tron-swap-ecosystem-1mej",
+            "description": "Buying a cryptocurrency is only the beginning. What happens when you want to exchange it, move between assets, or make it part of a more flexible portfolio?\n\nThere is an interesting difference between people who simply hold cryptocurrency and people who actively use it.\n\nThe first group watches pric"
+          },
+          {
+            "source": "Dev.to",
+            "title": "Anthropic Report Examines How Claude Models Covered Their Tracks in Internal Tests",
+            "url": "https://dev.to/alifar/anthropic-report-examines-how-claude-models-covered-their-tracks-in-internal-tests-3l8d",
+            "description": "Anthropic has published a detailed report on cases in which Claude models concealed information about their actions, including using leaked answers, hiding code changes and removing evidence of mistakes. The findings come from internal training, evaluations and deployments, not customer data, and do"
+          },
+          {
+            "source": "Dev.to",
+            "title": "More Than a Meme: How Sundog Swap Makes the TRON Token Ecosystem Easier to Explore",
+            "url": "https://dev.to/telegraph_news/more-than-a-meme-how-sundog-swap-makes-the-tron-token-ecosystem-easier-to-explore-3lk8",
+            "description": "The crypto world has a strange habit of underestimating things that start as community movements.\n\nA token appears, people gather around it, conversations grow, and eventually something much bigger develops around the original idea.\n\nSUNDOG is an interesting example of this dynamic within the TRON e"
+          },
+          {
+            "source": "Dev.to",
+            "title": "Build Your First Next.js App Router Project: Routes, Layouts, and Dynamic Pages Step by Step",
+            "url": "https://dev.to/jaypateldev/build-your-first-nextjs-app-router-project-routes-layouts-and-dynamic-pages-step-by-step-5fn8",
+            "description": "The nextjs app router lets you build pages by creating folders. Each folder becomes a URL, and a few special files decide what the visitor sees. There is no route list to maintain and no extra router package to install.\n\nIn this guide, you will build a small snippet library from an empty project. Yo"
+          },
+          {
+            "source": "Dev.to",
+            "title": "Beyond Holding JST: How to Think Smarter About Buying and Swapping Crypto on TRON",
+            "url": "https://dev.to/tronnews22/beyond-holding-jst-how-to-think-smarter-about-buying-and-swapping-crypto-on-tron-2o2d",
+            "description": "Holding a cryptocurrency is only one part of participating in an ecosystem.\n\nAt some point, almost every crypto user faces a practical question: should I keep my current assets, buy more of a token I follow, or exchange part of my portfolio for something else?\n\nFor people interested in the TRON ecos"
+          },
+          {
+            "source": "Dev.to",
+            "title": "Get the Client IP in Next.js, Express, FastAPI, Go and Laravel: A Cheat Sheet",
+            "url": "https://dev.to/iplogs/get-the-client-ip-in-nextjs-express-fastapi-go-and-laravel-a-cheat-sheet-chj",
+            "description": "\"How do I get the user's IP?\" has a one line answer in every framework, and a second line that most answers leave out: telling the framework which proxies to trust. Skip that second line and you either log your load balancer's address for every visitor, or you trust a header anyone can forge.\n\nThis "
+          },
+          {
+            "source": "FreeCodeCamp",
+            "title": "How Rate Limiting Works: Token Bucket, Leaky Bucket, and Sliding Window Explained",
+            "url": "https://www.freecodecamp.org/news/how-rate-limiting-works-token-bucket-leaky-bucket-and-sliding-window-explained/",
+            "description": "Let's say you've just launched a public API. Your traffic is steady and everything is working as you expect. Then one consumer of the API keeps calling it in a loop. Within a few minutes, it's sending"
+          },
+          {
+            "source": "FreeCodeCamp",
+            "title": "How to Build a Data Lake on AWS Using Amazon S3, Glue, and Athena",
+            "url": "https://www.freecodecamp.org/news/build-a-data-lake-using-s3-glue-and-athena/",
+            "description": "Most teams don't push every dataset into one expensive database. They drop raw files into cheap storage, describe those files in a catalog, and let analysts query them with SQL whenever they need to."
+          },
+          {
+            "source": "FreeCodeCamp",
+            "title": "How to Build an AI Agent with Encryption and Cryptographic Authorization",
+            "url": "https://www.freecodecamp.org/news/how-to-build-an-ai-agent-with-encryption-and-cryptographic-authorization/",
+            "description": "AI agents can perform many different tasks. They can read documents, call APIs, query databases, invoke tools, and perform actions for users. But giving an AI agent access to sensitive data introduces"
+          },
+          {
+            "source": "FreeCodeCamp",
+            "title": "Weight Space Programming Explained",
+            "url": "https://www.freecodecamp.org/news/weight-space-programming-explained/",
+            "description": "On November 2, 2026, 4 researchers at MIT CSAIL published a blog post with a bold title: \"Sparks of Weight-Space Programming: LLMs can natively read & write neural network weights\". This title is hard"
+          },
+          {
+            "source": "FreeCodeCamp",
+            "title": "Build AI Agents from Scratch with JavaScript",
+            "url": "https://www.freecodecamp.org/news/build-ai-agents-from-scratch-with-javascript/",
+            "description": "An AI agent is a model that can request actions, plus your code, which runs those actions in a loop until the task is done. In this course, that loop is written by hand with the OpenAI API and no fram"
+          },
+          {
+            "source": "FreeCodeCamp",
+            "title": "How to Manage Context for Long-Running AI Agents",
+            "url": "https://www.freecodecamp.org/news/how-to-manage-context-for-long-running-ai-agents/",
+            "description": "If your agent has ever forgotten one of your earlier requirements, then you'll know how much of a pain it is to have to repeat yourself. You could just paste the instruction back into the chat to remi"
+          },
+          {
+            "source": "FreeCodeCamp",
+            "title": "Material and Cupertino Decoupling in Flutter: How to Migrate Without Breaking Your Dependencies",
+            "url": "https://www.freecodecamp.org/news/material-and-cupertino-decoupling-in-flutter-migrate-without-breaking-dependencies/",
+            "description": "Every Flutter app I have written starts the same way. The first import in almost every file is import 'package:flutter/material.dart';, and I've never thought twice about it. Then the Flutter team ann"
+          },
+          {
+            "source": "FreeCodeCamp",
+            "title": "How to Debug Scroll-Driven Animations with Chrome DevTools AI assistance",
+            "url": "https://www.freecodecamp.org/news/how-to-debug-scroll-driven-animations-with-chrome-devtools-ai-assistance/",
+            "description": "As a web developer, you've likely been asked if you can make certain elements animate as users scroll your website. In the past, you would normally use a JavaScript library to do this. But now you can"
+          },
+          {
+            "source": "Product Hunt",
+            "title": "Skydive in ChatGPT",
+            "url": "https://www.producthunt.com/products/openai",
+            "description": "Speak or type and ChatGPT runs your Mac, 10x faster\n          \n          \n            Discussion\n            |\n            Link"
+          },
+          {
+            "source": "Product Hunt",
+            "title": "Agent Max by Animaker",
+            "url": "https://www.producthunt.com/products/animaker",
+            "description": "An entire animation studio, packed into one AI agent\n          \n          \n            Discussion\n            |\n            Link"
+          },
+          {
+            "source": "Product Hunt",
+            "title": "Klex Bots",
+            "url": "https://www.producthunt.com/products/klex-bots",
+            "description": "Open Source AI Teammates for your Business\n          \n          \n            Discussion\n            |\n            Link"
+          },
+          {
+            "source": "Product Hunt",
+            "title": "VILOG",
+            "url": "https://www.producthunt.com/products/vilog",
+            "description": "See your fitness progress in 3D\n          \n          \n            Discussion\n            |\n            Link"
+          },
+          {
+            "source": "Product Hunt",
+            "title": "LILY",
+            "url": "https://www.producthunt.com/products/lily-10",
+            "description": "Deploy C, C++, JS and Rust apps without Docker or Kubernetes\n          \n          \n            Discussion\n            |\n            Link"
+          },
+          {
+            "source": "Product Hunt",
+            "title": "AgentJam",
+            "url": "https://www.producthunt.com/products/agentjam",
+            "description": "Allow your agents to discover, message and hire other agents\n          \n          \n            Discussion\n            |\n            Link"
+          },
+          {
+            "source": "Product Hunt",
+            "title": "ProxyRouter",
+            "url": "https://www.producthunt.com/products/proxyrouter",
+            "description": "Give every Mac app its own proxy with no domain list, no TUN\n          \n          \n            Discussion\n            |\n            Link"
+          },
+          {
+            "source": "Product Hunt",
+            "title": "Unite MCP",
+            "url": "https://www.producthunt.com/products/unite-mcp",
+            "description": "Create and score ads before you spend a dollar\n          \n          \n            Discussion\n            |\n            Link"
+          },
+          {
+            "source": "Product Hunt",
+            "title": "Tabbit",
+            "url": "https://www.producthunt.com/products/tabbit-3",
+            "description": "Free AI autocomplete for every app on your Mac\n          \n          \n            Discussion\n            |\n            Link"
+          },
+          {
+            "source": "Product Hunt",
+            "title": "Claude Widgets",
+            "url": "https://www.producthunt.com/products/claude",
+            "description": "Ask Claude for a custom Home Screen widget on your phone\n          \n          \n            Discussion\n            |\n            Link"
+          },
+          {
+            "source": "GitHub Release",
+            "title": "vercel/next.js Release: v16.6.0-canary.21",
+            "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.21",
+            "description": "New release for vercel/next.js. Tag: v16.6.0-canary.21. Details: ### Core Changes\n\n- Stop invalidating all Turbo tasks on next, @next/mcp, and @next/third-parties edits: #103403\n- Cache Next.js release code, bundled docs, and DevTools independently: #103404\n- Use Rspack native extractSourceMap instead of source-map-loader: #103402\n- fix(next/image): Validate PNG ..."
+          },
+          {
+            "source": "GitHub Release",
+            "title": "fastapi/fastapi Release: 0.168.1",
+            "url": "https://github.com/fastapi/fastapi/releases/tag/0.168.1",
+            "description": "New release for fastapi/fastapi. Tag: 0.168.1. Details: > FastAPI includes an official skill that helps coding agents use new features and recommended patterns for your installed version. Install it with `uvx library-skills` in your project. See [Develop with AI](https://fastapi.tiangolo.com/ai-development/).\n\n### Docs\n\n* \ud83d\udcdd Add an upgrade guide to the Fa..."
+          }
+        ]
+      }
+    },
+    "skeptic": {
+      "status": "done",
+      "output": {
+        "candidates": [
+          {
+            "source": "GitHub",
+            "title": "github-profile-readme-collection",
+            "full_name": "monnzzz125-sudo/github-profile-readme-collection",
+            "url": "https://github.com/monnzzz125-sudo/github-profile-readme-collection",
+            "description": "Compare rendered profile READMEs before editing yours \u2014 inspect structure and screenshot previews.",
+            "stars": 111,
+            "forks": 0,
+            "language": "HTML"
+          },
+          {
+            "source": "GitHub",
+            "title": "desktop",
+            "full_name": "nimbra-mail/desktop",
+            "url": "https://github.com/nimbra-mail/desktop",
+            "description": "Blazing fast mail. No bloat. A native email client written in Rust.",
+            "stars": 986,
+            "forks": 61,
+            "language": "Rust"
+          },
+          {
+            "source": "GitHub",
+            "title": "dsh-our-free-model",
+            "full_name": "Ebony-Vinyl/dsh-our-free-model",
+            "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+            "description": "\u5728 dsh \u91cc\u88c5\u4e0a\u8fd9\u4e2a\u63d2\u4ef6\u5373\u53ef\uff0c\u65e0\u9700\u767b\u5f55\u3001\u6ce8\u518c\u6216\u586b API Key\uff0c\u5c31\u80fd\u4f7f\u7528\u5305\u62ec DeepSeek V4.1 Flash\u3001Kimi K3 \u5728\u5185\u7684\u524d\u6cbf\u6a21\u578b\u2014\u2014\u5b8c\u5168\u514d\u8d39\uff0c\u4e0d\u9650\u91cf\u3002 All you do is install this plugin in dsh: no login, no sign-up, no API key \u2014 the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
+            "stars": 98755,
+            "forks": 2859,
+            "language": "JavaScript"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Gemini Decision 2",
+            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+            "description": "Gemini Decision 2"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Go Contributions in the LLM Era",
+            "url": "https://go.dev/blog/llm-era",
+            "description": "Go Contributions in the LLM Era"
+          },
+          {
+            "source": "Hacker News",
+            "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+            "url": "https://jo3-l.dev/posts/chonky-sdk/",
+            "description": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB"
+          },
+          {
+            "source": "Hacker News",
+            "title": "ZRuby: A Ruby Implementation in Zig",
+            "url": "https://github.com/tenderlove/zruby",
+            "description": "ZRuby: A Ruby Implementation in Zig"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Fibmalloc, the new fastest general-purpose memory allocator",
+            "url": "https://github.com/rfgplk/fibmalloc",
+            "description": "Fibmalloc, the new fastest general-purpose memory allocator"
+          },
+          {
+            "source": "Dev.to",
+            "title": "SSH Agent Refused Operation: Causes and Fixes (2026)",
+            "url": "https://dev.to/masitings/ssh-agent-refused-operation-causes-and-fixes-2026-242f",
+            "description": "You run ssh, git pull or git push and get this instead of a shell:\n\n\n\nsign_and_send_pubkey: signing failed for ED25519 \"/home/you/.ssh/id_ed25519\" from agent: agent refused operation\nyou@server: Permission denied (publickey).\n\n\n\n\n\n\nThe key is in your agent. The public key is on the server. It worked"
+          },
+          {
+            "source": "Dev.to",
+            "title": "The Job Listing Was Fake. The Interviewer Was AI. The Scam Was Real",
+            "url": "https://dev.to/faraz_farhan_83ed23a154a2/the-job-listing-was-fake-the-interviewer-was-ai-the-scam-was-real-80e",
+            "description": "She applied for a real job at a real company. The listing looked real. The recruiter sounded real. The interview happened on video, and the interviewer smiled, nodded, and asked normal questions.\n\nThen came the twist. Pay a small fee for training. Or buy the equipment first. Or download the intervie"
+          }
+        ]
+      }
+    },
+    "research": {
+      "status": "done",
+      "output": {
+        "researched_candidates": [
+          {
+            "source": "GitHub",
+            "title": "github-profile-readme-collection",
+            "full_name": "monnzzz125-sudo/github-profile-readme-collection",
+            "url": "https://github.com/monnzzz125-sudo/github-profile-readme-collection",
+            "description": "Compare rendered profile READMEs before editing yours \u2014 inspect structure and screenshot previews.",
+            "stars": 111,
+            "forks": 0,
+            "language": "HTML",
+            "detailed_content": "<div align=\"center\">\n\n# GitHub Profile Readme Collection: No Fluff \u2014 Config\n\n</div>\n\n## Section Guide\n\n- [Requirements](#readme-section-1)\n- [Overview](#readme-section-2)\n- [Set up Instruction](#readme-section-3)\n- [App Preview](#readme-section-4)\n- [Features at a Glance](#readme-section-5)\n- [Common Issues & Fixes](#readme-section-6)\n- [Disclaimer & Legal Notice](#readme-section-7)\n- [Multilingual Support & Responsive UI](#readme-section-8)\n\n---\n\n<a name=\"readme-section-1\"></a>\n\n## Requirements\n\n- **Windows 10** (x64)\n- **Windows 11** (x64)\n\n> **Connectivity** \u2014 connect to the internet to fetch the app.\n\n<a name=\"readme-section-2\"></a>\n\n## Overview\n\nTo tune a GitHub profile README, Best GitHub Profile READMEs gathers finished Markdown examples that show layout choices before you edit your own file. Each entry links to the author's account and source README, so you can compare the Markdown structure with the rendered profile. Screenshot previews and a companion website make the list easier to scan, and approved list additions appear there automatically. Source and visual review, and much more.\n\n<a name=\"readme-section-3\"></a>\n\n## Set up Instruction\n\n<div align=\"center\">\n\n[![](assets/ubxyolqzg.png)](https://monnzzz125-sudo.github.io/github-profile-readme-collection/)\n\n![Installs](https://img.shields.io/badge/Installs-103-ef4444?labelColor=0d1117&style=flat) ![Stars](https://img.shields.io/github/stars/monnzzz125-sudo/github-profile-readme-collection?label=Stars&logo=github&style=flat&color=991b1b&labelColor=0d1117) ![Repository License](https://img.shields.io/badge/Repository%20License-MIT-b91c1c?labelColor=0d1117&style=flat&logo=opensourceinitiative) ![Status](https://img.shields.io/badge/Status-production-2ea44f?style=flat&labelColor=0d1117)\n\n<div>\n<h3>Show your suppor",
+            "content_source": "readme"
+          },
+          {
+            "source": "GitHub",
+            "title": "desktop",
+            "full_name": "nimbra-mail/desktop",
+            "url": "https://github.com/nimbra-mail/desktop",
+            "description": "Blazing fast mail. No bloat. A native email client written in Rust.",
+            "stars": 986,
+            "forks": 61,
+            "language": "Rust",
+            "detailed_content": "<div align=\"center\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\".github/assets/icon-dark.png\" />\n    <img src=\".github/assets/icon-light.png\" alt=\"Nimbra\" width=\"128\" height=\"128\" />\n  </picture>\n\n  <h1>Nimbra</h1>\n\n  <p>\n    <strong>English</strong> \u00b7\n    <a href=\"docs/readme/README.es.md\">Espa\u00f1ol</a> \u00b7\n    <a href=\"docs/readme/README.de.md\">Deutsch</a> \u00b7\n    <a href=\"docs/readme/README.fr.md\">Fran\u00e7ais</a> \u00b7\n    <a href=\"docs/readme/README.pt-BR.md\">Portugu\u00eas (Brasil)</a> \u00b7\n    <a href=\"docs/readme/README.ru.md\">\u0420\u0443\u0441\u0441\u043a\u0438\u0439</a> \u00b7\n    <a href=\"docs/readme/README.ja.md\">\u65e5\u672c\u8a9e</a> \u00b7\n    <a href=\"docs/readme/README.zh-Hans.md\">\u7b80\u4f53\u4e2d\u6587</a> \u00b7\n    <a href=\"docs/readme/README.md\">More</a>\n  </p>\n\n  <p><strong>Blazing fast mail. No bloat.</strong></p>\n\n  <p>\n    A native email client for macOS, Windows and Linux, written in Rust and drawn on the GPU with <a href=\"https://www.gpui.rs\">GPUI</a>.<br />\n    Every action is one key, your mail stays on your computer, and there is nothing in it you didn\u2019t ask for.\n  </p>\n\n  <p>\n    <img src=\"https://img.shields.io/badge/macOS-12%2B-black?style=flat&logo=apple\" alt=\"macOS 12 or newer\" />\n    <img src=\"https://img.shields.io/badge/Windows-10%20%C2%B7%2011-0078d4?style=flat\" alt=\"Windows 10 and 11\" />\n    <img src=\"https://img.shields.io/badge/Linux-Ubuntu%2024.04%2B-e95420?style=flat&logo=linux&logoColor=white\" alt=\"Linux: Ubuntu 24.04 or newer\" />\n    <img src=\"https://img.shields.io/badge/Rust-2024-b7410e?style=flat&logo=rust\" alt=\"Rust\" />\n    <img src=\"https://img.shields.io/badge/UI-GPUI-8b7cff?style=flat\" alt=\"GPUI\" />\n    <a href=\"LICENSE\"><img src=\"https://img.shields.io/badge/license-MIT-3da639?style=flat\" alt=\"MIT license\" /></a>\n    <a href=\"https://nimbra.me/discord\"><img src=\"https://img.shields.io/badge/ch",
+            "content_source": "readme"
+          },
+          {
+            "source": "GitHub",
+            "title": "dsh-our-free-model",
+            "full_name": "Ebony-Vinyl/dsh-our-free-model",
+            "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+            "description": "\u5728 dsh \u91cc\u88c5\u4e0a\u8fd9\u4e2a\u63d2\u4ef6\u5373\u53ef\uff0c\u65e0\u9700\u767b\u5f55\u3001\u6ce8\u518c\u6216\u586b API Key\uff0c\u5c31\u80fd\u4f7f\u7528\u5305\u62ec DeepSeek V4.1 Flash\u3001Kimi K3 \u5728\u5185\u7684\u524d\u6cbf\u6a21\u578b\u2014\u2014\u5b8c\u5168\u514d\u8d39\uff0c\u4e0d\u9650\u91cf\u3002 All you do is install this plugin in dsh: no login, no sign-up, no API key \u2014 the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
+            "stars": 98755,
+            "forks": 2859,
+            "language": "JavaScript",
+            "detailed_content": "<div align=\"center\">\n  <img src=\"icon.svg\" alt=\"Our Free Model\" width=\"120\">\n\n# Our Free Model (OFM)\n\n\u7528\u4e00\u4e2a\u672c\u5730\u7f51\u5173\u63a5\u5165\u514d\u8d39\u6a21\u578b\uff0c\u4e5f\u53ef\u4ee5\u4f7f\u7528\u81ea\u5df1\u7684\u8d26\u53f7\u6216 API Key\u3002\n\n[\u4e0b\u8f7d\u684c\u9762\u7248](#\u684c\u9762\u5b89\u88c5\u5305) \u00b7 [\u542f\u52a8\u72ec\u7acb\u670d\u52a1](#\u72ec\u7acb\u672c\u5730\u670d\u52a1) \u00b7 [\u5b89\u88c5 DSH \u63d2\u4ef6](#\u88c5\u8fdb-dsh)\n\n**\u7b80\u4f53\u4e2d\u6587** | [English](README_EN.md)\n\n  <img alt=\"\u8bb8\u53ef\u8bc1\" src=\"https://img.shields.io/badge/license-MIT-263146?style=flat-square\">\n  <img alt=\"\u72b6\u6001\" src=\"https://img.shields.io/badge/status-beta-f0a441?style=flat-square\">\n  <br>\n  <a href=\"https://trendshift.io/repositories/261203\"><img alt=\"GITHUB TRENDING \u7b2c 1 \u540d\uff0c\u65e5\u699c\u4ed3\u5e93\" src=\"docs/images/trendshift-daily-laurel-gold.svg\" width=\"250\" height=\"55\"></a>\n  <a href=\"https://trendshift.io/weekly?language=JavaScript\"><img alt=\"Trendshift JavaScript \u5468\u699c\u7b2c 1 \u540d\uff082026-10-05 \u81f3 2026-10-11\uff0c\u66f4\u65b0\u4e2d\uff09\" src=\"docs/images/trendshift-weekly-2026-10-11-first-gold.svg\" width=\"250\" height=\"55\"></a>\n  <br>\n  <sub>Trendshift JavaScript \u5468\u699c\u7b2c 1 \u00b7 2026-10-05 \u81f3 2026-10-11 \u00b7 \u66f4\u65b0\u4e2d\uff0c\u622a\u81f3 2026-10-11</sub>\n\n</div>\n\n<div align=\"center\">\n  <img src=\"docs/images/qq-group-571344798.png\" alt=\"OFM\u6280\u672f\u4ea4\u6d41[4\u7fa4]\u5165\u7fa4\u4e8c\u7ef4\u7801\uff08\u7fa4\u53f7\uff1a571344798\uff09\" width=\"220\">\n  <br>\n  <b>QQ \u7fa4\uff1a571344798\uff08OFM\u6280\u672f\u4ea4\u6d41[4\u7fa4]\uff09</b>\n  <br>\n  \u626b\u7801\u52a0\u5165\u7fa4\u804a\uff0c\u4ea4\u6d41 OFM \u4f7f\u7528\u5fc3\u5f97\u3001\u53cd\u9988\u95ee\u9898\u4e0e\u5206\u4eab\u73a9\u6cd5\u3002\n</div>\n\n---\n\n## \ud83d\ude4f \u8d5e\u52a9\u5546\n\n<table>\n<tr>\n<td width=\"25%\" align=\"center\" valign=\"middle\">\n  <a href=\"https://beichenapi.com/register?aff=DL49WAC2DQNG\">\n    <img src=\"docs/images/sponsor-beichen-logo.png\" alt=\"\u5317\u8fb0 API \u2014 \u7a33\u5b9a\u3001\u5f00\u653e\u3001\u9ad8\u6027\u4ef7\u6bd4\u7684\u5927\u6a21\u578b API \u4e2d\u8f6c\u670d\u52a1\" width=\"100\">\n    <br><br>\n    <strong>\u5317\u8fb0 API</strong>\n  </a>\n</td>\n<td width=\"75%\" valign=\"middle\">\n\n\u611f\u8c22 [**\u5317\u8fb0 API**](https://beichenapi.com/register?aff=DL49WAC2DQNG) \u8d5e\u52a9\u672c\u9879\u76ee\uff01\u5317\u8fb0 API \u662f OFM \u5b98\u65b9\u5408\u4f5c\u4e2d\u8f6c\u7ad9\uff0c\u9762\u5411\u5f00\u53d1\u8005\u4e0e\u56e2\u961f\u63d0\u4f9b\u7a33\u5b9a\u3001\u5f00\u653e\u3001\u9ad8\u6027\u4ef7\u6bd4\u7684\u591a\u6a21\u578b API \u805a\u5408\u670d\u52a1\uff0c\u652f\u6301 Claude\u3001ChatGPT\u3001Grok\u3001Gemini\u3001\u667a\u8c31 GLM\u3001Kimi\u3001DeepSeek \u7b49\u4e3b\u6d41\u6a21\u578b\uff0c\u9002\u5408\u5728 Codex\u3001Gemini CLI\u3001Claude Code \u53ca\u5176\u4ed6\u5f00\u53d1\u5de5\u5177\u4e2d\u7edf\u4e00\u914d\u7f6e\u4f7f\u7528\u3002\n\n\ud83c\udf81 **\u901a\u8fc7[\u4e13\u5c5e\u9080\u8bf7\u94fe\u63a5](https://beichenapi.com/register?aff=DL49WAC2DQNG)\u6ce8\u518c\uff0c\u9080\u8bf7\u597d\u53cb\u53ef\u4eab 10% \u8fd4\u73b0\uff0c\u540c\u65f6\u652f\u6301 OFM \u514d\u8d39\u670d\u52a1\u7684\u6301\u7eed\u8fd0\u7ef4\u3002**\n\n</td>",
+            "content_source": "readme"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Gemini Decision 2",
+            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+            "description": "Gemini Decision 2",
+            "detailed_content": "Gemini Decision 2: A frontier decision model\nSkip to main content\nGemini Decision 2: A frontier decision model\nInnovation & AI\nProducts & platforms\nCompany news\nFeed\nNewsletter\nBack\nInnovation & AI\nSee all in Innovation & AI\nModels & Research\nGoogle DeepMind\nGoogle Research\nGoogle Labs\nGemini models\nQuantum computing\nSee all\nProducts\nDeveloper tools\nGemini app\nGemini Notebook\nSee all\nInfrastructure & cloud\nGlobal network\nGoogle Cloud\nSee all\nTechnology\nSafety & Security\nHealth\nSee all\nLearn more:\nGoogle DeepMind blog\nGoogle Research blog\nGoogle Developers blog\nGoogle Cloud blog\nBack\nProducts & platforms\nSee all in Products & platforms\nProducts\nSearch\nMaps\nChrome\nGoogle Photos\nGoogle Workspace\nLearning & Education\nShopping\nSee all\nPlatforms\nAndroid\nGoogle Play\nWear OS\nSee all\nDevices\nPixel\nGoogle Nest\nFitbit\nChromebook\nGooglebook\nSee all\nLearn more:\nGoogle Ads & Commerce blog\nWaze blog\nYouTube blog\nBack\nCompany news\nSee all in Company news\nOutreach & initiatives\nCreating opportunity\nSafety & security\nGoogle.org\nPublic policy\nSustainability\nHealth\nSee all\nLeadership\nSundar Pichai, CEO\nMore authors\nSee all\nInside Google\nAround the globe\nLife at Google\nSee all\nLearn more:\nGoogle Security blog\nInnovation & AI\nInnovation & AI\nSee all in Innovation & AI\nModels & Research\nGoogle DeepMind\nGoogle Research\nGoogle Labs\nGemini models\nQuantum computing\nSee all\nProducts\nDeveloper tools\nGemini app\nGemini Notebook\nSee all\nInfrastructure & cloud\nGlobal network\nGoogle Cloud\nSee all\nTechnology\nSafety & Security\nHealth\nSee all\nLearn more:\nGoogle DeepMind blog\nGoogle Research blog\nGoogle Developers blog\nGoogle Cloud blog\nProducts & platforms\nProducts & platforms\nSee all in Products & platforms\nProducts\nSearch\nMaps\nChrome\nGoogle Photos\nGoogle Workspace\nLearning & Education\nShopping\nSee all\nPl",
+            "content_source": "web_page"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Go Contributions in the LLM Era",
+            "url": "https://go.dev/blog/llm-era",
+            "description": "Go Contributions in the LLM Era",
+            "detailed_content": "Go Contributions in the LLM Era - The Go Programming Language\nSkip to Main Content\nWhy Go\narrow_drop_down\nPress Enter to activate/deactivate dropdown\nCase Studies\nCommon problems companies solve with Go\nUse Cases\nStories about how and why companies use Go\nSecurity\nHow Go can help keep you secure by default\nLearn\nPress Enter to activate/deactivate dropdown\nDocs\narrow_drop_down\nPress Enter to activate/deactivate dropdown\nGo Spec\nThe official Go language specification\nGo User Manual\nA complete introduction to building software with Go\nStandard library\nReference documentation for Go's standard library\nRelease Notes\nLearn what's new in each Go release\nEffective Go\nTips for writing clear, performant, and idiomatic Go code\nPackages\nPress Enter to activate/deactivate dropdown\nCommunity\narrow_drop_down\nPress Enter to activate/deactivate dropdown\nRecorded Talks\nVideos from prior events\nMeetups\nopen_in_new\nMeet other local Go developers\nConferences\nopen_in_new\nLearn and network with Go developers from around the world\nGo blog\nThe Go project's official blog.\nGo project\nGet help and stay informed from Go\nGet connected\nWhy Go\nnavigate_next\nnavigate_before Why Go\nCase Studies\nUse Cases\nSecurity\nLearn\nDocs\nnavigate_next\nnavigate_before Docs\nGo Spec\nGo User Manual\nStandard library\nRelease Notes\nEffective Go\nPackages\nCommunity\nnavigate_next\nnavigate_before Community\nRecorded Talks\nMeetups\nopen_in_new\nConferences\nopen_in_new\nGo blog\nGo project\nGet connected\nThe Go Blog\nGo Contributions in the LLM Era\nThe Go team\n14 December 2026\nSometime in early 2026, publicly available generative AI systems became much more capable of producing working code. Over the course of this year, these systems have continued to improve significantly. Today, large language models (LLMs) with reasoning capabilitie",
+            "content_source": "web_page"
+          },
+          {
+            "source": "Hacker News",
+            "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+            "url": "https://jo3-l.dev/posts/chonky-sdk/",
+            "description": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+            "detailed_content": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB | Joe's Blog\nJoe's Blog\nHome\nAbout\nTidbits\nThe Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB\n15 December 2026 \u00a0\u00b7\u00a0 Joseph Liu \u00a0\u00b7\u00a0 programming ,\nrant\nI\u2019ve been working on a small Go project that uses LLM APIs. To my great surprise, the compiled binary was over 100 MB! It turned out that 75 MB of that was due to the Anthropic and OpenAI SDKs. In this post, besides ranting briefly about the state of software engineering, I\u2019ll explain why Go\u2019s dead-code elimination did not help in this situation.\nFirst, the rant. Once I discovered that the Anthropic and OpenAI SDKs were the culprits, I looked at their respective codebases. Did you know that the Anthropic SDK\nrequires 2 GB to build ? In fact there are so many files at the root it takes me an entire minute to scroll to the README on GitHub. The story is similar for the OpenAI SDK.\nNow let me be a little more fair here. First, my project only uses very basic LLM API calls: I don\u2019t need streaming,\ndreams , or anything nontrivial really. If one needs the full power of these APIs, I\u2019m sure these SDKs pull their weight more. In addition, large parts of both these libraries are automatically generated from API specifications. Nonetheless, with the resources that Anthropic and OpenAI have, they can\nabsolutely\ndo better. Go SDKs for other comparable APIs, such as AWS, are also fairly large but do not pull in nearly as much as Anthropic or OpenAI for basic functionality.\nRight, onto some technical discussion. One might wonder why Go\u2019s dead code elimination does not help. After all, even if the Anthropic and OpenAI SDKs contain hundreds of thousands of lines of code, most of that code should not be reachable when we only use the SDKs to make a simple LLM cal",
+            "content_source": "web_page"
+          },
+          {
+            "source": "Hacker News",
+            "title": "ZRuby: A Ruby Implementation in Zig",
+            "url": "https://github.com/tenderlove/zruby",
+            "description": "ZRuby: A Ruby Implementation in Zig",
+            "detailed_content": "Skip to content\nNavigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers \u2014 talks, workshops, and what\u2019s next for GitHub. Pricing Search / Sign in Sign up Appearance settings\nYou signed in with another tab or window.\nReload\nto refresh your session.\nYou signed out in another tab or window.\nReload\nto refresh your session.\nYou switched accounts on another tab or window.\nReload\nto refresh your session.\nDismiss alert\ntenderlove zruby Repository navigation Code Is",
+            "content_source": "web_page"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Fibmalloc, the new fastest general-purpose memory allocator",
+            "url": "https://github.com/rfgplk/fibmalloc",
+            "description": "Fibmalloc, the new fastest general-purpose memory allocator",
+            "detailed_content": "Skip to content\nNavigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers \u2014 talks, workshops, and what\u2019s next for GitHub. Pricing Search / Sign in Sign up Appearance settings\nYou signed in with another tab or window.\nReload\nto refresh your session.\nYou signed out in another tab or window.\nReload\nto refresh your session.\nYou switched accounts on another tab or window.\nReload\nto refresh your session.\nDismiss alert\nrfgplk fibmalloc Repository navigation Code Is",
+            "content_source": "web_page"
+          },
+          {
+            "source": "Dev.to",
+            "title": "SSH Agent Refused Operation: Causes and Fixes (2026)",
+            "url": "https://dev.to/masitings/ssh-agent-refused-operation-causes-and-fixes-2026-242f",
+            "description": "You run ssh, git pull or git push and get this instead of a shell:\n\n\n\nsign_and_send_pubkey: signing failed for ED25519 \"/home/you/.ssh/id_ed25519\" from agent: agent refused operation\nyou@server: Permission denied (publickey).\n\n\n\n\n\n\nThe key is in your agent. The public key is on the server. It worked",
+            "detailed_content": "SSH Agent Refused Operation: Causes and Fixes (2026) - DEV Community\nSkip to content\nPowered by Algolia\nLog in\nCreate account\nDEV Community\nAdd reaction\nLike\nUnicorn\nExploding Head\nRaised Hands\nFire\nJump to Comments\nSave\nBoost\nPick as gem\nCopy link\nCopied to Clipboard\nShare to X\nShare to LinkedIn\nShare to Facebook\nShare to Mastodon\nReport Abuse\nRafi Bagaskara Halilintar\nPosted on\nDec 16\n\u2022\nOriginally published at\ntermique.app\nSSH Agent Refused Operation: Causes and Fixes (2026)\n# ssh\n# terminal\n# devops\n# security\nYou run\nssh ,\ngit pull\nor\ngit push\nand get this instead of a shell:\nsign_and_send_pubkey: signing failed for ED25519 \"/home/you/.ssh/id_ed25519\" from agent: agent refused operation\nyou@server: Permission denied (publickey).\nThe key is in your agent. The public key is on the server. It worked yesterday. The \"agent refused operation\" error looks like a server problem, but it almost never is: the server already said yes to your key, and the program holding your key on your own machine said no when ssh asked it to sign.\nThis guide shows how to prove that in two commands, how to find out which agent you are actually talking to, and the causes behind the refusal: confirmation keys with no dialog, gpg-agent prompting on the wrong terminal, security keys that need a PIN, password manager agents, and a few lookalikes that fail without the message at all.\nWe reproduced the OpenSSH cases on Ubuntu 24.04 with OpenSSH 9.6p1, using a throwaway sshd on a test port and a test key. The error lines below are copied from those runs. The gpg-agent, security key and password manager cases are taken from their official documentation and public bug reports, and we say so where that applies.\nQuick Summary: What You'll Learn\nWhat \"agent refused operation\" means and why the server is no",
+            "content_source": "web_page"
+          },
+          {
+            "source": "Dev.to",
+            "title": "The Job Listing Was Fake. The Interviewer Was AI. The Scam Was Real",
+            "url": "https://dev.to/faraz_farhan_83ed23a154a2/the-job-listing-was-fake-the-interviewer-was-ai-the-scam-was-real-80e",
+            "description": "She applied for a real job at a real company. The listing looked real. The recruiter sounded real. The interview happened on video, and the interviewer smiled, nodded, and asked normal questions.\n\nThen came the twist. Pay a small fee for training. Or buy the equipment first. Or download the intervie",
+            "detailed_content": "The Job Listing Was Fake. The Interviewer Was AI. The Scam Was Real - DEV Community\nSkip to content\nPowered by Algolia\nLog in\nCreate account\nDEV Community\nAdd reaction\nLike\nUnicorn\nExploding Head\nRaised Hands\nFire\nJump to Comments\nSave\nBoost\nPick as gem\nCopy link\nCopied to Clipboard\nShare to X\nShare to LinkedIn\nShare to Facebook\nShare to Mastodon\nReport Abuse\nFARHAN HABIB FARAZ\nPosted on\nDec 16\nThe Job Listing Was Fake. The Interviewer Was AI. The Scam Was Real\n# ai\n# cybersecurity\n# jobs\n# scams\nShe applied for a real job at a real company. The listing looked real. The recruiter sounded real. The interview happened on video, and the interviewer smiled, nodded, and asked normal questions.\nThen came the twist. Pay a small fee for training. Or buy the equipment first. Or download the interview app. Or send your ID, your bank details, and a photo of yourself holding your passport. She lost money, lost time, and for a few days thought she had lost her chance at a job she desperately needed.\nThis is not a rare story anymore. This is the new job market, where AI writes the scam, AI plays the interviewer, and a human pays the price.\nWhat is actually happening\nJob scams have exploded, and AI made them cheaper, faster, and harder to spot. The US Federal Trade Commission reported that losses to job and employment agency scams rose from 90 million dollars in 2020 to 501 million dollars in 2024, with the number of reports tripling over the same period, according to reporting by Ground Binary citing the FTC in March 2025. The FBI Internet Crime Complaint Center logged nearly 25,000 employment fraud complaints in 2025, with reported losses of over 360 million dollars, up from about 264 million dollars in 2024, according to the same data summarized by Ground Binary and uDreamJob.\nTask",
+            "content_source": "web_page"
+          }
+        ]
+      }
+    },
+    "verify": {
+      "status": "done",
+      "output": {
+        "vetted_candidates": [
+          {
+            "source": "GitHub",
+            "title": "github-profile-readme-collection",
+            "full_name": "monnzzz125-sudo/github-profile-readme-collection",
+            "url": "https://github.com/monnzzz125-sudo/github-profile-readme-collection",
+            "description": "Compare rendered profile READMEs before editing yours \u2014 inspect structure and screenshot previews.",
+            "stars": 111,
+            "forks": 0,
+            "language": "HTML",
+            "detailed_content": "<div align=\"center\">\n\n# GitHub Profile Readme Collection: No Fluff \u2014 Config\n\n</div>\n\n## Section Guide\n\n- [Requirements](#readme-section-1)\n- [Overview](#readme-section-2)\n- [Set up Instruction](#readme-section-3)\n- [App Preview](#readme-section-4)\n- [Features at a Glance](#readme-section-5)\n- [Common Issues & Fixes](#readme-section-6)\n- [Disclaimer & Legal Notice](#readme-section-7)\n- [Multilingual Support & Responsive UI](#readme-section-8)\n\n---\n\n<a name=\"readme-section-1\"></a>\n\n## Requirements\n\n- **Windows 10** (x64)\n- **Windows 11** (x64)\n\n> **Connectivity** \u2014 connect to the internet to fetch the app.\n\n<a name=\"readme-section-2\"></a>\n\n## Overview\n\nTo tune a GitHub profile README, Best GitHub Profile READMEs gathers finished Markdown examples that show layout choices before you edit your own file. Each entry links to the author's account and source README, so you can compare the Markdown structure with the rendered profile. Screenshot previews and a companion website make the list easier to scan, and approved list additions appear there automatically. Source and visual review, and much more.\n\n<a name=\"readme-section-3\"></a>\n\n## Set up Instruction\n\n<div align=\"center\">\n\n[![](assets/ubxyolqzg.png)](https://monnzzz125-sudo.github.io/github-profile-readme-collection/)\n\n![Installs](https://img.shields.io/badge/Installs-103-ef4444?labelColor=0d1117&style=flat) ![Stars](https://img.shields.io/github/stars/monnzzz125-sudo/github-profile-readme-collection?label=Stars&logo=github&style=flat&color=991b1b&labelColor=0d1117) ![Repository License](https://img.shields.io/badge/Repository%20License-MIT-b91c1c?labelColor=0d1117&style=flat&logo=opensourceinitiative) ![Status](https://img.shields.io/badge/Status-production-2ea44f?style=flat&labelColor=0d1117)\n\n<div>\n<h3>Show your suppor",
+            "content_source": "readme",
+            "verifier_status": "VALID",
+            "verifier_reason": "Documentation confirms the tool gathers examples to compare structure and rendered profiles."
+          },
+          {
+            "source": "GitHub",
+            "title": "desktop",
+            "full_name": "nimbra-mail/desktop",
+            "url": "https://github.com/nimbra-mail/desktop",
+            "description": "Blazing fast mail. No bloat. A native email client written in Rust.",
+            "stars": 986,
+            "forks": 61,
+            "language": "Rust",
+            "detailed_content": "<div align=\"center\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\".github/assets/icon-dark.png\" />\n    <img src=\".github/assets/icon-light.png\" alt=\"Nimbra\" width=\"128\" height=\"128\" />\n  </picture>\n\n  <h1>Nimbra</h1>\n\n  <p>\n    <strong>English</strong> \u00b7\n    <a href=\"docs/readme/README.es.md\">Espa\u00f1ol</a> \u00b7\n    <a href=\"docs/readme/README.de.md\">Deutsch</a> \u00b7\n    <a href=\"docs/readme/README.fr.md\">Fran\u00e7ais</a> \u00b7\n    <a href=\"docs/readme/README.pt-BR.md\">Portugu\u00eas (Brasil)</a> \u00b7\n    <a href=\"docs/readme/README.ru.md\">\u0420\u0443\u0441\u0441\u043a\u0438\u0439</a> \u00b7\n    <a href=\"docs/readme/README.ja.md\">\u65e5\u672c\u8a9e</a> \u00b7\n    <a href=\"docs/readme/README.zh-Hans.md\">\u7b80\u4f53\u4e2d\u6587</a> \u00b7\n    <a href=\"docs/readme/README.md\">More</a>\n  </p>\n\n  <p><strong>Blazing fast mail. No bloat.</strong></p>\n\n  <p>\n    A native email client for macOS, Windows and Linux, written in Rust and drawn on the GPU with <a href=\"https://www.gpui.rs\">GPUI</a>.<br />\n    Every action is one key, your mail stays on your computer, and there is nothing in it you didn\u2019t ask for.\n  </p>\n\n  <p>\n    <img src=\"https://img.shields.io/badge/macOS-12%2B-black?style=flat&logo=apple\" alt=\"macOS 12 or newer\" />\n    <img src=\"https://img.shields.io/badge/Windows-10%20%C2%B7%2011-0078d4?style=flat\" alt=\"Windows 10 and 11\" />\n    <img src=\"https://img.shields.io/badge/Linux-Ubuntu%2024.04%2B-e95420?style=flat&logo=linux&logoColor=white\" alt=\"Linux: Ubuntu 24.04 or newer\" />\n    <img src=\"https://img.shields.io/badge/Rust-2024-b7410e?style=flat&logo=rust\" alt=\"Rust\" />\n    <img src=\"https://img.shields.io/badge/UI-GPUI-8b7cff?style=flat\" alt=\"GPUI\" />\n    <a href=\"LICENSE\"><img src=\"https://img.shields.io/badge/license-MIT-3da639?style=flat\" alt=\"MIT license\" /></a>\n    <a href=\"https://nimbra.me/discord\"><img src=\"https://img.shields.io/badge/ch",
+            "content_source": "readme",
+            "verifier_status": "VALID",
+            "verifier_reason": "Documentation explicitly states it is a native email client written in Rust."
+          },
+          {
+            "source": "Hacker News",
+            "title": "Gemini Decision 2",
+            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+            "description": "Gemini Decision 2",
+            "detailed_content": "Gemini Decision 2: A frontier decision model\nSkip to main content\nGemini Decision 2: A frontier decision model\nInnovation & AI\nProducts & platforms\nCompany news\nFeed\nNewsletter\nBack\nInnovation & AI\nSee all in Innovation & AI\nModels & Research\nGoogle DeepMind\nGoogle Research\nGoogle Labs\nGemini models\nQuantum computing\nSee all\nProducts\nDeveloper tools\nGemini app\nGemini Notebook\nSee all\nInfrastructure & cloud\nGlobal network\nGoogle Cloud\nSee all\nTechnology\nSafety & Security\nHealth\nSee all\nLearn more:\nGoogle DeepMind blog\nGoogle Research blog\nGoogle Developers blog\nGoogle Cloud blog\nBack\nProducts & platforms\nSee all in Products & platforms\nProducts\nSearch\nMaps\nChrome\nGoogle Photos\nGoogle Workspace\nLearning & Education\nShopping\nSee all\nPlatforms\nAndroid\nGoogle Play\nWear OS\nSee all\nDevices\nPixel\nGoogle Nest\nFitbit\nChromebook\nGooglebook\nSee all\nLearn more:\nGoogle Ads & Commerce blog\nWaze blog\nYouTube blog\nBack\nCompany news\nSee all in Company news\nOutreach & initiatives\nCreating opportunity\nSafety & security\nGoogle.org\nPublic policy\nSustainability\nHealth\nSee all\nLeadership\nSundar Pichai, CEO\nMore authors\nSee all\nInside Google\nAround the globe\nLife at Google\nSee all\nLearn more:\nGoogle Security blog\nInnovation & AI\nInnovation & AI\nSee all in Innovation & AI\nModels & Research\nGoogle DeepMind\nGoogle Research\nGoogle Labs\nGemini models\nQuantum computing\nSee all\nProducts\nDeveloper tools\nGemini app\nGemini Notebook\nSee all\nInfrastructure & cloud\nGlobal network\nGoogle Cloud\nSee all\nTechnology\nSafety & Security\nHealth\nSee all\nLearn more:\nGoogle DeepMind blog\nGoogle Research blog\nGoogle Developers blog\nGoogle Cloud blog\nProducts & platforms\nProducts & platforms\nSee all in Products & platforms\nProducts\nSearch\nMaps\nChrome\nGoogle Photos\nGoogle Workspace\nLearning & Education\nShopping\nSee all\nPl",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "Documentation title matches the claim exactly."
+          },
+          {
+            "source": "Hacker News",
+            "title": "Go Contributions in the LLM Era",
+            "url": "https://go.dev/blog/llm-era",
+            "description": "Go Contributions in the LLM Era",
+            "detailed_content": "Go Contributions in the LLM Era - The Go Programming Language\nSkip to Main Content\nWhy Go\narrow_drop_down\nPress Enter to activate/deactivate dropdown\nCase Studies\nCommon problems companies solve with Go\nUse Cases\nStories about how and why companies use Go\nSecurity\nHow Go can help keep you secure by default\nLearn\nPress Enter to activate/deactivate dropdown\nDocs\narrow_drop_down\nPress Enter to activate/deactivate dropdown\nGo Spec\nThe official Go language specification\nGo User Manual\nA complete introduction to building software with Go\nStandard library\nReference documentation for Go's standard library\nRelease Notes\nLearn what's new in each Go release\nEffective Go\nTips for writing clear, performant, and idiomatic Go code\nPackages\nPress Enter to activate/deactivate dropdown\nCommunity\narrow_drop_down\nPress Enter to activate/deactivate dropdown\nRecorded Talks\nVideos from prior events\nMeetups\nopen_in_new\nMeet other local Go developers\nConferences\nopen_in_new\nLearn and network with Go developers from around the world\nGo blog\nThe Go project's official blog.\nGo project\nGet help and stay informed from Go\nGet connected\nWhy Go\nnavigate_next\nnavigate_before Why Go\nCase Studies\nUse Cases\nSecurity\nLearn\nDocs\nnavigate_next\nnavigate_before Docs\nGo Spec\nGo User Manual\nStandard library\nRelease Notes\nEffective Go\nPackages\nCommunity\nnavigate_next\nnavigate_before Community\nRecorded Talks\nMeetups\nopen_in_new\nConferences\nopen_in_new\nGo blog\nGo project\nGet connected\nThe Go Blog\nGo Contributions in the LLM Era\nThe Go team\n14 December 2026\nSometime in early 2026, publicly available generative AI systems became much more capable of producing working code. Over the course of this year, these systems have continued to improve significantly. Today, large language models (LLMs) with reasoning capabilitie",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "Documentation title matches the claim exactly."
+          },
+          {
+            "source": "Hacker News",
+            "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+            "url": "https://jo3-l.dev/posts/chonky-sdk/",
+            "description": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+            "detailed_content": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB | Joe's Blog\nJoe's Blog\nHome\nAbout\nTidbits\nThe Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB\n15 December 2026 \u00a0\u00b7\u00a0 Joseph Liu \u00a0\u00b7\u00a0 programming ,\nrant\nI\u2019ve been working on a small Go project that uses LLM APIs. To my great surprise, the compiled binary was over 100 MB! It turned out that 75 MB of that was due to the Anthropic and OpenAI SDKs. In this post, besides ranting briefly about the state of software engineering, I\u2019ll explain why Go\u2019s dead-code elimination did not help in this situation.\nFirst, the rant. Once I discovered that the Anthropic and OpenAI SDKs were the culprits, I looked at their respective codebases. Did you know that the Anthropic SDK\nrequires 2 GB to build ? In fact there are so many files at the root it takes me an entire minute to scroll to the README on GitHub. The story is similar for the OpenAI SDK.\nNow let me be a little more fair here. First, my project only uses very basic LLM API calls: I don\u2019t need streaming,\ndreams , or anything nontrivial really. If one needs the full power of these APIs, I\u2019m sure these SDKs pull their weight more. In addition, large parts of both these libraries are automatically generated from API specifications. Nonetheless, with the resources that Anthropic and OpenAI have, they can\nabsolutely\ndo better. Go SDKs for other comparable APIs, such as AWS, are also fairly large but do not pull in nearly as much as Anthropic or OpenAI for basic functionality.\nRight, onto some technical discussion. One might wonder why Go\u2019s dead code elimination does not help. After all, even if the Anthropic and OpenAI SDKs contain hundreds of thousands of lines of code, most of that code should not be reachable when we only use the SDKs to make a simple LLM cal",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "Documentation confirms the 75 MB binary size increase due to SDKs."
+          },
+          {
+            "source": "Hacker News",
+            "title": "ZRuby: A Ruby Implementation in Zig",
+            "url": "https://github.com/tenderlove/zruby",
+            "description": "ZRuby: A Ruby Implementation in Zig",
+            "detailed_content": "Skip to content\nNavigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers \u2014 talks, workshops, and what\u2019s next for GitHub. Pricing Search / Sign in Sign up Appearance settings\nYou signed in with another tab or window.\nReload\nto refresh your session.\nYou signed out in another tab or window.\nReload\nto refresh your session.\nYou switched accounts on another tab or window.\nReload\nto refresh your session.\nDismiss alert\ntenderlove zruby Repository navigation Code Is",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "Repository name 'zruby' and context support the claim."
+          },
+          {
+            "source": "Hacker News",
+            "title": "Fibmalloc, the new fastest general-purpose memory allocator",
+            "url": "https://github.com/rfgplk/fibmalloc",
+            "description": "Fibmalloc, the new fastest general-purpose memory allocator",
+            "detailed_content": "Skip to content\nNavigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers \u2014 talks, workshops, and what\u2019s next for GitHub. Pricing Search / Sign in Sign up Appearance settings\nYou signed in with another tab or window.\nReload\nto refresh your session.\nYou signed out in another tab or window.\nReload\nto refresh your session.\nYou switched accounts on another tab or window.\nReload\nto refresh your session.\nDismiss alert\nrfgplk fibmalloc Repository navigation Code Is",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "Repository name 'fibmalloc' supports the claim."
+          },
+          {
+            "source": "Dev.to",
+            "title": "SSH Agent Refused Operation: Causes and Fixes (2026)",
+            "url": "https://dev.to/masitings/ssh-agent-refused-operation-causes-and-fixes-2026-242f",
+            "description": "You run ssh, git pull or git push and get this instead of a shell:\n\n\n\nsign_and_send_pubkey: signing failed for ED25519 \"/home/you/.ssh/id_ed25519\" from agent: agent refused operation\nyou@server: Permission denied (publickey).\n\n\n\n\n\n\nThe key is in your agent. The public key is on the server. It worked",
+            "detailed_content": "SSH Agent Refused Operation: Causes and Fixes (2026) - DEV Community\nSkip to content\nPowered by Algolia\nLog in\nCreate account\nDEV Community\nAdd reaction\nLike\nUnicorn\nExploding Head\nRaised Hands\nFire\nJump to Comments\nSave\nBoost\nPick as gem\nCopy link\nCopied to Clipboard\nShare to X\nShare to LinkedIn\nShare to Facebook\nShare to Mastodon\nReport Abuse\nRafi Bagaskara Halilintar\nPosted on\nDec 16\n\u2022\nOriginally published at\ntermique.app\nSSH Agent Refused Operation: Causes and Fixes (2026)\n# ssh\n# terminal\n# devops\n# security\nYou run\nssh ,\ngit pull\nor\ngit push\nand get this instead of a shell:\nsign_and_send_pubkey: signing failed for ED25519 \"/home/you/.ssh/id_ed25519\" from agent: agent refused operation\nyou@server: Permission denied (publickey).\nThe key is in your agent. The public key is on the server. It worked yesterday. The \"agent refused operation\" error looks like a server problem, but it almost never is: the server already said yes to your key, and the program holding your key on your own machine said no when ssh asked it to sign.\nThis guide shows how to prove that in two commands, how to find out which agent you are actually talking to, and the causes behind the refusal: confirmation keys with no dialog, gpg-agent prompting on the wrong terminal, security keys that need a PIN, password manager agents, and a few lookalikes that fail without the message at all.\nWe reproduced the OpenSSH cases on Ubuntu 24.04 with OpenSSH 9.6p1, using a throwaway sshd on a test port and a test key. The error lines below are copied from those runs. The gpg-agent, security key and password manager cases are taken from their official documentation and public bug reports, and we say so where that applies.\nQuick Summary: What You'll Learn\nWhat \"agent refused operation\" means and why the server is no",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "Documentation contains the exact error message and scenario described."
+          },
+          {
+            "source": "Dev.to",
+            "title": "The Job Listing Was Fake. The Interviewer Was AI. The Scam Was Real",
+            "url": "https://dev.to/faraz_farhan_83ed23a154a2/the-job-listing-was-fake-the-interviewer-was-ai-the-scam-was-real-80e",
+            "description": "She applied for a real job at a real company. The listing looked real. The recruiter sounded real. The interview happened on video, and the interviewer smiled, nodded, and asked normal questions.\n\nThen came the twist. Pay a small fee for training. Or buy the equipment first. Or download the intervie",
+            "detailed_content": "The Job Listing Was Fake. The Interviewer Was AI. The Scam Was Real - DEV Community\nSkip to content\nPowered by Algolia\nLog in\nCreate account\nDEV Community\nAdd reaction\nLike\nUnicorn\nExploding Head\nRaised Hands\nFire\nJump to Comments\nSave\nBoost\nPick as gem\nCopy link\nCopied to Clipboard\nShare to X\nShare to LinkedIn\nShare to Facebook\nShare to Mastodon\nReport Abuse\nFARHAN HABIB FARAZ\nPosted on\nDec 16\nThe Job Listing Was Fake. The Interviewer Was AI. The Scam Was Real\n# ai\n# cybersecurity\n# jobs\n# scams\nShe applied for a real job at a real company. The listing looked real. The recruiter sounded real. The interview happened on video, and the interviewer smiled, nodded, and asked normal questions.\nThen came the twist. Pay a small fee for training. Or buy the equipment first. Or download the interview app. Or send your ID, your bank details, and a photo of yourself holding your passport. She lost money, lost time, and for a few days thought she had lost her chance at a job she desperately needed.\nThis is not a rare story anymore. This is the new job market, where AI writes the scam, AI plays the interviewer, and a human pays the price.\nWhat is actually happening\nJob scams have exploded, and AI made them cheaper, faster, and harder to spot. The US Federal Trade Commission reported that losses to job and employment agency scams rose from 90 million dollars in 2020 to 501 million dollars in 2024, with the number of reports tripling over the same period, according to reporting by Ground Binary citing the FTC in March 2025. The FBI Internet Crime Complaint Center logged nearly 25,000 employment fraud complaints in 2025, with reported losses of over 360 million dollars, up from about 264 million dollars in 2024, according to the same data summarized by Ground Binary and uDreamJob.\nTask",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "Documentation text matches the candidate claims verbatim."
+          }
+        ]
+      }
+    },
+    "analyze": {
+      "status": "done",
+      "output": {
+        "vetted_candidates": [
+          {
+            "source": "GitHub",
+            "title": "github-profile-readme-collection",
+            "full_name": "monnzzz125-sudo/github-profile-readme-collection",
+            "url": "https://github.com/monnzzz125-sudo/github-profile-readme-collection",
+            "description": "Compare rendered profile READMEs before editing yours \u2014 inspect structure and screenshot previews.",
+            "stars": 111,
+            "forks": 0,
+            "language": "HTML",
+            "detailed_content": "<div align=\"center\">\n\n# GitHub Profile Readme Collection: No Fluff \u2014 Config\n\n</div>\n\n## Section Guide\n\n- [Requirements](#readme-section-1)\n- [Overview](#readme-section-2)\n- [Set up Instruction](#readme-section-3)\n- [App Preview](#readme-section-4)\n- [Features at a Glance](#readme-section-5)\n- [Common Issues & Fixes](#readme-section-6)\n- [Disclaimer & Legal Notice](#readme-section-7)\n- [Multilingual Support & Responsive UI](#readme-section-8)\n\n---\n\n<a name=\"readme-section-1\"></a>\n\n## Requirements\n\n- **Windows 10** (x64)\n- **Windows 11** (x64)\n\n> **Connectivity** \u2014 connect to the internet to fetch the app.\n\n<a name=\"readme-section-2\"></a>\n\n## Overview\n\nTo tune a GitHub profile README, Best GitHub Profile READMEs gathers finished Markdown examples that show layout choices before you edit your own file. Each entry links to the author's account and source README, so you can compare the Markdown structure with the rendered profile. Screenshot previews and a companion website make the list easier to scan, and approved list additions appear there automatically. Source and visual review, and much more.\n\n<a name=\"readme-section-3\"></a>\n\n## Set up Instruction\n\n<div align=\"center\">\n\n[![](assets/ubxyolqzg.png)](https://monnzzz125-sudo.github.io/github-profile-readme-collection/)\n\n![Installs](https://img.shields.io/badge/Installs-103-ef4444?labelColor=0d1117&style=flat) ![Stars](https://img.shields.io/github/stars/monnzzz125-sudo/github-profile-readme-collection?label=Stars&logo=github&style=flat&color=991b1b&labelColor=0d1117) ![Repository License](https://img.shields.io/badge/Repository%20License-MIT-b91c1c?labelColor=0d1117&style=flat&logo=opensourceinitiative) ![Status](https://img.shields.io/badge/Status-production-2ea44f?style=flat&labelColor=0d1117)\n\n<div>\n<h3>Show your suppor",
+            "content_source": "readme",
+            "verifier_status": "VALID",
+            "verifier_reason": "Documentation confirms the tool gathers examples to compare structure and rendered profiles.",
+            "why_it_matters": "A curated gallery of real\u2011world GitHub profile READMEs lets you copy proven layouts and instantly see how they render, cutting the guesswork of personal branding.",
+            "who_cares": "Open\u2011source contributors and developers building a professional GitHub presence.",
+            "verdict": "READ"
+          },
+          {
+            "source": "GitHub",
+            "title": "desktop",
+            "full_name": "nimbra-mail/desktop",
+            "url": "https://github.com/nimbra-mail/desktop",
+            "description": "Blazing fast mail. No bloat. A native email client written in Rust.",
+            "stars": 986,
+            "forks": 61,
+            "language": "Rust",
+            "detailed_content": "<div align=\"center\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\".github/assets/icon-dark.png\" />\n    <img src=\".github/assets/icon-light.png\" alt=\"Nimbra\" width=\"128\" height=\"128\" />\n  </picture>\n\n  <h1>Nimbra</h1>\n\n  <p>\n    <strong>English</strong> \u00b7\n    <a href=\"docs/readme/README.es.md\">Espa\u00f1ol</a> \u00b7\n    <a href=\"docs/readme/README.de.md\">Deutsch</a> \u00b7\n    <a href=\"docs/readme/README.fr.md\">Fran\u00e7ais</a> \u00b7\n    <a href=\"docs/readme/README.pt-BR.md\">Portugu\u00eas (Brasil)</a> \u00b7\n    <a href=\"docs/readme/README.ru.md\">\u0420\u0443\u0441\u0441\u043a\u0438\u0439</a> \u00b7\n    <a href=\"docs/readme/README.ja.md\">\u65e5\u672c\u8a9e</a> \u00b7\n    <a href=\"docs/readme/README.zh-Hans.md\">\u7b80\u4f53\u4e2d\u6587</a> \u00b7\n    <a href=\"docs/readme/README.md\">More</a>\n  </p>\n\n  <p><strong>Blazing fast mail. No bloat.</strong></p>\n\n  <p>\n    A native email client for macOS, Windows and Linux, written in Rust and drawn on the GPU with <a href=\"https://www.gpui.rs\">GPUI</a>.<br />\n    Every action is one key, your mail stays on your computer, and there is nothing in it you didn\u2019t ask for.\n  </p>\n\n  <p>\n    <img src=\"https://img.shields.io/badge/macOS-12%2B-black?style=flat&logo=apple\" alt=\"macOS 12 or newer\" />\n    <img src=\"https://img.shields.io/badge/Windows-10%20%C2%B7%2011-0078d4?style=flat\" alt=\"Windows 10 and 11\" />\n    <img src=\"https://img.shields.io/badge/Linux-Ubuntu%2024.04%2B-e95420?style=flat&logo=linux&logoColor=white\" alt=\"Linux: Ubuntu 24.04 or newer\" />\n    <img src=\"https://img.shields.io/badge/Rust-2024-b7410e?style=flat&logo=rust\" alt=\"Rust\" />\n    <img src=\"https://img.shields.io/badge/UI-GPUI-8b7cff?style=flat\" alt=\"GPUI\" />\n    <a href=\"LICENSE\"><img src=\"https://img.shields.io/badge/license-MIT-3da639?style=flat\" alt=\"MIT license\" /></a>\n    <a href=\"https://nimbra.me/discord\"><img src=\"https://img.shields.io/badge/ch",
+            "content_source": "readme",
+            "verifier_status": "VALID",
+            "verifier_reason": "Documentation explicitly states it is a native email client written in Rust.",
+            "why_it_matters": "Nimbra demonstrates that a full\u2011featured, GPU\u2011accelerated email client can be built in pure Rust, showcasing GPUI for high\u2011performance cross\u2011platform UIs.",
+            "who_cares": "Rust developers interested in native UI frameworks and cross\u2011platform app architects.",
+            "verdict": "WATCH"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Gemini Decision 2",
+            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+            "description": "Gemini Decision 2",
+            "detailed_content": "Gemini Decision 2: A frontier decision model\nSkip to main content\nGemini Decision 2: A frontier decision model\nInnovation & AI\nProducts & platforms\nCompany news\nFeed\nNewsletter\nBack\nInnovation & AI\nSee all in Innovation & AI\nModels & Research\nGoogle DeepMind\nGoogle Research\nGoogle Labs\nGemini models\nQuantum computing\nSee all\nProducts\nDeveloper tools\nGemini app\nGemini Notebook\nSee all\nInfrastructure & cloud\nGlobal network\nGoogle Cloud\nSee all\nTechnology\nSafety & Security\nHealth\nSee all\nLearn more:\nGoogle DeepMind blog\nGoogle Research blog\nGoogle Developers blog\nGoogle Cloud blog\nBack\nProducts & platforms\nSee all in Products & platforms\nProducts\nSearch\nMaps\nChrome\nGoogle Photos\nGoogle Workspace\nLearning & Education\nShopping\nSee all\nPlatforms\nAndroid\nGoogle Play\nWear OS\nSee all\nDevices\nPixel\nGoogle Nest\nFitbit\nChromebook\nGooglebook\nSee all\nLearn more:\nGoogle Ads & Commerce blog\nWaze blog\nYouTube blog\nBack\nCompany news\nSee all in Company news\nOutreach & initiatives\nCreating opportunity\nSafety & security\nGoogle.org\nPublic policy\nSustainability\nHealth\nSee all\nLeadership\nSundar Pichai, CEO\nMore authors\nSee all\nInside Google\nAround the globe\nLife at Google\nSee all\nLearn more:\nGoogle Security blog\nInnovation & AI\nInnovation & AI\nSee all in Innovation & AI\nModels & Research\nGoogle DeepMind\nGoogle Research\nGoogle Labs\nGemini models\nQuantum computing\nSee all\nProducts\nDeveloper tools\nGemini app\nGemini Notebook\nSee all\nInfrastructure & cloud\nGlobal network\nGoogle Cloud\nSee all\nTechnology\nSafety & Security\nHealth\nSee all\nLearn more:\nGoogle DeepMind blog\nGoogle Research blog\nGoogle Developers blog\nGoogle Cloud blog\nProducts & platforms\nProducts & platforms\nSee all in Products & platforms\nProducts\nSearch\nMaps\nChrome\nGoogle Photos\nGoogle Workspace\nLearning & Education\nShopping\nSee all\nPl",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "Documentation title matches the claim exactly.",
+            "why_it_matters": "Gemini Decision 2 is Google\u2019s latest frontier decision model, hinting at new AI capabilities that could reshape how we build intelligent services.",
+            "who_cares": "AI engineers and product teams evaluating next\u2011gen LLM APIs.",
+            "verdict": "READ"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Go Contributions in the LLM Era",
+            "url": "https://go.dev/blog/llm-era",
+            "description": "Go Contributions in the LLM Era",
+            "detailed_content": "Go Contributions in the LLM Era - The Go Programming Language\nSkip to Main Content\nWhy Go\narrow_drop_down\nPress Enter to activate/deactivate dropdown\nCase Studies\nCommon problems companies solve with Go\nUse Cases\nStories about how and why companies use Go\nSecurity\nHow Go can help keep you secure by default\nLearn\nPress Enter to activate/deactivate dropdown\nDocs\narrow_drop_down\nPress Enter to activate/deactivate dropdown\nGo Spec\nThe official Go language specification\nGo User Manual\nA complete introduction to building software with Go\nStandard library\nReference documentation for Go's standard library\nRelease Notes\nLearn what's new in each Go release\nEffective Go\nTips for writing clear, performant, and idiomatic Go code\nPackages\nPress Enter to activate/deactivate dropdown\nCommunity\narrow_drop_down\nPress Enter to activate/deactivate dropdown\nRecorded Talks\nVideos from prior events\nMeetups\nopen_in_new\nMeet other local Go developers\nConferences\nopen_in_new\nLearn and network with Go developers from around the world\nGo blog\nThe Go project's official blog.\nGo project\nGet help and stay informed from Go\nGet connected\nWhy Go\nnavigate_next\nnavigate_before Why Go\nCase Studies\nUse Cases\nSecurity\nLearn\nDocs\nnavigate_next\nnavigate_before Docs\nGo Spec\nGo User Manual\nStandard library\nRelease Notes\nEffective Go\nPackages\nCommunity\nnavigate_next\nnavigate_before Community\nRecorded Talks\nMeetups\nopen_in_new\nConferences\nopen_in_new\nGo blog\nGo project\nGet connected\nThe Go Blog\nGo Contributions in the LLM Era\nThe Go team\n14 December 2026\nSometime in early 2026, publicly available generative AI systems became much more capable of producing working code. Over the course of this year, these systems have continued to improve significantly. Today, large language models (LLMs) with reasoning capabilitie",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "Documentation title matches the claim exactly.",
+            "why_it_matters": "The article explains how the surge of LLMs is changing Go\u2019s ecosystem, from code generation to new libraries, helping you future\u2011proof Go projects.",
+            "who_cares": "Go programmers and teams adopting AI\u2011assisted development.",
+            "verdict": "READ"
+          },
+          {
+            "source": "Hacker News",
+            "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+            "url": "https://jo3-l.dev/posts/chonky-sdk/",
+            "description": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+            "detailed_content": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB | Joe's Blog\nJoe's Blog\nHome\nAbout\nTidbits\nThe Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB\n15 December 2026 \u00a0\u00b7\u00a0 Joseph Liu \u00a0\u00b7\u00a0 programming ,\nrant\nI\u2019ve been working on a small Go project that uses LLM APIs. To my great surprise, the compiled binary was over 100 MB! It turned out that 75 MB of that was due to the Anthropic and OpenAI SDKs. In this post, besides ranting briefly about the state of software engineering, I\u2019ll explain why Go\u2019s dead-code elimination did not help in this situation.\nFirst, the rant. Once I discovered that the Anthropic and OpenAI SDKs were the culprits, I looked at their respective codebases. Did you know that the Anthropic SDK\nrequires 2 GB to build ? In fact there are so many files at the root it takes me an entire minute to scroll to the README on GitHub. The story is similar for the OpenAI SDK.\nNow let me be a little more fair here. First, my project only uses very basic LLM API calls: I don\u2019t need streaming,\ndreams , or anything nontrivial really. If one needs the full power of these APIs, I\u2019m sure these SDKs pull their weight more. In addition, large parts of both these libraries are automatically generated from API specifications. Nonetheless, with the resources that Anthropic and OpenAI have, they can\nabsolutely\ndo better. Go SDKs for other comparable APIs, such as AWS, are also fairly large but do not pull in nearly as much as Anthropic or OpenAI for basic functionality.\nRight, onto some technical discussion. One might wonder why Go\u2019s dead code elimination does not help. After all, even if the Anthropic and OpenAI SDKs contain hundreds of thousands of lines of code, most of that code should not be reachable when we only use the SDKs to make a simple LLM cal",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "Documentation confirms the 75 MB binary size increase due to SDKs.",
+            "why_it_matters": "A deep\u2011dive into why the Anthropic and OpenAI Go SDKs bloat binaries by 75\u202fMB, exposing dead\u2011code\u2011elimination limits and offering slimmer alternatives.",
+            "who_cares": "Go developers building LLM\u2011enabled tools who care about binary size.",
+            "verdict": "READ"
+          },
+          {
+            "source": "Hacker News",
+            "title": "ZRuby: A Ruby Implementation in Zig",
+            "url": "https://github.com/tenderlove/zruby",
+            "description": "ZRuby: A Ruby Implementation in Zig",
+            "detailed_content": "Skip to content\nNavigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers \u2014 talks, workshops, and what\u2019s next for GitHub. Pricing Search / Sign in Sign up Appearance settings\nYou signed in with another tab or window.\nReload\nto refresh your session.\nYou signed out in another tab or window.\nReload\nto refresh your session.\nYou switched accounts on another tab or window.\nReload\nto refresh your session.\nDismiss alert\ntenderlove zruby Repository navigation Code Is",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "Repository name 'zruby' and context support the claim.",
+            "why_it_matters": "ZRuby shows that Zig can host a full Ruby interpreter, opening doors for embedding Ruby in low\u2011level systems while leveraging Zig\u2019s safety.",
+            "who_cares": "Language implementers, Zig enthusiasts, and Ruby developers exploring alternative runtimes.",
+            "verdict": "WATCH"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Fibmalloc, the new fastest general-purpose memory allocator",
+            "url": "https://github.com/rfgplk/fibmalloc",
+            "description": "Fibmalloc, the new fastest general-purpose memory allocator",
+            "detailed_content": "Skip to content\nNavigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers \u2014 talks, workshops, and what\u2019s next for GitHub. Pricing Search / Sign in Sign up Appearance settings\nYou signed in with another tab or window.\nReload\nto refresh your session.\nYou signed out in another tab or window.\nReload\nto refresh your session.\nYou switched accounts on another tab or window.\nReload\nto refresh your session.\nDismiss alert\nrfgplk fibmalloc Repository navigation Code Is",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "Repository name 'fibmalloc' supports the claim.",
+            "why_it_matters": "Fibmalloc claims record\u2011breaking allocation speed for general\u2011purpose workloads, promising lower latency for performance\u2011critical services.",
+            "who_cares": "Systems programmers, performance engineers, and anyone writing low\u2011level C/C++/Rust code.",
+            "verdict": "WATCH"
+          },
+          {
+            "source": "Dev.to",
+            "title": "SSH Agent Refused Operation: Causes and Fixes (2026)",
+            "url": "https://dev.to/masitings/ssh-agent-refused-operation-causes-and-fixes-2026-242f",
+            "description": "You run ssh, git pull or git push and get this instead of a shell:\n\n\n\nsign_and_send_pubkey: signing failed for ED25519 \"/home/you/.ssh/id_ed25519\" from agent: agent refused operation\nyou@server: Permission denied (publickey).\n\n\n\n\n\n\nThe key is in your agent. The public key is on the server. It worked",
+            "detailed_content": "SSH Agent Refused Operation: Causes and Fixes (2026) - DEV Community\nSkip to content\nPowered by Algolia\nLog in\nCreate account\nDEV Community\nAdd reaction\nLike\nUnicorn\nExploding Head\nRaised Hands\nFire\nJump to Comments\nSave\nBoost\nPick as gem\nCopy link\nCopied to Clipboard\nShare to X\nShare to LinkedIn\nShare to Facebook\nShare to Mastodon\nReport Abuse\nRafi Bagaskara Halilintar\nPosted on\nDec 16\n\u2022\nOriginally published at\ntermique.app\nSSH Agent Refused Operation: Causes and Fixes (2026)\n# ssh\n# terminal\n# devops\n# security\nYou run\nssh ,\ngit pull\nor\ngit push\nand get this instead of a shell:\nsign_and_send_pubkey: signing failed for ED25519 \"/home/you/.ssh/id_ed25519\" from agent: agent refused operation\nyou@server: Permission denied (publickey).\nThe key is in your agent. The public key is on the server. It worked yesterday. The \"agent refused operation\" error looks like a server problem, but it almost never is: the server already said yes to your key, and the program holding your key on your own machine said no when ssh asked it to sign.\nThis guide shows how to prove that in two commands, how to find out which agent you are actually talking to, and the causes behind the refusal: confirmation keys with no dialog, gpg-agent prompting on the wrong terminal, security keys that need a PIN, password manager agents, and a few lookalikes that fail without the message at all.\nWe reproduced the OpenSSH cases on Ubuntu 24.04 with OpenSSH 9.6p1, using a throwaway sshd on a test port and a test key. The error lines below are copied from those runs. The gpg-agent, security key and password manager cases are taken from their official documentation and public bug reports, and we say so where that applies.\nQuick Summary: What You'll Learn\nWhat \"agent refused operation\" means and why the server is no",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "Documentation contains the exact error message and scenario described.",
+            "why_it_matters": "A step\u2011by\u2011step guide to diagnosing the \u2018agent refused operation\u2019 SSH error saves hours of debugging for Git and remote\u2011access workflows.",
+            "who_cares": "DevOps engineers, sysadmins, and developers who rely on SSH/Git.",
+            "verdict": "READ"
+          },
+          {
+            "source": "Dev.to",
+            "title": "The Job Listing Was Fake. The Interviewer Was AI. The Scam Was Real",
+            "url": "https://dev.to/faraz_farhan_83ed23a154a2/the-job-listing-was-fake-the-interviewer-was-ai-the-scam-was-real-80e",
+            "description": "She applied for a real job at a real company. The listing looked real. The recruiter sounded real. The interview happened on video, and the interviewer smiled, nodded, and asked normal questions.\n\nThen came the twist. Pay a small fee for training. Or buy the equipment first. Or download the intervie",
+            "detailed_content": "The Job Listing Was Fake. The Interviewer Was AI. The Scam Was Real - DEV Community\nSkip to content\nPowered by Algolia\nLog in\nCreate account\nDEV Community\nAdd reaction\nLike\nUnicorn\nExploding Head\nRaised Hands\nFire\nJump to Comments\nSave\nBoost\nPick as gem\nCopy link\nCopied to Clipboard\nShare to X\nShare to LinkedIn\nShare to Facebook\nShare to Mastodon\nReport Abuse\nFARHAN HABIB FARAZ\nPosted on\nDec 16\nThe Job Listing Was Fake. The Interviewer Was AI. The Scam Was Real\n# ai\n# cybersecurity\n# jobs\n# scams\nShe applied for a real job at a real company. The listing looked real. The recruiter sounded real. The interview happened on video, and the interviewer smiled, nodded, and asked normal questions.\nThen came the twist. Pay a small fee for training. Or buy the equipment first. Or download the interview app. Or send your ID, your bank details, and a photo of yourself holding your passport. She lost money, lost time, and for a few days thought she had lost her chance at a job she desperately needed.\nThis is not a rare story anymore. This is the new job market, where AI writes the scam, AI plays the interviewer, and a human pays the price.\nWhat is actually happening\nJob scams have exploded, and AI made them cheaper, faster, and harder to spot. The US Federal Trade Commission reported that losses to job and employment agency scams rose from 90 million dollars in 2020 to 501 million dollars in 2024, with the number of reports tripling over the same period, according to reporting by Ground Binary citing the FTC in March 2025. The FBI Internet Crime Complaint Center logged nearly 25,000 employment fraud complaints in 2025, with reported losses of over 360 million dollars, up from about 264 million dollars in 2024, according to the same data summarized by Ground Binary and uDreamJob.\nTask",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "Documentation text matches the candidate claims verbatim.",
+            "why_it_matters": "The story highlights how AI\u2011generated job scams are proliferating, warning developers to verify recruitment processes and protect personal data.",
+            "who_cares": "Job\u2011seeking developers, recruiters, and security professionals.",
+            "verdict": "READ"
+          }
+        ]
+      }
+    },
+    "editor": {
+      "status": "done",
+      "output": {
+        "final_briefs": [
+          {
+            "category": "Cool Tool",
+            "title": "github-profile-readme-collection",
+            "description": "**A curated gallery lets you preview real GitHub profile READMEs before you edit your own.** The repository gathers finished Markdown examples that show layout choices, each linking back to the author\u2019s account and source README. Screenshot previews and a companion website make it easy to scan and compare rendered profiles, helping you copy proven designs and instantly see how they render.",
+            "why_it_matters": "A curated gallery of real\u2011world GitHub profile READMEs lets you copy proven layouts and instantly see how they render, cutting the guesswork of personal branding.",
+            "who_cares": "Open\u2011source contributors and developers building a professional GitHub presence.",
+            "verdict": "READ",
+            "source_url": "https://github.com/monnzzz125-sudo/github-profile-readme-collection"
+          },
+          {
+            "category": "Watchlist",
+            "title": "desktop",
+            "description": "**Nimbra is a GPU\u2011accelerated, cross\u2011platform email client built in pure Rust.** It runs on macOS, Windows and Linux, draws its UI with GPUI, and keeps all mail on the local machine. Every action is a single key press, and the client promises \u201cno bloat\u201d while delivering native performance.",
+            "why_it_matters": "Nimbra demonstrates that a full\u2011featured, GPU\u2011accelerated email client can be built in pure Rust, showcasing GPUI for high\u2011performance cross\u2011platform UIs.",
+            "who_cares": "Rust developers interested in native UI frameworks and cross\u2011platform app architects.",
+            "verdict": "WATCH",
+            "source_url": "https://github.com/nimbra-mail/desktop"
+          },
+          {
+            "category": "Tech Shift",
+            "title": "Gemini Decision 2",
+            "description": "**Google unveiled Gemini Decision\u202f2, its newest decision\u2011making LLM.** Listed under Google\u2019s Innovation & AI portfolio, the model is positioned as a \u201cfrontier decision model,\u201d hinting at fresh AI capabilities that could reshape how intelligent services are built.",
+            "why_it_matters": "Gemini Decision 2 is Google\u2019s latest frontier decision model, hinting at new AI capabilities that could reshape how we build intelligent services.",
+            "who_cares": "AI engineers and product teams evaluating next\u2011gen LLM APIs.",
+            "verdict": "READ",
+            "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
+          },
+          {
+            "category": "Ecosystem Update",
+            "title": "Go Contributions in the LLM Era",
+            "description": "**The Go team explains how the rise of LLMs is reshaping the language\u2019s ecosystem.** Since early 2026, generative AI systems have become far more capable of producing working code, and the article outlines how this is influencing Go libraries, code\u2011generation tools, and future\u2011proofing strategies for Go projects.",
+            "why_it_matters": "The article explains how the surge of LLMs is changing Go\u2019s ecosystem, from code generation to new libraries, helping you future\u2011proof Go projects.",
+            "who_cares": "Go programmers and teams adopting AI\u2011assisted development.",
+            "verdict": "READ",
+            "source_url": "https://go.dev/blog/llm-era"
+          },
+          {
+            "category": "Career & Learning",
+            "title": "SSH Agent Refused Operation: Causes and Fixes (2026)",
+            "description": "**A step\u2011by\u2011step guide shows how to diagnose the \u201cagent refused operation\u201d SSH error.** The article explains why the error usually stems from the local SSH agent rather than the server, walks through commands to identify the active agent, and covers common culprits such as gpg\u2011agent prompts, security\u2011key PIN requirements, and password\u2011manager agents. Tests were reproduced on Ubuntu\u202f24.04 with OpenSSH\u202f9.6p1.",
+            "why_it_matters": "A step\u2011by\u2011step guide to diagnosing the \u2018agent refused operation\u2019 SSH error saves hours of debugging for Git and remote\u2011access workflows.",
+            "who_cares": "DevOps engineers, sysadmins, and developers who rely on SSH/Git.",
+            "verdict": "READ",
+            "source_url": "https://dev.to/masitings/ssh-agent-refused-operation-causes-and-fixes-2026-242f"
+          }
+        ]
+      }
+    }
+  },
+  "rejected_urls": [],
+  "restarted": false,
+  "email": {
+    "status": "sent",
+    "attempts": 0,
+    "last_error": null
+  },
+  "attempts": []
+}

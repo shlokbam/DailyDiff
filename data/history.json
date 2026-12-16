@@ -3238,5 +3238,56 @@
         "source_url": "https://stass.github.io/webcadr/"
       }
     ]
+  },
+  {
+    "date": "2026-12-16",
+    "published_at": "2026-12-16T03:32:56.727847+00:00",
+    "briefs": [
+      {
+        "category": "Cool Tool",
+        "title": "github-profile-readme-collection",
+        "description": "**A curated gallery lets you preview real GitHub profile READMEs before you edit your own.** The repository gathers finished Markdown examples that show layout choices, each linking back to the author\u2019s account and source README. Screenshot previews and a companion website make it easy to scan and compare rendered profiles, helping you copy proven designs and instantly see how they render.",
+        "why_it_matters": "A curated gallery of real\u2011world GitHub profile READMEs lets you copy proven layouts and instantly see how they render, cutting the guesswork of personal branding.",
+        "who_cares": "Open\u2011source contributors and developers building a professional GitHub presence.",
+        "verdict": "READ",
+        "source_url": "https://github.com/monnzzz125-sudo/github-profile-readme-collection"
+      },
+      {
+        "category": "Watchlist",
+        "title": "desktop",
+        "description": "**Nimbra is a GPU\u2011accelerated, cross\u2011platform email client built in pure Rust.** It runs on macOS, Windows and Linux, draws its UI with GPUI, and keeps all mail on the local machine. Every action is a single key press, and the client promises \u201cno bloat\u201d while delivering native performance.",
+        "why_it_matters": "Nimbra demonstrates that a full\u2011featured, GPU\u2011accelerated email client can be built in pure Rust, showcasing GPUI for high\u2011performance cross\u2011platform UIs.",
+        "who_cares": "Rust developers interested in native UI frameworks and cross\u2011platform app architects.",
+        "verdict": "WATCH",
+        "source_url": "https://github.com/nimbra-mail/desktop"
+      },
+      {
+        "category": "Tech Shift",
+        "title": "Gemini Decision 2",
+        "description": "**Google unveiled Gemini Decision\u202f2, its newest decision\u2011making LLM.** Listed under Google\u2019s Innovation & AI portfolio, the model is positioned as a \u201cfrontier decision model,\u201d hinting at fresh AI capabilities that could reshape how intelligent services are built.",
+        "why_it_matters": "Gemini Decision 2 is Google\u2019s latest frontier decision model, hinting at new AI capabilities that could reshape how we build intelligent services.",
+        "who_cares": "AI engineers and product teams evaluating next\u2011gen LLM APIs.",
+        "verdict": "READ",
+        "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
+      },
+      {
+        "category": "Ecosystem Update",
+        "title": "Go Contributions in the LLM Era",
+        "description": "**The Go team explains how the rise of LLMs is reshaping the language\u2019s ecosystem.** Since early 2026, generative AI systems have become far more capable of producing working code, and the article outlines how this is influencing Go libraries, code\u2011generation tools, and future\u2011proofing strategies for Go projects.",
+        "why_it_matters": "The article explains how the surge of LLMs is changing Go\u2019s ecosystem, from code generation to new libraries, helping you future\u2011proof Go projects.",
+        "who_cares": "Go programmers and teams adopting AI\u2011assisted development.",
+        "verdict": "READ",
+        "source_url": "https://go.dev/blog/llm-era"
+      },
+      {
+        "category": "Career & Learning",
+        "title": "SSH Agent Refused Operation: Causes and Fixes (2026)",
+        "description": "**A step\u2011by\u2011step guide shows how to diagnose the \u201cagent refused operation\u201d SSH error.** The article explains why the error usually stems from the local SSH agent rather than the server, walks through commands to identify the active agent, and covers common culprits such as gpg\u2011agent prompts, security\u2011key PIN requirements, and password\u2011manager agents. Tests were reproduced on Ubuntu\u202f24.04 with OpenSSH\u202f9.6p1.",
+        "why_it_matters": "A step\u2011by\u2011step guide to diagnosing the \u2018agent refused operation\u2019 SSH error saves hours of debugging for Git and remote\u2011access workflows.",
+        "who_cares": "DevOps engineers, sysadmins, and developers who rely on SSH/Git.",
+        "verdict": "READ",
+        "source_url": "https://dev.to/masitings/ssh-agent-refused-operation-causes-and-fixes-2026-242f"
+      }
+    ]
   }
 ]
