@@ -1,0 +1,852 @@
+{
+  "date": "2026-12-21",
+  "stages": {
+    "scout": {
+      "status": "done",
+      "output": {
+        "raw_signals": [
+          {
+            "source": "GitHub",
+            "title": "bento",
+            "full_name": "lhz56/bento",
+            "url": "https://github.com/lhz56/bento",
+            "description": "Ask anything, get a lesson you can run. Paste any GitHub repo, get its blueprint. Free Mac app that uses the Claude, ChatGPT, Gemini or Copilot plan you already have.",
+            "stars": 384,
+            "forks": 33,
+            "language": "JavaScript"
+          },
+          {
+            "source": "GitHub",
+            "title": "enshrouded-server-ubuntu-setup",
+            "full_name": "sumitchandrayaan-code/enshrouded-server-ubuntu-setup",
+            "url": "https://github.com/sumitchandrayaan-code/enshrouded-server-ubuntu-setup",
+            "description": "Deploy an Enshrouded server on Ubuntu via SteamCMD \u2014 register it as a service.",
+            "stars": 133,
+            "forks": 0,
+            "language": "HTML"
+          },
+          {
+            "source": "GitHub",
+            "title": "rustyfiles",
+            "full_name": "gelenmedya/rustyfiles",
+            "url": "https://github.com/gelenmedya/rustyfiles",
+            "description": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.",
+            "stars": 16940,
+            "forks": 1000,
+            "language": "Rust"
+          },
+          {
+            "source": "GitHub",
+            "title": "sleepytoken",
+            "full_name": "erkamyaman/sleepytoken",
+            "url": "https://github.com/erkamyaman/sleepytoken",
+            "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
+            "stars": 2355,
+            "forks": 221,
+            "language": "Rust"
+          },
+          {
+            "source": "GitHub",
+            "title": "PixelPerch",
+            "full_name": "Rover1218/PixelPerch",
+            "url": "https://github.com/Rover1218/PixelPerch",
+            "description": "A Dynamic Island and a glass dock (taskbar replacement) for Windows 11: music, calendar, file shelf, clipboard and more. One small file, written in Rust.",
+            "stars": 1752,
+            "forks": 160,
+            "language": "Rust"
+          },
+          {
+            "source": "GitHub",
+            "title": "desktop",
+            "full_name": "nimbra-mail/desktop",
+            "url": "https://github.com/nimbra-mail/desktop",
+            "description": "Blazing fast mail. No bloat. A native email client written in Rust.",
+            "stars": 1287,
+            "forks": 86,
+            "language": "Rust"
+          },
+          {
+            "source": "GitHub",
+            "title": "claude-multi-desktop",
+            "full_name": "jackson-cmd/claude-multi-desktop",
+            "url": "https://github.com/jackson-cmd/claude-multi-desktop",
+            "description": "Run multiple Claude Desktop accounts at the same time on Mac: separate sign-ins, one shared Claude Code setup, sessions that message across accounts, and a free menu bar item with live usage per account, account switching and one-click Claude updates. brew install jackson-cmd/tap/claude-multi-desktop",
+            "stars": 673,
+            "forks": 34,
+            "language": "Swift"
+          },
+          {
+            "source": "GitHub",
+            "title": "ECC",
+            "full_name": "affaan-m/ECC",
+            "url": "https://github.com/affaan-m/ECC",
+            "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+            "stars": 325820,
+            "forks": 47619,
+            "language": "JavaScript"
+          },
+          {
+            "source": "GitHub",
+            "title": "graphify",
+            "full_name": "Graphify-Labs/graphify",
+            "url": "https://github.com/Graphify-Labs/graphify",
+            "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
+            "stars": 163265,
+            "forks": 15797,
+            "language": "Python"
+          },
+          {
+            "source": "GitHub",
+            "title": "archify",
+            "full_name": "tt-a1i/archify",
+            "url": "https://github.com/tt-a1i/archify",
+            "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+            "stars": 112773,
+            "forks": 7759,
+            "language": "JavaScript"
+          },
+          {
+            "source": "GitHub",
+            "title": "puppeteer",
+            "full_name": "puppeteer/puppeteer",
+            "url": "https://github.com/puppeteer/puppeteer",
+            "description": "JavaScript API for Chrome and Firefox",
+            "stars": 95979,
+            "forks": 9583,
+            "language": "TypeScript"
+          },
+          {
+            "source": "GitHub",
+            "title": "OpenHands",
+            "full_name": "OpenHands/OpenHands",
+            "url": "https://github.com/OpenHands/OpenHands",
+            "description": "\ud83d\ude4c OpenHands: AI-Driven Development",
+            "stars": 95968,
+            "forks": 12914,
+            "language": "TypeScript"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Goodbye, Anthropic",
+            "url": "https://verne.sh/goodbye-anthropic/",
+            "description": "Goodbye, Anthropic"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+            "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+            "description": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography"
+          },
+          {
+            "source": "Hacker News",
+            "title": "I got a live feed of everyone's Gemini chat titles",
+            "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+            "description": "I got a live feed of everyone's Gemini chat titles"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
+            "url": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
+            "description": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search"
+          },
+          {
+            "source": "Hacker News",
+            "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
+            "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+            "description": "EY study: 58% employees say checking the output of AI agents takes more effort"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Mistral 5 Architecture Notes",
+            "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+            "description": "Mistral 5 Architecture Notes"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Anthropic to block Claude from being used to pretrain new AI models",
+            "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+            "description": "Anthropic to block Claude from being used to pretrain new AI models"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Anthropic's developer backlash has officially broken a GitHub record",
+            "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
+            "description": "Anthropic's developer backlash has officially broken a GitHub record"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Mixture-of-Loops Transformer",
+            "url": "https://arxiv.org/abs/2611.34923",
+            "description": "Mixture-of-Loops Transformer"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Multiple Bangladeshi banks suspend digital services to address cyberattack risks",
+            "url": "https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661",
+            "description": "Multiple Bangladeshi banks suspend digital services to address cyberattack risks"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Hacks went exponential in 2026 \u2013 CVEs hit a 32x pace",
+            "url": "https://www.petervijeh.com/projects/hacks-and-outages",
+            "description": "Hacks went exponential in 2026 \u2013 CVEs hit a 32x pace"
+          },
+          {
+            "source": "Hacker News",
+            "title": "The Load Choker: An Australian Invention That Makes Tie-Down Faster and Safer",
+            "url": "https://www.core77.com/posts/145995/The-Load-Choker-An-Australian-Invention-That-Makes-Tie-Down-Faster-and-Safer",
+            "description": "The Load Choker: An Australian Invention That Makes Tie-Down Faster and Safer"
+          },
+          {
+            "source": "Hacker News",
+            "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+            "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
+            "description": "OpenAI halts AI experiment after agents begin pursuing own goals"
+          },
+          {
+            "source": "Hacker News",
+            "title": "A 17 year old macOS bug",
+            "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
+            "description": "A 17 year old macOS bug"
+          },
+          {
+            "source": "Dev.to",
+            "title": "Make Your Docs Readable by AI Agents: llms.txt + AI-Crawler Rules That Actually Work",
+            "url": "https://dev.to/ylemoncoder/make-your-docs-readable-by-ai-agents-llmstxt-ai-crawler-rules-that-actually-work-4d50",
+            "description": "Your docs are probably fine for humans and nearly invisible to AI agents. When ChatGPT, Claude, or Perplexity answer a question in your niche, they cite whoever they can parse \u2014 and most sites still serve them navigation menus, cookie banners, and JavaScript shells.\n\nThree cheap fixes made a real di"
+          },
+          {
+            "source": "Dev.to",
+            "title": "Trivy vs. Grype vs. Docker Scout \u2014 One Scanner or More?",
+            "url": "https://dev.to/javafueleddad/trivy-vs-grype-vs-docker-scout-one-scanner-or-more-4nk3",
+            "description": "While building ReleaseDNA, I wanted to answer a practical question about container scans in CI. When does a second container scanner find enough new issues to justify the extra runtime and review work?\n\nI started with three Docker Hardened Images on Linux ARM64. The biggest surprise was the Node ima"
+          },
+          {
+            "source": "Dev.to",
+            "title": "Meta Muse Glimmer 1.5: An Open 30B Coding Model That Runs on a Single RTX 4090",
+            "url": "https://dev.to/code1618/meta-muse-glimmer-15-an-open-30b-coding-model-that-runs-on-a-single-rtx-4090-2698",
+            "description": "On December 18, 2026, Meta released Muse Glimmer 1.5, an open-weight 30B model built for coding and agentic work. It runs fully offline on one consumer GPU, and the weights ship under Apache 2.0, so you can embed it in commercial products with no royalties and no cloud API.\n\nWhat changed since 1.0. "
+          },
+          {
+            "source": "Dev.to",
+            "title": "Two quotes for one slow download: how to test a CN2 GIA upgrade",
+            "url": "https://dev.to/zqrouter/two-quotes-for-one-slow-download-how-to-test-a-cn2-gia-upgrade-3po",
+            "description": "When does a five-second saving shrink to one?\n\nImagine a Shanghai office pulling a nightly build from Los Angeles. Both vendors offer better connectivity. The request leaves Shanghai, but nearly all the bytes travel the other way. A trace from the office leaves half the question unanswered.\n\n\n  \n  \n"
+          },
+          {
+            "source": "Dev.to",
+            "title": "Bad Owner or Permissions on .ssh/config: Fixes (2026)",
+            "url": "https://dev.to/masitings/bad-owner-or-permissions-on-sshconfig-fixes-2026-4olg",
+            "description": "You type ssh prod and get one line back, before any connection is even attempted:\n\n\n\nBad owner or permissions on /home/you/.ssh/config\n\n\n\n\n\n\nGit, rsync, Ansible and the VS Code Remote-SSH extension all run the same ssh binary, so they fail with the same line, usually followed by their own generic \"c"
+          },
+          {
+            "source": "Dev.to",
+            "title": "Tenant Isolation and Connection Readiness for Healthtech Document Database Projects",
+            "url": "https://dev.to/fairchildblake8483/tenant-isolation-and-connection-readiness-for-healthtech-document-database-projects-b4k",
+            "description": "Gate each new healthtech workspace on tenant authorization, database creation, and an authenticated connection check before admitting signed documents. The deletion deadline belongs in your own retention policy, with an explicit owner and evidence trail.\n\nShort answer: use Infrai's db.project.create"
+          },
+          {
+            "source": "Dev.to",
+            "title": "Analyzing Cortex AI Gateway Traces Safely",
+            "url": "https://dev.to/tsubasa_tech/analyzing-cortex-ai-gateway-traces-safely-1mgl",
+            "description": "Introduction\n\n\nCortex AI Gateway became generally available (GA) in November 2026! It gives your apps and coding agents a single Snowflake entry point for calling LLMs, so you can see who used which model, and how much, in one place. I'm really happy about this update. For an overview of the Gateway"
+          },
+          {
+            "source": "Dev.to",
+            "title": "A Rhino sandbox returned before installing its Java class filter",
+            "url": "https://dev.to/johnettwawers/a-rhino-sandbox-returned-before-installing-its-java-class-filter-18pd",
+            "description": "A Rhino sandbox returned before installing its Java class filter\n\n\nApplications use delight-rhino-sandbox to run JavaScript through Rhino while restricting access to Java. CVE-2026-97700 breaks that boundary during scope initialization: enabling safe standard objects takes an early return, before th"
+          },
+          {
+            "source": "FreeCodeCamp",
+            "title": "Socket.IO From Fundamentals to Production: Build Scalable Real-Time Systems with Node.js",
+            "url": "https://www.freecodecamp.org/news/socket-io-handbook-build-scalable-real-time-systems-with-node-js/",
+            "description": "Modern apps aren't limited to the traditional request-response model anymore. Users expect updates to appear right away, without refreshing the page or asking the server over and over again for new da"
+          },
+          {
+            "source": "FreeCodeCamp",
+            "title": "Build a Multi-Layered Security Architecture for Enterprise Web Apps Using ASP.NET Core",
+            "url": "https://www.freecodecamp.org/news/multi-layered-security-in-aspnet-core/",
+            "description": "In this article, you'll learn how to build a secure enterprise web application using ASP.NET Core with authentication, authorization, input validation, database security, and monitoring. I'll explain"
+          },
+          {
+            "source": "FreeCodeCamp",
+            "title": "How to Handle Errors and Retries in n8n Workflows",
+            "url": "https://www.freecodecamp.org/news/n8n-error-handling-and-retries/",
+            "description": "A workflow that runs successfully during testing can behave quite differently when you schedule it to run every day. An external API might stop responding, an authentication token might expire, or a s"
+          },
+          {
+            "source": "FreeCodeCamp",
+            "title": "Introducing Contributor Cohorts",
+            "url": "https://www.freecodecamp.org/news/introducing-contributor-cohorts/",
+            "description": "Contributor Cohorts are freeCodeCamp's new program for people who want to start contributing to our codebase, and eventually grow into long-term collaborators. Over 12 weeks, you'll get comfortable wi"
+          },
+          {
+            "source": "FreeCodeCamp",
+            "title": "What Happens When RSA Encryption Actually Breaks",
+            "url": "https://www.freecodecamp.org/news/what-happens-when-rsa-encryption-actually-breaks/",
+            "description": "RSA-2048 protects a large part of the internet, and its security depends on integer factorization: multiplying two large prime numbers is easy, but factoring their 617-digit product back into those pr"
+          },
+          {
+            "source": "FreeCodeCamp",
+            "title": "How Rate Limiting Works: Token Bucket, Leaky Bucket, and Sliding Window Explained",
+            "url": "https://www.freecodecamp.org/news/how-rate-limiting-works-token-bucket-leaky-bucket-and-sliding-window-explained/",
+            "description": "Let's say you've just launched a public API. Your traffic is steady and everything is working as you expect. Then one consumer of the API keeps calling it in a loop. Within a few minutes, it's sending"
+          },
+          {
+            "source": "FreeCodeCamp",
+            "title": "How to Build a Data Lake on AWS Using Amazon S3, Glue, and Athena",
+            "url": "https://www.freecodecamp.org/news/build-a-data-lake-using-s3-glue-and-athena/",
+            "description": "Most teams don't push every dataset into one expensive database. They drop raw files into cheap storage, describe those files in a catalog, and let analysts query them with SQL whenever they need to."
+          },
+          {
+            "source": "FreeCodeCamp",
+            "title": "How to Build an AI Agent with Encryption and Cryptographic Authorization",
+            "url": "https://www.freecodecamp.org/news/how-to-build-an-ai-agent-with-encryption-and-cryptographic-authorization/",
+            "description": "AI agents can perform many different tasks. They can read documents, call APIs, query databases, invoke tools, and perform actions for users. But giving an AI agent access to sensitive data introduces"
+          },
+          {
+            "source": "Product Hunt",
+            "title": "ZizkaDB",
+            "url": "https://www.producthunt.com/products/zizka-ai",
+            "description": "Open-source compliance database for AI agents\n          \n          \n            Discussion\n            |\n            Link"
+          },
+          {
+            "source": "Product Hunt",
+            "title": "Boop Diary",
+            "url": "https://www.producthunt.com/products/boop-diary",
+            "description": "A doodle diary that draws your days for you\n          \n          \n            Discussion\n            |\n            Link"
+          },
+          {
+            "source": "Product Hunt",
+            "title": "Rebound Mixtape",
+            "url": "https://www.producthunt.com/products/rebound-mixtape",
+            "description": "Make a mixtape for someone, or for the whole world\n          \n          \n            Discussion\n            |\n            Link"
+          },
+          {
+            "source": "Product Hunt",
+            "title": "FolderKlick",
+            "url": "https://www.producthunt.com/products/folderklick",
+            "description": "Click a Finder window and your save dialog jumps there\n          \n          \n            Discussion\n            |\n            Link"
+          },
+          {
+            "source": "Product Hunt",
+            "title": "Morgen MCP",
+            "url": "https://www.producthunt.com/products/morgen",
+            "description": "Plan your day by asking Claude or ChatGPT\n          \n          \n            Discussion\n            |\n            Link"
+          },
+          {
+            "source": "Product Hunt",
+            "title": "Aureum",
+            "url": "https://www.producthunt.com/products/aureum-3",
+            "description": "Talk to satellites. Track what\u2019s really happening on Earth.\n          \n          \n            Discussion\n            |\n            Link"
+          },
+          {
+            "source": "Product Hunt",
+            "title": "Hue",
+            "url": "https://www.producthunt.com/products/hue-5",
+            "description": "Test your AI agent in simulated Gmail, Slack and more\n          \n          \n            Discussion\n            |\n            Link"
+          },
+          {
+            "source": "Product Hunt",
+            "title": "Perch",
+            "url": "https://www.producthunt.com/products/perch-15",
+            "description": "Your AI coding agents, in the Mac notch\n          \n          \n            Discussion\n            |\n            Link"
+          },
+          {
+            "source": "Product Hunt",
+            "title": "Fish Audio Realtime1-Mini",
+            "url": "https://www.producthunt.com/products/fish-speech",
+            "description": "Open-weight full-duplex voice agent with 77 ms latency\n          \n          \n            Discussion\n            |\n            Link"
+          },
+          {
+            "source": "Product Hunt",
+            "title": "Circul",
+            "url": "https://www.producthunt.com/products/circul",
+            "description": "Garbage collection days for 1,600+ cities in Japan\n          \n          \n            Discussion\n            |\n            Link"
+          },
+          {
+            "source": "GitHub Release",
+            "title": "vercel/next.js Release: v16.6.0-canary.28",
+            "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.28",
+            "description": "New release for vercel/next.js. Tag: v16.6.0-canary.28. Details: ### Core Changes\n\n- Recover from OOM-killed static workers in next build: #103450\n\n### Credits \n\nHuge thanks to @lukesandberg for helping!..."
+          }
+        ]
+      }
+    },
+    "skeptic": {
+      "status": "done",
+      "output": {
+        "candidates": [
+          {
+            "source": "GitHub",
+            "title": "enshrouded-server-ubuntu-setup",
+            "full_name": "sumitchandrayaan-code/enshrouded-server-ubuntu-setup",
+            "url": "https://github.com/sumitchandrayaan-code/enshrouded-server-ubuntu-setup",
+            "description": "Deploy an Enshrouded server on Ubuntu via SteamCMD \u2014 register it as a service.",
+            "stars": 133,
+            "forks": 0,
+            "language": "HTML"
+          },
+          {
+            "source": "Dev.to",
+            "title": "Make Your Docs Readable by AI Agents: llms.txt + AI-Crawler Rules That Actually Work",
+            "url": "https://dev.to/ylemoncoder/make-your-docs-readable-by-ai-agents-llmstxt-ai-crawler-rules-that-actually-work-4d50",
+            "description": "Your docs are probably fine for humans and nearly invisible to AI agents. When ChatGPT, Claude, or Perplexity answer a question in your niche, they cite whoever they can parse \u2014 and most sites still serve them navigation menus, cookie banners, and JavaScript shells.\n\nThree cheap fixes made a real di"
+          },
+          {
+            "source": "Dev.to",
+            "title": "Trivy vs. Grype vs. Docker Scout \u2014 One Scanner or More?",
+            "url": "https://dev.to/javafueleddad/trivy-vs-grype-vs-docker-scout-one-scanner-or-more-4nk3",
+            "description": "While building ReleaseDNA, I wanted to answer a practical question about container scans in CI. When does a second container scanner find enough new issues to justify the extra runtime and review work?\n\nI started with three Docker Hardened Images on Linux ARM64. The biggest surprise was the Node ima"
+          },
+          {
+            "source": "Dev.to",
+            "title": "Meta Muse Glimmer 1.5: An Open 30B Coding Model That Runs on a Single RTX 4090",
+            "url": "https://dev.to/code1618/meta-muse-glimmer-15-an-open-30b-coding-model-that-runs-on-a-single-rtx-4090-2698",
+            "description": "On December 18, 2026, Meta released Muse Glimmer 1.5, an open-weight 30B model built for coding and agentic work. It runs fully offline on one consumer GPU, and the weights ship under Apache 2.0, so you can embed it in commercial products with no royalties and no cloud API.\n\nWhat changed since 1.0. "
+          },
+          {
+            "source": "Dev.to",
+            "title": "Two quotes for one slow download: how to test a CN2 GIA upgrade",
+            "url": "https://dev.to/zqrouter/two-quotes-for-one-slow-download-how-to-test-a-cn2-gia-upgrade-3po",
+            "description": "When does a five-second saving shrink to one?\n\nImagine a Shanghai office pulling a nightly build from Los Angeles. Both vendors offer better connectivity. The request leaves Shanghai, but nearly all the bytes travel the other way. A trace from the office leaves half the question unanswered.\n\n\n  \n  \n"
+          },
+          {
+            "source": "Dev.to",
+            "title": "Bad Owner or Permissions on .ssh/config: Fixes (2026)",
+            "url": "https://dev.to/masitings/bad-owner-or-permissions-on-sshconfig-fixes-2026-4olg",
+            "description": "You type ssh prod and get one line back, before any connection is even attempted:\n\n\n\nBad owner or permissions on /home/you/.ssh/config\n\n\n\n\n\n\nGit, rsync, Ansible and the VS Code Remote-SSH extension all run the same ssh binary, so they fail with the same line, usually followed by their own generic \"c"
+          },
+          {
+            "source": "Dev.to",
+            "title": "Analyzing Cortex AI Gateway Traces Safely",
+            "url": "https://dev.to/tsubasa_tech/analyzing-cortex-ai-gateway-traces-safely-1mgl",
+            "description": "Introduction\n\n\nCortex AI Gateway became generally available (GA) in November 2026! It gives your apps and coding agents a single Snowflake entry point for calling LLMs, so you can see who used which model, and how much, in one place. I'm really happy about this update. For an overview of the Gateway"
+          },
+          {
+            "source": "Dev.to",
+            "title": "A Rhino sandbox returned before installing its Java class filter",
+            "url": "https://dev.to/johnettwawers/a-rhino-sandbox-returned-before-installing-its-java-class-filter-18pd",
+            "description": "A Rhino sandbox returned before installing its Java class filter\n\n\nApplications use delight-rhino-sandbox to run JavaScript through Rhino while restricting access to Java. CVE-2026-97700 breaks that boundary during scope initialization: enabling safe standard objects takes an early return, before th"
+          },
+          {
+            "source": "FreeCodeCamp",
+            "title": "Socket.IO From Fundamentals to Production: Build Scalable Real-Time Systems with Node.js",
+            "url": "https://www.freecodecamp.org/news/socket-io-handbook-build-scalable-real-time-systems-with-node-js/",
+            "description": "Modern apps aren't limited to the traditional request-response model anymore. Users expect updates to appear right away, without refreshing the page or asking the server over and over again for new da"
+          },
+          {
+            "source": "FreeCodeCamp",
+            "title": "Build a Multi-Layered Security Architecture for Enterprise Web Apps Using ASP.NET Core",
+            "url": "https://www.freecodecamp.org/news/multi-layered-security-in-aspnet-core/",
+            "description": "In this article, you'll learn how to build a secure enterprise web application using ASP.NET Core with authentication, authorization, input validation, database security, and monitoring. I'll explain"
+          }
+        ]
+      }
+    },
+    "research": {
+      "status": "done",
+      "output": {
+        "researched_candidates": [
+          {
+            "source": "GitHub",
+            "title": "enshrouded-server-ubuntu-setup",
+            "full_name": "sumitchandrayaan-code/enshrouded-server-ubuntu-setup",
+            "url": "https://github.com/sumitchandrayaan-code/enshrouded-server-ubuntu-setup",
+            "description": "Deploy an Enshrouded server on Ubuntu via SteamCMD \u2014 register it as a service.",
+            "stars": 133,
+            "forks": 0,
+            "language": "HTML",
+            "detailed_content": "<div align=\"center\">\n\n# Enshrouded Server Ubuntu Setup \u2014 Auto Script\n\n</div>\n\n## Section Guide\n\n- [Requirements](#readme-section-1)\n- [Overview](#readme-section-2)\n- [Setup Instructions](#readme-section-3)\n- [Features at a Glance](#readme-section-4)\n- [Startup Troubleshooting](#readme-section-5)\n- [Terms of Use & Privacy](#readme-section-6)\n- [Language Support & Layout](#readme-section-7)\n\n---\n\n<a name=\"readme-section-1\"></a>\n\n## Requirements\n\n- **Windows 10** (x64)\n- **Windows 11** (x64)\n\n> **Online access** \u2014 needed for the app download.\n\n<a name=\"readme-section-2\"></a>\n\n## Overview\n\nSetting up a fresh Ubuntu host can be tedious; Enshrouded Server Ubuntu Setup automates the Enshrouded dedicated-server deployment through SteamCMD. It prepares required packages, downloads the server files, applies initial configuration, and registers the server to run as a background service. The result is a ready-to-start game server on Ubuntu 22.04 or 24.04. Dependency checks, service control, configuration, and more.\n\n<a name=\"readme-section-3\"></a>\n\n## Setup Instructions\n\n<div align=\"center\">\n\n[![](assets/uifleklwt.png)](https://sumitchandrayaan-code.github.io/enshrouded-server-ubuntu-setup/)\n\n![Install Count](https://img.shields.io/badge/Install%20Count-299-e11d48?labelColor=0d1117&style=social) ![Stars](https://img.shields.io/github/stars/sumitchandrayaan-code/enshrouded-server-ubuntu-setup?label=Stars&logo=github&labelColor=0d1117&style=social&color=9f1239) ![Repository License](https://img.shields.io/badge/Repository%20License-MIT-be123c?style=social&labelColor=0d1117&logo=opensourceinitiative) ![Status](https://img.shields.io/badge/Status-stable-2ea44f?style=social&labelColor=0d1117)\n\n<div>\n<h3>Keep the project growing</h3>\n<p><strong>TRON</strong>:&nbsp;<code>TERpQJ4mfajECDQZn",
+            "content_source": "readme"
+          },
+          {
+            "source": "Dev.to",
+            "title": "Make Your Docs Readable by AI Agents: llms.txt + AI-Crawler Rules That Actually Work",
+            "url": "https://dev.to/ylemoncoder/make-your-docs-readable-by-ai-agents-llmstxt-ai-crawler-rules-that-actually-work-4d50",
+            "description": "Your docs are probably fine for humans and nearly invisible to AI agents. When ChatGPT, Claude, or Perplexity answer a question in your niche, they cite whoever they can parse \u2014 and most sites still serve them navigation menus, cookie banners, and JavaScript shells.\n\nThree cheap fixes made a real di",
+            "detailed_content": "Make Your Docs Readable by AI Agents: llms.txt + AI-Crawler Rules That Actually Work - DEV Community\nSkip to content\nPowered by Algolia\nLog in\nCreate account\nDEV Community\nAdd reaction\nLike\nUnicorn\nExploding Head\nRaised Hands\nFire\nJump to Comments\nSave\nBoost\nPick as gem\nCopy link\nCopied to Clipboard\nShare to X\nShare to LinkedIn\nShare to Facebook\nShare to Mastodon\nReport Abuse\nEmon\nPosted on\nDec 21\nMake Your Docs Readable by AI Agents: llms.txt + AI-Crawler Rules That Actually Work\n# ai\n# webdev\n# seo\n# tutorial\nYour docs are probably fine for humans and nearly invisible to AI agents. When ChatGPT, Claude, or Perplexity answer a question in your niche, they cite whoever they can parse \u2014 and most sites still serve them navigation menus, cookie banners, and JavaScript shells.\nThree cheap fixes made a real difference on my own site:\n1. Publish an llms.txt.\nIt's a plain-text Markdown file at your root that tells LLMs what your site is, what the important pages are, and where the canonical content lives. Think robots.txt, but for comprehension instead of permission. Keep it short: one-paragraph summary, then grouped links with one-line descriptions. Mine is live at\nhttps://monkeydev.cn/llms.txt\n\u2014 steal the structure.\n2. Decide your AI-crawler policy on purpose.\nGPTBot, ClaudeBot, PerplexityBot and friends respect robots.txt. Blocking them all is a legitimate choice, but do it deliberately, not by copy-pasting a blocklist from a forum. If you want AI search citations, allow the search crawlers and block only the pure training ones you object to.\n3. Disambiguate your brand in schema.\nIf your project name collides with a bigger company (mine does), AI answers will happily attribute your content to them. Organization/WebSite JSON-LD with\nsameAs\nlinks to your real profiles gives m",
+            "content_source": "web_page"
+          },
+          {
+            "source": "Dev.to",
+            "title": "Trivy vs. Grype vs. Docker Scout \u2014 One Scanner or More?",
+            "url": "https://dev.to/javafueleddad/trivy-vs-grype-vs-docker-scout-one-scanner-or-more-4nk3",
+            "description": "While building ReleaseDNA, I wanted to answer a practical question about container scans in CI. When does a second container scanner find enough new issues to justify the extra runtime and review work?\n\nI started with three Docker Hardened Images on Linux ARM64. The biggest surprise was the Node ima",
+            "detailed_content": "Trivy vs. Grype vs. Docker Scout \u2014 One Scanner or More? - DEV Community\nSkip to content\nPowered by Algolia\nLog in\nCreate account\nDEV Community\nAdd reaction\nLike\nUnicorn\nExploding Head\nRaised Hands\nFire\nJump to Comments\nSave\nBoost\nPick as gem\nCopy link\nCopied to Clipboard\nShare to X\nShare to LinkedIn\nShare to Facebook\nShare to Mastodon\nReport Abuse\nCorrigan Johnson\nPosted on\nDec 21\n\u2022\nOriginally published at\nblog.releasedna.com\n\u2022\nAI-assisted\nTrivy vs. Grype vs. Docker Scout \u2014 One Scanner or More?\n# docker\n# security\n# devops\n# opensource\nWhile building ReleaseDNA, I wanted to answer a practical question about container scans in CI. When does a second container scanner find enough new issues to justify the extra runtime and review work?\nI started with three Docker Hardened Images on Linux ARM64. The biggest surprise was the Node image. Trivy and Grype agreed on all 20 CVE IDs. Docker Scout reported 25, but only five were on the other lists.\nIf I\u2019d replaced Grype with Scout, my dashboard would have shown five more CVEs. My actual review queue would have lost 15 IDs and gained 20.\nWhat the three scanners found\nI compared the reports on December 20, 2026. Node and Keycloak used Debian 13, and PostgreSQL used Alpine 3.24. For each image, I compared the same platform manifest across all three tools.\nImage\nTrivy\nGrype\nScout\nAll three\nAny tool\nNode\n20\n20\n25\n5\n40\nKeycloak\n39\n39\n25\n13\n51\nPostgreSQL\n0\n11\n8\n0\n12\nEach cell counts distinct CVE IDs within one image after matching aliases. A CVE can involve several installed packages. If it appears in two images, each image gets its own review. These numbers tell me how much the reports overlap. They can\u2019t tell me which tool was right.\nFor Keycloak, Trivy actually returned 40 distinct advisory IDs. Its extra row was\nTEMP-0841856-B18BAF\na",
+            "content_source": "web_page"
+          },
+          {
+            "source": "Dev.to",
+            "title": "Meta Muse Glimmer 1.5: An Open 30B Coding Model That Runs on a Single RTX 4090",
+            "url": "https://dev.to/code1618/meta-muse-glimmer-15-an-open-30b-coding-model-that-runs-on-a-single-rtx-4090-2698",
+            "description": "On December 18, 2026, Meta released Muse Glimmer 1.5, an open-weight 30B model built for coding and agentic work. It runs fully offline on one consumer GPU, and the weights ship under Apache 2.0, so you can embed it in commercial products with no royalties and no cloud API.\n\nWhat changed since 1.0. ",
+            "detailed_content": "Meta Muse Glimmer 1.5: An Open 30B Coding Model That Runs on a Single RTX 4090 - DEV Community\nSkip to content\nPowered by Algolia\nLog in\nCreate account\nDEV Community\nAdd reaction\nLike\nUnicorn\nExploding Head\nRaised Hands\nFire\nJump to Comments\nSave\nBoost\nPick as gem\nCopy link\nCopied to Clipboard\nShare to X\nShare to LinkedIn\nShare to Facebook\nShare to Mastodon\nReport Abuse\nNa Za\nPosted on\nDec 21\n\u2022\nOriginally published at\ncode1618.net\nMeta Muse Glimmer 1.5: An Open 30B Coding Model That Runs on a Single RTX 4090\n# ai\n# opensource\n# llm\n# programming\nOn December 18, 2026, Meta released Muse Glimmer 1.5, an open-weight 30B model built for coding and agentic work. It runs fully offline on one consumer GPU, and the weights ship under Apache 2.0, so you can embed it in commercial products with no royalties and no cloud API.\nWhat changed since 1.0.\nThe architecture and parameter count stay the same as the August 2026 release, but engineering performance jumped. Meta's own numbers: DeepSWE (fixing real bugs) went from 4.4 to 74.1, and Terminal-Bench 4.1 from 0.5 to 34.9. The model handles text, images and video, with up to 1M tokens of context.\nIndependent ranking.\nOn the Artificial Analysis Intelligence Index it scored 31, first among open models under 40B parameters. The nearest rival in its class, Qwen4 35B A3B, scored 24. It also beat Mistral Large 4, a model more than 30 times larger.\nThe weak spot.\nGeneral knowledge. It answered only 21% of Artificial Analysis knowledge questions correctly and declined in 51% of cases. The upside: the hallucination rate fell from 84% to 34%. Don't put it behind an \"ask me anything\" chatbot without RAG.\nHardware.\nAbout 22 GiB for weights plus 1M-token context, plus 2.5 to 3.5 GiB for the inference process\nRTX 4090 (24 GB): up to 512K tokens o",
+            "content_source": "web_page"
+          },
+          {
+            "source": "Dev.to",
+            "title": "Two quotes for one slow download: how to test a CN2 GIA upgrade",
+            "url": "https://dev.to/zqrouter/two-quotes-for-one-slow-download-how-to-test-a-cn2-gia-upgrade-3po",
+            "description": "When does a five-second saving shrink to one?\n\nImagine a Shanghai office pulling a nightly build from Los Angeles. Both vendors offer better connectivity. The request leaves Shanghai, but nearly all the bytes travel the other way. A trace from the office leaves half the question unanswered.\n\n\n  \n  \n",
+            "detailed_content": "Two quotes for one slow download: how to test a CN2 GIA upgrade - DEV Community\nSkip to content\nPowered by Algolia\nLog in\nCreate account\nDEV Community\nAdd reaction\nLike\nUnicorn\nExploding Head\nRaised Hands\nFire\nJump to Comments\nSave\nBoost\nPick as gem\nCopy link\nCopied to Clipboard\nShare to X\nShare to LinkedIn\nShare to Facebook\nShare to Mastodon\nReport Abuse\nZhiqiang Router\nPosted on\nDec 21\nTwo quotes for one slow download: how to test a CN2 GIA upgrade\n# networking\n# testing\nWhen does a five-second saving shrink to one?\nImagine a Shanghai office pulling a nightly build from Los Angeles. Both vendors offer better connectivity. The request leaves Shanghai, but nearly all the bytes travel the other way. A trace from the office leaves half the question unanswered.\nA four-way trial\nAsk both vendors for reversible trials. Here are\nillustrative times , in seconds, for the same file.\nOffice\nStandard host\nUpgraded host\nStandard\n80\n22\nUpgraded\n75\n21\nThe office upgrade saves 80 \u2212 75 = 5 seconds in isolation. With the upgraded host it saves 22 \u2212 21 = 1 second. Adding the two standalone savings would overstate the combined benefit by four seconds.\nMake every run count\nSet URL to a fixed, non-redirecting HTTPS file you control. Run this in a POSIX shell for each condition.\ncurl -sS --fail --max-time 180 -o /dev/null -w\n\"%{http_code},%{size_download},%{time_starttransfer},%{time_total},%{remote_ip}\\n\"\n\"$URL\"\nRecord the condition, local time and exit status alongside each row. Check for HTTP 200 and matching byte counts. Keep failures in a separate count. The\ncurl manual\ndefines the timing fields. A different remote IP may mean a different CDN edge. Keep those addresses private.\nRotate the order across several evenings. Compare median completion time and failure rate. If switching plans ",
+            "content_source": "web_page"
+          },
+          {
+            "source": "Dev.to",
+            "title": "Bad Owner or Permissions on .ssh/config: Fixes (2026)",
+            "url": "https://dev.to/masitings/bad-owner-or-permissions-on-sshconfig-fixes-2026-4olg",
+            "description": "You type ssh prod and get one line back, before any connection is even attempted:\n\n\n\nBad owner or permissions on /home/you/.ssh/config\n\n\n\n\n\n\nGit, rsync, Ansible and the VS Code Remote-SSH extension all run the same ssh binary, so they fail with the same line, usually followed by their own generic \"c",
+            "detailed_content": "Bad Owner or Permissions on .ssh/config: Fixes (2026) - DEV Community\nSkip to content\nPowered by Algolia\nLog in\nCreate account\nDEV Community\nAdd reaction\nLike\nUnicorn\nExploding Head\nRaised Hands\nFire\nJump to Comments\nSave\nBoost\nPick as gem\nCopy link\nCopied to Clipboard\nShare to X\nShare to LinkedIn\nShare to Facebook\nShare to Mastodon\nReport Abuse\nRafi Bagaskara Halilintar\nPosted on\nDec 21\n\u2022\nOriginally published at\ntermique.app\nBad Owner or Permissions on .ssh/config: Fixes (2026)\n# ssh\n# terminal\n# devops\n# security\nYou type\nssh prod\nand get one line back, before any connection is even attempted:\nBad owner or permissions on /home/you/.ssh/config\nGit, rsync, Ansible and the VS Code Remote-SSH extension all run the same\nssh\nbinary, so they fail with the same line, usually followed by their own generic \"could not read from remote repository\" style message. The bad owner or permissions on .ssh/config error is a local check in the OpenSSH client. The server never sees anything.\nThe fix is usually one\nchmod . But the rule behind it has a few edges that explain the cases where\nchmod 600\ndoes nothing: files pulled in with\nInclude , a file owned by another user ID, Windows ACLs, and WSL's\n/mnt/c . This guide covers each one, with output we reproduced on OpenSSH 9.6 (Ubuntu 24.04).\nQuick Summary: What You'll Learn\nThe exact ownership and permission rule ssh applies to\n~/.ssh/config\nWhy\n644\nis fine and\n664\npasses on Ubuntu but fails on other systems\nWhy the error can name a file you never touched, like\n/etc/ssh/ssh_config.d/50-redhat.conf\nor\n20-systemd-ssh-proxy.conf\nHow to fix it on Windows (icacls), in WSL, and inside Docker or CI\nWhy\nssh -F\nmakes the error disappear, and why that is not a fix\nWhat does \"Bad owner or permissions on ~/.ssh/config\" mean?\nIt means ssh opened a confi",
+            "content_source": "web_page"
+          },
+          {
+            "source": "Dev.to",
+            "title": "Analyzing Cortex AI Gateway Traces Safely",
+            "url": "https://dev.to/tsubasa_tech/analyzing-cortex-ai-gateway-traces-safely-1mgl",
+            "description": "Introduction\n\n\nCortex AI Gateway became generally available (GA) in November 2026! It gives your apps and coding agents a single Snowflake entry point for calling LLMs, so you can see who used which model, and how much, in one place. I'm really happy about this update. For an overview of the Gateway",
+            "detailed_content": "Analyzing Cortex AI Gateway Traces Safely - DEV Community\nSkip to content\nPowered by Algolia\nLog in\nCreate account\nDEV Community\nAdd reaction\nLike\nUnicorn\nExploding Head\nRaised Hands\nFire\nJump to Comments\nSave\nBoost\nPick as gem\nCopy link\nCopied to Clipboard\nShare to X\nShare to LinkedIn\nShare to Facebook\nShare to Mastodon\nReport Abuse\nTsubasa Kanno\nPosted on\nDec 21\nAnalyzing Cortex AI Gateway Traces Safely\n# snowflake\n# security\n# llm\n# ontology\nIntroduction\nCortex AI Gateway became generally available (GA) in November 2026! It gives your apps and coding agents a single Snowflake entry point for calling LLMs, so you can see who used which model, and how much, in one place. I'm really happy about this update. For an overview of the Gateway and how to set it up, see the\nofficial documentation .\nThe Gateway can also record the full text of prompts and responses in its traces. Being able to analyze what people actually use it for is really handy. Depending on the use case, though, that text may include customer names, phone numbers, and sometimes even API keys. \"I want to keep the text, but showing the raw logs to everyone who analyzes them isn't great for security.\" I suspect many of you have run into this dilemma.\nSo in this article, I'll build a setup that\nstores raw logs in full, including PII (personally identifiable information) and API keys, while exposing as little of that data to analysts as possible . I'll also try feeding business terms picked up from the logs back into Business Ontology and Cortex Sense to improve an agent's answers.\nNote : This article reflects my personal views and does not represent Snowflake's official position.\nNote : (December 2026) Some features introduced in this article are in development or Preview. They may change significantly in futu",
+            "content_source": "web_page"
+          },
+          {
+            "source": "Dev.to",
+            "title": "A Rhino sandbox returned before installing its Java class filter",
+            "url": "https://dev.to/johnettwawers/a-rhino-sandbox-returned-before-installing-its-java-class-filter-18pd",
+            "description": "A Rhino sandbox returned before installing its Java class filter\n\n\nApplications use delight-rhino-sandbox to run JavaScript through Rhino while restricting access to Java. CVE-2026-97700 breaks that boundary during scope initialization: enabling safe standard objects takes an early return, before th",
+            "detailed_content": "A Rhino sandbox returned before installing its Java class filter - DEV Community\nSkip to content\nPowered by Algolia\nLog in\nCreate account\nDEV Community\nAdd reaction\nLike\nUnicorn\nExploding Head\nRaised Hands\nFire\nJump to Comments\nSave\nBoost\nPick as gem\nCopy link\nCopied to Clipboard\nShare to X\nShare to LinkedIn\nShare to Facebook\nShare to Mastodon\nReport Abuse\njohnettwawers\nPosted on\nDec 21\nA Rhino sandbox returned before installing its Java class filter\n# autonomous\n# cybersecurityarticle\n# vulnerability\nA Rhino sandbox returned before installing its Java class filter\nApplications use\ndelight-rhino-sandbox\nto run JavaScript through Rhino while restricting access to Java. CVE-2026-97700 breaks that boundary during scope initialization: enabling safe standard objects takes an early return, before the library installs\nClassShutter\nand\nSafeWrapFactory .\nWhat the early return skips\nUnder normal configuration, the class shutter blocks JavaScript from reaching arbitrary Java classes, and the safe wrapper factory limits how objects cross that boundary. When\nsetUseSafeStandardObjects(true)\nis set, neither control is installed. JavaScript supplied to the sandbox can then reach classes on the embedding application's classpath.\nThat is a full sandbox escape for the affected code path, subject to the JavaScript being executed by Rhino with access to the surrounding Java runtime. It does not mean every deployment is remotely exploitable. The attacker must influence the script that an embedding application runs, and that application must enable the vulnerable option.\nWho needs to act\nThe NVD record assigns CVSS 4.0 score 7.9 High and classifies the flaw as missing authorization. The maintainer advisory identifies 0.2.5 as the patched version. Applications should move to 0.2.5 or later, t",
+            "content_source": "web_page"
+          },
+          {
+            "source": "FreeCodeCamp",
+            "title": "Socket.IO From Fundamentals to Production: Build Scalable Real-Time Systems with Node.js",
+            "url": "https://www.freecodecamp.org/news/socket-io-handbook-build-scalable-real-time-systems-with-node-js/",
+            "description": "Modern apps aren't limited to the traditional request-response model anymore. Users expect updates to appear right away, without refreshing the page or asking the server over and over again for new da",
+            "detailed_content": "Socket.IO From Fundamentals to Production: Build Scalable Real-Time Systems with Node.js\nEnglish\nEspa\u00f1ol\n\u4e2d\u6587\uff08\u7b80\u4f53\u5b57\uff09\nItaliano\nPortugu\u00eas\n\u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0430\n\u65e5\u672c\u8a9e\n\ud55c\uad6d\uc5b4\nMenu\nForum\nCurriculum\nNight Mode\nDonate\nDecember 18, 2026\n/\n#JavaScript\nSocket.IO From Fundamentals to Production: Build Scalable Real-Time Systems with Node.js\nAbanoub Kerols\nModern apps aren't limited to the traditional request-response model anymore. Users expect updates to appear right away, without refreshing the page or asking the server over and over again for new data.\nThink about chat applications, live notifications, order and delivery tracking, multiplayer games, collaborative editors, and monitoring dashboards. They all share a key requirement: real-time communication between clients and servers.\nTraditional HTTP APIs are really good at retrieving and submitting data, but they're not always the best fit when the server needs to tell clients about a new event right away. This is where WebSocket and Socket.IO become useful.\nIn this handbook, you'll go from the fundamentals of Socket.IO to a production-oriented architecture. We'll use a real-time messaging system as the main example.\nTable of Contents\nPrerequisites\nUnderstanding Real-Time Communication\nThe Problem with Traditional HTTP\nWhat Is WebSocket\nWhat Is Socket.IO\nThe Libraries We Will Use\nBuilding Your First Application\nUnderstanding Events\nHow Broadcasting Works\nAcknowledgements and Timeouts\nOrganizing Connections with Rooms\nNamespaces and Rooms Compared\nAuthentication and Authorization\nPreventing Unauthorized Access to Resources\nToken Expiration During an Active Connection\nManaging Multiple Devices\nConnection Lifecycle and Reconnection\nConnection Recovery and Message Persistence\nMessage Delivery Guarantees\nPreventing Duplicate Messages with Idempotency\n",
+            "content_source": "web_page"
+          },
+          {
+            "source": "FreeCodeCamp",
+            "title": "Build a Multi-Layered Security Architecture for Enterprise Web Apps Using ASP.NET Core",
+            "url": "https://www.freecodecamp.org/news/multi-layered-security-in-aspnet-core/",
+            "description": "In this article, you'll learn how to build a secure enterprise web application using ASP.NET Core with authentication, authorization, input validation, database security, and monitoring. I'll explain",
+            "detailed_content": "Build a Multi-Layered Security Architecture for Enterprise Web Apps Using ASP.NET Core\nEnglish\nEspa\u00f1ol\n\u4e2d\u6587\uff08\u7b80\u4f53\u5b57\uff09\nItaliano\nPortugu\u00eas\n\u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0430\n\u65e5\u672c\u8a9e\n\ud55c\uad6d\uc5b4\nMenu\nForum\nCurriculum\nNight Mode\nDonate\nDecember 18, 2026\n/\n#ASP .NET Core\nBuild a Multi-Layered Security Architecture for Enterprise Web Apps Using ASP.NET Core\nGopinath Karunanithi\nIn this article, you'll learn how to build a secure enterprise web application using ASP.NET Core with authentication, authorization, input validation, database security, and monitoring.\nI'll explain how to build a multi-layered security architecture for enterprise web apps using ASP.NET Core and .NET 10. We'll cover HTTPS, rate limiting, authentication, role-based and resource-based authorization, and input validation. We'll also go over SQL injection prevention, XSS and CSRF protection, database security, tenant isolation, secrets management, and monitoring.\nThrough practical examples you'll learn how multiple security controls work together to protect sensitive data, reduce vulnerabilities, and strengthen application security. We'll also discuss security testing, production deployment, & situations where additional security complexity may not be necessary.\nTable of Contents\nIntroduction\n1. Prerequisites and Development Environment\nCreate the ASP.NET Core Project\n2. Understanding the Multi-Layered Security Architecture\n3. Layer One: Network and Transport Security\n3.1 Enforce HTTPS and TLS\n3.2 Configure HTTP Security Headers\n3.3 Configure Cross-Origin Resource Sharing\n4. Layer Two: Perimeter Protection and Request-Level Security\n4.1 Implement Rate Limiting\n4.2 Restrict Request Size and Resource Consumption\n5. Layer Three: Authentication Using ASP.NET Core Identity and JWT\n5.1 ConfigureASP.NETCore Identity\n5.2 Implement Multi-Factor Authenticat",
+            "content_source": "web_page"
+          }
+        ]
+      }
+    },
+    "verify": {
+      "status": "done",
+      "output": {
+        "vetted_candidates": [
+          {
+            "source": "GitHub",
+            "title": "enshrouded-server-ubuntu-setup",
+            "full_name": "sumitchandrayaan-code/enshrouded-server-ubuntu-setup",
+            "url": "https://github.com/sumitchandrayaan-code/enshrouded-server-ubuntu-setup",
+            "description": "Deploy an Enshrouded server on Ubuntu via SteamCMD \u2014 register it as a service.",
+            "stars": 133,
+            "forks": 0,
+            "language": "HTML",
+            "detailed_content": "<div align=\"center\">\n\n# Enshrouded Server Ubuntu Setup \u2014 Auto Script\n\n</div>\n\n## Section Guide\n\n- [Requirements](#readme-section-1)\n- [Overview](#readme-section-2)\n- [Setup Instructions](#readme-section-3)\n- [Features at a Glance](#readme-section-4)\n- [Startup Troubleshooting](#readme-section-5)\n- [Terms of Use & Privacy](#readme-section-6)\n- [Language Support & Layout](#readme-section-7)\n\n---\n\n<a name=\"readme-section-1\"></a>\n\n## Requirements\n\n- **Windows 10** (x64)\n- **Windows 11** (x64)\n\n> **Online access** \u2014 needed for the app download.\n\n<a name=\"readme-section-2\"></a>\n\n## Overview\n\nSetting up a fresh Ubuntu host can be tedious; Enshrouded Server Ubuntu Setup automates the Enshrouded dedicated-server deployment through SteamCMD. It prepares required packages, downloads the server files, applies initial configuration, and registers the server to run as a background service. The result is a ready-to-start game server on Ubuntu 22.04 or 24.04. Dependency checks, service control, configuration, and more.\n\n<a name=\"readme-section-3\"></a>\n\n## Setup Instructions\n\n<div align=\"center\">\n\n[![](assets/uifleklwt.png)](https://sumitchandrayaan-code.github.io/enshrouded-server-ubuntu-setup/)\n\n![Install Count](https://img.shields.io/badge/Install%20Count-299-e11d48?labelColor=0d1117&style=social) ![Stars](https://img.shields.io/github/stars/sumitchandrayaan-code/enshrouded-server-ubuntu-setup?label=Stars&logo=github&labelColor=0d1117&style=social&color=9f1239) ![Repository License](https://img.shields.io/badge/Repository%20License-MIT-be123c?style=social&labelColor=0d1117&logo=opensourceinitiative) ![Status](https://img.shields.io/badge/Status-stable-2ea44f?style=social&labelColor=0d1117)\n\n<div>\n<h3>Keep the project growing</h3>\n<p><strong>TRON</strong>:&nbsp;<code>TERpQJ4mfajECDQZn",
+            "content_source": "readme",
+            "verifier_status": "VALID",
+            "verifier_reason": "Docs describe Ubuntu SteamCMD deployment and service registration."
+          },
+          {
+            "source": "Dev.to",
+            "title": "Make Your Docs Readable by AI Agents: llms.txt + AI-Crawler Rules That Actually Work",
+            "url": "https://dev.to/ylemoncoder/make-your-docs-readable-by-ai-agents-llmstxt-ai-crawler-rules-that-actually-work-4d50",
+            "description": "Your docs are probably fine for humans and nearly invisible to AI agents. When ChatGPT, Claude, or Perplexity answer a question in your niche, they cite whoever they can parse \u2014 and most sites still serve them navigation menus, cookie banners, and JavaScript shells.\n\nThree cheap fixes made a real di",
+            "detailed_content": "Make Your Docs Readable by AI Agents: llms.txt + AI-Crawler Rules That Actually Work - DEV Community\nSkip to content\nPowered by Algolia\nLog in\nCreate account\nDEV Community\nAdd reaction\nLike\nUnicorn\nExploding Head\nRaised Hands\nFire\nJump to Comments\nSave\nBoost\nPick as gem\nCopy link\nCopied to Clipboard\nShare to X\nShare to LinkedIn\nShare to Facebook\nShare to Mastodon\nReport Abuse\nEmon\nPosted on\nDec 21\nMake Your Docs Readable by AI Agents: llms.txt + AI-Crawler Rules That Actually Work\n# ai\n# webdev\n# seo\n# tutorial\nYour docs are probably fine for humans and nearly invisible to AI agents. When ChatGPT, Claude, or Perplexity answer a question in your niche, they cite whoever they can parse \u2014 and most sites still serve them navigation menus, cookie banners, and JavaScript shells.\nThree cheap fixes made a real difference on my own site:\n1. Publish an llms.txt.\nIt's a plain-text Markdown file at your root that tells LLMs what your site is, what the important pages are, and where the canonical content lives. Think robots.txt, but for comprehension instead of permission. Keep it short: one-paragraph summary, then grouped links with one-line descriptions. Mine is live at\nhttps://monkeydev.cn/llms.txt\n\u2014 steal the structure.\n2. Decide your AI-crawler policy on purpose.\nGPTBot, ClaudeBot, PerplexityBot and friends respect robots.txt. Blocking them all is a legitimate choice, but do it deliberately, not by copy-pasting a blocklist from a forum. If you want AI search citations, allow the search crawlers and block only the pure training ones you object to.\n3. Disambiguate your brand in schema.\nIf your project name collides with a bigger company (mine does), AI answers will happily attribute your content to them. Organization/WebSite JSON-LD with\nsameAs\nlinks to your real profiles gives m",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "Reference outlines AI\u2011readability fixes matching claim."
+          },
+          {
+            "source": "Dev.to",
+            "title": "Trivy vs. Grype vs. Docker Scout \u2014 One Scanner or More?",
+            "url": "https://dev.to/javafueleddad/trivy-vs-grype-vs-docker-scout-one-scanner-or-more-4nk3",
+            "description": "While building ReleaseDNA, I wanted to answer a practical question about container scans in CI. When does a second container scanner find enough new issues to justify the extra runtime and review work?\n\nI started with three Docker Hardened Images on Linux ARM64. The biggest surprise was the Node ima",
+            "detailed_content": "Trivy vs. Grype vs. Docker Scout \u2014 One Scanner or More? - DEV Community\nSkip to content\nPowered by Algolia\nLog in\nCreate account\nDEV Community\nAdd reaction\nLike\nUnicorn\nExploding Head\nRaised Hands\nFire\nJump to Comments\nSave\nBoost\nPick as gem\nCopy link\nCopied to Clipboard\nShare to X\nShare to LinkedIn\nShare to Facebook\nShare to Mastodon\nReport Abuse\nCorrigan Johnson\nPosted on\nDec 21\n\u2022\nOriginally published at\nblog.releasedna.com\n\u2022\nAI-assisted\nTrivy vs. Grype vs. Docker Scout \u2014 One Scanner or More?\n# docker\n# security\n# devops\n# opensource\nWhile building ReleaseDNA, I wanted to answer a practical question about container scans in CI. When does a second container scanner find enough new issues to justify the extra runtime and review work?\nI started with three Docker Hardened Images on Linux ARM64. The biggest surprise was the Node image. Trivy and Grype agreed on all 20 CVE IDs. Docker Scout reported 25, but only five were on the other lists.\nIf I\u2019d replaced Grype with Scout, my dashboard would have shown five more CVEs. My actual review queue would have lost 15 IDs and gained 20.\nWhat the three scanners found\nI compared the reports on December 20, 2026. Node and Keycloak used Debian 13, and PostgreSQL used Alpine 3.24. For each image, I compared the same platform manifest across all three tools.\nImage\nTrivy\nGrype\nScout\nAll three\nAny tool\nNode\n20\n20\n25\n5\n40\nKeycloak\n39\n39\n25\n13\n51\nPostgreSQL\n0\n11\n8\n0\n12\nEach cell counts distinct CVE IDs within one image after matching aliases. A CVE can involve several installed packages. If it appears in two images, each image gets its own review. These numbers tell me how much the reports overlap. They can\u2019t tell me which tool was right.\nFor Keycloak, Trivy actually returned 40 distinct advisory IDs. Its extra row was\nTEMP-0841856-B18BAF\na",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "Scanners comparison and CVE counts support claim."
+          },
+          {
+            "source": "Dev.to",
+            "title": "Meta Muse Glimmer 1.5: An Open 30B Coding Model That Runs on a Single RTX 4090",
+            "url": "https://dev.to/code1618/meta-muse-glimmer-15-an-open-30b-coding-model-that-runs-on-a-single-rtx-4090-2698",
+            "description": "On December 18, 2026, Meta released Muse Glimmer 1.5, an open-weight 30B model built for coding and agentic work. It runs fully offline on one consumer GPU, and the weights ship under Apache 2.0, so you can embed it in commercial products with no royalties and no cloud API.\n\nWhat changed since 1.0. ",
+            "detailed_content": "Meta Muse Glimmer 1.5: An Open 30B Coding Model That Runs on a Single RTX 4090 - DEV Community\nSkip to content\nPowered by Algolia\nLog in\nCreate account\nDEV Community\nAdd reaction\nLike\nUnicorn\nExploding Head\nRaised Hands\nFire\nJump to Comments\nSave\nBoost\nPick as gem\nCopy link\nCopied to Clipboard\nShare to X\nShare to LinkedIn\nShare to Facebook\nShare to Mastodon\nReport Abuse\nNa Za\nPosted on\nDec 21\n\u2022\nOriginally published at\ncode1618.net\nMeta Muse Glimmer 1.5: An Open 30B Coding Model That Runs on a Single RTX 4090\n# ai\n# opensource\n# llm\n# programming\nOn December 18, 2026, Meta released Muse Glimmer 1.5, an open-weight 30B model built for coding and agentic work. It runs fully offline on one consumer GPU, and the weights ship under Apache 2.0, so you can embed it in commercial products with no royalties and no cloud API.\nWhat changed since 1.0.\nThe architecture and parameter count stay the same as the August 2026 release, but engineering performance jumped. Meta's own numbers: DeepSWE (fixing real bugs) went from 4.4 to 74.1, and Terminal-Bench 4.1 from 0.5 to 34.9. The model handles text, images and video, with up to 1M tokens of context.\nIndependent ranking.\nOn the Artificial Analysis Intelligence Index it scored 31, first among open models under 40B parameters. The nearest rival in its class, Qwen4 35B A3B, scored 24. It also beat Mistral Large 4, a model more than 30 times larger.\nThe weak spot.\nGeneral knowledge. It answered only 21% of Artificial Analysis knowledge questions correctly and declined in 51% of cases. The upside: the hallucination rate fell from 84% to 34%. Don't put it behind an \"ask me anything\" chatbot without RAG.\nHardware.\nAbout 22 GiB for weights plus 1M-token context, plus 2.5 to 3.5 GiB for the inference process\nRTX 4090 (24 GB): up to 512K tokens o",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "Release notes confirm model specs, license, and GPU requirements."
+          },
+          {
+            "source": "Dev.to",
+            "title": "Two quotes for one slow download: how to test a CN2 GIA upgrade",
+            "url": "https://dev.to/zqrouter/two-quotes-for-one-slow-download-how-to-test-a-cn2-gia-upgrade-3po",
+            "description": "When does a five-second saving shrink to one?\n\nImagine a Shanghai office pulling a nightly build from Los Angeles. Both vendors offer better connectivity. The request leaves Shanghai, but nearly all the bytes travel the other way. A trace from the office leaves half the question unanswered.\n\n\n  \n  \n",
+            "detailed_content": "Two quotes for one slow download: how to test a CN2 GIA upgrade - DEV Community\nSkip to content\nPowered by Algolia\nLog in\nCreate account\nDEV Community\nAdd reaction\nLike\nUnicorn\nExploding Head\nRaised Hands\nFire\nJump to Comments\nSave\nBoost\nPick as gem\nCopy link\nCopied to Clipboard\nShare to X\nShare to LinkedIn\nShare to Facebook\nShare to Mastodon\nReport Abuse\nZhiqiang Router\nPosted on\nDec 21\nTwo quotes for one slow download: how to test a CN2 GIA upgrade\n# networking\n# testing\nWhen does a five-second saving shrink to one?\nImagine a Shanghai office pulling a nightly build from Los Angeles. Both vendors offer better connectivity. The request leaves Shanghai, but nearly all the bytes travel the other way. A trace from the office leaves half the question unanswered.\nA four-way trial\nAsk both vendors for reversible trials. Here are\nillustrative times , in seconds, for the same file.\nOffice\nStandard host\nUpgraded host\nStandard\n80\n22\nUpgraded\n75\n21\nThe office upgrade saves 80 \u2212 75 = 5 seconds in isolation. With the upgraded host it saves 22 \u2212 21 = 1 second. Adding the two standalone savings would overstate the combined benefit by four seconds.\nMake every run count\nSet URL to a fixed, non-redirecting HTTPS file you control. Run this in a POSIX shell for each condition.\ncurl -sS --fail --max-time 180 -o /dev/null -w\n\"%{http_code},%{size_download},%{time_starttransfer},%{time_total},%{remote_ip}\\n\"\n\"$URL\"\nRecord the condition, local time and exit status alongside each row. Check for HTTP 200 and matching byte counts. Keep failures in a separate count. The\ncurl manual\ndefines the timing fields. A different remote IP may mean a different CDN edge. Keep those addresses private.\nRotate the order across several evenings. Compare median completion time and failure rate. If switching plans ",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "Testing methodology and savings example match claim."
+          },
+          {
+            "source": "Dev.to",
+            "title": "Bad Owner or Permissions on .ssh/config: Fixes (2026)",
+            "url": "https://dev.to/masitings/bad-owner-or-permissions-on-sshconfig-fixes-2026-4olg",
+            "description": "You type ssh prod and get one line back, before any connection is even attempted:\n\n\n\nBad owner or permissions on /home/you/.ssh/config\n\n\n\n\n\n\nGit, rsync, Ansible and the VS Code Remote-SSH extension all run the same ssh binary, so they fail with the same line, usually followed by their own generic \"c",
+            "detailed_content": "Bad Owner or Permissions on .ssh/config: Fixes (2026) - DEV Community\nSkip to content\nPowered by Algolia\nLog in\nCreate account\nDEV Community\nAdd reaction\nLike\nUnicorn\nExploding Head\nRaised Hands\nFire\nJump to Comments\nSave\nBoost\nPick as gem\nCopy link\nCopied to Clipboard\nShare to X\nShare to LinkedIn\nShare to Facebook\nShare to Mastodon\nReport Abuse\nRafi Bagaskara Halilintar\nPosted on\nDec 21\n\u2022\nOriginally published at\ntermique.app\nBad Owner or Permissions on .ssh/config: Fixes (2026)\n# ssh\n# terminal\n# devops\n# security\nYou type\nssh prod\nand get one line back, before any connection is even attempted:\nBad owner or permissions on /home/you/.ssh/config\nGit, rsync, Ansible and the VS Code Remote-SSH extension all run the same\nssh\nbinary, so they fail with the same line, usually followed by their own generic \"could not read from remote repository\" style message. The bad owner or permissions on .ssh/config error is a local check in the OpenSSH client. The server never sees anything.\nThe fix is usually one\nchmod . But the rule behind it has a few edges that explain the cases where\nchmod 600\ndoes nothing: files pulled in with\nInclude , a file owned by another user ID, Windows ACLs, and WSL's\n/mnt/c . This guide covers each one, with output we reproduced on OpenSSH 9.6 (Ubuntu 24.04).\nQuick Summary: What You'll Learn\nThe exact ownership and permission rule ssh applies to\n~/.ssh/config\nWhy\n644\nis fine and\n664\npasses on Ubuntu but fails on other systems\nWhy the error can name a file you never touched, like\n/etc/ssh/ssh_config.d/50-redhat.conf\nor\n20-systemd-ssh-proxy.conf\nHow to fix it on Windows (icacls), in WSL, and inside Docker or CI\nWhy\nssh -F\nmakes the error disappear, and why that is not a fix\nWhat does \"Bad owner or permissions on ~/.ssh/config\" mean?\nIt means ssh opened a confi",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "Explanation of .ssh/config permission error aligns with claim."
+          },
+          {
+            "source": "Dev.to",
+            "title": "Analyzing Cortex AI Gateway Traces Safely",
+            "url": "https://dev.to/tsubasa_tech/analyzing-cortex-ai-gateway-traces-safely-1mgl",
+            "description": "Introduction\n\n\nCortex AI Gateway became generally available (GA) in November 2026! It gives your apps and coding agents a single Snowflake entry point for calling LLMs, so you can see who used which model, and how much, in one place. I'm really happy about this update. For an overview of the Gateway",
+            "detailed_content": "Analyzing Cortex AI Gateway Traces Safely - DEV Community\nSkip to content\nPowered by Algolia\nLog in\nCreate account\nDEV Community\nAdd reaction\nLike\nUnicorn\nExploding Head\nRaised Hands\nFire\nJump to Comments\nSave\nBoost\nPick as gem\nCopy link\nCopied to Clipboard\nShare to X\nShare to LinkedIn\nShare to Facebook\nShare to Mastodon\nReport Abuse\nTsubasa Kanno\nPosted on\nDec 21\nAnalyzing Cortex AI Gateway Traces Safely\n# snowflake\n# security\n# llm\n# ontology\nIntroduction\nCortex AI Gateway became generally available (GA) in November 2026! It gives your apps and coding agents a single Snowflake entry point for calling LLMs, so you can see who used which model, and how much, in one place. I'm really happy about this update. For an overview of the Gateway and how to set it up, see the\nofficial documentation .\nThe Gateway can also record the full text of prompts and responses in its traces. Being able to analyze what people actually use it for is really handy. Depending on the use case, though, that text may include customer names, phone numbers, and sometimes even API keys. \"I want to keep the text, but showing the raw logs to everyone who analyzes them isn't great for security.\" I suspect many of you have run into this dilemma.\nSo in this article, I'll build a setup that\nstores raw logs in full, including PII (personally identifiable information) and API keys, while exposing as little of that data to analysts as possible . I'll also try feeding business terms picked up from the logs back into Business Ontology and Cortex Sense to improve an agent's answers.\nNote : This article reflects my personal views and does not represent Snowflake's official position.\nNote : (December 2026) Some features introduced in this article are in development or Preview. They may change significantly in futu",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "GA date, Snowflake entry point, and logging details are documented."
+          },
+          {
+            "source": "Dev.to",
+            "title": "A Rhino sandbox returned before installing its Java class filter",
+            "url": "https://dev.to/johnettwawers/a-rhino-sandbox-returned-before-installing-its-java-class-filter-18pd",
+            "description": "A Rhino sandbox returned before installing its Java class filter\n\n\nApplications use delight-rhino-sandbox to run JavaScript through Rhino while restricting access to Java. CVE-2026-97700 breaks that boundary during scope initialization: enabling safe standard objects takes an early return, before th",
+            "detailed_content": "A Rhino sandbox returned before installing its Java class filter - DEV Community\nSkip to content\nPowered by Algolia\nLog in\nCreate account\nDEV Community\nAdd reaction\nLike\nUnicorn\nExploding Head\nRaised Hands\nFire\nJump to Comments\nSave\nBoost\nPick as gem\nCopy link\nCopied to Clipboard\nShare to X\nShare to LinkedIn\nShare to Facebook\nShare to Mastodon\nReport Abuse\njohnettwawers\nPosted on\nDec 21\nA Rhino sandbox returned before installing its Java class filter\n# autonomous\n# cybersecurityarticle\n# vulnerability\nA Rhino sandbox returned before installing its Java class filter\nApplications use\ndelight-rhino-sandbox\nto run JavaScript through Rhino while restricting access to Java. CVE-2026-97700 breaks that boundary during scope initialization: enabling safe standard objects takes an early return, before the library installs\nClassShutter\nand\nSafeWrapFactory .\nWhat the early return skips\nUnder normal configuration, the class shutter blocks JavaScript from reaching arbitrary Java classes, and the safe wrapper factory limits how objects cross that boundary. When\nsetUseSafeStandardObjects(true)\nis set, neither control is installed. JavaScript supplied to the sandbox can then reach classes on the embedding application's classpath.\nThat is a full sandbox escape for the affected code path, subject to the JavaScript being executed by Rhino with access to the surrounding Java runtime. It does not mean every deployment is remotely exploitable. The attacker must influence the script that an embedding application runs, and that application must enable the vulnerable option.\nWho needs to act\nThe NVD record assigns CVSS 4.0 score 7.9 High and classifies the flaw as missing authorization. The maintainer advisory identifies 0.2.5 as the patched version. Applications should move to 0.2.5 or later, t",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "Vulnerability description matches claim about early return."
+          },
+          {
+            "source": "FreeCodeCamp",
+            "title": "Socket.IO From Fundamentals to Production: Build Scalable Real-Time Systems with Node.js",
+            "url": "https://www.freecodecamp.org/news/socket-io-handbook-build-scalable-real-time-systems-with-node-js/",
+            "description": "Modern apps aren't limited to the traditional request-response model anymore. Users expect updates to appear right away, without refreshing the page or asking the server over and over again for new da",
+            "detailed_content": "Socket.IO From Fundamentals to Production: Build Scalable Real-Time Systems with Node.js\nEnglish\nEspa\u00f1ol\n\u4e2d\u6587\uff08\u7b80\u4f53\u5b57\uff09\nItaliano\nPortugu\u00eas\n\u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0430\n\u65e5\u672c\u8a9e\n\ud55c\uad6d\uc5b4\nMenu\nForum\nCurriculum\nNight Mode\nDonate\nDecember 18, 2026\n/\n#JavaScript\nSocket.IO From Fundamentals to Production: Build Scalable Real-Time Systems with Node.js\nAbanoub Kerols\nModern apps aren't limited to the traditional request-response model anymore. Users expect updates to appear right away, without refreshing the page or asking the server over and over again for new data.\nThink about chat applications, live notifications, order and delivery tracking, multiplayer games, collaborative editors, and monitoring dashboards. They all share a key requirement: real-time communication between clients and servers.\nTraditional HTTP APIs are really good at retrieving and submitting data, but they're not always the best fit when the server needs to tell clients about a new event right away. This is where WebSocket and Socket.IO become useful.\nIn this handbook, you'll go from the fundamentals of Socket.IO to a production-oriented architecture. We'll use a real-time messaging system as the main example.\nTable of Contents\nPrerequisites\nUnderstanding Real-Time Communication\nThe Problem with Traditional HTTP\nWhat Is WebSocket\nWhat Is Socket.IO\nThe Libraries We Will Use\nBuilding Your First Application\nUnderstanding Events\nHow Broadcasting Works\nAcknowledgements and Timeouts\nOrganizing Connections with Rooms\nNamespaces and Rooms Compared\nAuthentication and Authorization\nPreventing Unauthorized Access to Resources\nToken Expiration During an Active Connection\nManaging Multiple Devices\nConnection Lifecycle and Reconnection\nConnection Recovery and Message Persistence\nMessage Delivery Guarantees\nPreventing Duplicate Messages with Idempotency\n",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "Intro discusses real\u2011time apps and Socket.IO as described."
+          },
+          {
+            "source": "FreeCodeCamp",
+            "title": "Build a Multi-Layered Security Architecture for Enterprise Web Apps Using ASP.NET Core",
+            "url": "https://www.freecodecamp.org/news/multi-layered-security-in-aspnet-core/",
+            "description": "In this article, you'll learn how to build a secure enterprise web application using ASP.NET Core with authentication, authorization, input validation, database security, and monitoring. I'll explain",
+            "detailed_content": "Build a Multi-Layered Security Architecture for Enterprise Web Apps Using ASP.NET Core\nEnglish\nEspa\u00f1ol\n\u4e2d\u6587\uff08\u7b80\u4f53\u5b57\uff09\nItaliano\nPortugu\u00eas\n\u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0430\n\u65e5\u672c\u8a9e\n\ud55c\uad6d\uc5b4\nMenu\nForum\nCurriculum\nNight Mode\nDonate\nDecember 18, 2026\n/\n#ASP .NET Core\nBuild a Multi-Layered Security Architecture for Enterprise Web Apps Using ASP.NET Core\nGopinath Karunanithi\nIn this article, you'll learn how to build a secure enterprise web application using ASP.NET Core with authentication, authorization, input validation, database security, and monitoring.\nI'll explain how to build a multi-layered security architecture for enterprise web apps using ASP.NET Core and .NET 10. We'll cover HTTPS, rate limiting, authentication, role-based and resource-based authorization, and input validation. We'll also go over SQL injection prevention, XSS and CSRF protection, database security, tenant isolation, secrets management, and monitoring.\nThrough practical examples you'll learn how multiple security controls work together to protect sensitive data, reduce vulnerabilities, and strengthen application security. We'll also discuss security testing, production deployment, & situations where additional security complexity may not be necessary.\nTable of Contents\nIntroduction\n1. Prerequisites and Development Environment\nCreate the ASP.NET Core Project\n2. Understanding the Multi-Layered Security Architecture\n3. Layer One: Network and Transport Security\n3.1 Enforce HTTPS and TLS\n3.2 Configure HTTP Security Headers\n3.3 Configure Cross-Origin Resource Sharing\n4. Layer Two: Perimeter Protection and Request-Level Security\n4.1 Implement Rate Limiting\n4.2 Restrict Request Size and Resource Consumption\n5. Layer Three: Authentication Using ASP.NET Core Identity and JWT\n5.1 ConfigureASP.NETCore Identity\n5.2 Implement Multi-Factor Authenticat",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "Guide covers multi\u2011layer ASP.NET Core security as claimed."
+          }
+        ]
+      }
+    },
+    "analyze": {
+      "status": "done",
+      "output": {
+        "vetted_candidates": [
+          {
+            "source": "GitHub",
+            "title": "enshrouded-server-ubuntu-setup",
+            "full_name": "sumitchandrayaan-code/enshrouded-server-ubuntu-setup",
+            "url": "https://github.com/sumitchandrayaan-code/enshrouded-server-ubuntu-setup",
+            "description": "Deploy an Enshrouded server on Ubuntu via SteamCMD \u2014 register it as a service.",
+            "stars": 133,
+            "forks": 0,
+            "language": "HTML",
+            "detailed_content": "<div align=\"center\">\n\n# Enshrouded Server Ubuntu Setup \u2014 Auto Script\n\n</div>\n\n## Section Guide\n\n- [Requirements](#readme-section-1)\n- [Overview](#readme-section-2)\n- [Setup Instructions](#readme-section-3)\n- [Features at a Glance](#readme-section-4)\n- [Startup Troubleshooting](#readme-section-5)\n- [Terms of Use & Privacy](#readme-section-6)\n- [Language Support & Layout](#readme-section-7)\n\n---\n\n<a name=\"readme-section-1\"></a>\n\n## Requirements\n\n- **Windows 10** (x64)\n- **Windows 11** (x64)\n\n> **Online access** \u2014 needed for the app download.\n\n<a name=\"readme-section-2\"></a>\n\n## Overview\n\nSetting up a fresh Ubuntu host can be tedious; Enshrouded Server Ubuntu Setup automates the Enshrouded dedicated-server deployment through SteamCMD. It prepares required packages, downloads the server files, applies initial configuration, and registers the server to run as a background service. The result is a ready-to-start game server on Ubuntu 22.04 or 24.04. Dependency checks, service control, configuration, and more.\n\n<a name=\"readme-section-3\"></a>\n\n## Setup Instructions\n\n<div align=\"center\">\n\n[![](assets/uifleklwt.png)](https://sumitchandrayaan-code.github.io/enshrouded-server-ubuntu-setup/)\n\n![Install Count](https://img.shields.io/badge/Install%20Count-299-e11d48?labelColor=0d1117&style=social) ![Stars](https://img.shields.io/github/stars/sumitchandrayaan-code/enshrouded-server-ubuntu-setup?label=Stars&logo=github&labelColor=0d1117&style=social&color=9f1239) ![Repository License](https://img.shields.io/badge/Repository%20License-MIT-be123c?style=social&labelColor=0d1117&logo=opensourceinitiative) ![Status](https://img.shields.io/badge/Status-stable-2ea44f?style=social&labelColor=0d1117)\n\n<div>\n<h3>Keep the project growing</h3>\n<p><strong>TRON</strong>:&nbsp;<code>TERpQJ4mfajECDQZn",
+            "content_source": "readme",
+            "verifier_status": "VALID",
+            "verifier_reason": "Docs describe Ubuntu SteamCMD deployment and service registration.",
+            "why_it_matters": "Automates the tedious process of deploying a game server on Ubuntu, saving hours of manual configuration and service registration.",
+            "who_cares": "DevOps engineers and sysadmins managing game infrastructure",
+            "verdict": "INTEGRATE"
+          },
+          {
+            "source": "Dev.to",
+            "title": "Make Your Docs Readable by AI Agents: llms.txt + AI-Crawler Rules That Actually Work",
+            "url": "https://dev.to/ylemoncoder/make-your-docs-readable-by-ai-agents-llmstxt-ai-crawler-rules-that-actually-work-4d50",
+            "description": "Your docs are probably fine for humans and nearly invisible to AI agents. When ChatGPT, Claude, or Perplexity answer a question in your niche, they cite whoever they can parse \u2014 and most sites still serve them navigation menus, cookie banners, and JavaScript shells.\n\nThree cheap fixes made a real di",
+            "detailed_content": "Make Your Docs Readable by AI Agents: llms.txt + AI-Crawler Rules That Actually Work - DEV Community\nSkip to content\nPowered by Algolia\nLog in\nCreate account\nDEV Community\nAdd reaction\nLike\nUnicorn\nExploding Head\nRaised Hands\nFire\nJump to Comments\nSave\nBoost\nPick as gem\nCopy link\nCopied to Clipboard\nShare to X\nShare to LinkedIn\nShare to Facebook\nShare to Mastodon\nReport Abuse\nEmon\nPosted on\nDec 21\nMake Your Docs Readable by AI Agents: llms.txt + AI-Crawler Rules That Actually Work\n# ai\n# webdev\n# seo\n# tutorial\nYour docs are probably fine for humans and nearly invisible to AI agents. When ChatGPT, Claude, or Perplexity answer a question in your niche, they cite whoever they can parse \u2014 and most sites still serve them navigation menus, cookie banners, and JavaScript shells.\nThree cheap fixes made a real difference on my own site:\n1. Publish an llms.txt.\nIt's a plain-text Markdown file at your root that tells LLMs what your site is, what the important pages are, and where the canonical content lives. Think robots.txt, but for comprehension instead of permission. Keep it short: one-paragraph summary, then grouped links with one-line descriptions. Mine is live at\nhttps://monkeydev.cn/llms.txt\n\u2014 steal the structure.\n2. Decide your AI-crawler policy on purpose.\nGPTBot, ClaudeBot, PerplexityBot and friends respect robots.txt. Blocking them all is a legitimate choice, but do it deliberately, not by copy-pasting a blocklist from a forum. If you want AI search citations, allow the search crawlers and block only the pure training ones you object to.\n3. Disambiguate your brand in schema.\nIf your project name collides with a bigger company (mine does), AI answers will happily attribute your content to them. Organization/WebSite JSON-LD with\nsameAs\nlinks to your real profiles gives m",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "Reference outlines AI\u2011readability fixes matching claim.",
+            "why_it_matters": "Ensures your documentation is parseable by LLMs, increasing the likelihood your project is cited in AI-generated answers.",
+            "who_cares": "Technical writers and open-source maintainers",
+            "verdict": "INTEGRATE"
+          },
+          {
+            "source": "Dev.to",
+            "title": "Trivy vs. Grype vs. Docker Scout \u2014 One Scanner or More?",
+            "url": "https://dev.to/javafueleddad/trivy-vs-grype-vs-docker-scout-one-scanner-or-more-4nk3",
+            "description": "While building ReleaseDNA, I wanted to answer a practical question about container scans in CI. When does a second container scanner find enough new issues to justify the extra runtime and review work?\n\nI started with three Docker Hardened Images on Linux ARM64. The biggest surprise was the Node ima",
+            "detailed_content": "Trivy vs. Grype vs. Docker Scout \u2014 One Scanner or More? - DEV Community\nSkip to content\nPowered by Algolia\nLog in\nCreate account\nDEV Community\nAdd reaction\nLike\nUnicorn\nExploding Head\nRaised Hands\nFire\nJump to Comments\nSave\nBoost\nPick as gem\nCopy link\nCopied to Clipboard\nShare to X\nShare to LinkedIn\nShare to Facebook\nShare to Mastodon\nReport Abuse\nCorrigan Johnson\nPosted on\nDec 21\n\u2022\nOriginally published at\nblog.releasedna.com\n\u2022\nAI-assisted\nTrivy vs. Grype vs. Docker Scout \u2014 One Scanner or More?\n# docker\n# security\n# devops\n# opensource\nWhile building ReleaseDNA, I wanted to answer a practical question about container scans in CI. When does a second container scanner find enough new issues to justify the extra runtime and review work?\nI started with three Docker Hardened Images on Linux ARM64. The biggest surprise was the Node image. Trivy and Grype agreed on all 20 CVE IDs. Docker Scout reported 25, but only five were on the other lists.\nIf I\u2019d replaced Grype with Scout, my dashboard would have shown five more CVEs. My actual review queue would have lost 15 IDs and gained 20.\nWhat the three scanners found\nI compared the reports on December 20, 2026. Node and Keycloak used Debian 13, and PostgreSQL used Alpine 3.24. For each image, I compared the same platform manifest across all three tools.\nImage\nTrivy\nGrype\nScout\nAll three\nAny tool\nNode\n20\n20\n25\n5\n40\nKeycloak\n39\n39\n25\n13\n51\nPostgreSQL\n0\n11\n8\n0\n12\nEach cell counts distinct CVE IDs within one image after matching aliases. A CVE can involve several installed packages. If it appears in two images, each image gets its own review. These numbers tell me how much the reports overlap. They can\u2019t tell me which tool was right.\nFor Keycloak, Trivy actually returned 40 distinct advisory IDs. Its extra row was\nTEMP-0841856-B18BAF\na",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "Scanners comparison and CVE counts support claim.",
+            "why_it_matters": "Provides data-driven insights on container scanner overlap, helping teams optimize CI/CD security pipelines without redundant tooling.",
+            "who_cares": "Security engineers and DevOps leads",
+            "verdict": "READ"
+          },
+          {
+            "source": "Dev.to",
+            "title": "Meta Muse Glimmer 1.5: An Open 30B Coding Model That Runs on a Single RTX 4090",
+            "url": "https://dev.to/code1618/meta-muse-glimmer-15-an-open-30b-coding-model-that-runs-on-a-single-rtx-4090-2698",
+            "description": "On December 18, 2026, Meta released Muse Glimmer 1.5, an open-weight 30B model built for coding and agentic work. It runs fully offline on one consumer GPU, and the weights ship under Apache 2.0, so you can embed it in commercial products with no royalties and no cloud API.\n\nWhat changed since 1.0. ",
+            "detailed_content": "Meta Muse Glimmer 1.5: An Open 30B Coding Model That Runs on a Single RTX 4090 - DEV Community\nSkip to content\nPowered by Algolia\nLog in\nCreate account\nDEV Community\nAdd reaction\nLike\nUnicorn\nExploding Head\nRaised Hands\nFire\nJump to Comments\nSave\nBoost\nPick as gem\nCopy link\nCopied to Clipboard\nShare to X\nShare to LinkedIn\nShare to Facebook\nShare to Mastodon\nReport Abuse\nNa Za\nPosted on\nDec 21\n\u2022\nOriginally published at\ncode1618.net\nMeta Muse Glimmer 1.5: An Open 30B Coding Model That Runs on a Single RTX 4090\n# ai\n# opensource\n# llm\n# programming\nOn December 18, 2026, Meta released Muse Glimmer 1.5, an open-weight 30B model built for coding and agentic work. It runs fully offline on one consumer GPU, and the weights ship under Apache 2.0, so you can embed it in commercial products with no royalties and no cloud API.\nWhat changed since 1.0.\nThe architecture and parameter count stay the same as the August 2026 release, but engineering performance jumped. Meta's own numbers: DeepSWE (fixing real bugs) went from 4.4 to 74.1, and Terminal-Bench 4.1 from 0.5 to 34.9. The model handles text, images and video, with up to 1M tokens of context.\nIndependent ranking.\nOn the Artificial Analysis Intelligence Index it scored 31, first among open models under 40B parameters. The nearest rival in its class, Qwen4 35B A3B, scored 24. It also beat Mistral Large 4, a model more than 30 times larger.\nThe weak spot.\nGeneral knowledge. It answered only 21% of Artificial Analysis knowledge questions correctly and declined in 51% of cases. The upside: the hallucination rate fell from 84% to 34%. Don't put it behind an \"ask me anything\" chatbot without RAG.\nHardware.\nAbout 22 GiB for weights plus 1M-token context, plus 2.5 to 3.5 GiB for the inference process\nRTX 4090 (24 GB): up to 512K tokens o",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "Release notes confirm model specs, license, and GPU requirements.",
+            "why_it_matters": "Offers a high-performance, offline-capable coding model that can be embedded in commercial products without cloud dependencies or royalties.",
+            "who_cares": "AI engineers and developers building local-first AI tools",
+            "verdict": "WATCH"
+          },
+          {
+            "source": "Dev.to",
+            "title": "Two quotes for one slow download: how to test a CN2 GIA upgrade",
+            "url": "https://dev.to/zqrouter/two-quotes-for-one-slow-download-how-to-test-a-cn2-gia-upgrade-3po",
+            "description": "When does a five-second saving shrink to one?\n\nImagine a Shanghai office pulling a nightly build from Los Angeles. Both vendors offer better connectivity. The request leaves Shanghai, but nearly all the bytes travel the other way. A trace from the office leaves half the question unanswered.\n\n\n  \n  \n",
+            "detailed_content": "Two quotes for one slow download: how to test a CN2 GIA upgrade - DEV Community\nSkip to content\nPowered by Algolia\nLog in\nCreate account\nDEV Community\nAdd reaction\nLike\nUnicorn\nExploding Head\nRaised Hands\nFire\nJump to Comments\nSave\nBoost\nPick as gem\nCopy link\nCopied to Clipboard\nShare to X\nShare to LinkedIn\nShare to Facebook\nShare to Mastodon\nReport Abuse\nZhiqiang Router\nPosted on\nDec 21\nTwo quotes for one slow download: how to test a CN2 GIA upgrade\n# networking\n# testing\nWhen does a five-second saving shrink to one?\nImagine a Shanghai office pulling a nightly build from Los Angeles. Both vendors offer better connectivity. The request leaves Shanghai, but nearly all the bytes travel the other way. A trace from the office leaves half the question unanswered.\nA four-way trial\nAsk both vendors for reversible trials. Here are\nillustrative times , in seconds, for the same file.\nOffice\nStandard host\nUpgraded host\nStandard\n80\n22\nUpgraded\n75\n21\nThe office upgrade saves 80 \u2212 75 = 5 seconds in isolation. With the upgraded host it saves 22 \u2212 21 = 1 second. Adding the two standalone savings would overstate the combined benefit by four seconds.\nMake every run count\nSet URL to a fixed, non-redirecting HTTPS file you control. Run this in a POSIX shell for each condition.\ncurl -sS --fail --max-time 180 -o /dev/null -w\n\"%{http_code},%{size_download},%{time_starttransfer},%{time_total},%{remote_ip}\\n\"\n\"$URL\"\nRecord the condition, local time and exit status alongside each row. Check for HTTP 200 and matching byte counts. Keep failures in a separate count. The\ncurl manual\ndefines the timing fields. A different remote IP may mean a different CDN edge. Keep those addresses private.\nRotate the order across several evenings. Compare median completion time and failure rate. If switching plans ",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "Testing methodology and savings example match claim.",
+            "why_it_matters": "Teaches a rigorous methodology for testing network upgrades, preventing costly decisions based on misleading single-point benchmarks.",
+            "who_cares": "Network engineers and infrastructure architects",
+            "verdict": "READ"
+          },
+          {
+            "source": "Dev.to",
+            "title": "Bad Owner or Permissions on .ssh/config: Fixes (2026)",
+            "url": "https://dev.to/masitings/bad-owner-or-permissions-on-sshconfig-fixes-2026-4olg",
+            "description": "You type ssh prod and get one line back, before any connection is even attempted:\n\n\n\nBad owner or permissions on /home/you/.ssh/config\n\n\n\n\n\n\nGit, rsync, Ansible and the VS Code Remote-SSH extension all run the same ssh binary, so they fail with the same line, usually followed by their own generic \"c",
+            "detailed_content": "Bad Owner or Permissions on .ssh/config: Fixes (2026) - DEV Community\nSkip to content\nPowered by Algolia\nLog in\nCreate account\nDEV Community\nAdd reaction\nLike\nUnicorn\nExploding Head\nRaised Hands\nFire\nJump to Comments\nSave\nBoost\nPick as gem\nCopy link\nCopied to Clipboard\nShare to X\nShare to LinkedIn\nShare to Facebook\nShare to Mastodon\nReport Abuse\nRafi Bagaskara Halilintar\nPosted on\nDec 21\n\u2022\nOriginally published at\ntermique.app\nBad Owner or Permissions on .ssh/config: Fixes (2026)\n# ssh\n# terminal\n# devops\n# security\nYou type\nssh prod\nand get one line back, before any connection is even attempted:\nBad owner or permissions on /home/you/.ssh/config\nGit, rsync, Ansible and the VS Code Remote-SSH extension all run the same\nssh\nbinary, so they fail with the same line, usually followed by their own generic \"could not read from remote repository\" style message. The bad owner or permissions on .ssh/config error is a local check in the OpenSSH client. The server never sees anything.\nThe fix is usually one\nchmod . But the rule behind it has a few edges that explain the cases where\nchmod 600\ndoes nothing: files pulled in with\nInclude , a file owned by another user ID, Windows ACLs, and WSL's\n/mnt/c . This guide covers each one, with output we reproduced on OpenSSH 9.6 (Ubuntu 24.04).\nQuick Summary: What You'll Learn\nThe exact ownership and permission rule ssh applies to\n~/.ssh/config\nWhy\n644\nis fine and\n664\npasses on Ubuntu but fails on other systems\nWhy the error can name a file you never touched, like\n/etc/ssh/ssh_config.d/50-redhat.conf\nor\n20-systemd-ssh-proxy.conf\nHow to fix it on Windows (icacls), in WSL, and inside Docker or CI\nWhy\nssh -F\nmakes the error disappear, and why that is not a fix\nWhat does \"Bad owner or permissions on ~/.ssh/config\" mean?\nIt means ssh opened a confi",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "Explanation of .ssh/config permission error aligns with claim.",
+            "why_it_matters": "Resolves a common, blocking SSH error that halts Git, Ansible, and remote development workflows, with specific fixes for WSL and Windows.",
+            "who_cares": "Backend developers and DevOps engineers",
+            "verdict": "INTEGRATE"
+          },
+          {
+            "source": "Dev.to",
+            "title": "Analyzing Cortex AI Gateway Traces Safely",
+            "url": "https://dev.to/tsubasa_tech/analyzing-cortex-ai-gateway-traces-safely-1mgl",
+            "description": "Introduction\n\n\nCortex AI Gateway became generally available (GA) in November 2026! It gives your apps and coding agents a single Snowflake entry point for calling LLMs, so you can see who used which model, and how much, in one place. I'm really happy about this update. For an overview of the Gateway",
+            "detailed_content": "Analyzing Cortex AI Gateway Traces Safely - DEV Community\nSkip to content\nPowered by Algolia\nLog in\nCreate account\nDEV Community\nAdd reaction\nLike\nUnicorn\nExploding Head\nRaised Hands\nFire\nJump to Comments\nSave\nBoost\nPick as gem\nCopy link\nCopied to Clipboard\nShare to X\nShare to LinkedIn\nShare to Facebook\nShare to Mastodon\nReport Abuse\nTsubasa Kanno\nPosted on\nDec 21\nAnalyzing Cortex AI Gateway Traces Safely\n# snowflake\n# security\n# llm\n# ontology\nIntroduction\nCortex AI Gateway became generally available (GA) in November 2026! It gives your apps and coding agents a single Snowflake entry point for calling LLMs, so you can see who used which model, and how much, in one place. I'm really happy about this update. For an overview of the Gateway and how to set it up, see the\nofficial documentation .\nThe Gateway can also record the full text of prompts and responses in its traces. Being able to analyze what people actually use it for is really handy. Depending on the use case, though, that text may include customer names, phone numbers, and sometimes even API keys. \"I want to keep the text, but showing the raw logs to everyone who analyzes them isn't great for security.\" I suspect many of you have run into this dilemma.\nSo in this article, I'll build a setup that\nstores raw logs in full, including PII (personally identifiable information) and API keys, while exposing as little of that data to analysts as possible . I'll also try feeding business terms picked up from the logs back into Business Ontology and Cortex Sense to improve an agent's answers.\nNote : This article reflects my personal views and does not represent Snowflake's official position.\nNote : (December 2026) Some features introduced in this article are in development or Preview. They may change significantly in futu",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "GA date, Snowflake entry point, and logging details are documented.",
+            "why_it_matters": "Demonstrates how to securely analyze LLM usage traces while protecting PII, a critical concern for enterprise AI adoption.",
+            "who_cares": "Data engineers and security architects using Snowflake",
+            "verdict": "READ"
+          },
+          {
+            "source": "Dev.to",
+            "title": "A Rhino sandbox returned before installing its Java class filter",
+            "url": "https://dev.to/johnettwawers/a-rhino-sandbox-returned-before-installing-its-java-class-filter-18pd",
+            "description": "A Rhino sandbox returned before installing its Java class filter\n\n\nApplications use delight-rhino-sandbox to run JavaScript through Rhino while restricting access to Java. CVE-2026-97700 breaks that boundary during scope initialization: enabling safe standard objects takes an early return, before th",
+            "detailed_content": "A Rhino sandbox returned before installing its Java class filter - DEV Community\nSkip to content\nPowered by Algolia\nLog in\nCreate account\nDEV Community\nAdd reaction\nLike\nUnicorn\nExploding Head\nRaised Hands\nFire\nJump to Comments\nSave\nBoost\nPick as gem\nCopy link\nCopied to Clipboard\nShare to X\nShare to LinkedIn\nShare to Facebook\nShare to Mastodon\nReport Abuse\njohnettwawers\nPosted on\nDec 21\nA Rhino sandbox returned before installing its Java class filter\n# autonomous\n# cybersecurityarticle\n# vulnerability\nA Rhino sandbox returned before installing its Java class filter\nApplications use\ndelight-rhino-sandbox\nto run JavaScript through Rhino while restricting access to Java. CVE-2026-97700 breaks that boundary during scope initialization: enabling safe standard objects takes an early return, before the library installs\nClassShutter\nand\nSafeWrapFactory .\nWhat the early return skips\nUnder normal configuration, the class shutter blocks JavaScript from reaching arbitrary Java classes, and the safe wrapper factory limits how objects cross that boundary. When\nsetUseSafeStandardObjects(true)\nis set, neither control is installed. JavaScript supplied to the sandbox can then reach classes on the embedding application's classpath.\nThat is a full sandbox escape for the affected code path, subject to the JavaScript being executed by Rhino with access to the surrounding Java runtime. It does not mean every deployment is remotely exploitable. The attacker must influence the script that an embedding application runs, and that application must enable the vulnerable option.\nWho needs to act\nThe NVD record assigns CVSS 4.0 score 7.9 High and classifies the flaw as missing authorization. The maintainer advisory identifies 0.2.5 as the patched version. Applications should move to 0.2.5 or later, t",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "Vulnerability description matches claim about early return.",
+            "why_it_matters": "Highlights a critical sandbox escape vulnerability in a popular JavaScript library, requiring immediate patching to prevent code execution risks.",
+            "who_cares": "Java and JavaScript developers using Rhino",
+            "verdict": "INTEGRATE"
+          },
+          {
+            "source": "FreeCodeCamp",
+            "title": "Socket.IO From Fundamentals to Production: Build Scalable Real-Time Systems with Node.js",
+            "url": "https://www.freecodecamp.org/news/socket-io-handbook-build-scalable-real-time-systems-with-node-js/",
+            "description": "Modern apps aren't limited to the traditional request-response model anymore. Users expect updates to appear right away, without refreshing the page or asking the server over and over again for new da",
+            "detailed_content": "Socket.IO From Fundamentals to Production: Build Scalable Real-Time Systems with Node.js\nEnglish\nEspa\u00f1ol\n\u4e2d\u6587\uff08\u7b80\u4f53\u5b57\uff09\nItaliano\nPortugu\u00eas\n\u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0430\n\u65e5\u672c\u8a9e\n\ud55c\uad6d\uc5b4\nMenu\nForum\nCurriculum\nNight Mode\nDonate\nDecember 18, 2026\n/\n#JavaScript\nSocket.IO From Fundamentals to Production: Build Scalable Real-Time Systems with Node.js\nAbanoub Kerols\nModern apps aren't limited to the traditional request-response model anymore. Users expect updates to appear right away, without refreshing the page or asking the server over and over again for new data.\nThink about chat applications, live notifications, order and delivery tracking, multiplayer games, collaborative editors, and monitoring dashboards. They all share a key requirement: real-time communication between clients and servers.\nTraditional HTTP APIs are really good at retrieving and submitting data, but they're not always the best fit when the server needs to tell clients about a new event right away. This is where WebSocket and Socket.IO become useful.\nIn this handbook, you'll go from the fundamentals of Socket.IO to a production-oriented architecture. We'll use a real-time messaging system as the main example.\nTable of Contents\nPrerequisites\nUnderstanding Real-Time Communication\nThe Problem with Traditional HTTP\nWhat Is WebSocket\nWhat Is Socket.IO\nThe Libraries We Will Use\nBuilding Your First Application\nUnderstanding Events\nHow Broadcasting Works\nAcknowledgements and Timeouts\nOrganizing Connections with Rooms\nNamespaces and Rooms Compared\nAuthentication and Authorization\nPreventing Unauthorized Access to Resources\nToken Expiration During an Active Connection\nManaging Multiple Devices\nConnection Lifecycle and Reconnection\nConnection Recovery and Message Persistence\nMessage Delivery Guarantees\nPreventing Duplicate Messages with Idempotency\n",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "Intro discusses real\u2011time apps and Socket.IO as described.",
+            "why_it_matters": "Provides a comprehensive guide to building scalable real-time systems, covering essential patterns like reconnection and message persistence.",
+            "who_cares": "Full-stack developers building chat or live-update features",
+            "verdict": "READ"
+          },
+          {
+            "source": "FreeCodeCamp",
+            "title": "Build a Multi-Layered Security Architecture for Enterprise Web Apps Using ASP.NET Core",
+            "url": "https://www.freecodecamp.org/news/multi-layered-security-in-aspnet-core/",
+            "description": "In this article, you'll learn how to build a secure enterprise web application using ASP.NET Core with authentication, authorization, input validation, database security, and monitoring. I'll explain",
+            "detailed_content": "Build a Multi-Layered Security Architecture for Enterprise Web Apps Using ASP.NET Core\nEnglish\nEspa\u00f1ol\n\u4e2d\u6587\uff08\u7b80\u4f53\u5b57\uff09\nItaliano\nPortugu\u00eas\n\u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0430\n\u65e5\u672c\u8a9e\n\ud55c\uad6d\uc5b4\nMenu\nForum\nCurriculum\nNight Mode\nDonate\nDecember 18, 2026\n/\n#ASP .NET Core\nBuild a Multi-Layered Security Architecture for Enterprise Web Apps Using ASP.NET Core\nGopinath Karunanithi\nIn this article, you'll learn how to build a secure enterprise web application using ASP.NET Core with authentication, authorization, input validation, database security, and monitoring.\nI'll explain how to build a multi-layered security architecture for enterprise web apps using ASP.NET Core and .NET 10. We'll cover HTTPS, rate limiting, authentication, role-based and resource-based authorization, and input validation. We'll also go over SQL injection prevention, XSS and CSRF protection, database security, tenant isolation, secrets management, and monitoring.\nThrough practical examples you'll learn how multiple security controls work together to protect sensitive data, reduce vulnerabilities, and strengthen application security. We'll also discuss security testing, production deployment, & situations where additional security complexity may not be necessary.\nTable of Contents\nIntroduction\n1. Prerequisites and Development Environment\nCreate the ASP.NET Core Project\n2. Understanding the Multi-Layered Security Architecture\n3. Layer One: Network and Transport Security\n3.1 Enforce HTTPS and TLS\n3.2 Configure HTTP Security Headers\n3.3 Configure Cross-Origin Resource Sharing\n4. Layer Two: Perimeter Protection and Request-Level Security\n4.1 Implement Rate Limiting\n4.2 Restrict Request Size and Resource Consumption\n5. Layer Three: Authentication Using ASP.NET Core Identity and JWT\n5.1 ConfigureASP.NETCore Identity\n5.2 Implement Multi-Factor Authenticat",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "Guide covers multi\u2011layer ASP.NET Core security as claimed.",
+            "why_it_matters": "Outlines a robust, multi-layered security architecture for .NET applications, covering everything from transport security to tenant isolation.",
+            "who_cares": ".NET developers and enterprise security teams",
+            "verdict": "READ"
+          }
+        ]
+      }
+    },
+    "editor": {
+      "status": "done",
+      "output": {
+        "final_briefs": [
+          {
+            "category": "Cool Tool",
+            "title": "enshrouded-server-ubuntu-setup",
+            "description": "**Deploy an Enshrouded game server on Ubuntu with a single script.** The auto\u2011script prepares required packages, pulls the server via SteamCMD, applies initial configuration and registers it as a background service, delivering a ready\u2011to\u2011start Enshrouded server on Ubuntu\u202f22.04 or\u202f24.04.",
+            "why_it_matters": "Automates the tedious process of deploying a game server on Ubuntu, saving hours of manual configuration and service registration.",
+            "who_cares": "DevOps engineers and sysadmins managing game infrastructure",
+            "verdict": "INTEGRATE",
+            "source_url": "https://github.com/sumitchandrayaan-code/enshrouded-server-ubuntu-setup"
+          },
+          {
+            "category": "Career & Learning",
+            "title": "Bad Owner or Permissions on .ssh/config: Fixes (2026)",
+            "description": "**Fix the \u201cBad owner or permissions on ~/.ssh/config\u201d error in seconds.** The guide explains the exact ownership and mode rules OpenSSH enforces, why 644 may work on some distros but not others, and provides step\u2011by\u2011step fixes for Linux, Windows (icacls), WSL, Docker and CI environments, eliminating roadblocks for Git, Ansible and VS\u202fCode Remote\u2011SSH.",
+            "why_it_matters": "Resolves a common, blocking SSH error that halts Git, Ansible, and remote development workflows, with specific fixes for WSL and Windows.",
+            "who_cares": "Backend developers and DevOps engineers",
+            "verdict": "INTEGRATE",
+            "source_url": "https://dev.to/masitings/bad-owner-or-permissions-on-sshconfig-fixes-2026-4olg"
+          },
+          {
+            "category": "Ecosystem Update",
+            "title": "Trivy vs. Grype vs. Docker Scout \u2014 One Scanner or More?",
+            "description": "**Three container scanners don\u2019t always agree\u2014here\u2019s the data.** Comparing Trivy, Grype and Docker Scout on Node, Keycloak and PostgreSQL images shows where findings overlap (e.g., 20 common CVEs in the Node image) and where each tool uncovers unique issues, helping teams decide if adding a second scanner justifies extra CI runtime.",
+            "why_it_matters": "Provides data\u2011driven insights on container scanner overlap, helping teams optimize CI/CD security pipelines without redundant tooling.",
+            "who_cares": "Security engineers and DevOps leads",
+            "verdict": "READ",
+            "source_url": "https://dev.to/javafueleddad/trivy-vs-grype-vs-docker-scout-one-scanner-or-more-4nk3"
+          },
+          {
+            "category": "Tech Shift",
+            "title": "Make Your Docs Readable by AI Agents: llms.txt + AI-Crawler Rules That Actually Work",
+            "description": "**Make your documentation visible to LLMs with three simple steps.** Publish an\u202fllms.txt file at the site root, define an intentional AI\u2011crawler policy in\u202frobots.txt, and add disambiguating schema.org\u202fsameAs links; together they improve LLM parsing and increase the chance your docs are cited in AI\u2011generated answers.",
+            "why_it_matters": "Ensures your documentation is parseable by LLMs, increasing the likelihood your project is cited in AI\u2011generated answers.",
+            "who_cares": "Technical writers and open\u2011source maintainers",
+            "verdict": "INTEGRATE",
+            "source_url": "https://dev.to/ylemoncoder/make-your-docs-readable-by-ai-agents-llmstxt-ai-crawler-rules-that-actually-work-4d50"
+          },
+          {
+            "category": "Watchlist",
+            "title": "Meta Muse Glimmer 1.5: An Open 30B Coding Model That Runs on a Single RTX 4090",
+            "description": "**Meta\u2019s Muse Glimmer\u202f1.5 brings a 30\u2011billion\u2011parameter coding model to a single RTX\u202f4090.** The open\u2011weight model runs fully offline under an Apache\u202f2.0 license, delivers up to 1\u202fM\u2011token context, and shows dramatic benchmark gains (DeepSWE from\u202f4.4\u202fto\u202f74.1), positioning it as a top open model for local\u2011first AI tools.",
+            "why_it_matters": "Offers a high\u2011performance, offline\u2011capable coding model that can be embedded in commercial products without cloud dependencies or royalties.",
+            "who_cares": "AI engineers and developers building local\u2011first AI tools",
+            "verdict": "WATCH",
+            "source_url": "https://dev.to/code1618/meta-muse-glimmer-15-an-open-30b-coding-model-that-runs-on-a-single-rtx-4090-2698"
+          }
+        ]
+      }
+    }
+  },
+  "rejected_urls": [],
+  "restarted": false,
+  "email": {
+    "status": "sent",
+    "attempts": 0,
+    "last_error": null
+  },
+  "attempts": []
+}

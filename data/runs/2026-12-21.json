@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-21",
+  "timestamp": "2026-12-21T03:32:56.318579+00:00",
+  "git_sha": "16e4626f734aded71e5c9180ad951ab36b893a67",
+  "counts": {
+    "raw_signals": 53,
+    "after_dedup": 42,
+    "skeptic_passed": 10,
+    "researched": 10,
+    "verified": 10,
+    "analyzed": 10,
+    "final": 5
+  },
+  "content_sources": {
+    "https://github.com/sumitchandrayaan-code/enshrouded-server-ubuntu-setup": "readme",
+    "https://dev.to/ylemoncoder/make-your-docs-readable-by-ai-agents-llmstxt-ai-crawler-rules-that-actually-work-4d50": "web_page",
+    "https://dev.to/javafueleddad/trivy-vs-grype-vs-docker-scout-one-scanner-or-more-4nk3": "web_page",
+    "https://dev.to/code1618/meta-muse-glimmer-15-an-open-30b-coding-model-that-runs-on-a-single-rtx-4090-2698": "web_page",
+    "https://dev.to/zqrouter/two-quotes-for-one-slow-download-how-to-test-a-cn2-gia-upgrade-3po": "web_page",
+    "https://dev.to/masitings/bad-owner-or-permissions-on-sshconfig-fixes-2026-4olg": "web_page",
+    "https://dev.to/tsubasa_tech/analyzing-cortex-ai-gateway-traces-safely-1mgl": "web_page",
+    "https://dev.to/johnettwawers/a-rhino-sandbox-returned-before-installing-its-java-class-filter-18pd": "web_page",
+    "https://www.freecodecamp.org/news/socket-io-handbook-build-scalable-real-time-systems-with-node-js/": "web_page",
+    "https://www.freecodecamp.org/news/multi-layered-security-in-aspnet-core/": "web_page"
+  },
+  "models_used": {
+    "openai/gpt-oss-120b": 3,
+    "qwen/qwen3.8-27b": 1
+  },
+  "llm_calls": 4,
+  "durations_seconds": {
+    "skeptic": 3.74,
+    "verifier": 3.69,
+    "analyst": 2.09,
+    "editor": 4.49
+  },
+  "hard_failures": [],
+  "warnings": [],
+  "final_briefs": [
+    {
+      "category": "Cool Tool",
+      "title": "enshrouded-server-ubuntu-setup",
+      "description": "**Deploy an Enshrouded game server on Ubuntu with a single script.** The auto\u2011script prepares required packages, pulls the server via SteamCMD, applies initial configuration and registers it as a background service, delivering a ready\u2011to\u2011start Enshrouded server on Ubuntu\u202f22.04 or\u202f24.04.",
+      "why_it_matters": "Automates the tedious process of deploying a game server on Ubuntu, saving hours of manual configuration and service registration.",
+      "who_cares": "DevOps engineers and sysadmins managing game infrastructure",
+      "verdict": "INTEGRATE",
+      "source_url": "https://github.com/sumitchandrayaan-code/enshrouded-server-ubuntu-setup"
+    },
+    {
+      "category": "Career & Learning",
+      "title": "Bad Owner or Permissions on .ssh/config: Fixes (2026)",
+      "description": "**Fix the \u201cBad owner or permissions on ~/.ssh/config\u201d error in seconds.** The guide explains the exact ownership and mode rules OpenSSH enforces, why 644 may work on some distros but not others, and provides step\u2011by\u2011step fixes for Linux, Windows (icacls), WSL, Docker and CI environments, eliminating roadblocks for Git, Ansible and VS\u202fCode Remote\u2011SSH.",
+      "why_it_matters": "Resolves a common, blocking SSH error that halts Git, Ansible, and remote development workflows, with specific fixes for WSL and Windows.",
+      "who_cares": "Backend developers and DevOps engineers",
+      "verdict": "INTEGRATE",
+      "source_url": "https://dev.to/masitings/bad-owner-or-permissions-on-sshconfig-fixes-2026-4olg"
+    },
+    {
+      "category": "Ecosystem Update",
+      "title": "Trivy vs. Grype vs. Docker Scout \u2014 One Scanner or More?",
+      "description": "**Three container scanners don\u2019t always agree\u2014here\u2019s the data.** Comparing Trivy, Grype and Docker Scout on Node, Keycloak and PostgreSQL images shows where findings overlap (e.g., 20 common CVEs in the Node image) and where each tool uncovers unique issues, helping teams decide if adding a second scanner justifies extra CI runtime.",
+      "why_it_matters": "Provides data\u2011driven insights on container scanner overlap, helping teams optimize CI/CD security pipelines without redundant tooling.",
+      "who_cares": "Security engineers and DevOps leads",
+      "verdict": "READ",
+      "source_url": "https://dev.to/javafueleddad/trivy-vs-grype-vs-docker-scout-one-scanner-or-more-4nk3"
+    },
+    {
+      "category": "Tech Shift",
+      "title": "Make Your Docs Readable by AI Agents: llms.txt + AI-Crawler Rules That Actually Work",
+      "description": "**Make your documentation visible to LLMs with three simple steps.** Publish an\u202fllms.txt file at the site root, define an intentional AI\u2011crawler policy in\u202frobots.txt, and add disambiguating schema.org\u202fsameAs links; together they improve LLM parsing and increase the chance your docs are cited in AI\u2011generated answers.",
+      "why_it_matters": "Ensures your documentation is parseable by LLMs, increasing the likelihood your project is cited in AI\u2011generated answers.",
+      "who_cares": "Technical writers and open\u2011source maintainers",
+      "verdict": "INTEGRATE",
+      "source_url": "https://dev.to/ylemoncoder/make-your-docs-readable-by-ai-agents-llmstxt-ai-crawler-rules-that-actually-work-4d50"
+    },
+    {
+      "category": "Watchlist",
+      "title": "Meta Muse Glimmer 1.5: An Open 30B Coding Model That Runs on a Single RTX 4090",
+      "description": "**Meta\u2019s Muse Glimmer\u202f1.5 brings a 30\u2011billion\u2011parameter coding model to a single RTX\u202f4090.** The open\u2011weight model runs fully offline under an Apache\u202f2.0 license, delivers up to 1\u202fM\u2011token context, and shows dramatic benchmark gains (DeepSWE from\u202f4.4\u202fto\u202f74.1), positioning it as a top open model for local\u2011first AI tools.",
+      "why_it_matters": "Offers a high\u2011performance, offline\u2011capable coding model that can be embedded in commercial products without cloud dependencies or royalties.",
+      "who_cares": "AI engineers and developers building local\u2011first AI tools",
+      "verdict": "WATCH",
+      "source_url": "https://dev.to/code1618/meta-muse-glimmer-15-an-open-30b-coding-model-that-runs-on-a-single-rtx-4090-2698"
+    }
+  ],
+  "status": "healthy"
+}
