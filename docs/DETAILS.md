@@ -270,6 +270,10 @@ GITHUB_TOKEN=your_github_token
 BACKEND_API_URL=http://localhost:8000
 NOTIFY_SECRET_TOKEN=your_secure_secret_token
 
+# Signs subscribe and unsubscribe links (required on the backend; create with: openssl rand -hex 32).
+# Changing it invalidates the links in emails already sent.
+EMAIL_LINK_SECRET=your_random_secret
+
 # Optional: email delivery, tried in this order: Brevo -> Gmail SMTP -> Resend.
 # If none succeeds, the email HTML is written to logs/.
 BREVO_API_KEY=your_brevo_api_key
@@ -325,9 +329,12 @@ uvicorn app.main:app --reload --port 8000
 | Method | Endpoint | Purpose |
 |:---|:---|:---|
 | `GET`/`HEAD` | `/api/status` | Health check |
-| `POST` | `/api/subscribe` | Add a subscriber (`{"email": ...}`) |
-| `POST` | `/api/unsubscribe` | Remove a subscriber and send a confirmation email |
-| `GET` | `/api/unsubscribe?email=...` | Unsubscribe via link (returns an HTML page) |
+| `POST` | `/api/subscribe` | Email a private confirmation link (`{"email": ...}`; same reply whether or not they are subscribed) |
+| `GET` | `/api/subscribe?email=...&token=...` | Page with a confirm button; the link expires after 48 hours |
+| `POST` | `/api/subscribe/confirm?email=...&token=...` | Add the subscriber if the token is valid |
+| `POST` | `/api/unsubscribe` | Email the subscriber a private unsubscribe link (same reply whether or not they are subscribed) |
+| `GET` | `/api/unsubscribe?email=...&token=...` | Page with a confirm button; changes nothing by itself |
+| `POST` | `/api/unsubscribe/confirm?email=...&token=...` | Remove the subscriber if the token is valid, then send a confirmation email |
 | `GET`/`HEAD` | `/api/briefs/latest` | Most recent edition |
 | `GET` | `/api/briefs/archive?page=1&limit=10` | Editions, newest first |
 | `GET` | `/api/briefs/{YYYY-MM-DD}` | Edition for a date |
@@ -366,6 +373,7 @@ DailyDiff/
 │   ├── requirements.txt         # Python dependencies
 │   └── app/
 │       ├── config.py            # .env loading, paths, model defaults, LangSmith env
+│       ├── email_links.py       # Signed subscribe/unsubscribe links, limits and pages
 │       ├── database.py          # SQLite / Postgres subscribers + history.json I/O
 │       ├── checks.py            # Per-brief rule checks & numeric grounding
 │       ├── run_health.py        # Run telemetry: counts, timings, failures, warnings
@@ -404,7 +412,8 @@ DailyDiff/
 │   ├── test_run_state.py        # Daily state file
 │   ├── test_nodes.py            # Fail-closed nodes, JSON retry, escaping
 │   ├── test_scout_parsing.py    # RSS/Atom & GitHub parsing tests
-│   ├── test_api_auth.py         # Notify-endpoint auth & unsubscribe tests
+│   ├── test_api_auth.py         # Notify-endpoint auth tests
+│   ├── test_email_links.py      # Signed subscribe/unsubscribe link tests
 │   ├── test_no_fake_results.py  # Anti-simulation regression guard
 │   └── evals/
 │       ├── golden_dataset.json  # 25 ground-truth scenarios

@@ -37,35 +37,44 @@ def init_db():
     conn.close()
 
 def add_subscriber(email: str) -> bool:
-    """Add a new subscriber. Returns True if successful, False if already exists."""
+    """Add a new subscriber. Returns False if already on the list. Database errors are raised, not hidden."""
     email_clean = email.strip().lower()
-    conn = get_db_connection()
-    cursor = conn.cursor()
     placeholder = "%s" if DATABASE_URL else "?"
+    conn = get_db_connection()
     try:
-        cursor.execute(f"INSERT INTO subscribers (email) VALUES ({placeholder})", (email_clean,))
+        cursor = conn.cursor()
+        cursor.execute(f"INSERT INTO subscribers (email) VALUES ({placeholder}) ON CONFLICT (email) DO NOTHING", (email_clean,))
+        rows_affected = cursor.rowcount
         conn.commit()
+        return rows_affected > 0
+    finally:
         conn.close()
-        return True
-    except Exception:
-        conn.close()
-        return False
 
 def remove_subscriber(email: str) -> bool:
-    """Remove a subscriber. Returns True if found and removed."""
+    """Remove a subscriber. Returns True if found and removed. Database errors are raised, not hidden."""
     email_clean = email.strip().lower()
-    conn = get_db_connection()
-    cursor = conn.cursor()
     placeholder = "%s" if DATABASE_URL else "?"
+    conn = get_db_connection()
     try:
+        cursor = conn.cursor()
         cursor.execute(f"DELETE FROM subscribers WHERE email = {placeholder}", (email_clean,))
         rows_affected = cursor.rowcount
         conn.commit()
-        conn.close()
         return rows_affected > 0
-    except Exception:
+    finally:
         conn.close()
-        return False
+
+def is_subscribed(email: str) -> bool:
+    """Check whether an address is on the list. Database errors are raised."""
+    email_clean = email.strip().lower()
+    placeholder = "%s" if DATABASE_URL else "?"
+    conn = get_db_connection()
+    try:
+        cursor = conn.cursor()
+        cursor.execute(f"SELECT 1 FROM subscribers WHERE email = {placeholder}", (email_clean,))
+        return cursor.fetchone() is not None
+    finally:
+        conn.close()
 
 def get_subscribers() -> List[str]:
     """Retrieve all active subscriber email addresses."""

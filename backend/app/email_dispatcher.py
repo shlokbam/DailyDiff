@@ -2,13 +2,17 @@ import os
 import logging
 import httpx
 from pathlib import Path
-from typing import List, Dict, Any
+from typing import List, Dict, Any, Optional
 from app.schemas import DailyBriefGroup
+from app.email_links import SUBSCRIBE, UNSUBSCRIBE, link_url, release_link_send
 
 logger = logging.getLogger("DailyDiff.email")
 
-def build_email_html(brief_group: DailyBriefGroup) -> str:
-    """Compile the daily briefs into a beautiful, clean, responsive HTML email layout."""
+def build_email_html(brief_group: DailyBriefGroup, unsubscribe_link: Optional[str] = None) -> str:
+    """Compile the daily briefs into a beautiful, clean, responsive HTML email layout.
+
+    unsubscribe_link is private to one recipient. Without it, the footer points to the website form.
+    """
     import html as _html
     import re as _re
 
@@ -114,6 +118,11 @@ def build_email_html(brief_group: DailyBriefGroup) -> str:
         </table>
         """
 
+    if unsubscribe_link:
+        unsubscribe_html = f'<a href="{_html.escape(unsubscribe_link, quote=True)}" style="color: #60a5fa; text-decoration: underline;">Unsubscribe</a>'
+    else:
+        unsubscribe_html = 'To unsubscribe, <a href="https://dailydiff.in/?mode=unsubscribe" style="color: #60a5fa; text-decoration: underline;">request a link on our website</a>.'
+
     html = f"""
     <!DOCTYPE html>
     <html lang="en">
@@ -157,7 +166,7 @@ def build_email_html(brief_group: DailyBriefGroup) -> str:
                                     <tr>
                                         <td align="center" style="padding-top: 14px; border-top: 1px solid #1f2937; font-size: 11px; color: #6b7280; line-height: 1.6;">
                                             <p style="margin: 0 0 4px 0;">You received this because you subscribed to DailyDiff Tech Intelligence.</p>
-                                            <p style="margin: 0;">If you want to unsubscribe, visit our website at <a href="https://dailydiff.in?mode=unsubscribe" style="color: #60a5fa; text-decoration: underline;">dailydiff.in</a> and click on the <strong>Unsubscribe</strong> button.</p>
+                                            <p style="margin: 0;">{unsubscribe_html}</p>
                                             <p style="margin: 10px 0 0 0;">Built by <a href="https://shlokbam.in/?utm_source=dailydiff&amp;utm_medium=email&amp;utm_campaign=brief" style="color: #9ca3af; text-decoration: underline;">Shlok Bam</a> &middot; <a href="https://shlokbam.in/?utm_source=dailydiff&amp;utm_medium=email&amp;utm_campaign=brief" style="color: #9ca3af; text-decoration: none;">shlokbam.in</a></p>
                                         </td>
                                     </tr>
@@ -179,8 +188,6 @@ def dispatch_emails(emails: List[str], brief_group: DailyBriefGroup):
         logger.info("No active subscribers to notify.")
         return
 
-    html_content = build_email_html(brief_group)
-    
     # 1. Try Brevo HTTP API sending if configured (Best for Render Free Tier)
     from app.config import BREVO_API_KEY, SMTP_EMAIL, SMTP_PASSWORD
     
@@ -203,7 +210,7 @@ def dispatch_emails(emails: List[str], brief_group: DailyBriefGroup):
                     "sender": sender,
                     "to": [{"email": recipient}],
                     "subject": f"[DailyDiff] Tech Intelligence Brief for {brief_group.date}",
-                    "htmlContent": html_content
+                    "htmlContent": build_email_html(brief_group, link_url(UNSUBSCRIBE, recipient))
                 }
                 response = httpx.post("https://api.brevo.com/v3/smtp/email", json=payload, headers=headers, timeout=15)
                 if response.status_code != 201 and response.status_code != 200:
@@ -233,7 +240,7 @@ def dispatch_emails(emails: List[str], brief_group: DailyBriefGroup):
                 msg["To"] = recipient
                 
                 # Attach responsive HTML brief content
-                part = MIMEText(html_content, "html")
+                part = MIMEText(build_email_html(brief_group, link_url(UNSUBSCRIBE, recipient)), "html")
                 msg.attach(part)
                 
                 server.sendmail(SMTP_EMAIL, recipient, msg.as_string())
@@ -257,7 +264,7 @@ def dispatch_emails(emails: List[str], brief_group: DailyBriefGroup):
                     "from": "DailyDiff <briefs@dailydiff.dev>" if "onboarding" not in resend_key else "DailyDiff <onboarding@resend.dev>",
                     "to": recipient,
                     "subject": f"[DailyDiff] Curated brief for {brief_group.date}",
-                    "html": html_content
+                    "html": build_email_html(brief_group, link_url(UNSUBSCRIBE, recipient))
                 })
             logger.info("Resend email dispatch completed.")
             return
@@ -270,19 +277,17 @@ def dispatch_emails(emails: List[str], brief_group: DailyBriefGroup):
     log_dir.mkdir(exist_ok=True)
     log_path = log_dir / f"email_dispatch_{brief_group.date}.html"
     with open(log_path, "w") as f:
-        f.write(html_content)
+        f.write(build_email_html(brief_group))
     logger.info(f"Saved simulated email HTML to {log_path} for manual verification.")
 
-def dispatch_unsubscribe_confirmation(email: str):
-    """Send a polite unsubscribe confirmation email to the user."""
-    logger.info(f"Preparing to send unsubscribe confirmation email to: {email}")
-    
-    html_content = f"""
+def _build_service_email(title: str, body_html: str) -> str:
+    """Shared layout for the short account emails (links and confirmations)."""
+    return f"""
     <!DOCTYPE html>
     <html>
     <head>
         <meta charset="utf-8">
-        <title>Unsubscribed from DailyDiff</title>
+        <title>{title}</title>
     </head>
     <body style="background-color: #0c0d12; color: #f3f4f6; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin: 0; padding: 0;">
         <table width="100%" border="0" cellspacing="0" cellpadding="0" style="background-color: #0c0d12; padding: 40px 0;">
@@ -297,9 +302,7 @@ def dispatch_unsubscribe_confirmation(email: str):
                         </tr>
                         <tr>
                             <td style="padding: 30px 0; font-size: 15px; line-height: 1.6; color: #d1d5db;">
-                                <p style="margin-top: 0;">Hello,</p>
-                                <p>This email confirms that you have been successfully unsubscribed from the <strong>DailyDiff Tech Intelligence Briefing</strong>. You will no longer receive our thrice-weekly newsletters in your inbox.</p>
-                                <p>We are sorry to see you go! If this was an accident, or if you ever change your mind and want to stay updated with simplified tech tools, home-servers, and coding guides, you can resubscribe at any time on our website.</p>
+                                {body_html}
                                 <p style="margin-bottom: 0;">Thank you for reading with us,<br><em style="color: #60a5fa;">The DailyDiff Team</em></p>
                             </td>
                         </tr>
@@ -316,12 +319,14 @@ def dispatch_unsubscribe_confirmation(email: str):
     </body>
     </html>
     """
-    
+
+def _send_service_email(email: str, subject: str, html_content: str, label: str) -> bool:
+    """Send one account email via Brevo, Gmail SMTP or Resend. Returns True once a provider accepts it."""
     # 1. Try Brevo HTTP API sending if configured (Best for Render Free Tier)
     from app.config import BREVO_API_KEY, SMTP_EMAIL, SMTP_PASSWORD
     if BREVO_API_KEY:
         try:
-            logger.info(f"Sending unsubscribe confirmation to {email} via Brevo HTTP API...")
+            logger.info(f"Sending {label} email via Brevo HTTP API...")
             headers = {
                 "api-key": BREVO_API_KEY,
                 "content-type": "application/json",
@@ -335,18 +340,18 @@ def dispatch_unsubscribe_confirmation(email: str):
             payload = {
                 "sender": sender,
                 "to": [{"email": email}],
-                "subject": "[DailyDiff] Unsubscribe Confirmation",
+                "subject": subject,
                 "htmlContent": html_content
             }
             response = httpx.post("https://api.brevo.com/v3/smtp/email", json=payload, headers=headers, timeout=15)
             if response.status_code == 201 or response.status_code == 200:
-                logger.info("Unsubscribe confirmation email sent successfully via Brevo.")
-                return
+                logger.info(f"{label} email sent successfully via Brevo.")
+                return True
             else:
                 logger.error(f"Brevo API failed: Status {response.status_code} - {response.text}")
                 raise Exception(f"Brevo API error: {response.text}")
         except Exception as e:
-            logger.error(f"Failed to send unsubscribe confirmation email via Brevo: {e}. Trying SMTP fallback...")
+            logger.error(f"Failed to send {label} email via Brevo: {e}. Trying SMTP fallback...")
 
     # 2. Try Gmail SMTP sending if configured
     if SMTP_EMAIL and SMTP_PASSWORD:
@@ -355,12 +360,12 @@ def dispatch_unsubscribe_confirmation(email: str):
             from email.mime.text import MIMEText
             from email.mime.multipart import MIMEMultipart
             
-            logger.info(f"Connecting to Gmail SMTP server to send unsubscribe confirmation to {email}...")
+            logger.info(f"Connecting to Gmail SMTP server to send {label} email...")
             server = smtplib.SMTP_SSL("smtp.gmail.com", 465, timeout=15)
             server.login(SMTP_EMAIL, SMTP_PASSWORD)
             
             msg = MIMEMultipart("alternative")
-            msg["Subject"] = "[DailyDiff] Unsubscribe Confirmation"
+            msg["Subject"] = subject
             msg["From"] = f"DailyDiff <{SMTP_EMAIL}>"
             msg["To"] = email
             
@@ -369,35 +374,85 @@ def dispatch_unsubscribe_confirmation(email: str):
             
             server.sendmail(SMTP_EMAIL, email, msg.as_string())
             server.quit()
-            logger.info("Unsubscribe confirmation email sent successfully via SMTP.")
-            return
+            logger.info(f"{label} email sent successfully via SMTP.")
+            return True
         except Exception as e:
-            logger.error(f"Failed to send unsubscribe confirmation email via SMTP: {e}. Trying Resend fallback...")
+            logger.error(f"Failed to send {label} email via SMTP: {e}. Trying Resend fallback...")
             
-    # 2. Try Resend API sending if configured
+    # 3. Try Resend API sending if configured
     resend_key = os.getenv("RESEND_API_KEY")
     if resend_key and not resend_key.startswith("your_"):
         try:
             import resend
             resend.api_key = resend_key
-            logger.info(f"Sending unsubscribe confirmation to {email} via Resend...")
+            logger.info(f"Sending {label} email via Resend...")
             resend.Emails.send({
                 "from": "DailyDiff <briefs@dailydiff.dev>" if "onboarding" not in resend_key else "DailyDiff <onboarding@resend.dev>",
                 "to": email,
-                "subject": "[DailyDiff] Unsubscribe Confirmation",
+                "subject": subject,
                 "html": html_content
             })
-            logger.info("Unsubscribe confirmation email sent successfully via Resend.")
-            return
+            logger.info(f"{label} email sent successfully via Resend.")
+            return True
         except Exception as e:
-            logger.error(f"Failed to send unsubscribe confirmation email via Resend: {e}")
+            logger.error(f"Failed to send {label} email via Resend: {e}")
             
-    # 3. Fallback to local files if both delivery methods are unavailable
+    # 4. Fallback to local files if both delivery methods are unavailable
     logger.warning("No active email delivery method succeeded. Logging output to local file...")
     log_dir = Path(__file__).resolve().parent.parent.parent / "logs"
     log_dir.mkdir(exist_ok=True)
-    log_path = log_dir / f"unsubscribe_confirm_{email.replace('@', '_at_')}.html"
+    log_path = log_dir / f"{label.replace(' ', '_')}_{email.replace('@', '_at_').replace('/', '_')}.html"
     with open(log_path, "w") as f:
         f.write(html_content)
-    logger.info(f"Saved simulated unsubscribe confirmation email HTML to {log_path} for manual verification.")
+    logger.info(f"Saved simulated {label} email HTML to {log_dir} for manual verification.")
+    return False
 
+def _dispatch_link_email(purpose: str, email: str, subject: str, title: str, intro: str, link_text: str, outro: str):
+    """Send one private link. If it can't be sent, lift the cooldown so the visitor can retry."""
+    import html as _html
+
+    link = link_url(purpose, email)
+    if not link:
+        release_link_send(purpose, email)
+        logger.error("EMAIL_LINK_SECRET is not set: link email not sent")
+        return
+    body_html = f"""<p style="margin-top: 0;">Hello,</p>
+                                <p>{intro}</p>
+                                <p><a href="{_html.escape(link, quote=True)}" style="color: #60a5fa; font-weight: 600;">{link_text}</a></p>
+                                <p>{outro}</p>"""
+    if not _send_service_email(email, subject, _build_service_email(title, body_html), f"{purpose} link"):
+        release_link_send(purpose, email)
+
+def dispatch_subscribe_link(email: str, already_subscribed: bool):
+    """Email a private confirmation link, or say so if the address is already on the list."""
+    if already_subscribed:
+        body_html = """<p style="margin-top: 0;">Hello,</p>
+                                <p>You're already subscribed to the <strong>DailyDiff Tech Intelligence Briefing</strong>, so there's nothing to do.</p>
+                                <p>If you didn't ask for this, you can ignore this email.</p>"""
+        html_content = _build_service_email("You're already subscribed", body_html)
+        if not _send_service_email(email, "[DailyDiff] You're already subscribed", html_content, "already subscribed"):
+            release_link_send(SUBSCRIBE, email)
+        return
+    _dispatch_link_email(
+        SUBSCRIBE, email, "[DailyDiff] Confirm your subscription", "Confirm your DailyDiff subscription",
+        "Someone asked to subscribe this address to the <strong>DailyDiff Tech Intelligence Briefing</strong>. If it was you, use this link and confirm:",
+        "Confirm my subscription",
+        "The link works for 48 hours. If it wasn't you, ignore this email and you won't be subscribed.",
+    )
+
+def dispatch_unsubscribe_link(email: str):
+    """Email a subscriber their private unsubscribe link."""
+    _dispatch_link_email(
+        UNSUBSCRIBE, email, "[DailyDiff] Your unsubscribe link", "Unsubscribe from DailyDiff",
+        "Someone asked to unsubscribe this address from the <strong>DailyDiff Tech Intelligence Briefing</strong>. If it was you, use this link and confirm:",
+        "Unsubscribe from DailyDiff",
+        "If it wasn't you, ignore this email. You'll stay subscribed.",
+    )
+
+def dispatch_unsubscribe_confirmation(email: str):
+    """Send a polite unsubscribe confirmation email to the user."""
+    body_html = """<p style="margin-top: 0;">Hello,</p>
+                                <p>This email confirms that you have been successfully unsubscribed from the <strong>DailyDiff Tech Intelligence Briefing</strong>. You will no longer receive our thrice-weekly newsletters in your inbox.</p>
+                                <p>We are sorry to see you go! If this was an accident, or if you ever change your mind and want to stay updated with simplified tech tools, home-servers, and coding guides, you can resubscribe at any time on our website.</p>"""
+    html_content = _build_service_email("Unsubscribed from DailyDiff", body_html)
+    _send_service_email(email, "[DailyDiff] Unsubscribe Confirmation", html_content, "unsubscribe confirmation")

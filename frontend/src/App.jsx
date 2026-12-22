@@ -52,6 +52,7 @@ export default function App() {
     }
   });
 
+  // The unsubscribe form has no button on the site: older emails and expired links open it with ?mode=unsubscribe.
   // Auto-detect unsubscribe intent or prefilled email from URL query params
   useEffect(() => {
     try {
@@ -150,7 +151,7 @@ export default function App() {
     const isUnsub = subMode === 'unsubscribe';
     setSubStatus({ 
       type: 'loading', 
-      message: isUnsub ? 'Unsubscribing...' : 'Subscribing...' 
+      message: isUnsub ? 'Requesting your link...' : 'Subscribing...' 
     });
 
     // Notify user if Render backend is waking up from cold start (> 3.5s)
@@ -158,7 +159,7 @@ export default function App() {
       setSubStatus({ 
         type: 'loading', 
         message: isUnsub 
-          ? 'Unsubscribing... (connecting to server, please wait a moment)' 
+          ? 'Requesting your link... (connecting to server, please wait a moment)' 
           : 'Subscribing... (connecting to server, please wait a moment)' 
       });
     }, 3500);
@@ -180,20 +181,15 @@ export default function App() {
 
         if (response.status === 201 || response.status === 200) {
           const successMsg = isUnsub
-            ? 'You have been successfully unsubscribed. A confirmation email has been dispatched.'
-            : 'Awesome! You are subscribed to DailyDiff.';
+            ? "If this address is subscribed, we've sent it a link to unsubscribe. Check your inbox and spam folder."
+            : 'Check your inbox to confirm your subscription. If you don\'t see the email, look in your spam folder.';
           setSubStatus({ type: 'success', message: successMsg });
           setEmail('');
-        } else if (response.status === 404 && isUnsub) {
-          setSubStatus({ 
-            type: 'error', 
-            message: 'This email address was not found in our active subscriber directory.' 
-          });
         } else {
           const data = await response.json().catch(() => ({}));
           setSubStatus({ 
             type: 'error', 
-            message: data.detail || (isUnsub ? 'Unsubscribe failed.' : 'Subscription failed.') 
+            message: data.detail || (isUnsub ? 'Could not send your unsubscribe link.' : 'Subscription failed.') 
           });
         }
       } catch (err) {
@@ -386,30 +382,13 @@ export default function App() {
               </div>
               
               <div className="intro-subscribe">
-                <div className="sub-mode-toggle">
-                  <button
-                    type="button"
-                    className={`sub-mode-btn ${subMode === 'subscribe' ? 'active' : ''}`}
-                    onClick={() => switchSubMode('subscribe')}
-                  >
-                    Subscribe
-                  </button>
-                  <button
-                    type="button"
-                    className={`sub-mode-btn ${subMode === 'unsubscribe' ? 'active unsubscribe-tab' : ''}`}
-                    onClick={() => switchSubMode('unsubscribe')}
-                  >
-                    Unsubscribe
-                  </button>
-                </div>
-
                 <h3 className="subscribe-title" style={{ fontSize: '1.25rem', marginBottom: '0.25rem' }}>
-                  {subMode === 'subscribe' ? 'Join the Briefing' : 'Manage Subscription'}
+                  {subMode === 'subscribe' ? 'Join the Briefing' : 'Unsubscribe'}
                 </h3>
                 <p className="subscribe-text" style={{ fontSize: '0.85rem', marginBottom: '1rem' }}>
                   {subMode === 'subscribe'
                     ? 'Get a concise 3-minute markdown digest sent directly to your inbox every Mon • Wed • Fri.'
-                    : 'Enter your email below to instantly unsubscribe from the DailyDiff newsletter.'}
+                    : "Enter your email and we'll send you a link to unsubscribe."}
                 </p>
                 <form onSubmit={handleSubscriptionAction} className="subscribe-form-hero">
                   <input 
@@ -426,8 +405,8 @@ export default function App() {
                     disabled={subStatus.type === 'loading'}
                   >
                     {subStatus.type === 'loading' 
-                      ? (subMode === 'unsubscribe' ? 'Unsubscribing...' : 'Subscribing...') 
-                      : (subMode === 'unsubscribe' ? 'Unsubscribe' : 'Subscribe')}
+                      ? (subMode === 'unsubscribe' ? 'Requesting...' : 'Subscribing...') 
+                      : (subMode === 'unsubscribe' ? 'Email me the link' : 'Subscribe')}
                   </button>
                 </form>
                 {subStatus.message && (
@@ -435,7 +414,11 @@ export default function App() {
                     {subStatus.message}
                   </p>
                 )}
-
+                {subMode === 'unsubscribe' && (
+                  <button type="button" className="sub-mode-link" onClick={() => switchSubMode('subscribe')}>
+                    Subscribe instead
+                  </button>
+                )}
               </div>
             </div>
 
