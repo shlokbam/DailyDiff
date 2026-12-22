@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, useRef } from 'react';
 import OnboardingCalendar from './components/OnboardingCalendar';
 import TechnicalDetails from './components/TechnicalDetails';
 import AgentEvaluations from './components/AgentEvaluations';
@@ -38,6 +38,7 @@ export default function App() {
   const [history, setHistory] = useState([]);
   const [searchQuery, setSearchQuery] = useState('');
   const [selectedDate, setSelectedDate] = useState('');
+  const userPickedDate = useRef(false); // true once the visitor chooses an edition themselves
   const [expandedCards, setExpandedCards] = useState({});
   const [email, setEmail] = useState('');
   const [subMode, setSubMode] = useState('subscribe'); // 'subscribe' or 'unsubscribe'
@@ -107,7 +108,8 @@ export default function App() {
               merged.sort((a, b) => b.date.localeCompare(a.date));
               
               setSelectedDate((prevDate) => {
-                if (prevDate && merged.some(item => item.date === prevDate)) {
+                // Keep the visitor's own choice; otherwise move on from the static copy to the newest edition
+                if (userPickedDate.current && merged.some(item => item.date === prevDate)) {
                   return prevDate;
                 }
                 return merged[0]?.date || '';
@@ -460,7 +462,10 @@ export default function App() {
                 id="date-select" 
                 className="date-select-dropdown glass"
                 value={selectedDate}
-                onChange={(e) => setSelectedDate(e.target.value)}
+                onChange={(e) => {
+                  userPickedDate.current = true;
+                  setSelectedDate(e.target.value);
+                }}
               >
                 {history.map(group => (
                   <option key={group.date} value={group.date}>

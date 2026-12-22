@@ -67,7 +67,9 @@ jobs:
         run: |
           git config --local user.email "shlokbam19103@gmail.com"
           git config --local user.name "shlokbam"
-          git add data/
+          # Keep the site's static copy current: it is what visitors see before the backend wakes up
+          cp data/history.json frontend/public/data/history.json
+          git add data/ frontend/public/data/history.json
           # Commit only if there are modifications in history.json, runs, or new archive markdown files
           # Rebase before pushing: a lost push would hide today's state from the retry runs
           # (and could make them publish and email a second edition)
