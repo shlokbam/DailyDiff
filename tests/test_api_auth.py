@@ -1,6 +1,6 @@
 """
-Unit tests for API endpoints authentication and subscriber workflows.
-Verifies fail-closed security on notify-subscribers and unsubscribe endpoints.
+Unit tests for API endpoint authentication.
+Verifies fail-closed security on notify-subscribers (subscribe/unsubscribe: see test_email_links.py).
 """
 
 import pytest
@@ -44,10 +44,3 @@ def test_notify_subscribers_fails_closed_when_token_mismatched(monkeypatch):
     # Missing token query param
     response = client.post("/api/notify-subscribers", json=payload)
     assert response.status_code == 401
-
-
-def test_unsubscribe_nonexistent_email():
-    """Verify nonexistent email returns 404 Not Found."""
-    response = client.post("/api/unsubscribe", json={"email": "nonexistent_99999@testdaily.dev"})
-    assert response.status_code == 404
-    assert "not found" in response.json()["detail"].lower()

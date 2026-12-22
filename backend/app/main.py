@@ -1,12 +1,13 @@
 import os
 import logging
-from fastapi import FastAPI, HTTPException, status, Header, BackgroundTasks
+from fastapi import FastAPI, HTTPException, Request, status, Header, BackgroundTasks
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import HTMLResponse
 from typing import List, Dict, Any
 from app.schemas import SubscribeRequest, UnsubscribeRequest, DailyBriefGroup
-from app.database import init_db, add_subscriber, remove_subscriber, read_history, get_subscribers
-from app.email_dispatcher import dispatch_emails, dispatch_unsubscribe_confirmation
+from app import email_links as links
+from app.database import init_db, add_subscriber, is_subscribed, remove_subscriber, read_history, get_subscribers
+from app.email_dispatcher import dispatch_emails, dispatch_subscribe_link, dispatch_unsubscribe_confirmation, dispatch_unsubscribe_link
 
 logger = logging.getLogger("DailyDiff.api")
 
@@ -34,94 +35,94 @@ def get_status():
     """Verify backend system status."""
     return {"status": "online", "message": "DailyDiff API is fully operational"}
 
-@app.post("/api/subscribe", status_code=status.HTTP_201_CREATED)
-def subscribe(request: SubscribeRequest):
-    """Subscribe a new email address to receive briefs."""
-    success = add_subscriber(request.email)
-    if not success:
+# Link pages carry a private token in their URL: don't cache it or pass it on to other sites
+LINK_PAGE_HEADERS = {"Cache-Control": "no-store", "Referrer-Policy": "no-referrer"}
+
+def _link_page(content: str, status_code: int = status.HTTP_200_OK) -> HTMLResponse:
+    return HTMLResponse(content, status_code=status_code, headers=LINK_PAGE_HEADERS)
+
+def _check_form_request(http_request: Request, email: str) -> bool:
+    """Shared checks for both forms. Returns whether the address is subscribed."""
+    # Render sits behind Cloudflare, which sets this header itself, so visitors can't fake it
+    visitor = http_request.headers.get("cf-connecting-ip") or (http_request.client.host if http_request.client else "unknown")
+    if not links.allow_visitor(visitor):
         raise HTTPException(
-            status_code=status.HTTP_400_BAD_REQUEST,
-            detail="Email address is already subscribed"
+            status_code=status.HTTP_429_TOO_MANY_REQUESTS,
+            detail="Too many requests. Please try again in an hour."
         )
-    logger.info(f"New subscriber registered: {request.email}")
-    return {"message": "Successfully subscribed to DailyDiff briefs"}
+    unavailable = HTTPException(
+        status_code=status.HTTP_503_SERVICE_UNAVAILABLE,
+        detail="This is temporarily unavailable. Please try again later."
+    )
+    if not links.is_configured():
+        logger.error("EMAIL_LINK_SECRET is not set: can't create email links")
+        raise unavailable
+    try:
+        return is_subscribed(email)
+    except Exception as db_err:
+        logger.error(f"Database error in subscription form: {type(db_err).__name__}")
+        raise unavailable
+
+@app.post("/api/subscribe")
+def request_subscribe_link(request: SubscribeRequest, http_request: Request, background_tasks: BackgroundTasks):
+    """Email a private confirmation link. Never adds anyone by itself."""
+    subscribed = _check_form_request(http_request, request.email)
+    if links.claim_link_send(links.SUBSCRIBE, request.email):
+        background_tasks.add_task(dispatch_subscribe_link, request.email, subscribed)
+    # Same reply either way, so the form can't be used to find out who is subscribed
+    return {"message": "Check your inbox to confirm your subscription."}
+
+@app.get("/api/subscribe", response_class=HTMLResponse)
+def subscribe_via_link(email: str = "", token: str = ""):
+    """Show the confirm button. Changes nothing, because mail scanners open links on their own."""
+    if not links.verify_token(links.SUBSCRIBE, email, token):
+        return _link_page(links.invalid_page(links.SUBSCRIBE), status.HTTP_403_FORBIDDEN)
+    return _link_page(links.confirm_page(links.SUBSCRIBE, email, token))
+
+@app.post("/api/subscribe/confirm", response_class=HTMLResponse)
+def confirm_subscribe(email: str = "", token: str = ""):
+    """Add the subscriber, if the token proves the link came from their inbox."""
+    if not links.verify_token(links.SUBSCRIBE, email, token):
+        return _link_page(links.invalid_page(links.SUBSCRIBE), status.HTTP_403_FORBIDDEN)
+    try:
+        added = add_subscriber(email)
+    except Exception as db_err:
+        logger.error(f"Database error in confirm_subscribe: {type(db_err).__name__}")
+        return _link_page(links.error_page(), status.HTTP_503_SERVICE_UNAVAILABLE)
+    if added:
+        logger.info("Subscriber added via signed link")
+    return _link_page(links.done_page(links.SUBSCRIBE))
 
 @app.post("/api/unsubscribe")
-def unsubscribe(request: UnsubscribeRequest, background_tasks: BackgroundTasks):
-    """Unsubscribe an email address."""
-    success = remove_subscriber(request.email)
-    if not success:
-        raise HTTPException(
-            status_code=status.HTTP_404_NOT_FOUND,
-            detail="Email address not found in subscription list"
-        )
-    logger.info(f"Subscriber removed: {request.email}")
-    
-    # Send polite unsubscribe confirmation email asynchronously in background
-    background_tasks.add_task(dispatch_unsubscribe_confirmation, request.email)
-        
-    return {"message": "Successfully unsubscribed from DailyDiff briefs"}
+def request_unsubscribe_link(request: UnsubscribeRequest, http_request: Request, background_tasks: BackgroundTasks):
+    """Email the subscriber their private unsubscribe link. Never removes anyone by itself."""
+    subscribed = _check_form_request(http_request, request.email)
+    if subscribed and links.claim_link_send(links.UNSUBSCRIBE, request.email):
+        background_tasks.add_task(dispatch_unsubscribe_link, request.email)
+    # Same reply either way, so the form can't be used to find out who is subscribed
+    return {"message": "If this address is subscribed, we've sent it a link to unsubscribe."}
 
 @app.get("/api/unsubscribe", response_class=HTMLResponse)
-def unsubscribe_via_link(email: str, background_tasks: BackgroundTasks):
-    """Handle unsubscribe requests from email links (GET)."""
-    success = remove_subscriber(email)
-    if not success:
-        return """
-        <!DOCTYPE html>
-        <html>
-        <head>
-            <meta charset="utf-8">
-            <title>Unsubscribe Error | DailyDiff</title>
-            <style>
-                body { background-color: #0c0d12; color: #f3f4f6; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin: 0; padding: 40px; text-align: center; }
-                .container { background-color: #141620; border: 1px solid #ef4444; border-radius: 8px; padding: 40px; display: inline-block; max-width: 450px; box-shadow: 0 4px 20px rgba(239, 68, 68, 0.1); margin-top: 10vh; }
-                h2 { color: #ef4444; margin: 0 0 15px 0; font-size: 22px; }
-                p { font-size: 14px; color: #9ca3af; line-height: 1.5; margin: 0 0 20px 0; }
-                a { color: #60a5fa; text-decoration: none; font-weight: 500; font-size: 14px; }
-                a:hover { text-decoration: underline; }
-            </style>
-        </head>
-        <body>
-            <div class="container">
-                <h2>Unsubscribe Error</h2>
-                <p>This email address was not found in our active subscriber directory.</p>
-                <a href="https://dailydiff.in">Go to DailyDiff Dashboard &rarr;</a>
-            </div>
-        </body>
-        </html>
-        """
-        
-    logger.info(f"Subscriber removed via email link: {email}")
-    
-    # Send polite unsubscribe confirmation email asynchronously in background
-    background_tasks.add_task(dispatch_unsubscribe_confirmation, email)
-        
-    return """
-    <!DOCTYPE html>
-    <html>
-    <head>
-        <meta charset="utf-8">
-        <title>Unsubscribed Successfully | DailyDiff</title>
-        <style>
-            body { background-color: #0c0d12; color: #f3f4f6; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin: 0; padding: 40px; text-align: center; }
-            .container { background-color: #141620; border: 1px solid #1f2937; border-radius: 8px; padding: 40px; display: inline-block; max-width: 450px; box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3); margin-top: 10vh; }
-            h2 { color: #10b981; margin: 0 0 15px 0; font-size: 22px; }
-            p { font-size: 14px; color: #9ca3af; line-height: 1.5; margin: 0 0 20px 0; }
-            a { color: #60a5fa; text-decoration: none; font-weight: 500; font-size: 14px; }
-            a:hover { text-decoration: underline; }
-        </style>
-    </head>
-    <body>
-        <div class="container">
-            <h2>You Have Been Unsubscribed</h2>
-            <p>We are sorry to see you go! You have been successfully removed from our thrice-weekly Tech Curation briefings.</p>
-            <p style="font-size: 13px; color: #6b7280; margin-bottom: 25px;">A confirmation email has been sent to your inbox.</p>
-            <a href="https://dailydiff.in">Back to DailyDiff Dashboard &rarr;</a>
-        </div>
-    </body>
-    </html>
-    """
+def unsubscribe_via_link(email: str = "", token: str = ""):
+    """Show the confirm button. Changes nothing, because mail scanners open links on their own."""
+    if not links.verify_token(links.UNSUBSCRIBE, email, token):
+        return _link_page(links.invalid_page(links.UNSUBSCRIBE), status.HTTP_403_FORBIDDEN)
+    return _link_page(links.confirm_page(links.UNSUBSCRIBE, email, token))
+
+@app.post("/api/unsubscribe/confirm", response_class=HTMLResponse)
+def confirm_unsubscribe(background_tasks: BackgroundTasks, email: str = "", token: str = ""):
+    """Remove the subscriber, if the token proves the link came from their inbox."""
+    if not links.verify_token(links.UNSUBSCRIBE, email, token):
+        return _link_page(links.invalid_page(links.UNSUBSCRIBE), status.HTTP_403_FORBIDDEN)
+    try:
+        removed = remove_subscriber(email)
+    except Exception as db_err:
+        logger.error(f"Database error in confirm_unsubscribe: {type(db_err).__name__}")
+        return _link_page(links.error_page(), status.HTTP_503_SERVICE_UNAVAILABLE)
+    if removed:
+        logger.info("Subscriber removed via signed link")
+        background_tasks.add_task(dispatch_unsubscribe_confirmation, email)
+    return _link_page(links.done_page(links.UNSUBSCRIBE))
 
 
 @app.get("/api/briefs/latest", response_model=DailyBriefGroup)
