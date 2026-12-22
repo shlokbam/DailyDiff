@@ -331,7 +331,7 @@ uvicorn app.main:app --reload --port 8000
 | `GET`/`HEAD` | `/api/status` | Health check |
 | `POST` | `/api/subscribe` | Email a private confirmation link (`{"email": ...}`; same reply whether or not they are subscribed) |
 | `GET` | `/api/subscribe?email=...&token=...` | Page with a confirm button; the link expires after 48 hours |
-| `POST` | `/api/subscribe/confirm?email=...&token=...` | Add the subscriber if the token is valid |
+| `POST` | `/api/subscribe/confirm?email=...&token=...` | Add the subscriber if the token is valid, then send a "You're subscribed" email |
 | `POST` | `/api/unsubscribe` | Email the subscriber a private unsubscribe link (same reply whether or not they are subscribed) |
 | `GET` | `/api/unsubscribe?email=...&token=...` | Page with a confirm button; changes nothing by itself |
 | `POST` | `/api/unsubscribe/confirm?email=...&token=...` | Remove the subscriber if the token is valid, then send a confirmation email |

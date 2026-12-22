@@ -180,9 +180,8 @@ export default function App() {
         clearTimeout(coldStartTimer);
 
         if (response.status === 201 || response.status === 200) {
-          const successMsg = isUnsub
-            ? "If this address is subscribed, we've sent it a link to unsubscribe. Check your inbox and spam folder."
-            : 'Check your inbox to confirm your subscription. If you don\'t see the email, look in your spam folder.';
+          const data = await response.json().catch(() => ({}));
+          const successMsg = data.message || 'Check your inbox and spam folder for an email from DailyDiff.';
           setSubStatus({ type: 'success', message: successMsg });
           setEmail('');
         } else {
