@@ -7,7 +7,7 @@ from typing import List, Dict, Any
 from app.schemas import SubscribeRequest, UnsubscribeRequest, DailyBriefGroup
 from app import email_links as links
 from app.database import init_db, add_subscriber, is_subscribed, remove_subscriber, read_history, get_subscribers
-from app.email_dispatcher import dispatch_emails, dispatch_subscribe_link, dispatch_unsubscribe_confirmation, dispatch_unsubscribe_link
+from app.email_dispatcher import dispatch_emails, dispatch_subscribe_confirmation, dispatch_subscribe_link, dispatch_unsubscribe_confirmation, dispatch_unsubscribe_link
 
 logger = logging.getLogger("DailyDiff.api")
 
@@ -67,10 +67,12 @@ def _check_form_request(http_request: Request, email: str) -> bool:
 def request_subscribe_link(request: SubscribeRequest, http_request: Request, background_tasks: BackgroundTasks):
     """Email a private confirmation link. Never adds anyone by itself."""
     subscribed = _check_form_request(http_request, request.email)
-    if links.claim_link_send(links.SUBSCRIBE, request.email):
-        background_tasks.add_task(dispatch_subscribe_link, request.email, subscribed)
-    # Same reply either way, so the form can't be used to find out who is subscribed
-    return {"message": "Check your inbox to confirm your subscription."}
+    # Replies never depend on whether the address is subscribed, so the form can't be used to find out
+    wait = links.claim_link_send(links.SUBSCRIBE, request.email)
+    if wait:
+        return {"message": f"We already emailed this address. Check your inbox and spam folder. If it's not there, try again in {wait} minute{'' if wait == 1 else 's'}."}
+    background_tasks.add_task(dispatch_subscribe_link, request.email, subscribed)
+    return {"message": "Check your inbox to confirm your subscription. If you don't see the email, look in your spam folder or try again in 10 minutes."}
 
 @app.get("/api/subscribe", response_class=HTMLResponse)
 def subscribe_via_link(email: str = "", token: str = ""):
@@ -80,7 +82,7 @@ def subscribe_via_link(email: str = "", token: str = ""):
     return _link_page(links.confirm_page(links.SUBSCRIBE, email, token))
 
 @app.post("/api/subscribe/confirm", response_class=HTMLResponse)
-def confirm_subscribe(email: str = "", token: str = ""):
+def confirm_subscribe(background_tasks: BackgroundTasks, email: str = "", token: str = ""):
     """Add the subscriber, if the token proves the link came from their inbox."""
     if not links.verify_token(links.SUBSCRIBE, email, token):
         return _link_page(links.invalid_page(links.SUBSCRIBE), status.HTTP_403_FORBIDDEN)
@@ -91,16 +93,17 @@ def confirm_subscribe(email: str = "", token: str = ""):
         return _link_page(links.error_page(), status.HTTP_503_SERVICE_UNAVAILABLE)
     if added:
         logger.info("Subscriber added via signed link")
+        background_tasks.add_task(dispatch_subscribe_confirmation, email)
     return _link_page(links.done_page(links.SUBSCRIBE))
 
 @app.post("/api/unsubscribe")
 def request_unsubscribe_link(request: UnsubscribeRequest, http_request: Request, background_tasks: BackgroundTasks):
     """Email the subscriber their private unsubscribe link. Never removes anyone by itself."""
     subscribed = _check_form_request(http_request, request.email)
-    if subscribed and links.claim_link_send(links.UNSUBSCRIBE, request.email):
+    if subscribed and links.claim_link_send(links.UNSUBSCRIBE, request.email) == 0:
         background_tasks.add_task(dispatch_unsubscribe_link, request.email)
-    # Same reply either way, so the form can't be used to find out who is subscribed
-    return {"message": "If this address is subscribed, we've sent it a link to unsubscribe."}
+    # Always the same reply: only subscribers have a wait here, so mentioning it would reveal who is subscribed
+    return {"message": "If this address is subscribed, we've sent it a link to unsubscribe. If you don't see the email, look in your spam folder or try again in 10 minutes."}
 
 @app.get("/api/unsubscribe", response_class=HTMLResponse)
 def unsubscribe_via_link(email: str = "", token: str = ""):

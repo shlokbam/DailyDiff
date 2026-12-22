@@ -449,6 +449,19 @@ def dispatch_unsubscribe_link(email: str):
         "If it wasn't you, ignore this email. You'll stay subscribed.",
     )
 
+def dispatch_subscribe_confirmation(email: str):
+    """Tell a new subscriber they're on the list, with their own way out."""
+    import html as _html
+
+    link = link_url(UNSUBSCRIBE, email)
+    way_out = f'<p>Changed your mind? <a href="{_html.escape(link, quote=True)}" style="color: #60a5fa;">Unsubscribe</a> at any time.</p>' if link else ""
+    body_html = f"""<p style="margin-top: 0;">Hello,</p>
+                                <p>Your subscription to the <strong>DailyDiff Tech Intelligence Briefing</strong> is confirmed.</p>
+                                <p>You'll get up to five short briefs every Monday, Wednesday and Friday morning (IST).</p>
+                                {way_out}"""
+    html_content = _build_service_email("You're subscribed to DailyDiff", body_html)
+    _send_service_email(email, "[DailyDiff] You're subscribed", html_content, "subscribe confirmation")
+
 def dispatch_unsubscribe_confirmation(email: str):
     """Send a polite unsubscribe confirmation email to the user."""
     body_html = """<p style="margin-top: 0;">Hello,</p>

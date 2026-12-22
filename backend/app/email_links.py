@@ -2,6 +2,7 @@
 import hashlib
 import hmac
 import html
+import math
 import os
 import threading
 import time
@@ -101,16 +102,16 @@ def allow_visitor(visitor: str) -> bool:
         return True
 
 
-def claim_link_send(purpose: str, email: str) -> bool:
-    """True if a link email may go to this address now; starts its cooldown."""
+def claim_link_send(purpose: str, email: str) -> int:
+    """Returns 0 and starts the cooldown if a link email may go out now, else the minutes left to wait."""
     key, now = (purpose, normalize_email(email)), time.monotonic()
     with _limits_lock:
         for old in [k for k, sent in _link_sent_at.items() if now - sent >= LINK_COOLDOWN_SECONDS]:
             del _link_sent_at[old]
         if key in _link_sent_at:
-            return False
+            return math.ceil((LINK_COOLDOWN_SECONDS - (now - _link_sent_at[key])) / 60)
         _link_sent_at[key] = now
-        return True
+        return 0
 
 
 def release_link_send(purpose: str, email: str) -> None:

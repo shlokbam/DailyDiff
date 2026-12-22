@@ -215,6 +215,9 @@ def test_subscribe_full_flow_from_emailed_link(sent):
     for _ in range(2):  # pressing it twice is harmless
         assert client.post(action).status_code == 200
     assert sorted(database.get_subscribers()) == sorted([ALICE, BOB, NEW])
+    welcomes = [m for m in sent if m[1] == "[DailyDiff] You're subscribed"]
+    assert [m[0] for m in welcomes] == [NEW], "one welcome email, even when confirmed twice"
+    assert links.make_token(links.UNSUBSCRIBE, NEW) in welcomes[0][2]
 
 
 def test_subscribe_reply_does_not_reveal_who_is_subscribed(sent):
@@ -285,3 +288,28 @@ def test_visitor_limit_resets(monkeypatch):
     now = links.time.monotonic()
     monkeypatch.setattr(links.time, "monotonic", lambda: now + links.VISITOR_WINDOW_SECONDS + 1)
     assert links.allow_visitor("a")
+
+
+def test_asking_again_too_soon_says_how_long_to_wait(monkeypatch, sent):
+    now = links.time.monotonic()
+    clock = [now]
+    monkeypatch.setattr(links.time, "monotonic", lambda: clock[0])
+
+    def ask(email):
+        return client.post("/api/subscribe", json={"email": email}).json()["message"]
+
+    first = {ask(NEW), ask(ALICE)}
+    clock[0] = now + 200
+    again = {ask(NEW), ask(ALICE)}
+    clock[0] = now + links.LINK_COOLDOWN_SECONDS - 5
+    last = ask(NEW)
+    # One message for both: a subscriber and a stranger can't be told apart
+    assert len(first) == len(again) == 1
+    assert "try again in 7 minutes." in again.pop()
+    assert "try again in 1 minute." in last
+    assert len(sent) == 2
+
+
+def test_unsubscribe_wait_does_not_reveal_who_is_subscribed():
+    replies = {client.post("/api/unsubscribe", json={"email": e}).text for e in (ALICE, ALICE, NEW, NEW)}
+    assert len(replies) == 1
