@@ -45,7 +45,7 @@ def run_skeptic_eval(chunk_size: int = 5) -> Dict[str, Any]:
                         results_by_case[c["id"]] = {"passed": False, "status": "ERROR", "reason": "LLM fallback/error"}
                     continue
 
-                kept_urls = {c["url"].strip().rstrip("/").lower() for c in out.get("candidates", []) if c.get("url")}
+                kept_urls = {c["url"].strip().rstrip("/").lower() for c in out.get("candidates", []) + out.get("reserve_candidates", []) if c.get("url")}
                 for c in chunk:
                     cid = c["id"]
                     exp = c["ground_truth"]["skeptic"]["expected_decision"]

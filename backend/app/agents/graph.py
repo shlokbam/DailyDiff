@@ -11,8 +11,8 @@ from app.run_state import STAGES
 
 logger = logging.getLogger("DailyDiff.graph")
 
-def create_agent_graph(start_at: str = "scout"):
-    """Build and compile the LangGraph workflow, starting at `start_at` (used to resume a failed run)."""
+def create_agent_graph(start_at: str = "scout", stop_after: str = "editor"):
+    """Build and compile the LangGraph workflow, from `start_at` (to resume a failed run) to `stop_after` (where the team takes over)."""
     if start_at not in STAGES:
         raise ValueError(f"Unknown start stage '{start_at}'. Expected one of {STAGES}.")
 
@@ -27,7 +27,7 @@ def create_agent_graph(start_at: str = "scout"):
     }
 
     # Only add the stages from start_at onward: langgraph refuses unreachable nodes
-    stages = STAGES[STAGES.index(start_at):]
+    stages = STAGES[STAGES.index(start_at):STAGES.index(stop_after) + 1]
     workflow = StateGraph(AgentState)
     for stage in stages:
         workflow.add_node(stage, node_fns[stage])

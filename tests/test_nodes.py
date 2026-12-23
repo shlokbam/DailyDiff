@@ -298,7 +298,7 @@ def test_skeptic_drops_excluded_urls():
         "exclude_urls": ["https://GitHub.com/a/b"],
     }
     mock_llm = MagicMock()
-    mock_llm.invoke.return_value = AIMessage(content="[0]")
+    mock_llm.invoke.return_value = AIMessage(content='[{"id": 0, "score": 8}]')
     with patch("app.agents.skeptic.get_llm", return_value=mock_llm), \
          patch("app.agents.skeptic.get_published_urls", return_value=set()), \
          patch("app.agents.skeptic.extract_history_summary", return_value="none"):

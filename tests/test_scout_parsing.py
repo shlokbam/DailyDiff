@@ -113,3 +113,26 @@ def test_hacker_news_description_has_no_unverifiable_score_claim():
         stories = scout_hacker_news()
     assert stories[0]["description"] == "Protecting SSH Keys with macOS Secure Enclave"
     assert "Score" not in stories[0]["description"]
+
+
+def test_old_posts_are_left_out_when_asked():
+    from datetime import datetime, timedelta, timezone
+    from email.utils import format_datetime
+    now = datetime.now(timezone.utc)
+    item = "<item><title>{0}</title><link>https://a.io/{0}</link>{1}</item>"
+    feed = "<rss><channel>" + "".join([
+        item.format("new", f"<pubDate>{format_datetime(now - timedelta(days=1))}</pubDate>"),
+        item.format("old", f"<pubDate>{format_datetime(now - timedelta(days=9))}</pubDate>"),
+        item.format("undated", "")]) + "</channel></rss>"
+    assert [s["title"] for s in parse_feed_content(feed.encode(), "Blog", max_age_days=3)] == ["new", "undated"]
+    assert len(parse_feed_content(feed.encode(), "Blog")) == 3
+    atom = f'<feed xmlns="http://www.w3.org/2005/Atom"><entry><title>x</title><link href="https://a.io/x"/><published>{(now - timedelta(days=9)).isoformat()}</published><updated>{now.isoformat()}</updated></entry></feed>'
+    assert parse_feed_content(atom.encode(), "Blog", max_age_days=3) == []
+
+
+def test_same_link_from_two_sources_is_kept_once():
+    from app.agents import scout
+    one = [{"source": "Hacker News", "title": "A", "url": "https://a.io/", "description": "A"}]
+    two = [{"source": "Show HN", "title": "A", "url": "https://a.io", "description": "A"}]
+    with patch.multiple(scout, scout_github=lambda d: [], scout_hacker_news=lambda: one, scout_show_hn=lambda: two, scout_real_python=lambda d: [], scout_github_releases=lambda d: [], fetch_rss=lambda *a, **k: []):
+        assert scout.scout_ecosystem_node({})["raw_signals"] == one

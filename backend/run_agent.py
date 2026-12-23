@@ -22,6 +22,8 @@ from app.agents.researcher import MAX_EVIDENCE_CHARS
 from app.checks import validate_briefs, build_evidence
 from app.cuts import email_extras
 from app.agents.state import AgentState
+from app.team.desk import Desk, NoModel
+from app.team.newsroom import Newsroom
 from app.run_state import (
     load_state, save_state, mark_done, mark_failed, first_unfinished_stage,
     merged_outputs, reset_stages, add_rejected_urls, record_attempt,
@@ -164,6 +166,72 @@ def stage_failure(stage: str, before: dict, update: dict, min_briefs: int, is_re
 
     return None, False
 
+def restart_later(run_state: dict, state_dir: Path, git_sha: str, reason: str, checked: list, approved: list):
+    """Too few stories passed: the next run starts from Scout and skips the ones that failed."""
+    passed = {c.get("url") for c in approved}
+    add_rejected_urls(run_state, [c.get("url") for c in checked if c.get("url") not in passed])
+    reset_stages(run_state)
+    run_state["restarted"] = True
+    record_attempt(run_state, git_sha, "verify", reason)
+    save_state(state_dir, run_state)
+    logger.error(f"[RESTART] {reason}. Next run restarts from scout, skipping {len(run_state['rejected_urls'])} rejected URLs.")
+
+def team_is_next(run_state: dict) -> bool:
+    """The team is switched on, hasn't given up on this edition, and has stories to work on."""
+    if os.getenv("AGENT_MODE") != "team" or run_state.get("team_failed"):
+        return False
+    done = merged_outputs(run_state)
+    return first_unfinished_stage(run_state) == "research" and bool(done.get("candidates"))
+
+def run_team(run_state: dict, state_dir: Path, min_briefs: int, git_sha: str) -> Optional[dict]:
+    """Replaces research to editor with the multi-agent team. If it can't finish, today's pipeline does."""
+    done = merged_outputs(run_state)
+
+    def save(notebook: dict):
+        run_state["team"] = notebook
+        save_state(state_dir, run_state)
+
+    team = Newsroom(done["candidates"], Desk(), min_briefs, run_state.get("team"), done.get("reserve_candidates"), save)
+    problem = None
+    try:
+        briefs = team.run()
+    except NoModel as e:
+        # The pipeline uses the same models, so it would fail too. The next run continues from the notebook
+        save(team.notebook)
+        mark_failed(run_state, "research", str(e))
+        record_attempt(run_state, git_sha, "research", str(e))
+        save_state(state_dir, run_state)
+        logger.error(f"[TEAM PAUSED] {e}. Next run continues.")
+        return None
+    except Exception as e:
+        problem = f"{type(e).__name__}: {e}"
+
+    researched, vetted = team.researched(), team.vetted()
+    if problem is None and not briefs:
+        restart_later(run_state, state_dir, git_sha, f"The team finished {len(team.having('approved'))} stories (minimum {min_briefs})", researched, [s for s in team.stories if s["status"] != "rejected"])
+        return None
+
+    health.set_count("researched", len(researched))
+    health.set_count("verified", len(vetted))
+    if len(vetted) >= min_briefs:
+        mark_done(run_state, "research", {"researched_candidates": researched})
+        mark_done(run_state, "verify", {"vetted_candidates": vetted})
+    if problem:
+        logger.error(f"[TEAM STOPPED] {problem}. Today's pipeline finishes the edition.")
+        health.add_warning(f"The team stopped: {problem}")
+        run_state["team_failed"] = problem
+        rejected = {s["url"] for s in team.stories if s["status"] == "rejected"}
+        mark_done(run_state, "skeptic", {"candidates": [c for c in done["candidates"] if c.get("url") not in rejected]})
+        save_state(state_dir, run_state)
+        return run_pipeline(run_state, state_dir, min_briefs, git_sha)
+
+    health.set_count("analyzed", len(briefs))
+    health.set_count("final", len(briefs))
+    mark_done(run_state, "analyze", {"vetted_candidates": vetted})
+    mark_done(run_state, "editor", {"final_briefs": briefs})
+    save_state(state_dir, run_state)
+    return {**EMPTY_GRAPH_STATE, **merged_outputs(run_state)}
+
 def run_pipeline(run_state: dict, state_dir: Path, min_briefs: int, git_sha: str) -> Optional[dict]:
     """Runs (or resumes) the graph one stage at a time, saving progress after each stage.
     Returns the final graph state, or None after recording a failure."""
@@ -175,19 +243,18 @@ def run_pipeline(run_state: dict, state_dir: Path, min_briefs: int, git_sha: str
     graph_input = {**EMPTY_GRAPH_STATE, **saved, "exclude_urls": list(run_state["rejected_urls"])}
     current = dict(graph_input)
 
+    if team_is_next(run_state):
+        return run_team(run_state, state_dir, min_briefs, git_sha)
+    team_later = os.getenv("AGENT_MODE") == "team" and start in ("scout", "skeptic") and not run_state.get("team_failed")
+    graph = create_agent_graph(start, "skeptic") if team_later else create_agent_graph(start)
+
     logger.info(f"Executing DailyDiff graph workflow from stage '{start}'...")
-    for chunk in create_agent_graph(start).stream(graph_input):
+    for chunk in graph.stream(graph_input):
         for stage, update in chunk.items():
             update = update or {}
             reason, restart = stage_failure(stage, current, update, min_briefs, is_restart)
             if reason and restart:
-                approved = {v.get("url") for v in update.get("vetted_candidates") or []}
-                add_rejected_urls(run_state, [c.get("url") for c in current.get("researched_candidates") or [] if c.get("url") not in approved])
-                reset_stages(run_state)
-                run_state["restarted"] = True
-                record_attempt(run_state, git_sha, stage, reason)
-                save_state(state_dir, run_state)
-                logger.error(f"[RESTART] {reason}. Next run restarts from scout, skipping {len(run_state['rejected_urls'])} rejected URLs.")
+                restart_later(run_state, state_dir, git_sha, reason, current.get("researched_candidates") or [], update.get("vetted_candidates") or [])
                 return None
             if reason:
                 mark_failed(run_state, stage, reason)
@@ -198,6 +265,12 @@ def run_pipeline(run_state: dict, state_dir: Path, min_briefs: int, git_sha: str
             mark_done(run_state, stage, update)
             save_state(state_dir, run_state)
             current.update(update)
+    if team_later:
+        if team_is_next(run_state):
+            return run_team(run_state, state_dir, min_briefs, git_sha)
+        # The Skeptic kept nothing, so there is nothing for a team to do
+        run_state["team_failed"] = "no stories to work on"
+        return run_pipeline(run_state, state_dir, min_briefs, git_sha)
     return current
 
 def todays_entry(history_path: Path, date_str: str) -> Optional[dict]:

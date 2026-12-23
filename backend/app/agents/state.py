@@ -7,6 +7,9 @@ class AgentState(TypedDict):
     
     # Candidates that are deemed novel and worth investigating
     candidates: List[Dict[str, Any]]
+
+    # The Skeptic's next best, used only when too few candidates can be proven
+    reserve_candidates: List[Dict[str, Any]]
     
     # Detailed text and metadata fetched by the Researcher
     researched_candidates: List[Dict[str, Any]]

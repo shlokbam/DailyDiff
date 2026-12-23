@@ -19,7 +19,7 @@
 
 Developer feeds are saturated with corporate PR announcements, repetitive framework patch notes, and speculative academic research. **DailyDiff** automates the editorial triage:
 
-1. **Scrapes raw ecosystem signals** from GitHub search, GitHub releases (React, Next.js, FastAPI, Tailwind CSS, Go), Hacker News, Dev.to, freeCodeCamp, Product Hunt, and Reddit `/r/webdev`.
+1. **Scrapes raw ecosystem signals** from GitHub search, GitHub releases (React, Next.js, FastAPI, Tailwind CSS, Go), Hacker News, Show HN, Dev.to, freeCodeCamp, Real Python, the Stack Overflow Blog and the GitHub Blog.
 2. **Filters out enterprise fluff & repeats** by deduplicating against every previously published URL, then asking an LLM to keep only items that are new, substantial, and useful.
 3. **Scrapes source documentation** (GitHub READMEs or page text, capped at 1,800 characters) to ground every claim.
 4. **Fact-checks, analyzes, and writes** in one batched LLM call per stage, using a Groq → Mistral fallback chain.
@@ -38,7 +38,7 @@ flowchart TD
         S1["🐙 GitHub Search & Releases"]
         S2["📰 Hacker News (Top 15)"]
         S3["💻 Dev.to & freeCodeCamp RSS"]
-        S4["🚀 Product Hunt & Reddit /r/webdev"]
+        S4["🚀 Show HN, Real Python, Stack Overflow & GitHub blogs"]
     end
 
     %% Subgraph 2: Multi-Agent Intelligence Core
