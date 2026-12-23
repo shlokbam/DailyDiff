@@ -121,6 +121,9 @@ class Newsroom:
         self.briefs: List[dict] = []
         if not self.stories:
             self._add(candidates)
+        elif len(self.having("accepted", "approved")) < min_briefs:
+            for story in self.having("skipped"):  # a new run has new calls
+                story["status"] = "new"
 
     # The notebook
 
@@ -254,9 +257,13 @@ class Newsroom:
         approved, accepted = self.having("approved"), self.having("accepted")
         if len(approved) >= self.min_briefs:
             return "done"
-        if len(approved) + len(accepted) >= self.min_briefs and self.desk.left >= WRITE_AND_REVIEW:
+        if len(approved) + len(accepted) >= self.min_briefs:
+            if self.desk.left < WRITE_AND_REVIEW:
+                raise OutOfCalls("There are enough good stories, but no AI calls left to write them")
             self._pick(accepted, approved)
             return "write"
+        if self.having("skipped"):
+            raise OutOfCalls("No AI calls left to check the remaining stories")
         if self.reserve and not self.notebook["second_batch"] and self.desk.left > KEEP_FOR_WRITING:
             self.notebook["second_batch"] = True
             seen = {s["url"] for s in self.stories}
@@ -471,7 +478,7 @@ class Newsroom:
         return node
 
     def run(self) -> List[dict]:
-        """The finished stories; [] when there are too few good ones. Raises TeamError when today's pipeline should take over."""
+        """The finished stories; [] when there are too few good ones. Raises OutOfCalls or NoModel when the next run should continue."""
         graph = StateGraph(TeamState)
         for name in ("check", "boss", "write", "review"):
             graph.add_node(name, self._node(getattr(self, name)))

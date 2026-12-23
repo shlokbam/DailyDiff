@@ -21,7 +21,7 @@ MAX_CALLS = 13  # per run, after the Skeptic's one
 TOKENS_PER_MINUTE = 7000  # the limit is 8,000 per model; our estimates are rough
 ANSWER_TOKENS = 1200
 WINDOW = 62
-MAX_SECONDS = 600  # the GitHub job stops at 20 minutes, and today's pipeline may still need its turn
+MAX_SECONDS = 600  # the GitHub job stops at 20 minutes, and the old pipeline may still need its turn after a crash
 MAX_WAIT = 60
 MAX_TOTAL_WAIT = 120  # for one question to one model; its limit can move while we wait
 REST_SECONDS = 180  # how long to leave a model alone after an outage
@@ -35,7 +35,7 @@ PREFERRED = {"reviewer": SECOND_MODEL, "boss": SECOND_MODEL}
 
 
 class TeamError(Exception):
-    """The team can't go on. Today's pipeline takes over."""
+    """The team can't go on now. The next run continues from the notebook."""
 
 
 class OutOfCalls(TeamError):

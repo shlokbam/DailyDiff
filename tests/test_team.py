@@ -498,8 +498,11 @@ def test_checking_never_uses_the_calls_kept_for_writing(pages):
 def test_skipped_stories_are_not_blamed(pages):
     desk = FakeDesk(max_calls=6, checker=[_checks(range(5), reject=range(5))])
     team = Newsroom(_cands(10), desk)
-    assert team.run() == []
+    with pytest.raises(OutOfCalls):
+        team.run()
     assert [s["status"] for s in team.stories] == ["rejected"] * 5 + ["skipped"] * 5
+    desk = FakeDesk(checker=[_checks(range(5, 10)), _reviews(range(5, 10))], writer=[_drafts(range(5, 10))])
+    assert len(Newsroom([], desk, notebook=team.notebook).run()) == 5  # the next run checks them
 
 
 def test_real_desk_keeps_calls_back():
@@ -578,6 +581,17 @@ def test_all_models_down_pauses_and_the_next_run_continues(day, before, after, r
     desk = FakeDesk(**after)
     assert len(_go(day, desk)["final_briefs"]) == 5
     assert desk.roles == roles
+
+
+def test_out_of_calls_pauses_and_the_next_run_only_writes(day):
+    desk = FakeDesk(checker=[_checks(range(5))], writer=[OutOfCalls("limit")])
+    with patch("run_agent.create_agent_graph", side_effect=AssertionError("the old pipeline must not run")):
+        assert _go(day, desk) is None
+        day.state = load_state(day.dir, "2026-12-09")
+        assert day.state["rejected_urls"] == [] and "team_failed" not in day.state
+        desk = FakeDesk(checker=[_reviews(range(5))], writer=[_drafts(range(5))])
+        assert len(_go(day, desk)["final_briefs"]) == 5
+    assert desk.roles == ["writer", "checker"]
 
 
 def test_team_is_off_by_default(day):

@@ -22,7 +22,7 @@ from app.agents.researcher import MAX_EVIDENCE_CHARS
 from app.checks import validate_briefs, build_evidence
 from app.cuts import email_extras
 from app.agents.state import AgentState
-from app.team.desk import Desk, NoModel
+from app.team.desk import Desk, NoModel, OutOfCalls
 from app.team.newsroom import Newsroom
 from app.run_state import (
     load_state, save_state, mark_done, mark_failed, first_unfinished_stage,
@@ -184,7 +184,8 @@ def team_is_next(run_state: dict) -> bool:
     return first_unfinished_stage(run_state) == "research" and bool(done.get("candidates"))
 
 def run_team(run_state: dict, state_dir: Path, min_briefs: int, git_sha: str) -> Optional[dict]:
-    """Replaces research to editor with the multi-agent team. If it can't finish, today's pipeline does."""
+    """Replaces research to editor with the multi-agent team. Out of calls or models: the next run continues.
+    A crash: the old pipeline finishes the edition (planned for removal after 6 editions without a crash)."""
     done = merged_outputs(run_state)
 
     def save(notebook: dict):
@@ -195,8 +196,8 @@ def run_team(run_state: dict, state_dir: Path, min_briefs: int, git_sha: str) ->
     problem = None
     try:
         briefs = team.run()
-    except NoModel as e:
-        # The pipeline uses the same models, so it would fail too. The next run continues from the notebook
+    except (NoModel, OutOfCalls) as e:
+        # Everything proven or written so far is in the notebook, so the next run continues from there
         save(team.notebook)
         mark_failed(run_state, "research", str(e))
         record_attempt(run_state, git_sha, "research", str(e))

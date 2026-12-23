@@ -59,7 +59,7 @@ after writing (rewrite, spare or drop).
 ## Limits
 
 Each Groq model allows 100 requests a day and 8,000 tokens a minute (measured 2026-12-23). At most 14 answered AI calls per run,
-paced per model, and 10 minutes for the team, so today's pipeline can still finish inside the 20-minute job.
+paced per model, and 10 minutes for the team, so the old pipeline can still finish inside the 20-minute job after a crash.
 
 ## When something fails
 
@@ -71,8 +71,8 @@ paced per model, and 10 minutes for the team, so today's pipeline can still fini
 | Page won't open | Reject the story |
 | Text was not reviewed | Treated as unproven |
 | Calls run low while checking | Stop checking and keep 5 calls for writing. Unchecked stories may come back in the next run |
-| Calls or time run out | Publish the approved stories if there are at least 3, otherwise today's pipeline finishes |
-| A bug in the team | Today's pipeline continues from the last finished step, without the rejected stories |
+| Calls or time run out | Publish the approved stories if there are at least 3, otherwise save the notebook, and the next run (11:00 or 13:00) continues |
+| A crash in the team | The old pipeline continues from the last finished step, without the rejected stories |
 | Fewer than 3 good stories | No email. The next run starts again without the rejected stories |
 | All models down | Progress is saved. The next run continues |
 
@@ -90,6 +90,12 @@ lists, the email and the gate work unchanged. The team is a LangGraph graph whos
 2. **Agents chatting freely.** More flexible, but cost and duration can't be predicted.
 3. **A Finder agent that searches for missing proof.** Built first, then removed: it ran 0 times in 3 replayed editions,
    and spare stories and the next best 10 cover the same need.
+
+## Removing the old pipeline
+
+After the merge the old pipeline stays only as a backup for crashes in the new code. Once the team has published 6
+editions in a row without needing it, delete it: the Verifier, Analyst and Editor nodes, their pauses, `AGENT_MODE`
+and their tests. The Collector, the Filter and the gate stay.
 
 ## Deciding whether to switch
 
