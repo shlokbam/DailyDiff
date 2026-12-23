@@ -1,0 +1,872 @@
+{
+  "date": "2026-12-23",
+  "stages": {
+    "scout": {
+      "status": "done",
+      "output": {
+        "raw_signals": [
+          {
+            "source": "GitHub",
+            "title": "bento",
+            "full_name": "lhz56/bento",
+            "url": "https://github.com/lhz56/bento",
+            "description": "Ask anything, get a lesson you can run. Paste any GitHub repo, get its blueprint. Free Mac app that uses the Claude, ChatGPT, Gemini or Copilot plan you already have.",
+            "stars": 388,
+            "forks": 34,
+            "language": "JavaScript"
+          },
+          {
+            "source": "GitHub",
+            "title": "enshrouded-server-ubuntu-setup",
+            "full_name": "sumitchandrayaan-code/enshrouded-server-ubuntu-setup",
+            "url": "https://github.com/sumitchandrayaan-code/enshrouded-server-ubuntu-setup",
+            "description": "Deploy an Enshrouded server on Ubuntu via SteamCMD \u2014 register it as a service.",
+            "stars": 133,
+            "forks": 0,
+            "language": "HTML"
+          },
+          {
+            "source": "GitHub",
+            "title": "secretgator",
+            "full_name": "Wyh-4/secretgator",
+            "url": "https://github.com/Wyh-4/secretgator",
+            "description": "Feed the gator, not the cloud. Local-first redaction for logs and configs before they reach an LLM (offline regex + soft privacy, stable placeholders, BYOK streaming analysis).",
+            "stars": 92,
+            "forks": 2,
+            "language": "Python"
+          },
+          {
+            "source": "GitHub",
+            "title": "PixelPerch",
+            "full_name": "Rover1218/PixelPerch",
+            "url": "https://github.com/Rover1218/PixelPerch",
+            "description": "A Dynamic Island and a glass dock (taskbar replacement) for Windows 11 and Windows 10, on x64 and ARM64: music, calendar, file shelf, clipboard and more. One small file, written in Rust.",
+            "stars": 2013,
+            "forks": 185,
+            "language": "Rust"
+          },
+          {
+            "source": "GitHub",
+            "title": "desktop",
+            "full_name": "nimbra-mail/desktop",
+            "url": "https://github.com/nimbra-mail/desktop",
+            "description": "Blazing fast mail. No bloat. A native email client written in Rust.",
+            "stars": 1389,
+            "forks": 90,
+            "language": "Rust"
+          },
+          {
+            "source": "GitHub",
+            "title": "PearUI",
+            "full_name": "guruswarupa/PearUI",
+            "url": "https://github.com/guruswarupa/PearUI",
+            "description": "The best of Mac, Linux and Windows, on your Windows PC.",
+            "stars": 404,
+            "forks": 22,
+            "language": "C#"
+          },
+          {
+            "source": "GitHub",
+            "title": "PastePlus",
+            "full_name": "k7airos/PastePlus",
+            "url": "https://github.com/k7airos/PastePlus",
+            "description": "Native clipboard history, screenshot & scrolling capture, auto-zoom screen recording, pin-to-screen, collage & local Todo/QR workbench for macOS (Swift 6) and Windows (C# / WinUI 3 AOT)",
+            "stars": 250,
+            "forks": 22,
+            "language": "Swift"
+          },
+          {
+            "source": "GitHub",
+            "title": "Trace",
+            "full_name": "lxyeternal/Trace",
+            "url": "https://github.com/lxyeternal/Trace",
+            "description": "Free, open-source alternative to Timing for macOS. Automatically records the apps, windows, files and web pages you use, and keeps everything on your Mac. Native SwiftUI, English and \u7b80\u4f53\u4e2d\u6587.",
+            "stars": 193,
+            "forks": 11,
+            "language": "Swift"
+          },
+          {
+            "source": "GitHub",
+            "title": "ECC",
+            "full_name": "affaan-m/ECC",
+            "url": "https://github.com/affaan-m/ECC",
+            "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+            "stars": 326954,
+            "forks": 47714,
+            "language": "JavaScript"
+          },
+          {
+            "source": "GitHub",
+            "title": "archify",
+            "full_name": "tt-a1i/archify",
+            "url": "https://github.com/tt-a1i/archify",
+            "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+            "stars": 113447,
+            "forks": 7816,
+            "language": "JavaScript"
+          },
+          {
+            "source": "GitHub",
+            "title": "OpenHands",
+            "full_name": "OpenHands/OpenHands",
+            "url": "https://github.com/OpenHands/OpenHands",
+            "description": "\ud83d\ude4c OpenHands: AI-Driven Development",
+            "stars": 96151,
+            "forks": 12941,
+            "language": "TypeScript"
+          },
+          {
+            "source": "GitHub",
+            "title": "puppeteer",
+            "full_name": "puppeteer/puppeteer",
+            "url": "https://github.com/puppeteer/puppeteer",
+            "description": "JavaScript API for Chrome and Firefox",
+            "stars": 95986,
+            "forks": 9589,
+            "language": "TypeScript"
+          },
+          {
+            "source": "GitHub",
+            "title": "agentic-awesome-skills",
+            "full_name": "sickn33/agentic-awesome-skills",
+            "url": "https://github.com/sickn33/agentic-awesome-skills",
+            "description": "3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+            "stars": 54258,
+            "forks": 7777,
+            "language": "Python"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Starship Caught",
+            "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+            "description": "Starship Caught"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+            "url": "https://mistral.ai/news/mistral-discovery/",
+            "description": "Mistral Discovery: Frontier AI in the hands of scientists"
+          },
+          {
+            "source": "Hacker News",
+            "title": "OpenRouter Introduces \"Verified ZDR\"",
+            "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
+            "description": "OpenRouter Introduces \"Verified ZDR\""
+          },
+          {
+            "source": "Hacker News",
+            "title": "Clint Eastwood Dead at 96",
+            "url": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
+            "description": "Clint Eastwood Dead at 96"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+            "url": "https://mistral.ai/pricing/",
+            "description": "Mistral launching new Max-Tier: $1.8k in Vibe usage"
+          },
+          {
+            "source": "Hacker News",
+            "title": "New York governor vetoes threat to the open web",
+            "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
+            "description": "New York governor vetoes threat to the open web"
+          },
+          {
+            "source": "Hacker News",
+            "title": "A woman who mapped the moon",
+            "url": "https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/",
+            "description": "A woman who mapped the moon"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Google got Gemini back to the frontier",
+            "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+            "description": "Google got Gemini back to the frontier"
+          },
+          {
+            "source": "Hacker News",
+            "title": "The Blood programming language",
+            "url": "https://github.com/anomalyco/blood",
+            "description": "The Blood programming language"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Tiny Hat Linux \u2013 the new distro for old computers",
+            "url": "https://github.com/xyproto/tinyhat",
+            "description": "Tiny Hat Linux \u2013 the new distro for old computers"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Linux on Apple Silicon M1-M6",
+            "url": "https://aurorasilicon.org/",
+            "description": "Linux on Apple Silicon M1-M6"
+          },
+          {
+            "source": "Hacker News",
+            "title": "VioletOS: Smartphone operating system built on the seL4 microkernel",
+            "url": "https://tellviolet.com/",
+            "description": "VioletOS: Smartphone operating system built on the seL4 microkernel"
+          },
+          {
+            "source": "Dev.to",
+            "title": "Solving the 2D Tileset Normal-Map Seam Bug: 47-Tile Blob Autotiles + Godot 4 .tres in One HTML File",
+            "url": "https://dev.to/fastshiplab/solving-the-2d-tileset-normal-map-seam-bug-47-tile-blob-autotiles-godot-4-tres-in-one-html-file-5aal",
+            "description": "If you have ever dropped a 2D TileMapLayer into Godot 4 and added a PointLight2D with an auto-generated normal map, you have probably seen the seam bevel bug:\n\nWhen you feed a finished 47-tile Blob autotile spritesheet into a generic image-to-normal converter (or run a naive 3\u00d73 Sobel filter over ea"
+          },
+          {
+            "source": "Dev.to",
+            "title": "How Claude Code's git worktrees multiply your node_modules \u2014 and how to find the stale ones",
+            "url": "https://dev.to/aiventureslab/how-claude-codes-git-worktrees-multiply-your-nodemodules-and-how-to-find-the-stale-ones-g6n",
+            "description": "If you use Claude Code for parallel development tasks, you have probably noticed your Mac's storage filling up faster than usual. Here is what is happening and how to clean it up safely.\n\n\n  \n  \n  Why worktrees create so many node_modules\n\n\nClaude Code spins up git worktrees to work on multiple task"
+          },
+          {
+            "source": "Dev.to",
+            "title": "Changing PNG & JPEG DPI in Browser JS Without Touching Pixels (pHYs, JFIF & EXIF)",
+            "url": "https://dev.to/lxhsoluto-star/changing-png-jpeg-dpi-in-browser-js-without-touching-pixels-phys-jfif-exif-3l9p",
+            "description": "TL;DR: Drawing a PNG or JPEG onto an HTML &lt;canvas&gt; to \"convert it to 300 DPI\" is doubly broken: canvas.toBlob() never writes a physical resolution header, and re-encoding a JPEG adds lossy compression artifacts. Changing declared DPI does not require decoding a single pixel. In 6.3 KB of zero-"
+          },
+          {
+            "source": "Dev.to",
+            "title": "Can a game tester change the passing grade? I tested it with OpenClaw and OpenShell",
+            "url": "https://dev.to/thenoveltyfrontier/can-a-game-tester-change-the-passing-grade-i-tested-it-with-openclaw-and-openshell-51p4",
+            "description": "This is a submission for the OpenClaw Challenge: Round 2.\n\n\n  \n  \n  What it does\n\n\nA gate opens in a game. The average frame takes 13.79 ms, comfortably inside the 16.67 ms budget for 60 fps. Would you ship it?\n\nI'd hold it. At frame 49, ten frames in a row start missing the budget. Frame 54 takes 2"
+          },
+          {
+            "source": "Dev.to",
+            "title": "My agent's slow web search was mostly a queue, and Sentry showed me",
+            "url": "https://dev.to/donrulezz/my-agents-slow-web-search-was-mostly-a-queue-and-sentry-showed-me-18p8",
+            "description": "This is a submission for the Sentry Agent Tracing Challenge\n\n\n  \n  \n  What I Built\n\n\nVolcanicCaptain is a forecasting agent. It answers real questions on Metaculus: yes/no, numeric and multiple choice. It runs on GitHub Actions every 20 minutes. For each new question it searches the web, writes a re"
+          },
+          {
+            "source": "Dev.to",
+            "title": "Self-Host Vibe-Trading: An AI Trading Research Agent You Can Actually Audit",
+            "url": "https://dev.to/ylemoncoder/self-host-vibe-trading-an-ai-trading-research-agent-you-can-actually-audit-4905",
+            "description": "Most \"AI trading\" products ask you to hand over two things at once: your market data and your judgement, inside a black box you cannot inspect. Vibe-Trading takes the opposite shape. It is an open-source personal trading research agent: you ask finance questions in plain language, and it answers wit"
+          },
+          {
+            "source": "Dev.to",
+            "title": "Your retired AI agent made its own keys. Did you find them?",
+            "url": "https://dev.to/swati_sonawane/your-retired-ai-agent-made-its-own-keys-did-you-find-them-59l2",
+            "description": "When you retire an AI agent, the usual checklist starts from what the agent was given: its service identity, the keys in the vault, the roles you assigned. A reader on my last post pointed out the gap: an agent with enough rights also creates access while it runs, and nobody wrote that down.\n\nThree "
+          },
+          {
+            "source": "Dev.to",
+            "title": "Best LangChain document loaders for PDF tables and clean Markdown",
+            "url": "https://dev.to/tidybytetools/best-langchain-document-loaders-for-pdf-tables-and-clean-markdown-332l",
+            "description": "A LangChain app turns files into Documents, then splits them into chunks for search. The loader decides what those Documents look like. If a PDF table comes out as loose lines of numbers, the chunks carry that mess, and the answers about those numbers get worse.\n\nThis guide compares four ways to loa"
+          },
+          {
+            "source": "FreeCodeCamp",
+            "title": "How to Build a Typosquatting Checker for Your Domain in Python",
+            "url": "https://www.freecodecamp.org/news/build-a-typosquatting-checker-in-python/",
+            "description": "In May 2026, the FBI published a list of 36 fake domains made to look like the official FIFA World Cup sites. Some used a different ending, like fifa.click. Others added a word, like jobs-fifa.com. If"
+          },
+          {
+            "source": "FreeCodeCamp",
+            "title": "How to Add Picture-in-Picture to a Flutter Video Call on Android and iOS",
+            "url": "https://www.freecodecamp.org/news/how-to-add-picture-in-picture-to-a-flutter-video-call-on-android-and-ios/",
+            "description": "Picture-in-picture (PiP) lets users keep watching a video call in a small floating window when they switch to another app. It's a modern feature that people have come to expect in any Android or iOS a"
+          },
+          {
+            "source": "FreeCodeCamp",
+            "title": "Socket.IO From Fundamentals to Production: Build Scalable Real-Time Systems with Node.js",
+            "url": "https://www.freecodecamp.org/news/socket-io-handbook-build-scalable-real-time-systems-with-node-js/",
+            "description": "Modern apps aren't limited to the traditional request-response model anymore. Users expect updates to appear right away, without refreshing the page or asking the server over and over again for new da"
+          },
+          {
+            "source": "FreeCodeCamp",
+            "title": "Build a Multi-Layered Security Architecture for Enterprise Web Apps Using ASP.NET Core",
+            "url": "https://www.freecodecamp.org/news/multi-layered-security-in-aspnet-core/",
+            "description": "In this article, you'll learn how to build a secure enterprise web application using ASP.NET Core with authentication, authorization, input validation, database security, and monitoring. I'll explain"
+          },
+          {
+            "source": "FreeCodeCamp",
+            "title": "How to Handle Errors and Retries in n8n Workflows",
+            "url": "https://www.freecodecamp.org/news/n8n-error-handling-and-retries/",
+            "description": "A workflow that runs successfully during testing can behave quite differently when you schedule it to run every day. An external API might stop responding, an authentication token might expire, or a s"
+          },
+          {
+            "source": "FreeCodeCamp",
+            "title": "Introducing Contributor Cohorts",
+            "url": "https://www.freecodecamp.org/news/introducing-contributor-cohorts/",
+            "description": "Contributor Cohorts are freeCodeCamp's new program for people who want to start contributing to our codebase, and eventually grow into long-term collaborators. Over 12 weeks, you'll get comfortable wi"
+          },
+          {
+            "source": "FreeCodeCamp",
+            "title": "What Happens When RSA Encryption Actually Breaks",
+            "url": "https://www.freecodecamp.org/news/what-happens-when-rsa-encryption-actually-breaks/",
+            "description": "RSA-2048 protects a large part of the internet, and its security depends on integer factorization: multiplying two large prime numbers is easy, but factoring their 617-digit product back into those pr"
+          },
+          {
+            "source": "FreeCodeCamp",
+            "title": "How Rate Limiting Works: Token Bucket, Leaky Bucket, and Sliding Window Explained",
+            "url": "https://www.freecodecamp.org/news/how-rate-limiting-works-token-bucket-leaky-bucket-and-sliding-window-explained/",
+            "description": "Let's say you've just launched a public API. Your traffic is steady and everything is working as you expect. Then one consumer of the API keeps calling it in a loop. Within a few minutes, it's sending"
+          },
+          {
+            "source": "Product Hunt",
+            "title": "Ample Computer",
+            "url": "https://www.producthunt.com/products/ample-computer",
+            "description": "The cloud your coding agent sets up for you\n          \n          \n            Discussion\n            |\n            Link"
+          },
+          {
+            "source": "Product Hunt",
+            "title": "rex-chat",
+            "url": "https://www.producthunt.com/products/rex-chat",
+            "description": "AI sessions in Rex as an iMessage-like chat for focused work\n          \n          \n            Discussion\n            |\n            Link"
+          },
+          {
+            "source": "Product Hunt",
+            "title": "Hinode",
+            "url": "https://www.producthunt.com/products/hinode",
+            "description": "Cloud GPUs that keep your setup and pause themselves\n          \n          \n            Discussion\n            |\n            Link"
+          },
+          {
+            "source": "Product Hunt",
+            "title": "tastelab",
+            "url": "https://www.producthunt.com/products/tastelab-2",
+            "description": "Pick UI sketches before your coding agent builds them\n          \n          \n            Discussion\n            |\n            Link"
+          },
+          {
+            "source": "Product Hunt",
+            "title": "MotionUIKit",
+            "url": "https://www.producthunt.com/products/motionuikit",
+            "description": "The design engineer\u2019s eye your AI agent never had\n          \n          \n            Discussion\n            |\n            Link"
+          },
+          {
+            "source": "Product Hunt",
+            "title": "Higgsfield Anime Studio",
+            "url": "https://www.producthunt.com/products/higgsfield",
+            "description": "Turn scripts and manga into original anime series\n          \n          \n            Discussion\n            |\n            Link"
+          },
+          {
+            "source": "Product Hunt",
+            "title": "Shell",
+            "url": "https://www.producthunt.com/products/shopify",
+            "description": "Bespoke software for every business\n          \n          \n            Discussion\n            |\n            Link"
+          },
+          {
+            "source": "Product Hunt",
+            "title": "Muse Network by Meta",
+            "url": "https://www.producthunt.com/products/muse-by-meta",
+            "description": "Let your AI agent make plans with your friends' agents\n          \n          \n            Discussion\n            |\n            Link"
+          },
+          {
+            "source": "Product Hunt",
+            "title": "GPT-Ada",
+            "url": "https://www.producthunt.com/products/openai",
+            "description": "OpenAI's new frontier model for chips, code and robots\n          \n          \n            Discussion\n            |\n            Link"
+          },
+          {
+            "source": "Product Hunt",
+            "title": "Flytrap",
+            "url": "https://www.producthunt.com/products/flytrap-2",
+            "description": "The open-source firewall for AI hacking agents\n          \n          \n            Discussion\n            |\n            Link"
+          },
+          {
+            "source": "GitHub Release",
+            "title": "vercel/next.js Release: v16.6.0-canary.31",
+            "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.31",
+            "description": "New release for vercel/next.js. Tag: v16.6.0-canary.31. Details: ### Core Changes\n\n- Clarify prerender debug hints for intercepted routes: #103751\n- perf(server): optimize dynamic route matching, path decoding, and query param normalization: #103709\n- Trace dev compilation in both bundlers and flush traces while running: #103455\n- Record OpenTelemetry SDK spans i..."
+          },
+          {
+            "source": "GitHub Release",
+            "title": "fastapi/fastapi Release: 0.168.4",
+            "url": "https://github.com/fastapi/fastapi/releases/tag/0.168.4",
+            "description": "New release for fastapi/fastapi. Tag: 0.168.4. Details: > FastAPI includes an official skill that helps coding agents use new features and recommended patterns for your installed version. Install it with `uvx library-skills` in your project. See [Develop with AI](https://fastapi.tiangolo.com/ai-development/).\n\n### Fixes\n\n* \ud83d\udc1b Exclude route caches from `re..."
+          }
+        ]
+      }
+    },
+    "skeptic": {
+      "status": "done",
+      "output": {
+        "candidates": [
+          {
+            "source": "GitHub",
+            "title": "secretgator",
+            "full_name": "Wyh-4/secretgator",
+            "url": "https://github.com/Wyh-4/secretgator",
+            "description": "Feed the gator, not the cloud. Local-first redaction for logs and configs before they reach an LLM (offline regex + soft privacy, stable placeholders, BYOK streaming analysis).",
+            "stars": 92,
+            "forks": 2,
+            "language": "Python"
+          },
+          {
+            "source": "GitHub",
+            "title": "PearUI",
+            "full_name": "guruswarupa/PearUI",
+            "url": "https://github.com/guruswarupa/PearUI",
+            "description": "The best of Mac, Linux and Windows, on your Windows PC.",
+            "stars": 404,
+            "forks": 22,
+            "language": "C#"
+          },
+          {
+            "source": "GitHub",
+            "title": "PastePlus",
+            "full_name": "k7airos/PastePlus",
+            "url": "https://github.com/k7airos/PastePlus",
+            "description": "Native clipboard history, screenshot & scrolling capture, auto-zoom screen recording, pin-to-screen, collage & local Todo/QR workbench for macOS (Swift 6) and Windows (C# / WinUI 3 AOT)",
+            "stars": 250,
+            "forks": 22,
+            "language": "Swift"
+          },
+          {
+            "source": "GitHub",
+            "title": "Trace",
+            "full_name": "lxyeternal/Trace",
+            "url": "https://github.com/lxyeternal/Trace",
+            "description": "Free, open-source alternative to Timing for macOS. Automatically records the apps, windows, files and web pages you use, and keeps everything on your Mac. Native SwiftUI, English and \u7b80\u4f53\u4e2d\u6587.",
+            "stars": 193,
+            "forks": 11,
+            "language": "Swift"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+            "url": "https://mistral.ai/news/mistral-discovery/",
+            "description": "Mistral Discovery: Frontier AI in the hands of scientists"
+          },
+          {
+            "source": "Hacker News",
+            "title": "OpenRouter Introduces \"Verified ZDR\"",
+            "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
+            "description": "OpenRouter Introduces \"Verified ZDR\""
+          },
+          {
+            "source": "Hacker News",
+            "title": "The Blood programming language",
+            "url": "https://github.com/anomalyco/blood",
+            "description": "The Blood programming language"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Tiny Hat Linux \u2013 the new distro for old computers",
+            "url": "https://github.com/xyproto/tinyhat",
+            "description": "Tiny Hat Linux \u2013 the new distro for old computers"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Linux on Apple Silicon M1-M6",
+            "url": "https://aurorasilicon.org/",
+            "description": "Linux on Apple Silicon M1-M6"
+          },
+          {
+            "source": "Hacker News",
+            "title": "VioletOS: Smartphone operating system built on the seL4 microkernel",
+            "url": "https://tellviolet.com/",
+            "description": "VioletOS: Smartphone operating system built on the seL4 microkernel"
+          }
+        ]
+      }
+    },
+    "research": {
+      "status": "done",
+      "output": {
+        "researched_candidates": [
+          {
+            "source": "GitHub",
+            "title": "secretgator",
+            "full_name": "Wyh-4/secretgator",
+            "url": "https://github.com/Wyh-4/secretgator",
+            "description": "Feed the gator, not the cloud. Local-first redaction for logs and configs before they reach an LLM (offline regex + soft privacy, stable placeholders, BYOK streaming analysis).",
+            "stars": 92,
+            "forks": 2,
+            "language": "Python",
+            "detailed_content": "# SecretGator\n\n[![GitHub stars](https://img.shields.io/github/stars/Wyh-4/secretgator?style=social)](https://github.com/Wyh-4/secretgator/stargazers)\n[![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)\n[![Platform](https://img.shields.io/badge/platform-Windows%2010%2F11-0078D6)](https://github.com/Wyh-4/secretgator/releases)\n[![Release](https://img.shields.io/github/v/release/Wyh-4/secretgator)](https://github.com/Wyh-4/secretgator/releases)\n[![CI](https://github.com/Wyh-4/secretgator/actions/workflows/ci.yml/badge.svg)](https://github.com/Wyh-4/secretgator/actions/workflows/ci.yml)\n\n> **Feed the gator, not the cloud.**\n> Redact secrets locally, *then* send the safe text to your LLM.\n\n[English](./README.md) \u00b7 [\u7b80\u4f53\u4e2d\u6587](./README.zh.md)\n\n### \u2b07 [Download for Windows](https://github.com/Wyh-4/secretgator/releases/latest) \u00b7 [Portable build](https://github.com/Wyh-4/secretgator/releases/latest) \u00b7 [\u4e2d\u6587\u8bf4\u660e](README.zh.md)\n\n![SecretGator in action: paste a log, secrets become typed placeholders](docs/screenshots/demo.gif)\n\nSecretGator is a local-first desktop app for one very common, very risky moment: you want to paste an\nerror log into a cloud LLM, but the log contains an API key, an internal IP, a database password or a\ncustomer's phone number.\n\nIt replaces those values with typed placeholders (`<API_KEY_1>`, `<IP_ADDRESS_1>`, \u2026) **on your machine,\nwith no network access**, shows you exactly what changed, and only then \u2014 if you explicitly click\nanalyze \u2014 sends the sanitized text to the model **you** configured with **your own** API key.\n\n- \ud83d\udd0c **Offline by design** \u2014 redaction runs 100% locally; unplug the network and it still works.\n- \ud83d\udcf7 **Paste a screenshot** \u2014 a built-in OCR engine (PP-OCRv4, bundled models, no download) turns an image\n  into an editable ",
+            "content_source": "readme"
+          },
+          {
+            "source": "GitHub",
+            "title": "PearUI",
+            "full_name": "guruswarupa/PearUI",
+            "url": "https://github.com/guruswarupa/PearUI",
+            "description": "The best of Mac, Linux and Windows, on your Windows PC.",
+            "stars": 404,
+            "forks": 22,
+            "language": "C#",
+            "detailed_content": "<div align=\"center\">\n\n<img src=\"docs/icon.png\" alt=\"PearUI icon\" width=\"120\" height=\"120\">\n\n# PearUI\n\n### The best of Mac, Linux and Windows.\n### On your Windows PC, and now as a desktop of its own on Linux.\n\nThe Mac's menu bar, Dock, instant search, All Apps, Control Center and Stage Manager. Linux's keyboard shortcuts, desktops and shell. On Windows it runs on top of the system you already have; on Linux it is the whole desktop. Free, open source, and fully reversible on Windows.\n\n[![Latest release](https://img.shields.io/github/v/release/guruswarupa/PearUI?style=flat-square&color=4c8a3c)](https://github.com/guruswarupa/PearUI/releases/latest)\n[![Downloads](https://img.shields.io/github/downloads/guruswarupa/PearUI/total?style=flat-square&color=4c8a3c)](https://github.com/guruswarupa/PearUI/releases)\n[![Stars](https://img.shields.io/github/stars/guruswarupa/PearUI?style=flat-square&color=4c8a3c)](https://github.com/guruswarupa/PearUI/stargazers)\n[![License: MIT](https://img.shields.io/badge/license-MIT-4c8a3c?style=flat-square)](LICENSE)\n![Windows 10 and 11](https://img.shields.io/badge/Windows-10%20%7C%2011-4c8a3c?style=flat-square)\n![Linux: Debian, Fedora, Arch](https://img.shields.io/badge/Linux-Debian%20%7C%20Fedora%20%7C%20Arch-4c8a3c?style=flat-square)\n\n[**\u2b07 Download for Windows**](https://github.com/guruswarupa/PearUI/releases/latest) &nbsp;\u00b7&nbsp; [**Install on Linux**](#linux) &nbsp;\u00b7&nbsp; [Features](#what-you-get-on-windows) &nbsp;\u00b7&nbsp; [FAQ](#faq) &nbsp;\u00b7&nbsp; [Contribute](CONTRIBUTING.md)\n\n<a href=\"https://apps.microsoft.com/detail/9p3cn5t69jnr?hl=en-US&gl=IN\">\n  <img src=\"https://get.microsoft.com/images/en-us%20dark.svg\"\n       width=\"200\"\n       alt=\"Get it from Microsoft Store\">\n</a>\n\n### Install via WinGet\n\n```powershell\nwinget install PearUI\n```\n",
+            "content_source": "readme"
+          },
+          {
+            "source": "GitHub",
+            "title": "PastePlus",
+            "full_name": "k7airos/PastePlus",
+            "url": "https://github.com/k7airos/PastePlus",
+            "description": "Native clipboard history, screenshot & scrolling capture, auto-zoom screen recording, pin-to-screen, collage & local Todo/QR workbench for macOS (Swift 6) and Windows (C# / WinUI 3 AOT)",
+            "stars": 250,
+            "forks": 22,
+            "language": "Swift",
+            "detailed_content": "<div align=\"center\">\n  <img src=\"Resources/AppIconSource.png\" alt=\"PastePlus Icon\" width=\"96\" height=\"96\" />\n  <h1>PastePlus</h1>\n  <p>\n    <strong>Native clipboard history, screenshot &amp; scrolling capture, auto-zoom screen recording, pin-to-screen, collage, and local Todo/QR workbench.</strong><br />\n    Built in native <strong>Swift 6</strong> (macOS) and native <strong>C# / WinUI 3 Native AOT</strong> (Windows). Zero Electron. 100% local.\n  </p>\n  <p>\n    <strong>English</strong> | <a href=\"README.zh-CN.md\">\u7b80\u4f53\u4e2d\u6587</a>\n  </p>\n  <p>\n    <a href=\"https://github.com/k7airos/PastePlus/releases\"><img src=\"https://img.shields.io/badge/macOS-14%2B%20Apple%20Silicon-111827?logo=apple&logoColor=white\" alt=\"macOS 14+ Apple Silicon\" /></a>\n    <a href=\"https://github.com/k7airos/PastePlus/releases\"><img src=\"https://img.shields.io/badge/Windows-10%2F11%20x64-0078D4?logo=windows&logoColor=white\" alt=\"Windows 10/11 x64\" /></a>\n    <a href=\"LICENSE\"><img src=\"https://img.shields.io/badge/License-GPLv3%20%2B%20Commercial-blue\" alt=\"GPLv3 + Commercial License\" /></a>\n    <a href=\"https://pasteplus.akang.store/en\"><img src=\"https://img.shields.io/badge/Live%20Demo-pasteplus.akang.store-750EE4\" alt=\"Interactive Website\" /></a>\n  </p>\n</div>\n\n---\n\n<p align=\"center\">\n  <img src=\"docs/assets/preview-clothesline-hero.png\" alt=\"PastePlus Liquid Glass Clothesline with Custom Panel Backdrop\" width=\"100%\" /><br />\n  <sub><strong>Liquid Glass + Clothesline Mode</strong> \u00b7 Transparent drag-and-drop cards with custom panel backdrop slices</sub>\n</p>\n\n> **Interactive Preview:** Try the UI directly in your browser at **[pasteplus.akang.store/en](https://pasteplus.akang.store/en)**.\n\n<table>\n  <tr>\n    <td align=\"center\" width=\"50%\">\n      <img src=\"docs/assets/preview-history.png\" alt=\"Cards Bar &",
+            "content_source": "readme"
+          },
+          {
+            "source": "GitHub",
+            "title": "Trace",
+            "full_name": "lxyeternal/Trace",
+            "url": "https://github.com/lxyeternal/Trace",
+            "description": "Free, open-source alternative to Timing for macOS. Automatically records the apps, windows, files and web pages you use, and keeps everything on your Mac. Native SwiftUI, English and \u7b80\u4f53\u4e2d\u6587.",
+            "stars": 193,
+            "forks": 11,
+            "language": "Swift",
+            "detailed_content": "<p align=\"center\">\n  <img src=\"docs/icon.png\" width=\"128\" height=\"128\" alt=\"Trace icon\">\n</p>\n\n<h1 align=\"center\">Trace</h1>\n\n<p align=\"center\">\n  A free, open-source alternative to Timing: an activity tracker for macOS that keeps everything on your Mac.\n</p>\n\n<p align=\"center\">\n  <b>English</b> \u00b7 <a href=\"README.zh-CN.md\">\u7b80\u4f53\u4e2d\u6587</a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://github.com/lxyeternal/Trace/releases/latest\"><img src=\"https://img.shields.io/github/v/release/lxyeternal/Trace?label=release\" alt=\"Latest release\"></a>\n  <img src=\"https://img.shields.io/badge/macOS-14%2B-blue\" alt=\"macOS 14+\">\n  <a href=\"LICENSE\"><img src=\"https://img.shields.io/github/license/lxyeternal/Trace?label=license\" alt=\"GPL-3.0\"></a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://github.com/lxyeternal/Trace/releases/latest\">Download</a> \u00b7\n  <a href=\"#features\">Features</a> \u00b7\n  <a href=\"#privacy\">Privacy</a> \u00b7\n  <a href=\"#install\">Install</a> \u00b7\n  <a href=\"#command-line\">Command line</a> \u00b7\n  <a href=\"#build-from-source\">Build from source</a>\n</p>\n\n![A tour of Trace: the day, the timeline, web visits, lanes and records, calendar, focus and reports](docs/tour.gif)\n\nTrace sits in the menu bar and records which app, window, file and web page is in front of you, and for how long. There are no timers to start and nothing to fill in. Afterwards you can ask it:\n\n| Question | Where to look |\n|---|---|\n| Where did my day go? | **My Day**: the total, the hours and a ribbon in the colours of your tags |\n| What was I doing at 14:32, and what else was running? | **Timeline**: 24 hours, everything side by side |\n| When did I read that page, and for how long? | **Timeline \u203a List \u203a Web pages**, or search all days |\n| When did I study today? | **My Day**: click the tag under the ribbon |\n| Did I do what I had ",
+            "content_source": "readme"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+            "url": "https://mistral.ai/news/mistral-discovery/",
+            "description": "Mistral Discovery: Frontier AI in the hands of scientists",
+            "detailed_content": "Mistral Discovery: Open Science Research Team | Mistral Skip to content\nResearch Sovereign AI\nCloud\nCustomers\nCompany\nGet in touch\nTry Vibe\nSovereign AI\nWhy Sovereign AI\nProducts\nMethod\nSovereign AI in practice\nCloud\nInference\nCompute\nCustomers\nEnergy & utilities\nManufacturing\nFinancial services\nPublic sector\nCybersecurity\nAll customers\nCompany\nBlog\nDocs\nAbout us\nCareers\nResearch Sovereign AI Cloud Customers Company\nWhy Sovereign AI\nProducts\nMethod\nSovereign AI in practice\nInference\nCompute\nEnergy & utilities\nManufacturing\nFinancial services\nPublic sector\nCybersecurity\nAll customers\nBlog\nDocs\nAbout us\nCareers\nGet in touch Start building\nStudio\nVibe\nPricing\nSearch Mistral website\nVibe\nMistral Cloud\nResearch\nSovereign AI\nMistral Discovery: Frontier AI in the hands of scientists All 0 Pages 0 Models 0 Customers 0 News 0 Loading... Unable to load search results. Try again No results Try adjusting your search or filters to find what you are looking for. Q1\nQ2\nQ3\nQ4\nMistral Discovery: Frontier AI in the hands of scientists\nBack to Blog\n8\u00a0min read December 22, 2026 By Mistral Share this post\nCopy url to clipboard Copied\nThinking Summary Mistral AI has launched Mistral Discovery, a new research team focused on advancing scientific discovery through open, sovereign, and frontier AI models. The team combines domain scientists, AI researchers, and engineers to tackle fundamental challenges, emphasizing reproducibility, open tools, and collaborative breakthroughs with global partners like CNRS, INRIA, and CERN. By integrating AI into scientific workflows\u2014from quantum physics simulations to interactive research tools\u2014Mistral Discovery aims to push the boundaries of what\u2019s computationally possible while empowering the next generation of scientists. Recent months have brought extraord",
+            "content_source": "web_page"
+          },
+          {
+            "source": "Hacker News",
+            "title": "OpenRouter Introduces \"Verified ZDR\"",
+            "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
+            "description": "OpenRouter Introduces \"Verified ZDR\"",
+            "detailed_content": "Introducing Verified ZDR on OpenRouter Models Benchmarks Chat Rankings Apps Ori Pricing Docs Models Benchmarks Chat Rankings Apps Ori Pricing Docs Light mode Blog / Announcements / Introducing Verified ZDR On this page Why we are doing this Who qualifies The Verified ZDR audit program What you will see on OpenRouter For providers: how to qualify by audit Introducing Verified ZDR Abhinav Pola \u00b7 12/21/2026 Why we are doing this Why we are doing this Who qualifies The Verified ZDR audit program What you will see on OpenRouter For providers: how to qualify by audit Starting today, OpenRouter is launching\nVerified ZDR , a new tier of Zero Data Retention for providers that meet a higher bar than our standard ZDR requirements. Turn it on, and your requests only go to those providers, across 127 models on day one.\nZDR providers on OpenRouter give us contractual commitments not to keep your data. Agreements matter, but they only tell you what a provider promised, not what systems do. Verified ZDR adds requirements on top of the ZDR agreement, and every endpoint shows exactly which ones it meets.\nWhy we are doing this\nWhen you send a prompt through OpenRouter, it passes through a provider\u2019s load balancers, gateways, proxies, inference engines, and monitoring stack before a response comes back. Any one of those can keep a copy: an access log left on, a debug mode, a crash dump, a cache that never expires, a mirroring feature. A provider can attest to ZDR in good faith and still retain data by accident.\nWe want to raise the ZDR bar for everyone, and give every customer a simple way to ask more of the providers that handle their data: not just \u201cdo you promise ZDR?\u201d but \u201cwhat stands behind it?\u201d\nWho qualifies\nIndependently audited providers.\nAny provider that wants to join Verified ZD",
+            "content_source": "web_page"
+          },
+          {
+            "source": "Hacker News",
+            "title": "The Blood programming language",
+            "url": "https://github.com/anomalyco/blood",
+            "description": "The Blood programming language",
+            "detailed_content": "Skip to content\nNavigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers \u2014 talks, workshops, and what\u2019s next for GitHub. Pricing Search / Sign in Sign up Appearance settings\nYou signed in with another tab or window.\nReload\nto refresh your session.\nYou signed out in another tab or window.\nReload\nto refresh your session.\nYou switched accounts on another tab or window.\nReload\nto refresh your session.\nDismiss alert\nanomalyco blood Repository navigation Code Iss",
+            "content_source": "web_page"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Tiny Hat Linux \u2013 the new distro for old computers",
+            "url": "https://github.com/xyproto/tinyhat",
+            "description": "Tiny Hat Linux \u2013 the new distro for old computers",
+            "detailed_content": "Skip to content\nNavigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers \u2014 talks, workshops, and what\u2019s next for GitHub. Pricing Search / Sign in Sign up Appearance settings\nYou signed in with another tab or window.\nReload\nto refresh your session.\nYou signed out in another tab or window.\nReload\nto refresh your session.\nYou switched accounts on another tab or window.\nReload\nto refresh your session.\nDismiss alert\nxyproto tinyhat Repository navigation Code Iss",
+            "content_source": "web_page"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Linux on Apple Silicon M1-M6",
+            "url": "https://aurorasilicon.org/",
+            "description": "Linux on Apple Silicon M1-M6",
+            "detailed_content": "Aurora Silicon | Linux and Windows on Apple Silicon Skip to content Aurora Silicon Blog Support Docs Linux and Windows\non Apple Silicon. An open source platform for your Mac.\nDownload Linux Device support\nSee statistics\nAbout Aurora Silicon brings Linux to Apple Silicon Macs. We build installers for several Linux distributions and adapt the kernel and drivers so you can use your Mac\u2019s display, speakers, and Wi-Fi. We\u2019re also developing the drivers Windows needs to run directly on Apple Silicon. From the blog December 22, 2026 The Aurora Beta is here Linux for Apple silicon Macs, from M1 to M6 and the MacBook Neo, with the distribution you like. Latest device MacBook Neo A18 Pro \u00b7 Installer tested \u00b7 31 working \u00b7 3 partial All features\nDisplay \u2713 GPU \u2713 Vulkan 1.4 \u2713 Touch ID \u2713 Audio \u2713 Camera \u2713 Wi-Fi \u2713 Bluetooth \u2713 Omarchy Mac Omarchy is our flagship distribution as we worked together to bring you the best Linux experience on Apple Silicon Macs.\nDownload Aurora Linux Feel right at home with the distro of your choice. While Omarchy is our flagship distribution, the installer also sets up Fedora, Arch Linux ARM, Debian and NixOS, each with KDE Plasma, GNOME or a minimal shell, and an Ubuntu-based edition with GNOME or a minimal shell.\nDownload Coming soon Windows on Apple Silicon We\u2019re developing the drivers that will let you boot Windows directly on your Mac. Community Follow the project. Join the conversation. GitHub X Discord Aurora Silicon \u00a9 2026 The Aurora Silicon Authors. All rights reserved. Built on\nAsahi Linux . Apple, Mac and MacBook are trademarks of Apple Inc. Linux\u00ae is the registered trademark of Linus Torvalds. Aurora Silicon is not affiliated with Apple. Blog Support Docs Statistics Privacy Attribution Policies & guidelines",
+            "content_source": "web_page"
+          },
+          {
+            "source": "Hacker News",
+            "title": "VioletOS: Smartphone operating system built on the seL4 microkernel",
+            "url": "https://tellviolet.com/",
+            "description": "VioletOS: Smartphone operating system built on the seL4 microkernel",
+            "detailed_content": "Violet Phone - $99",
+            "content_source": "web_page"
+          }
+        ]
+      }
+    },
+    "verify": {
+      "status": "done",
+      "output": {
+        "vetted_candidates": [
+          {
+            "source": "GitHub",
+            "title": "secretgator",
+            "full_name": "Wyh-4/secretgator",
+            "url": "https://github.com/Wyh-4/secretgator",
+            "description": "Feed the gator, not the cloud. Local-first redaction for logs and configs before they reach an LLM (offline regex + soft privacy, stable placeholders, BYOK streaming analysis).",
+            "stars": 92,
+            "forks": 2,
+            "language": "Python",
+            "detailed_content": "# SecretGator\n\n[![GitHub stars](https://img.shields.io/github/stars/Wyh-4/secretgator?style=social)](https://github.com/Wyh-4/secretgator/stargazers)\n[![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)\n[![Platform](https://img.shields.io/badge/platform-Windows%2010%2F11-0078D6)](https://github.com/Wyh-4/secretgator/releases)\n[![Release](https://img.shields.io/github/v/release/Wyh-4/secretgator)](https://github.com/Wyh-4/secretgator/releases)\n[![CI](https://github.com/Wyh-4/secretgator/actions/workflows/ci.yml/badge.svg)](https://github.com/Wyh-4/secretgator/actions/workflows/ci.yml)\n\n> **Feed the gator, not the cloud.**\n> Redact secrets locally, *then* send the safe text to your LLM.\n\n[English](./README.md) \u00b7 [\u7b80\u4f53\u4e2d\u6587](./README.zh.md)\n\n### \u2b07 [Download for Windows](https://github.com/Wyh-4/secretgator/releases/latest) \u00b7 [Portable build](https://github.com/Wyh-4/secretgator/releases/latest) \u00b7 [\u4e2d\u6587\u8bf4\u660e](README.zh.md)\n\n![SecretGator in action: paste a log, secrets become typed placeholders](docs/screenshots/demo.gif)\n\nSecretGator is a local-first desktop app for one very common, very risky moment: you want to paste an\nerror log into a cloud LLM, but the log contains an API key, an internal IP, a database password or a\ncustomer's phone number.\n\nIt replaces those values with typed placeholders (`<API_KEY_1>`, `<IP_ADDRESS_1>`, \u2026) **on your machine,\nwith no network access**, shows you exactly what changed, and only then \u2014 if you explicitly click\nanalyze \u2014 sends the sanitized text to the model **you** configured with **your own** API key.\n\n- \ud83d\udd0c **Offline by design** \u2014 redaction runs 100% locally; unplug the network and it still works.\n- \ud83d\udcf7 **Paste a screenshot** \u2014 a built-in OCR engine (PP-OCRv4, bundled models, no download) turns an image\n  into an editable ",
+            "content_source": "readme",
+            "verifier_status": "VALID",
+            "verifier_reason": "Claims match documentation regarding local redaction and offline design."
+          },
+          {
+            "source": "GitHub",
+            "title": "PearUI",
+            "full_name": "guruswarupa/PearUI",
+            "url": "https://github.com/guruswarupa/PearUI",
+            "description": "The best of Mac, Linux and Windows, on your Windows PC.",
+            "stars": 404,
+            "forks": 22,
+            "language": "C#",
+            "detailed_content": "<div align=\"center\">\n\n<img src=\"docs/icon.png\" alt=\"PearUI icon\" width=\"120\" height=\"120\">\n\n# PearUI\n\n### The best of Mac, Linux and Windows.\n### On your Windows PC, and now as a desktop of its own on Linux.\n\nThe Mac's menu bar, Dock, instant search, All Apps, Control Center and Stage Manager. Linux's keyboard shortcuts, desktops and shell. On Windows it runs on top of the system you already have; on Linux it is the whole desktop. Free, open source, and fully reversible on Windows.\n\n[![Latest release](https://img.shields.io/github/v/release/guruswarupa/PearUI?style=flat-square&color=4c8a3c)](https://github.com/guruswarupa/PearUI/releases/latest)\n[![Downloads](https://img.shields.io/github/downloads/guruswarupa/PearUI/total?style=flat-square&color=4c8a3c)](https://github.com/guruswarupa/PearUI/releases)\n[![Stars](https://img.shields.io/github/stars/guruswarupa/PearUI?style=flat-square&color=4c8a3c)](https://github.com/guruswarupa/PearUI/stargazers)\n[![License: MIT](https://img.shields.io/badge/license-MIT-4c8a3c?style=flat-square)](LICENSE)\n![Windows 10 and 11](https://img.shields.io/badge/Windows-10%20%7C%2011-4c8a3c?style=flat-square)\n![Linux: Debian, Fedora, Arch](https://img.shields.io/badge/Linux-Debian%20%7C%20Fedora%20%7C%20Arch-4c8a3c?style=flat-square)\n\n[**\u2b07 Download for Windows**](https://github.com/guruswarupa/PearUI/releases/latest) &nbsp;\u00b7&nbsp; [**Install on Linux**](#linux) &nbsp;\u00b7&nbsp; [Features](#what-you-get-on-windows) &nbsp;\u00b7&nbsp; [FAQ](#faq) &nbsp;\u00b7&nbsp; [Contribute](CONTRIBUTING.md)\n\n<a href=\"https://apps.microsoft.com/detail/9p3cn5t69jnr?hl=en-US&gl=IN\">\n  <img src=\"https://get.microsoft.com/images/en-us%20dark.svg\"\n       width=\"200\"\n       alt=\"Get it from Microsoft Store\">\n</a>\n\n### Install via WinGet\n\n```powershell\nwinget install PearUI\n```\n",
+            "content_source": "readme",
+            "verifier_status": "VALID",
+            "verifier_reason": "Claims align with the tagline and platform support in the documentation."
+          },
+          {
+            "source": "GitHub",
+            "title": "PastePlus",
+            "full_name": "k7airos/PastePlus",
+            "url": "https://github.com/k7airos/PastePlus",
+            "description": "Native clipboard history, screenshot & scrolling capture, auto-zoom screen recording, pin-to-screen, collage & local Todo/QR workbench for macOS (Swift 6) and Windows (C# / WinUI 3 AOT)",
+            "stars": 250,
+            "forks": 22,
+            "language": "Swift",
+            "detailed_content": "<div align=\"center\">\n  <img src=\"Resources/AppIconSource.png\" alt=\"PastePlus Icon\" width=\"96\" height=\"96\" />\n  <h1>PastePlus</h1>\n  <p>\n    <strong>Native clipboard history, screenshot &amp; scrolling capture, auto-zoom screen recording, pin-to-screen, collage, and local Todo/QR workbench.</strong><br />\n    Built in native <strong>Swift 6</strong> (macOS) and native <strong>C# / WinUI 3 Native AOT</strong> (Windows). Zero Electron. 100% local.\n  </p>\n  <p>\n    <strong>English</strong> | <a href=\"README.zh-CN.md\">\u7b80\u4f53\u4e2d\u6587</a>\n  </p>\n  <p>\n    <a href=\"https://github.com/k7airos/PastePlus/releases\"><img src=\"https://img.shields.io/badge/macOS-14%2B%20Apple%20Silicon-111827?logo=apple&logoColor=white\" alt=\"macOS 14+ Apple Silicon\" /></a>\n    <a href=\"https://github.com/k7airos/PastePlus/releases\"><img src=\"https://img.shields.io/badge/Windows-10%2F11%20x64-0078D4?logo=windows&logoColor=white\" alt=\"Windows 10/11 x64\" /></a>\n    <a href=\"LICENSE\"><img src=\"https://img.shields.io/badge/License-GPLv3%20%2B%20Commercial-blue\" alt=\"GPLv3 + Commercial License\" /></a>\n    <a href=\"https://pasteplus.akang.store/en\"><img src=\"https://img.shields.io/badge/Live%20Demo-pasteplus.akang.store-750EE4\" alt=\"Interactive Website\" /></a>\n  </p>\n</div>\n\n---\n\n<p align=\"center\">\n  <img src=\"docs/assets/preview-clothesline-hero.png\" alt=\"PastePlus Liquid Glass Clothesline with Custom Panel Backdrop\" width=\"100%\" /><br />\n  <sub><strong>Liquid Glass + Clothesline Mode</strong> \u00b7 Transparent drag-and-drop cards with custom panel backdrop slices</sub>\n</p>\n\n> **Interactive Preview:** Try the UI directly in your browser at **[pasteplus.akang.store/en](https://pasteplus.akang.store/en)**.\n\n<table>\n  <tr>\n    <td align=\"center\" width=\"50%\">\n      <img src=\"docs/assets/preview-history.png\" alt=\"Cards Bar &",
+            "content_source": "readme",
+            "verifier_status": "VALID",
+            "verifier_reason": "Features and tech stack (Swift 6, C# WinUI 3) match documentation."
+          },
+          {
+            "source": "GitHub",
+            "title": "Trace",
+            "full_name": "lxyeternal/Trace",
+            "url": "https://github.com/lxyeternal/Trace",
+            "description": "Free, open-source alternative to Timing for macOS. Automatically records the apps, windows, files and web pages you use, and keeps everything on your Mac. Native SwiftUI, English and \u7b80\u4f53\u4e2d\u6587.",
+            "stars": 193,
+            "forks": 11,
+            "language": "Swift",
+            "detailed_content": "<p align=\"center\">\n  <img src=\"docs/icon.png\" width=\"128\" height=\"128\" alt=\"Trace icon\">\n</p>\n\n<h1 align=\"center\">Trace</h1>\n\n<p align=\"center\">\n  A free, open-source alternative to Timing: an activity tracker for macOS that keeps everything on your Mac.\n</p>\n\n<p align=\"center\">\n  <b>English</b> \u00b7 <a href=\"README.zh-CN.md\">\u7b80\u4f53\u4e2d\u6587</a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://github.com/lxyeternal/Trace/releases/latest\"><img src=\"https://img.shields.io/github/v/release/lxyeternal/Trace?label=release\" alt=\"Latest release\"></a>\n  <img src=\"https://img.shields.io/badge/macOS-14%2B-blue\" alt=\"macOS 14+\">\n  <a href=\"LICENSE\"><img src=\"https://img.shields.io/github/license/lxyeternal/Trace?label=license\" alt=\"GPL-3.0\"></a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://github.com/lxyeternal/Trace/releases/latest\">Download</a> \u00b7\n  <a href=\"#features\">Features</a> \u00b7\n  <a href=\"#privacy\">Privacy</a> \u00b7\n  <a href=\"#install\">Install</a> \u00b7\n  <a href=\"#command-line\">Command line</a> \u00b7\n  <a href=\"#build-from-source\">Build from source</a>\n</p>\n\n![A tour of Trace: the day, the timeline, web visits, lanes and records, calendar, focus and reports](docs/tour.gif)\n\nTrace sits in the menu bar and records which app, window, file and web page is in front of you, and for how long. There are no timers to start and nothing to fill in. Afterwards you can ask it:\n\n| Question | Where to look |\n|---|---|\n| Where did my day go? | **My Day**: the total, the hours and a ribbon in the colours of your tags |\n| What was I doing at 14:32, and what else was running? | **Timeline**: 24 hours, everything side by side |\n| When did I read that page, and for how long? | **Timeline \u203a List \u203a Web pages**, or search all days |\n| When did I study today? | **My Day**: click the tag under the ribbon |\n| Did I do what I had ",
+            "content_source": "readme",
+            "verifier_status": "VALID",
+            "verifier_reason": "Description as a free, open-source Timing alternative for macOS is accurate."
+          },
+          {
+            "source": "Hacker News",
+            "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+            "url": "https://mistral.ai/news/mistral-discovery/",
+            "description": "Mistral Discovery: Frontier AI in the hands of scientists",
+            "detailed_content": "Mistral Discovery: Open Science Research Team | Mistral Skip to content\nResearch Sovereign AI\nCloud\nCustomers\nCompany\nGet in touch\nTry Vibe\nSovereign AI\nWhy Sovereign AI\nProducts\nMethod\nSovereign AI in practice\nCloud\nInference\nCompute\nCustomers\nEnergy & utilities\nManufacturing\nFinancial services\nPublic sector\nCybersecurity\nAll customers\nCompany\nBlog\nDocs\nAbout us\nCareers\nResearch Sovereign AI Cloud Customers Company\nWhy Sovereign AI\nProducts\nMethod\nSovereign AI in practice\nInference\nCompute\nEnergy & utilities\nManufacturing\nFinancial services\nPublic sector\nCybersecurity\nAll customers\nBlog\nDocs\nAbout us\nCareers\nGet in touch Start building\nStudio\nVibe\nPricing\nSearch Mistral website\nVibe\nMistral Cloud\nResearch\nSovereign AI\nMistral Discovery: Frontier AI in the hands of scientists All 0 Pages 0 Models 0 Customers 0 News 0 Loading... Unable to load search results. Try again No results Try adjusting your search or filters to find what you are looking for. Q1\nQ2\nQ3\nQ4\nMistral Discovery: Frontier AI in the hands of scientists\nBack to Blog\n8\u00a0min read December 22, 2026 By Mistral Share this post\nCopy url to clipboard Copied\nThinking Summary Mistral AI has launched Mistral Discovery, a new research team focused on advancing scientific discovery through open, sovereign, and frontier AI models. The team combines domain scientists, AI researchers, and engineers to tackle fundamental challenges, emphasizing reproducibility, open tools, and collaborative breakthroughs with global partners like CNRS, INRIA, and CERN. By integrating AI into scientific workflows\u2014from quantum physics simulations to interactive research tools\u2014Mistral Discovery aims to push the boundaries of what\u2019s computationally possible while empowering the next generation of scientists. Recent months have brought extraord",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "Title and description match the blog post content about Mistral Discovery."
+          },
+          {
+            "source": "Hacker News",
+            "title": "OpenRouter Introduces \"Verified ZDR\"",
+            "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
+            "description": "OpenRouter Introduces \"Verified ZDR\"",
+            "detailed_content": "Introducing Verified ZDR on OpenRouter Models Benchmarks Chat Rankings Apps Ori Pricing Docs Models Benchmarks Chat Rankings Apps Ori Pricing Docs Light mode Blog / Announcements / Introducing Verified ZDR On this page Why we are doing this Who qualifies The Verified ZDR audit program What you will see on OpenRouter For providers: how to qualify by audit Introducing Verified ZDR Abhinav Pola \u00b7 12/21/2026 Why we are doing this Why we are doing this Who qualifies The Verified ZDR audit program What you will see on OpenRouter For providers: how to qualify by audit Starting today, OpenRouter is launching\nVerified ZDR , a new tier of Zero Data Retention for providers that meet a higher bar than our standard ZDR requirements. Turn it on, and your requests only go to those providers, across 127 models on day one.\nZDR providers on OpenRouter give us contractual commitments not to keep your data. Agreements matter, but they only tell you what a provider promised, not what systems do. Verified ZDR adds requirements on top of the ZDR agreement, and every endpoint shows exactly which ones it meets.\nWhy we are doing this\nWhen you send a prompt through OpenRouter, it passes through a provider\u2019s load balancers, gateways, proxies, inference engines, and monitoring stack before a response comes back. Any one of those can keep a copy: an access log left on, a debug mode, a crash dump, a cache that never expires, a mirroring feature. A provider can attest to ZDR in good faith and still retain data by accident.\nWe want to raise the ZDR bar for everyone, and give every customer a simple way to ask more of the providers that handle their data: not just \u201cdo you promise ZDR?\u201d but \u201cwhat stands behind it?\u201d\nWho qualifies\nIndependently audited providers.\nAny provider that wants to join Verified ZD",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "Title matches the announcement of the Verified ZDR tier."
+          },
+          {
+            "source": "Hacker News",
+            "title": "The Blood programming language",
+            "url": "https://github.com/anomalyco/blood",
+            "description": "The Blood programming language",
+            "detailed_content": "Skip to content\nNavigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers \u2014 talks, workshops, and what\u2019s next for GitHub. Pricing Search / Sign in Sign up Appearance settings\nYou signed in with another tab or window.\nReload\nto refresh your session.\nYou signed out in another tab or window.\nReload\nto refresh your session.\nYou switched accounts on another tab or window.\nReload\nto refresh your session.\nDismiss alert\nanomalyco blood Repository navigation Code Iss",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "Repository name 'blood' matches the title claim."
+          },
+          {
+            "source": "Hacker News",
+            "title": "Tiny Hat Linux \u2013 the new distro for old computers",
+            "url": "https://github.com/xyproto/tinyhat",
+            "description": "Tiny Hat Linux \u2013 the new distro for old computers",
+            "detailed_content": "Skip to content\nNavigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers \u2014 talks, workshops, and what\u2019s next for GitHub. Pricing Search / Sign in Sign up Appearance settings\nYou signed in with another tab or window.\nReload\nto refresh your session.\nYou signed out in another tab or window.\nReload\nto refresh your session.\nYou switched accounts on another tab or window.\nReload\nto refresh your session.\nDismiss alert\nxyproto tinyhat Repository navigation Code Iss",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "Repository name 'tinyhat' matches the title claim."
+          },
+          {
+            "source": "Hacker News",
+            "title": "Linux on Apple Silicon M1-M6",
+            "url": "https://aurorasilicon.org/",
+            "description": "Linux on Apple Silicon M1-M6",
+            "detailed_content": "Aurora Silicon | Linux and Windows on Apple Silicon Skip to content Aurora Silicon Blog Support Docs Linux and Windows\non Apple Silicon. An open source platform for your Mac.\nDownload Linux Device support\nSee statistics\nAbout Aurora Silicon brings Linux to Apple Silicon Macs. We build installers for several Linux distributions and adapt the kernel and drivers so you can use your Mac\u2019s display, speakers, and Wi-Fi. We\u2019re also developing the drivers Windows needs to run directly on Apple Silicon. From the blog December 22, 2026 The Aurora Beta is here Linux for Apple silicon Macs, from M1 to M6 and the MacBook Neo, with the distribution you like. Latest device MacBook Neo A18 Pro \u00b7 Installer tested \u00b7 31 working \u00b7 3 partial All features\nDisplay \u2713 GPU \u2713 Vulkan 1.4 \u2713 Touch ID \u2713 Audio \u2713 Camera \u2713 Wi-Fi \u2713 Bluetooth \u2713 Omarchy Mac Omarchy is our flagship distribution as we worked together to bring you the best Linux experience on Apple Silicon Macs.\nDownload Aurora Linux Feel right at home with the distro of your choice. While Omarchy is our flagship distribution, the installer also sets up Fedora, Arch Linux ARM, Debian and NixOS, each with KDE Plasma, GNOME or a minimal shell, and an Ubuntu-based edition with GNOME or a minimal shell.\nDownload Coming soon Windows on Apple Silicon We\u2019re developing the drivers that will let you boot Windows directly on your Mac. Community Follow the project. Join the conversation. GitHub X Discord Aurora Silicon \u00a9 2026 The Aurora Silicon Authors. All rights reserved. Built on\nAsahi Linux . Apple, Mac and MacBook are trademarks of Apple Inc. Linux\u00ae is the registered trademark of Linus Torvalds. Aurora Silicon is not affiliated with Apple. Blog Support Docs Statistics Privacy Attribution Policies & guidelines",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "Documentation confirms Linux support for Apple Silicon M1 to M6."
+          }
+        ]
+      }
+    },
+    "analyze": {
+      "status": "done",
+      "output": {
+        "vetted_candidates": [
+          {
+            "source": "GitHub",
+            "title": "secretgator",
+            "full_name": "Wyh-4/secretgator",
+            "url": "https://github.com/Wyh-4/secretgator",
+            "description": "Feed the gator, not the cloud. Local-first redaction for logs and configs before they reach an LLM (offline regex + soft privacy, stable placeholders, BYOK streaming analysis).",
+            "stars": 92,
+            "forks": 2,
+            "language": "Python",
+            "detailed_content": "# SecretGator\n\n[![GitHub stars](https://img.shields.io/github/stars/Wyh-4/secretgator?style=social)](https://github.com/Wyh-4/secretgator/stargazers)\n[![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)\n[![Platform](https://img.shields.io/badge/platform-Windows%2010%2F11-0078D6)](https://github.com/Wyh-4/secretgator/releases)\n[![Release](https://img.shields.io/github/v/release/Wyh-4/secretgator)](https://github.com/Wyh-4/secretgator/releases)\n[![CI](https://github.com/Wyh-4/secretgator/actions/workflows/ci.yml/badge.svg)](https://github.com/Wyh-4/secretgator/actions/workflows/ci.yml)\n\n> **Feed the gator, not the cloud.**\n> Redact secrets locally, *then* send the safe text to your LLM.\n\n[English](./README.md) \u00b7 [\u7b80\u4f53\u4e2d\u6587](./README.zh.md)\n\n### \u2b07 [Download for Windows](https://github.com/Wyh-4/secretgator/releases/latest) \u00b7 [Portable build](https://github.com/Wyh-4/secretgator/releases/latest) \u00b7 [\u4e2d\u6587\u8bf4\u660e](README.zh.md)\n\n![SecretGator in action: paste a log, secrets become typed placeholders](docs/screenshots/demo.gif)\n\nSecretGator is a local-first desktop app for one very common, very risky moment: you want to paste an\nerror log into a cloud LLM, but the log contains an API key, an internal IP, a database password or a\ncustomer's phone number.\n\nIt replaces those values with typed placeholders (`<API_KEY_1>`, `<IP_ADDRESS_1>`, \u2026) **on your machine,\nwith no network access**, shows you exactly what changed, and only then \u2014 if you explicitly click\nanalyze \u2014 sends the sanitized text to the model **you** configured with **your own** API key.\n\n- \ud83d\udd0c **Offline by design** \u2014 redaction runs 100% locally; unplug the network and it still works.\n- \ud83d\udcf7 **Paste a screenshot** \u2014 a built-in OCR engine (PP-OCRv4, bundled models, no download) turns an image\n  into an editable ",
+            "content_source": "readme",
+            "verifier_status": "VALID",
+            "verifier_reason": "Claims match documentation regarding local redaction and offline design.",
+            "why_it_matters": "Keeps secrets out of LLM prompts by redacting them locally, eliminating accidental credential leaks and compliance headaches.",
+            "who_cares": "DevOps, backend engineers, security\u2011focused developers, and anyone integrating LLMs into their workflow.",
+            "verdict": "INTEGRATE"
+          },
+          {
+            "source": "GitHub",
+            "title": "PearUI",
+            "full_name": "guruswarupa/PearUI",
+            "url": "https://github.com/guruswarupa/PearUI",
+            "description": "The best of Mac, Linux and Windows, on your Windows PC.",
+            "stars": 404,
+            "forks": 22,
+            "language": "C#",
+            "detailed_content": "<div align=\"center\">\n\n<img src=\"docs/icon.png\" alt=\"PearUI icon\" width=\"120\" height=\"120\">\n\n# PearUI\n\n### The best of Mac, Linux and Windows.\n### On your Windows PC, and now as a desktop of its own on Linux.\n\nThe Mac's menu bar, Dock, instant search, All Apps, Control Center and Stage Manager. Linux's keyboard shortcuts, desktops and shell. On Windows it runs on top of the system you already have; on Linux it is the whole desktop. Free, open source, and fully reversible on Windows.\n\n[![Latest release](https://img.shields.io/github/v/release/guruswarupa/PearUI?style=flat-square&color=4c8a3c)](https://github.com/guruswarupa/PearUI/releases/latest)\n[![Downloads](https://img.shields.io/github/downloads/guruswarupa/PearUI/total?style=flat-square&color=4c8a3c)](https://github.com/guruswarupa/PearUI/releases)\n[![Stars](https://img.shields.io/github/stars/guruswarupa/PearUI?style=flat-square&color=4c8a3c)](https://github.com/guruswarupa/PearUI/stargazers)\n[![License: MIT](https://img.shields.io/badge/license-MIT-4c8a3c?style=flat-square)](LICENSE)\n![Windows 10 and 11](https://img.shields.io/badge/Windows-10%20%7C%2011-4c8a3c?style=flat-square)\n![Linux: Debian, Fedora, Arch](https://img.shields.io/badge/Linux-Debian%20%7C%20Fedora%20%7C%20Arch-4c8a3c?style=flat-square)\n\n[**\u2b07 Download for Windows**](https://github.com/guruswarupa/PearUI/releases/latest) &nbsp;\u00b7&nbsp; [**Install on Linux**](#linux) &nbsp;\u00b7&nbsp; [Features](#what-you-get-on-windows) &nbsp;\u00b7&nbsp; [FAQ](#faq) &nbsp;\u00b7&nbsp; [Contribute](CONTRIBUTING.md)\n\n<a href=\"https://apps.microsoft.com/detail/9p3cn5t69jnr?hl=en-US&gl=IN\">\n  <img src=\"https://get.microsoft.com/images/en-us%20dark.svg\"\n       width=\"200\"\n       alt=\"Get it from Microsoft Store\">\n</a>\n\n### Install via WinGet\n\n```powershell\nwinget install PearUI\n```\n",
+            "content_source": "readme",
+            "verifier_status": "VALID",
+            "verifier_reason": "Claims align with the tagline and platform support in the documentation.",
+            "why_it_matters": "Brings the best UI paradigms from macOS, Linux and Windows into a single, reversible shell, letting power users work in a familiar environment across platforms.",
+            "who_cares": "Windows power users, UI/UX engineers, and developers who switch between OSes daily.",
+            "verdict": "WATCH"
+          },
+          {
+            "source": "GitHub",
+            "title": "PastePlus",
+            "full_name": "k7airos/PastePlus",
+            "url": "https://github.com/k7airos/PastePlus",
+            "description": "Native clipboard history, screenshot & scrolling capture, auto-zoom screen recording, pin-to-screen, collage & local Todo/QR workbench for macOS (Swift 6) and Windows (C# / WinUI 3 AOT)",
+            "stars": 250,
+            "forks": 22,
+            "language": "Swift",
+            "detailed_content": "<div align=\"center\">\n  <img src=\"Resources/AppIconSource.png\" alt=\"PastePlus Icon\" width=\"96\" height=\"96\" />\n  <h1>PastePlus</h1>\n  <p>\n    <strong>Native clipboard history, screenshot &amp; scrolling capture, auto-zoom screen recording, pin-to-screen, collage, and local Todo/QR workbench.</strong><br />\n    Built in native <strong>Swift 6</strong> (macOS) and native <strong>C# / WinUI 3 Native AOT</strong> (Windows). Zero Electron. 100% local.\n  </p>\n  <p>\n    <strong>English</strong> | <a href=\"README.zh-CN.md\">\u7b80\u4f53\u4e2d\u6587</a>\n  </p>\n  <p>\n    <a href=\"https://github.com/k7airos/PastePlus/releases\"><img src=\"https://img.shields.io/badge/macOS-14%2B%20Apple%20Silicon-111827?logo=apple&logoColor=white\" alt=\"macOS 14+ Apple Silicon\" /></a>\n    <a href=\"https://github.com/k7airos/PastePlus/releases\"><img src=\"https://img.shields.io/badge/Windows-10%2F11%20x64-0078D4?logo=windows&logoColor=white\" alt=\"Windows 10/11 x64\" /></a>\n    <a href=\"LICENSE\"><img src=\"https://img.shields.io/badge/License-GPLv3%20%2B%20Commercial-blue\" alt=\"GPLv3 + Commercial License\" /></a>\n    <a href=\"https://pasteplus.akang.store/en\"><img src=\"https://img.shields.io/badge/Live%20Demo-pasteplus.akang.store-750EE4\" alt=\"Interactive Website\" /></a>\n  </p>\n</div>\n\n---\n\n<p align=\"center\">\n  <img src=\"docs/assets/preview-clothesline-hero.png\" alt=\"PastePlus Liquid Glass Clothesline with Custom Panel Backdrop\" width=\"100%\" /><br />\n  <sub><strong>Liquid Glass + Clothesline Mode</strong> \u00b7 Transparent drag-and-drop cards with custom panel backdrop slices</sub>\n</p>\n\n> **Interactive Preview:** Try the UI directly in your browser at **[pasteplus.akang.store/en](https://pasteplus.akang.store/en)**.\n\n<table>\n  <tr>\n    <td align=\"center\" width=\"50%\">\n      <img src=\"docs/assets/preview-history.png\" alt=\"Cards Bar &",
+            "content_source": "readme",
+            "verifier_status": "VALID",
+            "verifier_reason": "Features and tech stack (Swift 6, C# WinUI 3) match documentation.",
+            "why_it_matters": "A native, zero\u2011Electron clipboard/history/screenshot/recording suite that stays on\u2011device, boosting productivity without bloat.",
+            "who_cares": "macOS and Windows developers, remote workers, and anyone who lives in their clipboard.",
+            "verdict": "INTEGRATE"
+          },
+          {
+            "source": "GitHub",
+            "title": "Trace",
+            "full_name": "lxyeternal/Trace",
+            "url": "https://github.com/lxyeternal/Trace",
+            "description": "Free, open-source alternative to Timing for macOS. Automatically records the apps, windows, files and web pages you use, and keeps everything on your Mac. Native SwiftUI, English and \u7b80\u4f53\u4e2d\u6587.",
+            "stars": 193,
+            "forks": 11,
+            "language": "Swift",
+            "detailed_content": "<p align=\"center\">\n  <img src=\"docs/icon.png\" width=\"128\" height=\"128\" alt=\"Trace icon\">\n</p>\n\n<h1 align=\"center\">Trace</h1>\n\n<p align=\"center\">\n  A free, open-source alternative to Timing: an activity tracker for macOS that keeps everything on your Mac.\n</p>\n\n<p align=\"center\">\n  <b>English</b> \u00b7 <a href=\"README.zh-CN.md\">\u7b80\u4f53\u4e2d\u6587</a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://github.com/lxyeternal/Trace/releases/latest\"><img src=\"https://img.shields.io/github/v/release/lxyeternal/Trace?label=release\" alt=\"Latest release\"></a>\n  <img src=\"https://img.shields.io/badge/macOS-14%2B-blue\" alt=\"macOS 14+\">\n  <a href=\"LICENSE\"><img src=\"https://img.shields.io/github/license/lxyeternal/Trace?label=license\" alt=\"GPL-3.0\"></a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://github.com/lxyeternal/Trace/releases/latest\">Download</a> \u00b7\n  <a href=\"#features\">Features</a> \u00b7\n  <a href=\"#privacy\">Privacy</a> \u00b7\n  <a href=\"#install\">Install</a> \u00b7\n  <a href=\"#command-line\">Command line</a> \u00b7\n  <a href=\"#build-from-source\">Build from source</a>\n</p>\n\n![A tour of Trace: the day, the timeline, web visits, lanes and records, calendar, focus and reports](docs/tour.gif)\n\nTrace sits in the menu bar and records which app, window, file and web page is in front of you, and for how long. There are no timers to start and nothing to fill in. Afterwards you can ask it:\n\n| Question | Where to look |\n|---|---|\n| Where did my day go? | **My Day**: the total, the hours and a ribbon in the colours of your tags |\n| What was I doing at 14:32, and what else was running? | **Timeline**: 24 hours, everything side by side |\n| When did I read that page, and for how long? | **Timeline \u203a List \u203a Web pages**, or search all days |\n| When did I study today? | **My Day**: click the tag under the ribbon |\n| Did I do what I had ",
+            "content_source": "readme",
+            "verifier_status": "VALID",
+            "verifier_reason": "Description as a free, open-source Timing alternative for macOS is accurate.",
+            "why_it_matters": "Automatically logs every app, window, file and web page you touch, giving you data\u2011driven insight into how you actually spend your day.",
+            "who_cares": "Mac developers, freelancers, and managers looking for personal or team productivity analytics.",
+            "verdict": "READ"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+            "url": "https://mistral.ai/news/mistral-discovery/",
+            "description": "Mistral Discovery: Frontier AI in the hands of scientists",
+            "detailed_content": "Mistral Discovery: Open Science Research Team | Mistral Skip to content\nResearch Sovereign AI\nCloud\nCustomers\nCompany\nGet in touch\nTry Vibe\nSovereign AI\nWhy Sovereign AI\nProducts\nMethod\nSovereign AI in practice\nCloud\nInference\nCompute\nCustomers\nEnergy & utilities\nManufacturing\nFinancial services\nPublic sector\nCybersecurity\nAll customers\nCompany\nBlog\nDocs\nAbout us\nCareers\nResearch Sovereign AI Cloud Customers Company\nWhy Sovereign AI\nProducts\nMethod\nSovereign AI in practice\nInference\nCompute\nEnergy & utilities\nManufacturing\nFinancial services\nPublic sector\nCybersecurity\nAll customers\nBlog\nDocs\nAbout us\nCareers\nGet in touch Start building\nStudio\nVibe\nPricing\nSearch Mistral website\nVibe\nMistral Cloud\nResearch\nSovereign AI\nMistral Discovery: Frontier AI in the hands of scientists All 0 Pages 0 Models 0 Customers 0 News 0 Loading... Unable to load search results. Try again No results Try adjusting your search or filters to find what you are looking for. Q1\nQ2\nQ3\nQ4\nMistral Discovery: Frontier AI in the hands of scientists\nBack to Blog\n8\u00a0min read December 22, 2026 By Mistral Share this post\nCopy url to clipboard Copied\nThinking Summary Mistral AI has launched Mistral Discovery, a new research team focused on advancing scientific discovery through open, sovereign, and frontier AI models. The team combines domain scientists, AI researchers, and engineers to tackle fundamental challenges, emphasizing reproducibility, open tools, and collaborative breakthroughs with global partners like CNRS, INRIA, and CERN. By integrating AI into scientific workflows\u2014from quantum physics simulations to interactive research tools\u2014Mistral Discovery aims to push the boundaries of what\u2019s computationally possible while empowering the next generation of scientists. Recent months have brought extraord",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "Title and description match the blog post content about Mistral Discovery.",
+            "why_it_matters": "Provides open, sovereign frontier\u2011AI models tailored for scientific research, accelerating discovery while keeping data under researcher control.",
+            "who_cares": "Research engineers, data scientists, and academic labs building AI\u2011augmented scientific pipelines.",
+            "verdict": "READ"
+          },
+          {
+            "source": "Hacker News",
+            "title": "OpenRouter Introduces \"Verified ZDR\"",
+            "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
+            "description": "OpenRouter Introduces \"Verified ZDR\"",
+            "detailed_content": "Introducing Verified ZDR on OpenRouter Models Benchmarks Chat Rankings Apps Ori Pricing Docs Models Benchmarks Chat Rankings Apps Ori Pricing Docs Light mode Blog / Announcements / Introducing Verified ZDR On this page Why we are doing this Who qualifies The Verified ZDR audit program What you will see on OpenRouter For providers: how to qualify by audit Introducing Verified ZDR Abhinav Pola \u00b7 12/21/2026 Why we are doing this Why we are doing this Who qualifies The Verified ZDR audit program What you will see on OpenRouter For providers: how to qualify by audit Starting today, OpenRouter is launching\nVerified ZDR , a new tier of Zero Data Retention for providers that meet a higher bar than our standard ZDR requirements. Turn it on, and your requests only go to those providers, across 127 models on day one.\nZDR providers on OpenRouter give us contractual commitments not to keep your data. Agreements matter, but they only tell you what a provider promised, not what systems do. Verified ZDR adds requirements on top of the ZDR agreement, and every endpoint shows exactly which ones it meets.\nWhy we are doing this\nWhen you send a prompt through OpenRouter, it passes through a provider\u2019s load balancers, gateways, proxies, inference engines, and monitoring stack before a response comes back. Any one of those can keep a copy: an access log left on, a debug mode, a crash dump, a cache that never expires, a mirroring feature. A provider can attest to ZDR in good faith and still retain data by accident.\nWe want to raise the ZDR bar for everyone, and give every customer a simple way to ask more of the providers that handle their data: not just \u201cdo you promise ZDR?\u201d but \u201cwhat stands behind it?\u201d\nWho qualifies\nIndependently audited providers.\nAny provider that wants to join Verified ZD",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "Title matches the announcement of the Verified ZDR tier.",
+            "why_it_matters": "Adds a verifiable, higher\u2011standard Zero Data Retention tier for LLM providers, giving engineers concrete guarantees against hidden logging.",
+            "who_cares": "Security engineers, compliance officers, and product teams that ship AI\u2011powered features.",
+            "verdict": "WATCH"
+          },
+          {
+            "source": "Hacker News",
+            "title": "The Blood programming language",
+            "url": "https://github.com/anomalyco/blood",
+            "description": "The Blood programming language",
+            "detailed_content": "Skip to content\nNavigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers \u2014 talks, workshops, and what\u2019s next for GitHub. Pricing Search / Sign in Sign up Appearance settings\nYou signed in with another tab or window.\nReload\nto refresh your session.\nYou signed out in another tab or window.\nReload\nto refresh your session.\nYou switched accounts on another tab or window.\nReload\nto refresh your session.\nDismiss alert\nanomalyco blood Repository navigation Code Iss",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "Repository name 'blood' matches the title claim.",
+            "why_it_matters": "Introduces a new programming language (Blood) that promises novel language concepts\u2014worth a look for language enthusiasts and early adopters.",
+            "who_cares": "Programming language researchers, hobbyist language designers, and curious developers.",
+            "verdict": "READ"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Tiny Hat Linux \u2013 the new distro for old computers",
+            "url": "https://github.com/xyproto/tinyhat",
+            "description": "Tiny Hat Linux \u2013 the new distro for old computers",
+            "detailed_content": "Skip to content\nNavigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers \u2014 talks, workshops, and what\u2019s next for GitHub. Pricing Search / Sign in Sign up Appearance settings\nYou signed in with another tab or window.\nReload\nto refresh your session.\nYou signed out in another tab or window.\nReload\nto refresh your session.\nYou switched accounts on another tab or window.\nReload\nto refresh your session.\nDismiss alert\nxyproto tinyhat Repository navigation Code Iss",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "Repository name 'tinyhat' matches the title claim.",
+            "why_it_matters": "A lightweight Linux distro that runs on legacy hardware, extending the useful life of old machines for IoT, edge, or hobby projects.",
+            "who_cares": "Embedded developers, retro\u2011computing hobbyists, and anyone needing a low\u2011resource Linux environment.",
+            "verdict": "READ"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Linux on Apple Silicon M1-M6",
+            "url": "https://aurorasilicon.org/",
+            "description": "Linux on Apple Silicon M1-M6",
+            "detailed_content": "Aurora Silicon | Linux and Windows on Apple Silicon Skip to content Aurora Silicon Blog Support Docs Linux and Windows\non Apple Silicon. An open source platform for your Mac.\nDownload Linux Device support\nSee statistics\nAbout Aurora Silicon brings Linux to Apple Silicon Macs. We build installers for several Linux distributions and adapt the kernel and drivers so you can use your Mac\u2019s display, speakers, and Wi-Fi. We\u2019re also developing the drivers Windows needs to run directly on Apple Silicon. From the blog December 22, 2026 The Aurora Beta is here Linux for Apple silicon Macs, from M1 to M6 and the MacBook Neo, with the distribution you like. Latest device MacBook Neo A18 Pro \u00b7 Installer tested \u00b7 31 working \u00b7 3 partial All features\nDisplay \u2713 GPU \u2713 Vulkan 1.4 \u2713 Touch ID \u2713 Audio \u2713 Camera \u2713 Wi-Fi \u2713 Bluetooth \u2713 Omarchy Mac Omarchy is our flagship distribution as we worked together to bring you the best Linux experience on Apple Silicon Macs.\nDownload Aurora Linux Feel right at home with the distro of your choice. While Omarchy is our flagship distribution, the installer also sets up Fedora, Arch Linux ARM, Debian and NixOS, each with KDE Plasma, GNOME or a minimal shell, and an Ubuntu-based edition with GNOME or a minimal shell.\nDownload Coming soon Windows on Apple Silicon We\u2019re developing the drivers that will let you boot Windows directly on your Mac. Community Follow the project. Join the conversation. GitHub X Discord Aurora Silicon \u00a9 2026 The Aurora Silicon Authors. All rights reserved. Built on\nAsahi Linux . Apple, Mac and MacBook are trademarks of Apple Inc. Linux\u00ae is the registered trademark of Linus Torvalds. Aurora Silicon is not affiliated with Apple. Blog Support Docs Statistics Privacy Attribution Policies & guidelines",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "Documentation confirms Linux support for Apple Silicon M1 to M6.",
+            "why_it_matters": "Enables full Linux (and soon Windows) on Apple Silicon Macs, unlocking a native dev stack on the latest ARM hardware.",
+            "who_cares": "Mac developers, Linux enthusiasts, and teams targeting ARM\u2011based environments.",
+            "verdict": "INTEGRATE"
+          }
+        ]
+      }
+    },
+    "editor": {
+      "status": "done",
+      "output": {
+        "final_briefs": [
+          {
+            "category": "Cool Tool",
+            "title": "secretgator",
+            "description": "**Keep your secrets local by redacting them before they ever reach a cloud LLM.** SecretGator is a Windows desktop app that acts as a privacy gatekeeper for your logs and configs. It uses offline regex and a bundled OCR engine to scan text or screenshots, replacing sensitive data like API keys and IPs with stable placeholders (e.g., `<API_KEY_1>`) entirely on your machine. Once you verify the changes, you can explicitly send the sanitized text to your own configured model, ensuring no credentials leak into the cloud.",
+            "why_it_matters": "Eliminates the risk of accidental credential leaks and compliance headaches when using LLMs for debugging or analysis.",
+            "who_cares": "DevOps, backend engineers, and security-focused developers integrating LLMs into their workflow.",
+            "verdict": "INTEGRATE",
+            "source_url": "https://github.com/Wyh-4/secretgator"
+          },
+          {
+            "category": "Ecosystem Update",
+            "title": "OpenRouter Introduces \"Verified ZDR\"",
+            "description": "**OpenRouter has launched a new \"Verified ZDR\" tier that goes beyond simple contractual promises.** This new standard requires providers to undergo independent audits to prove their systems actually prevent data retention, addressing the risk that logs, caches, or crash dumps might accidentally store your prompts. On day one, this higher bar applies to 127 models, allowing you to route requests only to providers that meet these stricter, verifiable security requirements.",
+            "why_it_matters": "Provides engineers with concrete, audited guarantees against hidden logging, raising the security bar for AI data handling.",
+            "who_cares": "Security engineers, compliance officers, and product teams shipping AI-powered features.",
+            "verdict": "WATCH",
+            "source_url": "https://openrouter.ai/blog/announcements/verified-zdr/"
+          },
+          {
+            "category": "Tech Shift",
+            "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+            "description": "**Mistral AI has launched a dedicated research team focused on applying frontier AI to scientific discovery.** Mistral Discovery combines domain scientists, AI researchers, and engineers to tackle fundamental challenges in fields ranging from quantum physics simulations to interactive research tools. By partnering with institutions like CNRS, INRIA, and CERN, the team aims to create open, sovereign AI models that prioritize reproducibility and keep data under researcher control.",
+            "why_it_matters": "Accelerates scientific breakthroughs by integrating AI into core research workflows while maintaining data sovereignty and openness.",
+            "who_cares": "Research engineers, data scientists, and academic labs building AI-augmented scientific pipelines.",
+            "verdict": "READ",
+            "source_url": "https://mistral.ai/news/mistral-discovery/"
+          },
+          {
+            "category": "Watchlist",
+            "title": "Linux on Apple Silicon M1-M6",
+            "description": "**Aurora Silicon is bringing full Linux support to Apple Silicon Macs, from M1 to M6.** This open-source project adapts kernels and drivers to enable native use of your Mac\u2019s display, Wi-Fi, and audio, supporting distributions like Fedora, Arch, Debian, and NixOS. They have also released a flagship distribution called Omarchy and are currently developing drivers to eventually run Windows directly on Apple Silicon hardware.",
+            "why_it_matters": "Unlocks a native Linux development stack on the latest ARM hardware, offering a viable alternative to virtualization for Mac users.",
+            "who_cares": "Mac developers, Linux enthusiasts, and teams targeting ARM-based environments.",
+            "verdict": "INTEGRATE",
+            "source_url": "https://aurorasilicon.org/"
+          }
+        ]
+      }
+    }
+  },
+  "rejected_urls": [],
+  "restarted": false,
+  "email": {
+    "status": "sent",
+    "attempts": 0,
+    "last_error": null
+  },
+  "attempts": []
+}
