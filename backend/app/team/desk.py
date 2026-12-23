@@ -94,8 +94,8 @@ class Desk:
             wait = WINDOW - (now - at)
         return wait
 
-    def ask(self, role: str, prompt: str, valid: Callable[[Any], bool], temperature: float = 0.0) -> Any:
-        """The parsed JSON answer. Raises BadAnswer, OutOfCalls or NoModel."""
+    def ask(self, role: str, prompt: str, valid: Callable[[Any], bool], temperature: float = 0.0, keep: int = 0) -> Any:
+        """The parsed JSON answer, leaving at least `keep` calls for later. Raises BadAnswer, OutOfCalls or NoModel."""
         models = sorted(get_models(temperature), key=lambda m: m[0] != PREFERRED.get(role))  # stable: keeps the chain order
         # Leave out models that are down or out of quota, unless that leaves none
         awake = [m for m in models if self._resting.get(m[0], 0) <= self._clock()]
@@ -109,7 +109,7 @@ class Desk:
             while True:
                 tokens = len(text) // 4 + ANSWER_TOKENS
                 self._sleep(self._pause_needed(name, tokens))
-                if self.left <= 0 or self._clock() > self._deadline:
+                if self.left <= keep or self._clock() > self._deadline:
                     raise OutOfCalls(f"Stopped after {self.calls} calls (limit: {self.max_calls} calls, {MAX_SECONDS}s)")
                 health.start_timer(role)
                 try:

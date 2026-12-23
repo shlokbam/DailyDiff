@@ -38,9 +38,11 @@ MIN_FACTS = 2  # below this there is nothing to write about
 MAX_QUOTE = 300
 MAX_DRAFTS = 2  # the first text and one rewrite
 WRITE_AND_REVIEW = 2  # AI calls
+KEEP_FOR_WRITING = 5  # AI calls the first check may not use: pick, write, review, rewrite, review
 
 # A story moves through: new -> accepted -> to_write -> to_review -> approved
 #                        rejected at any point, and flagged when the Checker objects to its text
+#                        skipped when there were no AI calls left to check it
 
 
 class TeamState(TypedDict):
@@ -161,9 +163,18 @@ class Newsroom:
                 self._reject(story, "Code", "the page could not be read")
         waiting = self.having("new")
         for i in range(0, len(waiting), PER_CHECK):
+            enough = len(self.having("accepted", "approved")) >= self.min_briefs
+            if enough and self.desk.left <= KEEP_FOR_WRITING + 2:  # one difficult batch can use several calls
+                self._skip(waiting[i:])
+                break
             self._check(waiting[i:i + PER_CHECK])
         self.save(self.notebook)
         return "boss"
+
+    def _skip(self, stories: List[dict]):
+        for story in stories:
+            story["status"] = "skipped"
+        self._log("Code", f"left {len(stories)} stories unchecked", "the remaining AI calls are kept for writing")
 
     def _read(self, stories: List[dict]):
         """Keeps the start of each page, plus the later part that best matches the story."""
@@ -173,10 +184,13 @@ class Newsroom:
 
     def _check(self, stories: List[dict]):
         try:
-            rows = _rows(self.desk.ask("checker", self._check_prompt(stories), _gives_proof(stories)))
+            rows = _rows(self.desk.ask("checker", self._check_prompt(stories), _gives_proof(stories), keep=KEEP_FOR_WRITING))
+        except OutOfCalls:
+            self._skip(stories)
+            return
         except BadAnswer as error:
             # Smaller batches are easier to answer, but keep enough calls to write the edition
-            if len(stories) > 1 and self.desk.left >= WRITE_AND_REVIEW + 3:
+            if len(stories) > 1 and self.desk.left >= KEEP_FOR_WRITING + 2:
                 half = len(stories) // 2
                 self._check(stories[:half])
                 self._check(stories[half:])
@@ -243,7 +257,7 @@ class Newsroom:
         if len(approved) + len(accepted) >= self.min_briefs and self.desk.left >= WRITE_AND_REVIEW:
             self._pick(accepted, approved)
             return "write"
-        if self.reserve and not self.notebook["second_batch"] and self.desk.left >= WRITE_AND_REVIEW + 2:
+        if self.reserve and not self.notebook["second_batch"] and self.desk.left > KEEP_FOR_WRITING:
             self.notebook["second_batch"] = True
             seen = {s["url"] for s in self.stories}
             self._add([c for c in self.reserve if c.get("url") not in seen])

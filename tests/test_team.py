@@ -325,9 +325,9 @@ class FakeDesk:
     def left(self):
         return self.max_calls - self.calls
 
-    def ask(self, role, prompt, valid, temperature=0.0):
+    def ask(self, role, prompt, valid, temperature=0.0, keep=0):
         role = {"reviewer": "checker"}.get(role, role)  # one agent, two jobs
-        if self.left <= 0:
+        if self.left <= keep:
             raise OutOfCalls("limit")
         self.calls += 1
         self.asked.append((role, prompt))
@@ -483,8 +483,32 @@ def test_broken_answers_fall_back_to_fixed_rules(pages):
 
 
 def test_approved_stories_are_published_when_calls_run_out(pages):
-    desk = FakeDesk(max_calls=4, checker=[_checks(range(5)), _reviews(range(5), s0=["bad"])], boss=[[]], writer=[_drafts(range(5))])
+    desk = FakeDesk(max_calls=6, checker=[_checks(range(5)), _reviews(range(5), s0=["bad"])], boss=[[]], writer=[_drafts(range(5)), OutOfCalls("limit")])
     assert len(Newsroom(_cands(5), desk).run()) == 4
+
+
+def test_checking_never_uses_the_calls_kept_for_writing(pages):
+    """23 December: weak answers used up every call, and 7 proven stories were thrown away."""
+    desk = FakeDesk(max_calls=8, checker=[_checks(range(5)), _reviews(range(5))], writer=[_drafts(range(5))])
+    team = Newsroom(_cands(10), desk, reserve=_cands(5, start=10))
+    assert len(team.run()) == 5
+    assert len(team.having("skipped")) == 5 and desk.left == 5
+
+
+def test_skipped_stories_are_not_blamed(pages):
+    desk = FakeDesk(max_calls=6, checker=[_checks(range(5), reject=range(5))])
+    team = Newsroom(_cands(10), desk)
+    assert team.run() == []
+    assert [s["status"] for s in team.stories] == ["rejected"] * 5 + ["skipped"] * 5
+
+
+def test_real_desk_keeps_calls_back():
+    desk, _ = _desk(max_calls=2)
+    with _models(a=Model("[1]", "[1]")):
+        desk.ask("checker", "p", is_list, keep=1)
+        with pytest.raises(OutOfCalls):
+            desk.ask("checker", "p", is_list, keep=1)
+        assert desk.ask("writer", "p", is_list) == [1]
 
 
 # Inside the real runner

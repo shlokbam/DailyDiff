@@ -70,6 +70,7 @@ paced per model, and 10 minutes for the team, so today's pipeline can still fini
 | Broken answer | Ask once more. Then the Checker splits the batch, and the Boss's choice falls back to a fixed rule |
 | Page won't open | Reject the story |
 | Text was not reviewed | Treated as unproven |
+| Calls run low while checking | Stop checking and keep 5 calls for writing. Unchecked stories may come back in the next run |
 | Calls or time run out | Publish the approved stories if there are at least 3, otherwise today's pipeline finishes |
 | A bug in the team | Today's pipeline continues from the last finished step, without the rejected stories |
 | Fewer than 3 good stories | No email. The next run starts again without the rejected stories |
