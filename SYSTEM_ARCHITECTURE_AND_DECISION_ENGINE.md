@@ -66,9 +66,9 @@ flowchart TD
     %% Subgraph 4: Distribution
     subgraph S4["🚀 4. Multi-Channel Production Delivery"]
         direction TB
-        D_UI["💻 React 18 + Vite Dashboard (dailydiff.in)<br/>Glassmorphic UI • Offline Cache • Cold-Start Resilient"]
+        D_UI["💻 React 19 + Vite Site (dailydiff.in)<br/>Each edition as a diff • Offline Cache • Cold-Start Resilient"]
         D_DB["🐘 Neon PostgreSQL Database<br/>Persistent Subscriber & Publication Records"]
-        D_Email["📬 Email Dispatcher (Brevo API / SMTP)<br/>Responsive Dark Mode Newsletters"]
+        D_Email["📬 Email Dispatcher (Brevo API / SMTP)<br/>Light and Dark Newsletters"]
     end
 
     %% Subgraph 5: Safety

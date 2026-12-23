@@ -69,7 +69,9 @@ jobs:
           git config --local user.name "shlokbam"
           # Keep the site's static copy current: it is what visitors see before the backend wakes up
           cp data/history.json frontend/public/data/history.json
-          git add data/ frontend/public/data/history.json
+          # The headlines each edition cut. A problem here must never stop the edition from being saved
+          (cd backend && python -m app.cuts) || echo "::warning::Could not export the cut lists"
+          git add data/ frontend/public/data/
           # Commit only if there are modifications in history.json, runs, or new archive markdown files
           # Rebase before pushing: a lost push would hide today's state from the retry runs
           # (and could make them publish and email a second edition)

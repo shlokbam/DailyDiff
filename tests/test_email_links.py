@@ -10,7 +10,7 @@ import pytest
 from fastapi.testclient import TestClient
 
 from app import database, email_dispatcher, email_links as links, main
-from app.schemas import DailyBriefGroup
+from app.schemas import EditionEmail
 
 ALICE = "alice+news@example.com"
 BOB = "bob@example.com"
@@ -76,7 +76,7 @@ def test_full_flow_from_emailed_link(sent):
     assert done.status_code == 200
     assert not database.is_subscribed(ALICE)
     assert database.is_subscribed(BOB)
-    assert sent[-1][1] == "[DailyDiff] Unsubscribe Confirmation"
+    assert sent[-1][1] == "[DailyDiff] You're unsubscribed"
 
     # Pressing it twice is harmless and sends nothing more
     count = len(sent)
@@ -171,7 +171,7 @@ def test_each_newsletter_carries_only_its_own_link(monkeypatch):
 
     monkeypatch.setattr("app.config.BREVO_API_KEY", "test-key")
     monkeypatch.setattr(email_dispatcher.httpx, "post", fake_post)
-    group = DailyBriefGroup(date="2026-12-21", published_at="2026-12-21T03:30:00Z", briefs=[])
+    group = EditionEmail(date="2026-12-21", published_at="2026-12-21T03:30:00Z", briefs=[])
     email_dispatcher.dispatch_emails([ALICE, BOB], group)
 
     bodies = {p["to"][0]["email"]: p["htmlContent"] for p in posted}
@@ -181,8 +181,8 @@ def test_each_newsletter_carries_only_its_own_link(monkeypatch):
 
 def test_newsletter_without_secret_points_to_the_website(monkeypatch):
     monkeypatch.delenv("EMAIL_LINK_SECRET")
-    group = DailyBriefGroup(date="2026-12-21", published_at="2026-12-21T03:30:00Z", briefs=[])
-    body = email_dispatcher.build_email_html(group, links.link_url(links.UNSUBSCRIBE, ALICE))
+    group = EditionEmail(date="2026-12-21", published_at="2026-12-21T03:30:00Z", briefs=[])
+    body = email_dispatcher.edition_email(group, links.link_url(links.UNSUBSCRIBE, ALICE))
     assert "https://dailydiff.in/?mode=unsubscribe" in body
     assert "token=" not in body
 

@@ -15,25 +15,31 @@
       gtag('config', 'G-YRHGR3S2ZL');
     </script>
     
-    <!-- Primary Meta Tags -->
-    <title>DailyDiff — Autonomous Tech Curation Platform</title>
-    <meta name="title" content="DailyDiff — Autonomous Tech Curation Platform" />
-    <meta name="description" content="We scan the noise. Five things survive. DailyDiff is an autonomous research and curation platform delivering developer tools, open-source releases, and framework updates directly to a glassmorphic React timeline." />
-    <meta name="theme-color" content="#0c0d12" />
+    <title>DailyDiff: up to five developer stories worth your time</title>
+    <meta name="description" content="Six AI agents read the developer news, cut the noise and check the facts. Get up to five stories every Monday, Wednesday and Friday, and see everything they cut." />
+    <meta name="theme-color" content="#FAFCFD" />
 
-    <!-- Open Graph / Facebook -->
+    <!-- Choose the theme before anything is drawn, so the page never flashes -->
+    <script>
+      (function () {
+        var saved = null;
+        try { saved = localStorage.getItem('dd-theme'); } catch (e) { /* storage is blocked */ }
+        var dark = saved ? saved === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+        document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+      })();
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap" />
+
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://dailydiff.in/" />
-    <meta property="og:title" content="DailyDiff — Autonomous Tech Curation Platform" />
-    <meta property="og:description" content="We scan the noise. Five things survive. DailyDiff is an autonomous research and curation platform delivering developer tools, open-source releases, and framework updates directly to a glassmorphic React timeline." />
+    <meta property="og:title" content="DailyDiff: up to five developer stories worth your time" />
+    <meta property="og:description" content="Six AI agents read the developer news, cut the noise and check the facts. Get up to five stories every Monday, Wednesday and Friday, and see everything they cut." />
     <meta property="og:image" content="https://dailydiff.in/og-image.png" />
-
-    <!-- Twitter -->
-    <meta property="twitter:card" content="summary_large_image" />
-    <meta property="twitter:url" content="https://dailydiff.in/" />
-    <meta property="twitter:title" content="DailyDiff — Autonomous Tech Curation Platform" />
-    <meta property="twitter:description" content="We scan the noise. Five things survive. DailyDiff is an autonomous research and curation platform delivering developer tools, open-source releases, and framework updates directly to a glassmorphic React timeline." />
-    <meta property="twitter:image" content="https://dailydiff.in/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
   </head>
   <body>
     <div id="root"></div>

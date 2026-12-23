@@ -120,68 +120,89 @@ def release_link_send(purpose: str, email: str) -> None:
         _link_sent_at.pop((purpose, normalize_email(email)), None)
 
 
-def _page(title: str, body: str, accent: str, button: str = "#2563eb") -> str:
+LOGO = (
+    '<svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="13" rx="2" fill="#F3B9C0"/>'
+    '<rect x="4" y="5.2" width="10" height="2.6" fill="#A6303C"/><rect y="15" width="32" height="17" rx="2" fill="#0B6B3A"/>'
+    '<rect x="4" y="22.2" width="10" height="2.6" fill="#fff"/><rect x="7.7" y="18.5" width="2.6" height="10" fill="#fff"/></svg>'
+)
+
+
+def _page(title: str, body: str, sign: str = "minus") -> str:
+    """One account page. sign is the giant shape behind it: "plus" opens into a plus, "minus" stays a minus."""
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="robots" content="noindex">
-    <title>{title} | DailyDiff</title>
-    <style>
-        body {{ background-color: #0c0d12; color: #f3f4f6; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin: 0; padding: 40px 16px; text-align: center; }}
-        .container {{ box-sizing: border-box; background-color: #141620; border: 1px solid #1f2937; border-top: 3px solid {accent}; border-radius: 8px; padding: 40px 28px; display: inline-block; width: 100%; max-width: 450px; margin-top: 10vh; }}
-        h1 {{ margin: 0 0 15px 0; font-size: 22px; }}
-        p {{ font-size: 15px; color: #d1d5db; line-height: 1.5; margin: 0 0 20px 0; overflow-wrap: anywhere; }}
-        button {{ background-color: {button}; color: #ffffff; border: 0; border-radius: 6px; padding: 12px 24px; font: inherit; font-weight: 600; cursor: pointer; margin-bottom: 24px; }}
-        a {{ color: #60a5fa; font-size: 14px; }}
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex">
+<meta name="color-scheme" content="light dark">
+<title>{title} | DailyDiff</title>
+<style>
+:root{{color-scheme:light dark;--paper:#FAFCFD;--ink:#14233B;--soft:#51617A;--keep:#0B6B3A;--keep-bg:#DFF5E6;--keep-gutter:#BFE8CC;--cut:#A6303C;--cut-bg:#FBE6E8;--cut-gutter:#F6D3D7;--btn:#14233B;--btn-ink:#fff;--faint:.13}}
+@media(prefers-color-scheme:dark){{:root{{--paper:#13203A;--ink:#EDF3F9;--soft:#A9B9CD;--keep:#7EDCA6;--keep-bg:#17443F;--keep-gutter:#1F5A4C;--cut:#FF9DA8;--cut-bg:#3B2540;--cut-gutter:#51304B;--btn:#EDF3F9;--btn-ink:#13203A;--faint:.2}}}}
+*{{box-sizing:border-box}}
+body{{margin:0;padding:22px 24px 60px;background:var(--paper);color:var(--ink);font:400 17px/1.55 'Schibsted Grotesk',Arial,sans-serif}}
+.logo{{display:inline-flex;align-items:center;gap:11px;font-weight:800;font-size:22px;letter-spacing:-.03em;text-decoration:none}}
+main{{max-width:520px;margin:0 auto;padding-top:12vh}}
+h1{{margin:0;font-size:clamp(34px,6vw,46px);font-weight:800;line-height:1.1;letter-spacing:-.04em;text-wrap:balance}}
+p,form{{margin:18px 0 0}}a{{color:inherit;text-underline-offset:3px}}
+.line{{display:flex}}.line b{{width:44px;flex:none;text-align:center;padding:12px 0;font-size:18px}}.line span{{flex:1;padding:12px 16px;overflow-wrap:anywhere}}
+.plus{{background:var(--keep-bg)}}.plus b{{background:var(--keep-gutter);color:var(--keep)}}
+.minus{{background:var(--cut-bg)}}.minus b{{background:var(--cut-gutter);color:var(--cut)}}.minus span{{text-decoration:line-through}}
+button{{background:var(--btn);color:var(--btn-ink);border:0;border-radius:6px;padding:13px 20px;font:inherit;font-weight:700;cursor:pointer}}
+:focus-visible{{outline:3px solid var(--ink);outline-offset:2px}}
+.sign{{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none;opacity:var(--faint)}}
+.sign i{{position:absolute;left:60%;top:54%;width:88vmax;height:22vmax;margin:-11vmax 0 0 -44vmax;background:var(--cut);transform:rotate(-14deg)}}
+.sign.plus{{background:none}}.sign.plus i{{background:var(--keep);transform:none;animation:turn 1.6s cubic-bezier(.6,0,.2,1)}}.sign.plus i+i{{transform:rotate(90deg);animation-name:open}}
+@keyframes turn{{from{{background:var(--cut);transform:rotate(-14deg)}}}}
+@keyframes open{{from{{background:var(--cut);transform:rotate(-14deg)}}}}
+@media(prefers-reduced-motion:reduce){{.sign i{{animation:none!important}}}}
+</style>
 </head>
 <body>
-    <main class="container">
-        <h1>{title}</h1>
-        {body}
-        <a href="https://dailydiff.in">Go to DailyDiff</a>
-    </main>
+<div class="sign {sign}" aria-hidden="true"><i></i><i></i></div>
+<a class="logo" href="https://dailydiff.in">{LOGO}DailyDiff</a>
+<main>
+<h1>{title}</h1>
+{body}
+</main>
 </body>
 </html>"""
+
+
+HOME_LINK = '<p><a href="https://dailydiff.in">Go to DailyDiff</a></p>'
 
 
 def confirm_page(purpose: str, email: str, token: str) -> str:
     query = urlencode({"email": normalize_email(email), "token": token})
     action = html.escape(f"/api/{purpose}/confirm?{query}", quote=True)
-    address = f"<strong>{html.escape(normalize_email(email))}</strong>"
     if purpose == SUBSCRIBE:
-        title, text, label, color = "Subscribe to DailyDiff?", f"We'll send our briefs to {address}.", "Confirm subscription", "#2563eb"
+        title, sign, mark, button, leave = "Subscribe to DailyDiff?", "plus", "+", "Confirm subscription", "Go to DailyDiff"
+        text = "We'll send up to five stories to this address every Monday, Wednesday and Friday."
     else:
-        title, text, label, color = "Unsubscribe from DailyDiff?", f"{address} will stop receiving our briefs.", "Confirm unsubscribe", "#dc2626"
-    return _page(
-        title,
-        f'<p>{text}</p><form method="post" action="{action}"><button type="submit">{label}</button></form>',
-        "#60a5fa",
-        color,
-    )
+        title, sign, mark, button, leave = "Unsubscribe from DailyDiff?", "minus", "&minus;", "Unsubscribe", "Stay subscribed"
+        text = "This address will stop getting our editions."
+    return _page(title, f"""<p class="line {sign}"><b>{mark}</b><span>{html.escape(normalize_email(email))}</span></p>
+<p>{text}</p>
+<form method="post" action="{action}"><button type="submit">{button}</button></form>
+<p><a href="https://dailydiff.in">{leave}</a></p>""", sign)
 
 
 def done_page(purpose: str) -> str:
     if purpose == SUBSCRIBE:
-        return _page("You're subscribed", "<p>Your next DailyDiff brief will arrive by email.</p>", "#10b981")
-    return _page("You're unsubscribed", "<p>You won't receive any more DailyDiff briefs.</p>", "#10b981")
+        return _page("You're subscribed", '<p>Your next edition will arrive by email.</p><p><a href="https://dailydiff.in">Read the latest edition</a></p>', "plus")
+    return _page("You're unsubscribed", f"<p>You won't receive any more editions.</p>{HOME_LINK}")
 
 
 def invalid_page(purpose: str) -> str:
     if purpose == SUBSCRIBE:
-        text = ('This link is incomplete or older than 48 hours. '
+        text = ('It\'s incomplete or older than 48 hours. '
                 '<a href="https://dailydiff.in">Enter your email again</a> to get a new one.')
     else:
         text = ('Nothing has changed. Use the full link from your latest DailyDiff email, or '
                 '<a href="https://dailydiff.in/?mode=unsubscribe">request a new one</a>.')
-    return _page("This link isn't valid", f"<p>{text}</p>", "#ef4444")
+    return _page("This link doesn't work", f"<p>{text}</p>")
 
 
 def error_page() -> str:
-    return _page(
-        "Something went wrong",
-        "<p>We couldn't save your change just now. Please open the link again in a few minutes.</p>",
-        "#ef4444",
-    )
+    return _page("We couldn't save your change", f"<p>Nothing has changed yet. Open the link from your email again in a few minutes.</p>{HOME_LINK}")

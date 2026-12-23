@@ -4,7 +4,7 @@ from fastapi import FastAPI, HTTPException, Request, status, Header, BackgroundT
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import HTMLResponse
 from typing import List, Dict, Any
-from app.schemas import SubscribeRequest, UnsubscribeRequest, DailyBriefGroup
+from app.schemas import SubscribeRequest, UnsubscribeRequest, DailyBriefGroup, EditionEmail
 from app import email_links as links
 from app.database import init_db, add_subscriber, is_subscribed, remove_subscriber, read_history, get_subscribers
 from app.email_dispatcher import dispatch_emails, dispatch_subscribe_confirmation, dispatch_subscribe_link, dispatch_unsubscribe_confirmation, dispatch_unsubscribe_link
@@ -169,7 +169,7 @@ def get_brief_by_date(date: str):
     return brief
 
 @app.post("/api/notify-subscribers")
-def notify_subscribers(brief_group: DailyBriefGroup, background_tasks: BackgroundTasks, token: str = Header(None, alias="X-Auth-Token")):
+def notify_subscribers(edition: EditionEmail, background_tasks: BackgroundTasks, token: str = Header(None, alias="X-Auth-Token")):
     """Notify all active email subscribers about the new brief group."""
     secret_token = os.getenv("NOTIFY_SECRET_TOKEN")
     
@@ -192,6 +192,6 @@ def notify_subscribers(brief_group: DailyBriefGroup, background_tasks: Backgroun
     if not emails:
         return {"message": "No active subscribers found. Dispatch skipped."}
         
-    background_tasks.add_task(dispatch_emails, emails, brief_group)
+    background_tasks.add_task(dispatch_emails, emails, edition)
     return {"message": f"Successfully queued notification emails to {len(emails)} subscribers"}
 

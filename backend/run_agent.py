@@ -20,6 +20,7 @@ from app.run_health import health
 from app.agents.graph import create_agent_graph
 from app.agents.researcher import MAX_EVIDENCE_CHARS
 from app.checks import validate_briefs, build_evidence
+from app.cuts import email_extras
 from app.agents.state import AgentState
 from app.run_state import (
     load_state, save_state, mark_done, mark_failed, first_unfinished_stage,
@@ -228,7 +229,7 @@ def send_notification(backend_url: str, token: str, entry: dict, poll_interval: 
             return False, f"Backend did not wake within {wake_timeout}s ({last})"
         time.sleep(poll_interval)
 
-    payload = {"date": entry.get("date"), "published_at": entry.get("published_at"), "briefs": entry.get("briefs", [])}
+    payload = {key: entry[key] for key in ("date", "published_at", "briefs", "found", "near_misses") if key in entry}
     try:
         r = httpx.post(f"{backend_url}/api/notify-subscribers", json=payload, headers={"X-Auth-Token": token}, timeout=60)
     except Exception as e:
@@ -250,6 +251,7 @@ def deliver_email(run_state: dict, state_dir: Path, entry: dict) -> bool:
     queue_email(run_state, state_dir, entry.get("briefs"))
     if email["status"] == "skipped":
         return True
+    entry = {**entry, **email_extras(run_state, entry.get("briefs") or [])}
     ok, err = send_notification(backend_url, os.getenv("NOTIFY_SECRET_TOKEN", ""), entry)
     if ok:
         email["status"] = "sent"

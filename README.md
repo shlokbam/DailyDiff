@@ -1,13 +1,16 @@
 <div align="center">
 
-<img src=".github/assets/banner.svg" alt="DailyDiff: we scan the noise, five survive" width="100%">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset=".github/assets/banner-dark.png">
+  <img src=".github/assets/banner-light.png" alt="DailyDiff: we scan the noise, five survive" width="100%">
+</picture>
 
-<img src="https://img.shields.io/badge/live-dailydiff.in-FF5A1F?style=flat-square&labelColor=2A2926" alt="live: dailydiff.in">
-<img src="https://img.shields.io/badge/editions-50%20sent-FF5A1F?style=flat-square&labelColor=2A2926" alt="editions: 50 sent">
-<img src="https://img.shields.io/badge/python-3.12-F2EFE7?style=flat-square&labelColor=2A2926" alt="python: 3.12">
-<img src="https://img.shields.io/badge/orchestration-LangGraph-F2EFE7?style=flat-square&labelColor=2A2926" alt="orchestration: LangGraph">
-<img src="https://img.shields.io/badge/tests-75%20offline-F2EFE7?style=flat-square&labelColor=2A2926" alt="tests: 75 offline">
-<img src="https://img.shields.io/badge/llm%20calls-4%20per%20run-F2EFE7?style=flat-square&labelColor=2A2926" alt="llm calls: 4 per run">
+<img src="https://img.shields.io/badge/live-dailydiff.in-0B6B3A?style=flat-square&labelColor=51617A" alt="live: dailydiff.in">
+<img src="https://img.shields.io/badge/editions-70%20published-0B6B3A?style=flat-square&labelColor=51617A" alt="editions: 70 published">
+<img src="https://img.shields.io/badge/python-3.12-14233B?style=flat-square&labelColor=51617A" alt="python: 3.12">
+<img src="https://img.shields.io/badge/orchestration-LangGraph-14233B?style=flat-square&labelColor=51617A" alt="orchestration: LangGraph">
+<img src="https://img.shields.io/badge/tests-137%20offline-14233B?style=flat-square&labelColor=51617A" alt="tests: 137 offline">
+<img src="https://img.shields.io/badge/llm%20calls-4%20per%20run-14233B?style=flat-square&labelColor=51617A" alt="LLM calls: 4 per run">
 
 <a href="https://dailydiff.in">Live site</a> · <a href="#results">Results</a> · <a href="#how-it-works">How it works</a> · <a href="#quickstart">Quickstart</a> · <a href="#design-decisions">Decisions</a> · <a href="docs/DETAILS.md">Full docs</a>
 
@@ -17,7 +20,20 @@
 
 - **Problem:** developer feeds are mostly PR posts, patch notes and repeats. Finding the five things worth your time takes an hour.
 - **What this does:** six agents scout GitHub, Hacker News, Dev.to, freeCodeCamp, Product Hunt and Reddit, drop repeats, read the sources, fact-check, and write up to five briefs. A rule-based gate blocks the email if anything looks wrong.
-- **Result:** 50 editions and 221 briefs published since July 2026, Mon/Wed/Fri at 09:00 IST, at four LLM calls per run.
+- **Result:** 70 editions and 315 briefs published since July 2026, Mon/Wed/Fri at 09:00 IST, at four LLM calls per run.
+
+## The site
+
+<a href="https://dailydiff.in"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset=".github/assets/site-dark.png">
+  <img src=".github/assets/site-light.png" alt="The DailyDiff home page: 53 headlines found, 49 cut, 4 kept" width="100%">
+</picture></a>
+
+Each edition reads like a diff. Every headline the Scout found appears, the cut ones are struck out in red, and the ones that survive open up in green. Behind the page, a giant minus turns into a plus as you scroll. The site and the emails come in light and dark.
+
+- **See what was cut:** open any red line to read the headlines that didn't make it (saved since 28 October 2026).
+- **How it's made:** one real run, from 53 headlines to 5.
+- **Evaluations:** one square per test, including the ones the agents failed.
 
 ## Results
 
@@ -62,7 +78,7 @@ pip install -r backend/requirements.txt
 cd frontend && npm install && cd ..
 
 # .env: GROQ_API_KEY and/or MISTRAL_API_KEY (see docs/DETAILS.md for every option)
-PYTHONPATH=backend pytest tests -m "not live" -q     # 75 offline tests
+PYTHONPATH=backend pytest tests -m "not live" -q     # 137 offline tests
 PYTHONPATH=backend python backend/run_agent.py       # run the pipeline once
 python tests/evals/run_evals.py                      # live eval benchmark
 ```
@@ -86,9 +102,7 @@ More on the incidents that shaped this: [free-tier incident report](FREE_TIER_LL
 
 <div align="center">
 
-<a href="https://shlokbam.in"><img src=".github/assets/footer.svg" alt="Built by Shlok Bam" width="100%"></a>
-
-<a href="https://shlokbam.in">shlokbam.in</a> · <a href="https://www.linkedin.com/in/shlokbam/">LinkedIn</a> · <a href="https://github.com/shlokbam">More projects</a>
+Built by <a href="https://shlokbam.in">Shlok Bam</a> · <a href="https://shlokbam.in">shlokbam.in</a> · <a href="https://www.linkedin.com/in/shlokbam/">LinkedIn</a> · <a href="https://github.com/shlokbam">More projects</a>
 
 </div>
 

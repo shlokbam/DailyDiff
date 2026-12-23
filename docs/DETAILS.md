@@ -5,13 +5,13 @@
 
 🌐 **Live Deployment:** [https://dailydiff.in](https://dailydiff.in)
 
-[![Live Website](https://img.shields.io/badge/Live_Site-dailydiff.in-00E5FF?style=flat&logo=vercel&logoColor=white)](https://dailydiff.in)
+[![Live Website](https://img.shields.io/badge/Live_Site-dailydiff.in-0B6B3A?style=flat&logo=vercel&logoColor=white)](https://dailydiff.in)
 [![Python 3.12](https://img.shields.io/badge/python-3.12-blue.svg)](https://www.python.org/)
 [![LangGraph](https://img.shields.io/badge/orchestration-LangGraph-orange.svg)](https://github.com/langchain-ai/langgraph)
 [![FastAPI](https://img.shields.io/badge/backend-FastAPI-teal.svg)](https://fastapi.tiangolo.com/)
 [![React](https://img.shields.io/badge/frontend-React%2019%20%2B%20Vite-61dafb.svg)](https://vitejs.dev/)
 [![LLM Chain](https://img.shields.io/badge/LLM-Groq%20gpt--oss%20%E2%86%92%20Mistral-blueviolet.svg)](https://groq.com/)
-[![Tests](https://img.shields.io/badge/tests-75%20passed-brightgreen.svg)](../tests/)
+[![Tests](https://img.shields.io/badge/tests-137%20passed-brightgreen.svg)](../tests/)
 
 ---
 
@@ -84,7 +84,7 @@ flowchart TD
     subgraph Delivery["🚀 4. Publication & Delivery"]
         direction TB
         D_Git["🗂️ data/history.json + data/archive/ (committed by CI)"]
-        D_UI["💻 React 19 + Vite site (dailydiff.in)<br/>Static history cache + live API merge"]
+        D_UI["💻 React 19 + Vite site (dailydiff.in)<br/>Static history + cut lists, live API merge"]
         D_Email["📬 FastAPI /api/notify-subscribers<br/>Brevo → Gmail SMTP → Resend"]
     end
 
@@ -294,7 +294,7 @@ RESEND_API_KEY=your_resend_api_key
 
 ### 4. Running Offline Unit Tests
 
-75 offline tests cover the rule checks, the publish gate, retry & resume, email retry, fail-closed node behavior, JSON retry logic, prompt escaping, feed parsing, API auth, and the anti-simulation guard. No live API calls are made:
+137 offline tests cover the rule checks, the cut lists, the emails and account pages, the publish gate, retry & resume, email retry, fail-closed node behavior, JSON retry logic, prompt escaping, feed parsing, API auth, and the anti-simulation guard. No live API calls are made:
 
 ```bash
 PYTHONPATH=backend pytest tests -m "not live" -q
@@ -347,7 +347,16 @@ Editions are read from `data/history.json`; the database stores subscribers only
 cd frontend
 npm run dev
 ```
-Open **`http://localhost:5173/`**. On `localhost` the app calls `http://localhost:8000/api`; elsewhere it calls the Render backend. It first renders from the static `frontend/public/data/history.json`, then merges in editions from the live API. The **How It's Made** tab explains the architecture, and the **Evaluations** tab shows the scorecard and case inspectors from `frontend/public/eval_results.json`.
+Open **`http://localhost:5173/`**. On `localhost` the app calls `http://localhost:8000/api`; elsewhere it calls the Render backend. It first renders from the static `frontend/public/data/history.json`, then merges in editions from the live API.
+
+The design treats each edition as a diff: green means kept, red means cut.
+
+- **Editions** (`#/`): the headlines found, struck out one by one, with the kept stories opening up. Cut headlines come from `frontend/public/data/cuts/YYYY-MM-DD.json`, loaded per edition. Editions before 28 October 2026 have no cut list, so they show only what was kept.
+- **How it's made** (`#/how-its-made`): the real run of 21 December 2026.
+- **Evaluations** (`#/evaluations`): drawn from `frontend/public/eval_results.json`, so a new eval run updates it.
+- **Theme**: follows the device until the visitor picks one, then remembers it. Animations are off for people who ask for reduced motion.
+
+To rebuild the cut lists by hand: `cd backend && python -m app.cuts`. To preview an email, call `edition_email()` in [`email_templates.py`](../backend/app/email_templates.py) and open the result in a browser.
 
 ---
 
@@ -355,7 +364,7 @@ Open **`http://localhost:5173/`**. On `localhost` the app calls `http://localhos
 
 | Workflow | Trigger | What it does |
 |:---|:---|:---|
-| [`thrice_weekly_brief.yml`](../.github/workflows/thrice_weekly_brief.yml) | `workflow_dispatch` from cron-job.org at 09:00, 11:00, 13:00 IST (Mon/Wed/Fri); GitHub cron `30 3`, `30 5`, `30 7 * * 1,3,5` kept as a backup; manual dispatch with optional `edition_date` | Installs deps with `uv`, runs `backend/run_agent.py`, then commits and pushes any changes under `data/` (including the day's state file), even when the run is blocked. The two later runs exit immediately once the day is done, and any run on a non-edition IST day exits without doing anything. |
+| [`thrice_weekly_brief.yml`](../.github/workflows/thrice_weekly_brief.yml) | `workflow_dispatch` from cron-job.org at 09:00, 11:00, 13:00 IST (Mon/Wed/Fri); GitHub cron `30 3`, `30 5`, `30 7 * * 1,3,5` kept as a backup; manual dispatch with optional `edition_date` | Installs deps with `uv`, runs `backend/run_agent.py`, exports the cut lists for the site, then commits and pushes any changes under `data/` (including the day's state file) and `frontend/public/data/`, even when the run is blocked. The two later runs exit immediately once the day is done, and any run on a non-edition IST day exits without doing anything. |
 | [`evals.yml`](../.github/workflows/evals.yml) | Pull requests | Runs the offline test suite (`pytest tests -m "not live"`). |
 
 ---
@@ -379,7 +388,9 @@ DailyDiff/
 │       ├── run_health.py        # Run telemetry: counts, timings, failures, warnings
 │       ├── run_state.py         # Per-day progress file for resume & email retry
 │       ├── schemas.py           # Pydantic request/response models
-│       ├── email_dispatcher.py  # HTML email builder + Brevo/SMTP/Resend delivery
+│       ├── cuts.py              # What each edition cut, for the site and the email
+│       ├── email_templates.py   # The look of every email, light and dark
+│       ├── email_dispatcher.py  # Brevo/SMTP/Resend delivery
 │       ├── main.py              # FastAPI endpoints
 │       └── agents/
 │           ├── graph.py         # Linear LangGraph StateGraph
@@ -393,14 +404,21 @@ DailyDiff/
 │           └── editor.py        # Batched brief writing & category assignment
 ├── frontend/
 │   ├── src/
-│   │   ├── App.jsx              # Briefing dashboard, subscribe/unsubscribe, edition picker
-│   │   ├── index.css            # Global styles
+│   │   ├── App.jsx              # Pages, navigation, edition loading
+│   │   ├── index.css            # Colours for both themes and all styles
+│   │   ├── lib/                 # API calls, dates and text, motion helpers
 │   │   └── components/
-│   │       ├── AgentEvaluations.jsx  # Evaluation scorecard & case inspector
-│   │       ├── TechnicalDetails.jsx  # "How It's Made" architecture page
-│   │       └── OnboardingCalendar.jsx # Dispatch schedule & countdown
+│   │       ├── GiantCut.jsx     # Background: a minus that turns into a plus
+│   │       ├── Header.jsx       # Navigation and theme switch
+│   │       ├── Home.jsx         # Edition, past editions and subscribe form
+│   │       ├── Edition.jsx      # The diff and its cut animation
+│   │       ├── PastEditions.jsx # Archive and search
+│   │       ├── SubscribeForm.jsx # Subscribe and unsubscribe
+│   │       ├── HowItsMade.jsx   # One real run, step by step
+│   │       └── Evaluations.jsx  # Test results, one square per test
 │   └── public/
 │       ├── data/history.json    # Static history cache for first render
+│       ├── data/cuts/           # Every headline found, one file per edition
 │       ├── eval_results.json    # Mirrored latest eval results
 │       ├── golden_dataset.json  # Mirrored eval dataset
 │       └── planted_errors.json  # Mirrored eval dataset
@@ -413,6 +431,7 @@ DailyDiff/
 │   ├── test_nodes.py            # Fail-closed nodes, JSON retry, escaping
 │   ├── test_scout_parsing.py    # RSS/Atom & GitHub parsing tests
 │   ├── test_api_auth.py         # Notify-endpoint auth tests
+│   ├── test_cuts_and_emails.py  # Cut lists, email content, account pages
 │   ├── test_email_links.py      # Signed subscribe/unsubscribe link tests
 │   ├── test_no_fake_results.py  # Anti-simulation regression guard
 │   └── evals/

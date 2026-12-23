@@ -21,3 +21,12 @@ class DailyBriefGroup(BaseModel):
     date: str = Field(..., description="ISO Date string YYYY-MM-DD")
     published_at: str = Field(..., description="ISO Timestamp of publication")
     briefs: List[BriefItem] = Field(..., description="List of the 5 curated briefs for this day")
+
+class NearMiss(BaseModel):
+    title: str
+    url: str
+
+class EditionEmail(DailyBriefGroup):
+    """An edition as emailed: the briefs plus what was cut. The extras are optional, so older runs still send."""
+    found: Optional[int] = Field(None, ge=0, description="How many headlines the Scout found")
+    near_misses: List[NearMiss] = Field(default_factory=list, description="Passed the fact check but not the final pick")
