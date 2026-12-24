@@ -20,6 +20,7 @@ logger = logging.getLogger("DailyDiff.team")
 MAX_CALLS = 13  # per run, after the Skeptic's one
 TOKENS_PER_MINUTE = 7000  # the limit is 8,000 per model; our estimates are rough
 ANSWER_TOKENS = 1200
+LONG_ANSWER = 4000  # the default cut long answers off; with our longest question this stays under the limit
 WINDOW = 62
 MAX_SECONDS = 600  # the GitHub job stops at 20 minutes, and the old pipeline may still need its turn after a crash
 MAX_WAIT = 60
@@ -105,6 +106,8 @@ class Desk:
             waited, reminded = 0.0, False
             if name == PREFERRED.get(role) == SECOND_MODEL:
                 llm = llm.bind(max_tokens=SHORT_ANSWER)
+            elif name != SECOND_MODEL:
+                llm = llm.bind(max_tokens=LONG_ANSWER)
             text = prompt
             while True:
                 tokens = len(text) // 4 + ANSWER_TOKENS
@@ -140,7 +143,7 @@ class Desk:
                     problem = "wrong shape"
                 except ValueError as error:
                     problem = str(error)
-                logger.warning(f"{role}: {name} gave an unusable answer ({problem}): {str(answer.content)[:300]!r}")
+                logger.warning(f"{role}: {name} gave an unusable answer ({problem}, ended by {(getattr(answer, 'response_metadata', None) or {}).get('finish_reason')}): {str(answer.content)[:300]!r}")
                 if reminded:
                     unusable += 1
                     reason = f"{name}: {problem}"

@@ -34,7 +34,8 @@ def is_public(url: str) -> bool:
 
 
 def _get(url: str) -> Optional[httpx.Response]:
-    """A readable page, or None. Every redirect is checked too, and downloads stop at 1 MB."""
+    """A readable page, or None. Every redirect is checked too, and downloads stop at 1 MB. A timeout gets one more try."""
+    retried = False
     for _ in range(5):
         if not is_public(url):
             return None
@@ -54,7 +55,9 @@ def _get(url: str) -> Optional[httpx.Response]:
                 return httpx.Response(200, headers={"content-type": kind}, content=body, request=httpx.Request("GET", url))
         except Exception as error:
             logger.info(f"Could not open {url}: {error}")
-            return None
+            if retried or not isinstance(error, httpx.TransportError):
+                return None
+            retried = True
     return None
 
 

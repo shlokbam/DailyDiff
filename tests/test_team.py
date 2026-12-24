@@ -5,6 +5,7 @@ import os
 from types import SimpleNamespace
 from unittest.mock import MagicMock, patch
 
+import httpx
 import pytest
 from langchain_core.messages import AIMessage
 
@@ -16,7 +17,7 @@ from app.agents.editor import editor_node
 from app.agents.skeptic import best, deduplicate_and_filter_node, fair_share, ranked
 from app.team import web
 from app.team.desk import BadAnswer, Desk, NoModel, OutOfCalls, SECOND_MODEL, SHORT_ANSWER, _rate_limit_seconds
-from app.team.newsroom import Newsroom, _covers, _gives_proof, quote_holds, without
+from app.team.newsroom import Newsroom, _covers, _gives_proof, quote_holds, repeats, without
 from run_agent import run_pipeline
 
 CATS = ["Tech Shift", "Cool Tool", "Career & Learning", "Ecosystem Update", "Watchlist"]
@@ -104,6 +105,10 @@ def test_find_returns_the_best_matching_part():
 class Model:
     def __init__(self, *answers):
         self.answers, self.prompts = list(answers), []
+
+    def bind(self, **kw):
+        self.bound = kw
+        return self
 
     def invoke(self, prompt):
         self.prompts.append(prompt)
@@ -451,6 +456,40 @@ def test_accepting_without_proof_is_asked_again():
     assert _gives_proof(stories)([good, lazy])  # one weak story is the story's fault
     assert not _gives_proof(stories)([{**lazy, "id": 0}, lazy])
     assert _gives_proof(stories)([_checked(0, "REJECT"), {"id": 1, "status": "REJECT"}])
+
+
+def test_a_copied_sentence_is_not_a_reason_to_read():
+    """24 December: 4 of 5 stories had a fact pasted into why_it_matters and who_cares."""
+    draft = {"description": "**Webhooks fail in production.** Verify the signature on the raw body.", "why_it_matters": "Verify the signature on the raw body.", "who_cares": "Webhooks fail in production."}
+    assert len(repeats(draft)) == 2
+    assert repeats({**draft, "why_it_matters": "You can check your own handler against these rules.", "who_cares": "backend developers who take payments"}) == []
+
+
+def test_source_headline_keeps_its_number_and_audience_has_no_for(pages):
+    """24 December: "26B" in the source's own headline was refused, because the page says 26.4-billion."""
+    cands = _cands(3)
+    cands[0]["title"] = "Neutrino-2: 26B Reasoning"
+    drafts = _drafts(range(3))
+    drafts[0].update(title="Neutrino-2: 26B Reasoning", who_cares="For backend developers")
+    team = Newsroom(cands, FakeDesk(checker=[_checks(range(3)), _reviews(range(3))], writer=[drafts]))
+    briefs = team.run()
+    assert len(briefs) == 3 and briefs[0]["who_cares"] == "backend developers"
+
+
+def test_quotes_match_whatever_hyphen_the_model_uses():
+    page = "Smartsheet found that 80% of AI-generated content is edited, up year-over-year."
+    assert quote_holds("80% is edited", "80% of AI\u2011generated content is edited, up year\u2011over\u2011year", page)
+    assert not quote_holds("90% is edited", "80% of AI\u2011generated content is edited", page)
+
+
+def test_a_page_that_times_out_gets_one_more_try():
+    from app.team import web
+    page = MagicMock()
+    page.__enter__.return_value = MagicMock(is_redirect=False, status_code=200, headers={"content-type": "text/plain"}, iter_bytes=lambda: [b"hello"])
+    with patch("app.team.web.is_public", return_value=True), patch("app.team.web.httpx.stream", side_effect=[httpx.ReadTimeout("slow"), page]):
+        assert web._get("https://example.com/x").content == b"hello"
+    with patch("app.team.web.is_public", return_value=True), patch("app.team.web.httpx.stream", side_effect=[httpx.ReadTimeout("slow")] * 2) as stream:
+        assert web._get("https://example.com/x") is None and stream.call_count == 2
 
 
 def test_next_best_ten_is_used_once(pages):
