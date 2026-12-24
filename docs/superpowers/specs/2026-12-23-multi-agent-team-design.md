@@ -91,6 +91,11 @@ lists, the email and the gate work unchanged. The team is a LangGraph graph whos
 3. **A Finder agent that searches for missing proof.** Built first, then removed: it ran 0 times in 3 replayed editions,
    and spare stories and the next best 10 cover the same need.
 
+## Claims (agreed 2026-12-24)
+
+What a person or company says about itself is written as "X says ...", with its conditions. The Checker notes who said it,
+the Writer keeps it, and the Checker objects when it is missing. Example: "Nvidia leads in four areas" was only its CEO's claim.
+
 ## Removing the old pipeline
 
 After the merge the old pipeline stays only as a backup for crashes in the new code. Once the team has published 6
