@@ -17,7 +17,7 @@ from app.agents.editor import editor_node
 from app.agents.skeptic import best, deduplicate_and_filter_node, fair_share, ranked
 from app.team import web
 from app.team.desk import BadAnswer, Desk, NoModel, OutOfCalls, SECOND_MODEL, SHORT_ANSWER, _rate_limit_seconds
-from app.team.newsroom import Newsroom, _covers, _gives_proof, quote_holds, repeats, without
+from app.team.newsroom import Newsroom, _covers, limits, locate, repeats
 from run_agent import run_pipeline
 
 CATS = ["Tech Shift", "Cool Tool", "Career & Learning", "Ecosystem Update", "Watchlist"]
@@ -56,12 +56,17 @@ def test_verifier_drops_a_title_that_gives_orders():
 
 # Proof
 
-def test_quote_must_be_on_the_page_with_its_numbers():
-    page = "Our benchmark shows it is **3x faster** than the old version.\nIt runs offline."
-    assert quote_holds("It is 3x faster", "it is 3x faster than the old version", page)
-    assert not quote_holds("It is 10x faster", "it is 3x faster than the old version", page)
-    assert not quote_holds("It is 10x faster", "it is 10x faster than the old version", page)
-    assert not quote_holds("Offline", "offline", page)  # too short to prove anything
+def test_a_quote_must_be_on_the_page_in_the_same_words():
+    page = "Our benchmark shows it is **3x faster** than the old version.\nIt doesn't run offline. 80% of AI-generated content is edited."
+    assert locate("it is 3x faster than the old version", page)
+    assert locate("80% of AI\u2011generated content is edited", page)  # whatever hyphen the model uses
+    assert not locate("it is 10x faster than the old version", page)
+    assert not locate("It does run offline", page) and not locate("offline", page) and not locate("", page)
+
+
+def test_the_articles_own_warnings_are_found():
+    page = "It is a small tool that loads keys from a file.\npenv would not have stopped the Comment and Control attack as published.\nYou can't use this feature on Windows machines yet, sorry about it."
+    assert limits(page, "Comment and Control attack")[0].startswith("penv would not") and len(limits(page, "x")) == 2
 
 
 # Web tools
@@ -300,30 +305,32 @@ def _cands(n, start=0, source=None):
     return [{"title": f"Tool {i}", "url": f"https://example.com/{i}", "source": source or f"Source {i % 5}", "description": f"Tool {i} is free"} for i in range(start, start + n)]
 
 
-def _checked(i, status="ACCEPT"):
-    return {"id": i, "status": status, "reason": "r", "facts": [{"claim": "It is free for students", "quote": f"Tool {i} is a free editor for students."}, {"claim": "It works offline", "quote": "It works offline on every laptop."}]}
+QUOTE = "It works offline on every laptop."
 
 
 def _checks(ids, reject=()):
-    return [_checked(i, "REJECT" if i in reject else "ACCEPT") for i in ids]
+    return [{"id": i, "status": "REJECT" if i in reject else "ACCEPT", "reason": "r"} for i in ids]
 
 
-def _draft(i, cat=None, **kw):
-    return {"id": i, "category": cat or CATS[i % 5], "title": f"Tool {i}", "description": f"**Tool {i} is free.** It works offline.", "why_it_matters": "Free and offline.", "who_cares": "Students", "verdict": "READ", **kw}
+def _text(i, **kw):
+    """What the Writer answers for one story."""
+    return {"category": CATS[i % 5], "who_cares": "Students", "verdict": "READ", "why_it_matters": {"text": "You could try it without internet.", "quote": QUOTE},
+            "sentences": [{"text": f"Tool {i} is a free editor.", "quote": f"Tool {i} is a free editor for students."}, {"text": "It works without internet.", "quote": QUOTE}], **kw}
 
 
-def _drafts(ids):
-    return [_draft(i) for i in ids]
+def _fix(*texts):
+    return [{"id": n, "fixed": text} for n, text in enumerate(texts)]
 
 
-def _reviews(ids, **unproven):
-    return [{"id": i, "unproven": unproven.get(f"s{i}", [])} for i in ids]
+GOOD = _fix("Tool is a free editor for students.", "It works offline.", "You could try it offline.")
+BAD = _fix("Tool is a free editor for students.", None, "You could try it offline.")  # too little is left
 
 
 class FakeDesk:
-    """Answers per role, in order. An exception is raised instead of returned."""
+    """Answers per role, in order. An exception is raised instead of returned. Without an answer, the Writer and the
+    corrections give a good one."""
 
-    def __init__(self, max_calls=13, **answers):
+    def __init__(self, max_calls=19, **answers):
         self.answers, self.max_calls, self.calls, self.asked = {k: list(v) for k, v in answers.items()}, max_calls, 0, []
 
     @property
@@ -331,12 +338,13 @@ class FakeDesk:
         return self.max_calls - self.calls
 
     def ask(self, role, prompt, valid, temperature=0.0, keep=0):
-        role = {"reviewer": "checker"}.get(role, role)  # one agent, two jobs
         if self.left <= keep:
             raise OutOfCalls("limit")
         self.calls += 1
         self.asked.append((role, prompt))
-        answer = self.answers[role].pop(0)
+        answer = self.answers[role].pop(0) if self.answers.get(role) else None
+        if answer is None:
+            answer = {"writer": lambda: _text(int(prompt.split("<title>Tool ")[1].split("<")[0])), "reviewer": lambda: GOOD}[role]()
         if isinstance(answer, Exception):
             raise answer
         assert valid(answer)
@@ -363,24 +371,24 @@ def _titles(briefs):
 
 
 def test_five_good_stories(pages):
-    desk = FakeDesk(checker=[_checks(range(5)), _reviews(range(5))], writer=[_drafts(range(5))])
-    assert len(Newsroom(_cands(5), desk).run()) == 5
-    assert desk.roles == ["checker", "writer", "checker"]
-    assert "SECRET PAGE TEXT" not in desk.asked[1][1]  # the Writer never sees the page
+    desk = FakeDesk(checker=[_checks(range(5))])
+    briefs = Newsroom(_cands(5), desk).run()
+    assert len(briefs) == 5 and desk.roles == ["checker"] + ["writer", "reviewer"] * 5
+    assert briefs[0]["description"] == "**Tool is a free editor for students.** It works offline." and briefs[0]["title"] == "Tool 0"
+    assert "SECRET PAGE TEXT" in desk.asked[1][1]  # the Writer works from the article itself
+    assert len({b["category"] for b in briefs}) == 5
 
 
 def test_notebook_is_the_shared_langgraph_state(pages):
     """Every node gets the notebook from the graph, and a saved copy is enough to continue."""
     saved = []
-    team = Newsroom(_cands(5), FakeDesk(checker=[_checks(range(5)), _reviews(range(5))], writer=[_drafts(range(5))]), save=lambda n: saved.append(json.dumps(n)))
-    team.run()
+    Newsroom(_cands(5), FakeDesk(checker=[_checks(range(5))]), save=lambda n: saved.append(json.dumps(n))).run()
     assert len(saved) >= 4
-    again = Newsroom([], FakeDesk(), notebook=json.loads(saved[-1]))
-    assert len(again.run()) == 5
+    assert len(Newsroom([], FakeDesk(), notebook=json.loads(saved[-1])).run()) == 5
 
 
 def test_boss_picks_the_five_and_keeps_spares(pages):
-    desk = FakeDesk(checker=[_checks(range(5)), _checks(range(5, 8)), _reviews([7, 6, 5, 4, 3])], boss=[[{"id": i, "why": "useful"} for i in (7, 6, 5, 4, 3)]], writer=[_drafts([7, 6, 5, 4, 3])])
+    desk = FakeDesk(checker=[_checks(range(5)), _checks(range(5, 8))], boss=[[{"id": i, "why": "useful"} for i in (7, 6, 5, 4, 3)]])
     team = Newsroom(_cands(8), desk)
     assert sorted(_titles(team.run())) == [f"Tool {i}" for i in range(3, 8)]
     assert [s["id"] for s in team.having("accepted")] == [0, 1, 2]
@@ -389,97 +397,83 @@ def test_boss_picks_the_five_and_keeps_spares(pages):
 
 def test_at_most_two_from_one_source_even_if_the_boss_wants_more(pages):
     cands = _cands(3, source="Dev.to") + _cands(3, start=3, source="GitHub")
-    desk = FakeDesk(checker=[_checks(range(5)), _checks([5]), _reviews([0, 1, 3, 4])], boss=[[{"id": i, "why": ""} for i in range(5)]],
-                    writer=[[_draft(0), _draft(1), _draft(3), _draft(4)]])
+    desk = FakeDesk(checker=[_checks(range(5)), _checks([5])], boss=[[{"id": i, "why": ""} for i in range(5)]])
     assert _titles(Newsroom(cands, desk).run()) == ["Tool 0", "Tool 1", "Tool 3", "Tool 4"]
 
 
+def test_the_corrected_sentence_is_published_not_the_writers(pages):
+    """25 December: "exported with penv" was the wrong side of the comparison, and no Checker that only judged saw it."""
+    fixed = _fix("A normal export shows the key.", "It works offline.", "You could try it offline.")
+    team = Newsroom(_cands(3), FakeDesk(checker=[_checks(range(3))], reviewer=[fixed]))
+    assert team.run()[0]["description"].startswith("**A normal export shows the key.**")
+    assert any(row["did"].startswith("corrected") for row in team.notebook["log"])
+
+
+def test_a_sentence_without_a_real_quote_never_reaches_the_checker(pages):
+    fake = _text(0)
+    fake["sentences"].append({"text": "It will get you hired.", "quote": "Everyone who uses it gets hired."})
+    desk = FakeDesk(checker=[_checks(range(3))], writer=[fake])
+    assert len(Newsroom(_cands(3), desk).run()) == 3
+    assert not any("hired" in prompt for role, prompt in desk.asked if role == "reviewer")
+
+
 def test_only_the_flagged_story_is_rewritten(pages):
-    desk = FakeDesk(checker=[_checks(range(5)), _reviews(range(5), s3=["affecting hiring pipelines"]), _reviews([3])],
-                    boss=[[{"id": 3, "do": "rewrite", "why": "good story"}]], writer=[_drafts(range(5)), [_draft(3)]])
+    desk = FakeDesk(checker=[_checks(range(5))], reviewer=[GOOD, GOOD, GOOD, BAD], boss=[[{"id": 3, "do": "rewrite", "why": "good story"}]])
     assert len(Newsroom(_cands(5), desk).run()) == 5
-    assert desk.roles == ["checker", "writer", "checker", "boss", "writer", "checker"]
-    rewrite, second_review = desk.asked[4][1], desk.asked[5][1]
-    assert "affecting hiring pipelines" in rewrite and '<story id="3">' in rewrite and '<story id="1">' not in rewrite
-    assert '<story id="1">' not in second_review
+    assert desk.roles[-2:] == ["writer", "reviewer"] and desk.roles.count("writer") == 6
+    assert "It works without internet." in desk.asked[-2][1] and "<title>Tool 3<" in desk.asked[-2][1]  # it is told what was wrong
 
 
 def test_after_one_failed_rewrite_a_spare_is_written_and_checked(pages):
-    six = [{"id": i, "why": ""} for i in range(5)]
-    desk = FakeDesk(checker=[_checks(range(5)), _checks([5]), _reviews(range(5), s0=["bad"]), _reviews([0], s0=["still bad"]), _reviews([5])],
-                    boss=[six, [{"id": 0, "do": "rewrite"}]], writer=[_drafts(range(5)), [_draft(0)], [_draft(5)]])
+    desk = FakeDesk(checker=[_checks(range(5)), _checks([5])], reviewer=[BAD, GOOD, GOOD, GOOD, GOOD, BAD], boss=[[{"id": i, "why": ""} for i in range(5)], [{"id": 0, "do": "rewrite"}]])
     team = Newsroom(_cands(6), desk)
     assert "Tool 5" in _titles(team.run()) and team.stories[0]["status"] == "rejected"
-    assert desk.roles.count("writer") == 3
-
-
-def test_after_the_rewrite_code_cuts_the_last_unproven_sentence(pages):
-    long = _draft(0, description="**Tool 0 is free for students.** It works offline on every laptop. It will get you hired.")
-    desk = FakeDesk(checker=[_checks(range(3)), _reviews(range(3), s0=["x"]), _reviews([0], s0=["It will get you hired"])], boss=[[]], writer=[_drafts(range(3)), [long]])
-    briefs = Newsroom(_cands(3), desk).run()
-    assert briefs[0]["description"] == "**Tool 0 is free for students.** It works offline on every laptop."
-
-
-@pytest.mark.parametrize("words", ["Tool 0 is free for students", "not in the text at all", "Free and offline."])
-def test_a_claim_that_cannot_be_cut_blocks_the_story(words):
-    draft = _draft(0, description="**Tool 0 is free for students.** It works offline on every laptop you own.")
-    assert without(draft, [words]) is None
+    assert desk.roles.count("writer") == 7
 
 
 def test_boss_cannot_publish_unproven_text(pages):
-    desk = FakeDesk(checker=[_checks(range(5)), _reviews(range(5), s0=["bad"]), _reviews([0], s0=["bad"])], boss=[[{"id": 0, "do": "publish anyway"}]], writer=[_drafts(range(5)), [_draft(0)]])
+    desk = FakeDesk(checker=[_checks(range(5))], reviewer=[BAD, GOOD, GOOD, GOOD, GOOD, BAD], boss=[[{"id": 0, "do": "publish anyway"}]])
     assert _titles(Newsroom(_cands(5), desk).run()) == ["Tool 1", "Tool 2", "Tool 3", "Tool 4"]
 
 
-def test_code_catches_a_new_number_the_checker_missed(pages):
-    bad = _draft(0, description="**Tool 0 is 40% faster.** Yes.")
-    desk = FakeDesk(checker=[_checks(range(5)), _reviews(range(5)), _reviews([0])], boss=[[]], writer=[[bad] + _drafts(range(1, 5)), [_draft(0)]])
-    assert len(Newsroom(_cands(5), desk).run()) == 5
-    assert "40%" in desk.asked[4][1]
+def test_a_correction_cannot_add_a_number(pages):
+    desk = FakeDesk(checker=[_checks(range(3))], reviewer=[_fix("Tool is 40% faster.", "It works offline.", "You could try it.")], boss=[[]])
+    team = Newsroom(_cands(3), desk)
+    assert len(team.run()) == 3 and "40%" in desk.asked[-2][1]
+    assert not any("40%" in b["description"] for b in team.briefs)
 
 
-def test_text_nobody_reviewed_is_never_published(pages):
-    desk = FakeDesk(checker=[_checks(range(3)), BadAnswer("x"), BadAnswer("x")], boss=[[]], writer=[_drafts(range(3)), _drafts(range(3))])
+def test_a_remark_by_the_checker_is_not_published(pages):
+    """25 December: "The article does not state that the static IP is free" ended up in a story."""
+    three = _text(0)
+    three["sentences"].append({"text": "It is free forever.", "quote": QUOTE})
+    remark = _fix("Tool is a free editor.", "It works offline.", "The article does not state that it is free forever.", "You could try it.")
+    briefs = Newsroom(_cands(3), FakeDesk(checker=[_checks(range(3))], writer=[three], reviewer=[remark])).run()
+    assert briefs[0]["description"] == "**Tool is a free editor.** It works offline."
+
+
+def test_text_nobody_checked_is_never_published(pages):
+    desk = FakeDesk(checker=[_checks(range(3))], reviewer=[BadAnswer("x")] * 6, boss=[[]])
     assert Newsroom(_cands(3), desk).run() == []
 
 
-def test_an_empty_review_is_asked_again_not_treated_as_a_problem(pages):
-    stories = Newsroom(_cands(1), None).stories
-    reviewed = _covers(stories, "unproven")
-    assert not reviewed([]) and not reviewed([{"id": 0}])
-    assert reviewed([{"id": "0", "unproven": []}]) and reviewed({"id": 0, "unproven": []})
-
-
-def test_accepting_without_proof_is_asked_again():
-    stories = Newsroom(_cands(2), None).stories
-    good, lazy = _checked(0), {"id": 1, "status": "ACCEPT", "facts": ["It is free"]}
-    assert _gives_proof(stories)([good, lazy])  # one weak story is the story's fault
-    assert not _gives_proof(stories)([{**lazy, "id": 0}, lazy])
-    assert _gives_proof(stories)([_checked(0, "REJECT"), {"id": 1, "status": "REJECT"}])
+def test_a_correction_must_cover_every_sentence():
+    fixed = _covers([{"id": 0}, {"id": 1}], "fixed")
+    assert not fixed([]) and not fixed([{"id": 0, "fixed": "x"}]) and not fixed([{"id": 0}, {"id": 1}])
+    assert fixed([{"id": "0", "fixed": None}, {"id": 1, "fixed": "x"}])
 
 
 def test_a_copied_sentence_is_not_a_reason_to_read():
-    """24 December: 4 of 5 stories had a fact pasted into why_it_matters and who_cares."""
-    draft = {"description": "**Webhooks fail in production.** Verify the signature on the raw body.", "why_it_matters": "Verify the signature on the raw body.", "who_cares": "Webhooks fail in production."}
-    assert len(repeats(draft)) == 2
-    assert repeats({**draft, "why_it_matters": "You can check your own handler against these rules.", "who_cares": "backend developers who take payments"}) == []
+    draft = {"description": "**Webhooks fail in production.** Verify the signature on the raw body.", "why_it_matters": "Verify the signature on the raw body."}
+    assert repeats(draft) and not repeats({**draft, "why_it_matters": "You can check your own handler against these rules."})
 
 
 def test_source_headline_keeps_its_number_and_audience_has_no_for(pages):
     """24 December: "26B" in the source's own headline was refused, because the page says 26.4-billion."""
     cands = _cands(3)
     cands[0]["title"] = "Neutrino-2: 26B Reasoning"
-    drafts = _drafts(range(3))
-    drafts[0].update(title="Neutrino-2: 26B Reasoning", who_cares="For backend developers")
-    team = Newsroom(cands, FakeDesk(checker=[_checks(range(3)), _reviews(range(3))], writer=[drafts]))
-    briefs = team.run()
-    assert len(briefs) == 3 and briefs[0]["who_cares"] == "backend developers"
-
-
-def test_quotes_match_whatever_hyphen_the_model_uses():
-    page = "Smartsheet found that 80% of AI-generated content is edited, up year-over-year."
-    assert quote_holds("80% is edited", "80% of AI\u2011generated content is edited, up year\u2011over\u2011year", page)
-    assert not quote_holds("90% is edited", "80% of AI\u2011generated content is edited", page)
+    briefs = Newsroom(cands, FakeDesk(checker=[_checks(range(3))], writer=[_text(0, who_cares="For backend developers")])).run()
+    assert len(briefs) == 3 and briefs[0]["who_cares"] == "backend developers" and "26B" in briefs[0]["title"]
 
 
 def test_a_page_that_times_out_gets_one_more_try():
@@ -493,7 +487,7 @@ def test_a_page_that_times_out_gets_one_more_try():
 
 
 def test_next_best_ten_is_used_once(pages):
-    desk = FakeDesk(checker=[_checks(range(5), reject=range(1, 5)), _checks(range(5, 8)), _reviews([0, 5, 6, 7])], writer=[[_draft(0, CATS[4]), *_drafts([5, 6, 7])]])
+    desk = FakeDesk(checker=[_checks(range(5), reject=range(1, 5)), _checks(range(5, 8))])
     assert len(Newsroom(_cands(5), desk, reserve=_cands(3, start=5)).run()) == 4
     desk = FakeDesk(checker=[_checks(range(5), reject=range(5)), _checks(range(5, 8), reject=range(5, 8))])
     assert Newsroom(_cands(5), desk, reserve=_cands(3, start=5)).run() == []
@@ -502,45 +496,60 @@ def test_next_best_ten_is_used_once(pages):
 
 def test_invented_quotes_and_unreadable_pages_are_rejected(pages):
     pages["https://example.com/1"] = ""
-    fake = {"id": 0, "status": "ACCEPT", "facts": [{"claim": "10x faster", "quote": "Tool 0 is 10x faster than others."}, {"claim": "Free", "quote": "Tool 0 is a free editor for students."}]}
-    desk = FakeDesk(checker=[[fake] + _checks([2, 3, 4]), _reviews([2, 3, 4])], writer=[_drafts([2, 3, 4])])
+    fake = _text(0, sentences=[{"text": "It is 10x faster.", "quote": "Tool 0 is 10x faster than others."}] * 3)
+    desk = FakeDesk(checker=[_checks([0, 2, 3, 4])], writer=[fake, None, None, None, fake], boss=[[]])
     team = Newsroom(_cands(5), desk)
     assert len(team.run()) == 3
     assert [s["status"] for s in team.stories[:2]] == ["rejected", "rejected"]
 
 
-def test_proof_further_down_the_page_is_shown(pages):
-    pages["https://example.com/0"] = "\n".join(["intro words here"] * 200 + ["Tool 0 is a free editor for students.", "It works offline on every laptop."])
-    desk = FakeDesk(checker=[_checks(range(3)), _reviews(range(3))], writer=[_drafts(range(3))])
+def test_the_writer_sees_a_warning_far_down_the_page(pages):
+    pages["https://example.com/0"] = "\n".join(["Tool 0 is a free editor for students.", QUOTE] + ["intro words here"] * 900 + ["Tool 0 does not protect your files when the laptop is stolen."])
+    desk = FakeDesk(checker=[_checks(range(3))])
     assert len(Newsroom(_cands(3), desk).run()) == 3
+    assert "when the laptop is stolen" in desk.asked[1][1] and "when the laptop is stolen" in desk.asked[2][1]
 
 
 def test_broken_answers_fall_back_to_fixed_rules(pages):
-    desk = FakeDesk(checker=[BadAnswer("x"), _checks([0, 1]), _checks([2, 3, 4]), _checks([5]), _reviews(range(5), s0=["bad"]), _reviews([0])],
-                    boss=[BadAnswer("x"), BadAnswer("x")], writer=[_drafts(range(5)), [_draft(0)]])
+    desk = FakeDesk(checker=[BadAnswer("x"), _checks([0, 1]), _checks([2, 3, 4]), _checks([5])], reviewer=[BAD], boss=[BadAnswer("x"), BadAnswer("x")], writer=[None] * 5)
     assert len(Newsroom(_cands(6), desk).run()) == 5
 
 
+def test_a_batch_that_can_not_be_split_any_more_is_rejected(pages):
+    desk = FakeDesk(max_calls=12, checker=[BadAnswer("x")])
+    team = Newsroom(_cands(3), desk)
+    assert team.run() == [] and {s["status"] for s in team.stories} == {"rejected"}
+
+
 def test_approved_stories_are_published_when_calls_run_out(pages):
-    desk = FakeDesk(max_calls=6, checker=[_checks(range(5)), _reviews(range(5), s0=["bad"])], boss=[[]], writer=[_drafts(range(5)), OutOfCalls("limit")])
-    assert len(Newsroom(_cands(5), desk).run()) == 4
+    desk = FakeDesk(max_calls=11, checker=[_checks(range(5))], reviewer=[BAD])
+    with patch("app.team.newsroom.KEEP_FOR_WRITING", 5):
+        assert len(Newsroom(_cands(5), desk).run()) == 4
+
+
+def test_with_few_calls_it_finishes_fewer_stories(pages):
+    """Every written story keeps a call for its check."""
+    desk = FakeDesk(max_calls=8, checker=[_checks(range(5))])
+    with patch("app.team.newsroom.KEEP_FOR_WRITING", 5):
+        assert len(Newsroom(_cands(5), desk).run()) == 3
+    assert desk.roles.count("writer") == desk.roles.count("reviewer") == 3
 
 
 def test_checking_never_uses_the_calls_kept_for_writing(pages):
     """23 December: weak answers used up every call, and 7 proven stories were thrown away."""
-    desk = FakeDesk(max_calls=8, checker=[_checks(range(5)), _reviews(range(5))], writer=[_drafts(range(5))])
+    desk = FakeDesk(max_calls=12, checker=[_checks(range(5))])
     team = Newsroom(_cands(10), desk, reserve=_cands(5, start=10))
     assert len(team.run()) == 5
-    assert len(team.having("skipped")) == 5 and desk.left == 5
+    assert len(team.having("skipped")) == 5
 
 
 def test_skipped_stories_are_not_blamed(pages):
-    desk = FakeDesk(max_calls=6, checker=[_checks(range(5), reject=range(5))])
+    desk = FakeDesk(max_calls=12, checker=[_checks(range(5), reject=range(5))])
     team = Newsroom(_cands(10), desk)
     with pytest.raises(OutOfCalls):
         team.run()
     assert [s["status"] for s in team.stories] == ["rejected"] * 5 + ["skipped"] * 5
-    desk = FakeDesk(checker=[_checks(range(5, 10)), _reviews(range(5, 10))], writer=[_drafts(range(5, 10))])
+    desk = FakeDesk(checker=[_checks(range(5, 10))])
     assert len(Newsroom([], desk, notebook=team.notebook).run()) == 5  # the next run checks them
 
 
@@ -570,7 +579,7 @@ def _go(day, desk):
 
 
 def test_runner_saves_the_team_result_as_normal_stages(day):
-    res = _go(day, FakeDesk(checker=[_checks(range(5)), _reviews(range(5))], writer=[_drafts(range(5))]))
+    res = _go(day, FakeDesk(checker=[_checks(range(5))]))
     assert len(res["final_briefs"]) == 5
     saved = load_state(day.dir, "2026-12-09")
     assert {s: v["status"] for s, v in saved["stages"].items()} == dict.fromkeys(["scout", "skeptic", "research", "verify", "analyze", "editor"], "done")
@@ -581,7 +590,7 @@ def test_whole_run_from_the_scout(day):
     day.state = new_state("2026-12-09")
     scores = json.dumps([{"id": i, "score": 8} for i in range(5)])
     with patch("app.agents.graph.scout_ecosystem_node", return_value={"raw_signals": _cands(5)}), patch("app.agents.skeptic.get_llm", return_value=Model(scores)):
-        res = _go(day, FakeDesk(checker=[_checks(range(5)), _reviews(range(5))], writer=[_drafts(range(5))]))
+        res = _go(day, FakeDesk(checker=[_checks(range(5))]))
     assert len(res["final_briefs"]) == 5
 
 
@@ -610,27 +619,19 @@ def test_after_an_early_crash_the_pipeline_starts_at_research(day):
     factory.assert_called_once_with("research")
 
 
-@pytest.mark.parametrize("before,after,roles", [
-    (dict(checker=[_checks(range(5))], writer=[NoModel("down")]), dict(checker=[_reviews(range(5))], writer=[_drafts(range(5))]), ["writer", "checker"]),
-    (dict(checker=[_checks(range(5)), NoModel("down")], writer=[_drafts(range(5))]), dict(checker=[_reviews(range(5))]), ["checker"]),
+@pytest.mark.parametrize("before,roles", [
+    (dict(writer=[None, NoModel("down")]), ["writer", "reviewer"] * 4),
+    (dict(writer=[OutOfCalls("limit")]), ["writer", "reviewer"] * 5),
+    (dict(reviewer=[NoModel("down")]), ["reviewer"] + ["writer", "reviewer"] * 4),
 ])
-def test_all_models_down_pauses_and_the_next_run_continues(day, before, after, roles):
-    assert _go(day, FakeDesk(**before)) is None
-    day.state = load_state(day.dir, "2026-12-09")
-    desk = FakeDesk(**after)
-    assert len(_go(day, desk)["final_briefs"]) == 5
-    assert desk.roles == roles
-
-
-def test_out_of_calls_pauses_and_the_next_run_only_writes(day):
-    desk = FakeDesk(checker=[_checks(range(5))], writer=[OutOfCalls("limit")])
+def test_a_pause_continues_in_the_next_run_without_repeating_work(day, before, roles):
     with patch("run_agent.create_agent_graph", side_effect=AssertionError("the old pipeline must not run")):
-        assert _go(day, desk) is None
+        assert _go(day, FakeDesk(checker=[_checks(range(5))], **before)) is None
         day.state = load_state(day.dir, "2026-12-09")
         assert day.state["rejected_urls"] == [] and "team_failed" not in day.state
-        desk = FakeDesk(checker=[_reviews(range(5))], writer=[_drafts(range(5))])
+        desk = FakeDesk()
         assert len(_go(day, desk)["final_briefs"]) == 5
-    assert desk.roles == ["writer", "checker"]
+    assert desk.roles == roles
 
 
 def test_team_is_off_by_default(day):

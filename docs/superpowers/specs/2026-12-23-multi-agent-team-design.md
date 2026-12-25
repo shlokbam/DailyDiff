@@ -15,10 +15,10 @@ work back. In the first trial the Writer added small claims of its own, such as 
 
 ```mermaid
 flowchart LR
-    S[Collector] --> F[Filter] --> C[Checker: prove the stories]
+    S[Collector] --> F[Filter] --> C[Checker: accept or reject]
     C --> B{Boss}
     B -->|too few good stories| N[Next best 10] --> C
-    B -->|picks up to 5| W[Writer] --> R[Checker: prove the text]
+    B -->|picks up to 5| W[Writer] --> R[Checker: correct every sentence]
     R --> B
     B -->|fix one story, or use a spare| W
     B -->|all proven| G{Code gate} --> P[Website and email]
@@ -29,9 +29,9 @@ flowchart LR
 | :--- | :--- | :--- | :--- |
 | Collector | `scout.py` | Finds 50 to 60 headlines from fixed sources | No |
 | Filter | `skeptic.py` | Scores up to 45, passes on the best 10 and the next best 10 | Yes |
-| Checker | `newsroom.py` | Proves each story with exact quotes, later compares the finished text with them | Yes |
+| Checker | `newsroom.py` | Accepts or rejects each story, later corrects every sentence against the article | Yes |
 | Boss | `newsroom.py` | Picks the final 5 and decides what happens to a story with a problem | Yes, when there is a choice |
-| Writer | `newsroom.py` | Writes from proven facts only. Never sees the page | Yes |
+| Writer | `newsroom.py` | Writes each story from the article, with an exact quote for every sentence | Yes |
 | Gate | `run_agent.py` | Final rules: links, numbers, missing fields, at least 3 stories | No |
 
 Collector and Filter are a fixed pipeline. The Boss can send work back in two places: before writing (next best 10) and
@@ -45,10 +45,12 @@ after writing (rewrite, spare or drop).
   each 10 and 2 in the final 5. That last limit gives way only to reach 3 stories. Today's pipeline follows this too.
 - **Sources replaced (2026-12-23).** Product Hunt refuses our requests for its pages (403) and Reddit's feed returned 404, so
   nothing from them could be proven. Show HN, Real Python, the Stack Overflow Blog and the GitHub Blog take their place.
-- **Proof** is a word-for-word quote that code finds in the page text, with every number in the claim.
+- **Proof** is a word-for-word quote that code finds in the page. A sentence without one is removed before anyone reads it.
+- **The Checker corrects, it doesn't judge.** It gets each sentence, its quote and the text around it, plus the article's own
+  warnings, and writes what the sentence should say, or null. Its version is what we publish.
+- **The headline is the source's own,** so it can't add a claim.
 - **Unproven text is never published.** The Boss can choose rewrite, spare or drop, but can't overrule the Checker.
-- **One bad sentence doesn't cost a story.** If the rewrite still has an unproven sentence, code cuts that sentence.
-  If it is in the title or the bold lead, the Boss uses a spare or drops the story.
+- **One bad sentence doesn't cost a story.** It is left out. With fewer than 2 sentences or no reason to read, the Boss decides.
 - **Target 5 stories, minimum 3.** One extra batch of 10, and one rewrite per story.
 - The text is reviewed by a different model from the Writer's when it can be. That model allows 1,000 output tokens a
   minute, so it does only the jobs with short answers.
@@ -58,7 +60,7 @@ after writing (rewrite, spare or drop).
 
 ## Limits
 
-Each Groq model allows 100 requests a day and 8,000 tokens a minute (measured 2026-12-23). At most 14 answered AI calls per run,
+Each Groq model allows 100 requests a day and 8,000 tokens a minute (measured 2026-12-23). At most 20 answered AI calls per run,
 paced per model, and 10 minutes for the team, so the old pipeline can still finish inside the 20-minute job after a crash.
 
 ## When something fails
@@ -70,7 +72,7 @@ paced per model, and 10 minutes for the team, so the old pipeline can still fini
 | Broken answer | Ask once more. Then the Checker splits the batch, and the Boss's choice falls back to a fixed rule |
 | Page won't open | Reject the story |
 | Text was not reviewed | Treated as unproven |
-| Calls run low while checking | Stop checking and keep 5 calls for writing. Unchecked stories may come back in the next run |
+| Calls run low while checking | Stop checking and keep 11 calls for writing. Unchecked stories may come back in the next run |
 | Calls or time run out | Publish the approved stories if there are at least 3, otherwise save the notebook, and the next run (11:00 or 13:00) continues |
 | A crash in the team | The old pipeline continues from the last finished step, without the rejected stories |
 | Fewer than 3 good stories | No email. The next run starts again without the rejected stories |
@@ -93,8 +95,16 @@ lists, the email and the gate work unchanged. The team is a LangGraph graph whos
 
 ## Claims (agreed 2026-12-24)
 
-What a person or company says about itself is written as "X says ...", with its conditions. The Checker notes who said it,
-the Writer keeps it, and the Checker objects when it is missing. Example: "Nvidia leads in four areas" was only its CEO's claim.
+What a person or company says about itself is written as "X says ...", with its conditions. The Writer says who
+claims it, and the Checker adds it when it is missing. Example: "Nvidia leads in four areas" was only its CEO's claim.
+
+## Why the Writer reads the article (2026-12-25)
+
+Until now the Checker wrote short facts from about 13% of a page, and the Writer saw only those. A wrong fact then became a
+wrong story: "exported with penv" was the opposite of what the article said. Stricter rules did not help. On 18 known right
+and wrong sentences, two models that judged a sentence next to its quote still missed the penv mistake, even while
+restating the article correctly. Asked to correct the sentences instead, the reviewer fixed or removed all 7 wrong ones and
+also removed 1 of 11 good ones. So the notes are gone, and the Checker corrects.
 
 ## Removing the old pipeline
 

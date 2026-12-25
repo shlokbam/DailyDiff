@@ -18,7 +18,7 @@ logger = logging.getLogger("DailyDiff.team")
 
 MAX_BYTES = 1_000_000
 MAX_TEXT = 60_000
-FIRST_LOOK = 1800
+FIRST_LOOK = 2400
 PASSAGE = 600
 
 
