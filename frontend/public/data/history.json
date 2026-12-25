@@ -3433,5 +3433,56 @@
         "source_url": "https://aurorasilicon.org/"
       }
     ]
+  },
+  {
+    "date": "2026-12-25",
+    "published_at": "2026-12-25T03:32:54.818216+00:00",
+    "briefs": [
+      {
+        "category": "Cool Tool",
+        "title": "PearUI",
+        "description": "**PearUI brings a macOS\u2011style desktop to Windows and Linux.** It provides a slim menu bar, Dock, instant search, All Apps, Control Center, Stage Manager, Mission Control and widgets, with Linux\u2011style keyboard shortcuts and tweakability. On Windows it runs on top of the existing system; on Linux it replaces the whole desktop. The project is free, open\u2011source, has no telemetry, and offers downloadable installers for both platforms.",
+        "why_it_matters": "Offers a cross\u2011platform, Mac\u2011like desktop environment that standardizes UI workflows for developers working across Windows and Linux, reducing context switching friction.",
+        "who_cares": "Cross\u2011platform developers and Linux users seeking a familiar macOS\u2011like workflow.",
+        "verdict": "WATCH",
+        "source_url": "https://github.com/guruswarupa/PearUI"
+      },
+      {
+        "category": "Career & Learning",
+        "title": "Getting Started with Open Models",
+        "description": "**A quick\u2011start guide to running open\u2011weight LLMs locally or via hosted services.** This opinionated primer walks you through deploying and using open\u2011weight large language models, whether on your own hardware or through third\u2011party APIs, giving you a hands\u2011on path to integrate AI without building a heavyweight infrastructure.",
+        "why_it_matters": "Provides a practical, opinionated guide to deploying and utilizing open\u2011weight LLMs locally or via third\u2011party hosts, lowering the barrier to entry for AI integration.",
+        "who_cares": "Backend engineers and AI practitioners looking to implement local LLMs without heavy infrastructure overhead.",
+        "verdict": "READ",
+        "source_url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0"
+      },
+      {
+        "category": "Tech Shift",
+        "title": "Backdoor in upstream anacron since Dec 2025",
+        "description": "**A critical backdoor was found in the anacron package for Debian, allowing root\u2011level code execution.** The vulnerability affects versions 2.3\u201146 through 2.3\u201153 and lets an attacker run a 4\u202fKB payload matching a specific SHA\u2011256 hash as root. It was introduced in a commit intended as a fix and requires immediate patching of affected systems.",
+        "why_it_matters": "Reveals a critical backdoor in a widely used system package (anacron) that allows root\u2011level code execution, necessitating immediate patching and supply chain audit for Linux infrastructure.",
+        "who_cares": "DevOps engineers, SREs, and security teams managing Debian\u2011based Linux servers.",
+        "verdict": "INTEGRATE",
+        "source_url": "https://www.openwall.com/lists/oss-security/2026/12/24/12"
+      },
+      {
+        "category": "Ecosystem Update",
+        "title": "What's New in Ruby 4.1",
+        "description": "**Ruby\u202f4.1 arrives with production\u2011ready ZJIT and dramatically faster boot times.** The release adds a stable ZJIT compiler that now outperforms YJIT on many benchmarks, introduces Ractors with their own garbage collection, and reduces Ruby script boot time by 3.8\u00d7 through lazy loading of error\u2011display gems.",
+        "why_it_matters": "Ruby 4.1 introduces production\u2011ready ZJIT and significantly faster boot times via lazy loading, offering concrete performance gains for Rails applications and general Ruby scripts.",
+        "who_cares": "Ruby on Rails developers and backend engineers optimizing application startup and runtime performance.",
+        "verdict": "INTEGRATE",
+        "source_url": "https://nithinbekal.com/posts/ruby-4-1/"
+      },
+      {
+        "category": "Watchlist",
+        "title": "Roc is sans-io",
+        "description": "**Roc 0.1 introduces a \u201csans\u2011io\u201d functional language that enforces pure logic and deterministic testing.** Roc\u2019s core logic never performs I/O; instead, it receives events and returns a new state plus a description of the next action, letting callers handle blocking, async, or simulated I/O. The language compiles to binaries, shared libraries, and WebAssembly, and promises strong performance with automatic tag unions and nominal types.",
+        "why_it_matters": "Introduces Roc, a functional language with a 'sans-io' model that enforces purity and deterministic logic, simplifying testing and enabling seamless switching between blocking and async I/O.",
+        "who_cares": "Systems programmers and language enthusiasts interested in functional programming paradigms and safe, high\u2011performance code.",
+        "verdict": "WATCH",
+        "source_url": "https://arjunbajaj.com/roc-is-sans-io/"
+      }
+    ]
   }
 ]

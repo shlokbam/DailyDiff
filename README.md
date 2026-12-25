@@ -24,6 +24,10 @@
 
 ## The site
 
+<a href="https://dailydiff.in"><img src=".github/assets/demo.gif" alt="Demo: 53 headlines appear, 49 are struck out in red and 4 stay in green, then a red line opens to show what was cut" width="100%"></a>
+
+A real recording of the live site: red headlines were cut, green ones were kept, and any red line opens to show what didn't make it.
+
 <a href="https://dailydiff.in"><picture>
   <source media="(prefers-color-scheme: dark)" srcset=".github/assets/site-dark.png">
   <img src=".github/assets/site-light.png" alt="The DailyDiff home page: 53 headlines found, 49 cut, 4 kept" width="100%">
