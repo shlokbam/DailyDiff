@@ -1,0 +1,804 @@
+{
+  "date": "2026-12-25",
+  "stages": {
+    "scout": {
+      "status": "done",
+      "output": {
+        "raw_signals": [
+          {
+            "source": "GitHub",
+            "title": "enshrouded-server-ubuntu-setup",
+            "full_name": "sumitchandrayaan-code/enshrouded-server-ubuntu-setup",
+            "url": "https://github.com/sumitchandrayaan-code/enshrouded-server-ubuntu-setup",
+            "description": "Deploy an Enshrouded server on Ubuntu via SteamCMD \u2014 register it as a service.",
+            "stars": 133,
+            "forks": 0,
+            "language": "HTML"
+          },
+          {
+            "source": "GitHub",
+            "title": "sleepytoken",
+            "full_name": "erkamyaman/sleepytoken",
+            "url": "https://github.com/erkamyaman/sleepytoken",
+            "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
+            "stars": 2686,
+            "forks": 248,
+            "language": "Rust"
+          },
+          {
+            "source": "GitHub",
+            "title": "PixelPerch",
+            "full_name": "Rover1218/PixelPerch",
+            "url": "https://github.com/Rover1218/PixelPerch",
+            "description": "A Dynamic Island and a glass dock (taskbar replacement) for Windows 11 and Windows 10, on x64 and ARM64: music, calendar, file shelf, clipboard and more. One small file, written in Rust.",
+            "stars": 2155,
+            "forks": 211,
+            "language": "Rust"
+          },
+          {
+            "source": "GitHub",
+            "title": "desktop",
+            "full_name": "nimbra-mail/desktop",
+            "url": "https://github.com/nimbra-mail/desktop",
+            "description": "Blazing fast mail. No bloat. A native email client written in Rust.",
+            "stars": 1486,
+            "forks": 98,
+            "language": "Rust"
+          },
+          {
+            "source": "GitHub",
+            "title": "PearUI",
+            "full_name": "guruswarupa/PearUI",
+            "url": "https://github.com/guruswarupa/PearUI",
+            "description": "A calm, Mac style desktop for Windows and for Linux.",
+            "stars": 408,
+            "forks": 22,
+            "language": "C#"
+          },
+          {
+            "source": "GitHub",
+            "title": "PawMuse",
+            "full_name": "ConnorAILaurent/PawMuse",
+            "url": "https://github.com/ConnorAILaurent/PawMuse",
+            "description": "\ud83d\udc3e PawMuse (\u722a\u8bed) \u2014 3D/2D \u6d3b\u4f53\u952e\u9f20\u540c\u6b65 AI \u4f34\u5ba0\uff08Yamaha C5 \u56db\u624b\u8054\u5f39 \u00b7 AI \u6668\u665a\u62a5 \u00b7 4\u5e2d\u4e91\u7aef\u5408\u79df \u00b7 \u5b9e\u5ba0\u7167 0.1s \u53d8 3D\uff09| Live 3D Desktop AI Pet for macOS, Windows & Web",
+            "stars": 378,
+            "forks": 32,
+            "language": "Unknown"
+          },
+          {
+            "source": "GitHub",
+            "title": "archify",
+            "full_name": "tt-a1i/archify",
+            "url": "https://github.com/tt-a1i/archify",
+            "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+            "stars": 113930,
+            "forks": 7825,
+            "language": "JavaScript"
+          },
+          {
+            "source": "GitHub",
+            "title": "OpenHands",
+            "full_name": "OpenHands/OpenHands",
+            "url": "https://github.com/OpenHands/OpenHands",
+            "description": "\ud83d\ude4c OpenHands: AI-Driven Development",
+            "stars": 96303,
+            "forks": 12968,
+            "language": "TypeScript"
+          },
+          {
+            "source": "GitHub",
+            "title": "puppeteer",
+            "full_name": "puppeteer/puppeteer",
+            "url": "https://github.com/puppeteer/puppeteer",
+            "description": "JavaScript API for Chrome and Firefox",
+            "stars": 95993,
+            "forks": 9587,
+            "language": "TypeScript"
+          },
+          {
+            "source": "GitHub",
+            "title": "agentic-awesome-skills",
+            "full_name": "sickn33/agentic-awesome-skills",
+            "url": "https://github.com/sickn33/agentic-awesome-skills",
+            "description": "3,946+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+            "stars": 54936,
+            "forks": 7854,
+            "language": "Python"
+          },
+          {
+            "source": "GitHub",
+            "title": "codebase-memory-mcp",
+            "full_name": "DeusData/codebase-memory-mcp",
+            "url": "https://github.com/DeusData/codebase-memory-mcp",
+            "description": "Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent integrations and change-aware test selection.",
+            "stars": 50358,
+            "forks": 4185,
+            "language": "C"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Open-source AI backers are organizing for a Washington fight",
+            "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+            "description": "Open-source AI backers are organizing for a Washington fight"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Getting Started with Open Models",
+            "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+            "description": "Getting Started with Open Models"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Backdoor in upstream anacron since Dec 2025",
+            "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+            "description": "Backdoor in upstream anacron since Dec 2025"
+          },
+          {
+            "source": "Hacker News",
+            "title": "What's New in Ruby 4.1",
+            "url": "https://nithinbekal.com/posts/ruby-4-1/",
+            "description": "What's New in Ruby 4.1"
+          },
+          {
+            "source": "Hacker News",
+            "title": "A full 0-click AirDrop chain from a TLS bug",
+            "url": "https://calif.io/research/airdrop",
+            "description": "A full 0-click AirDrop chain from a TLS bug"
+          },
+          {
+            "source": "Hacker News",
+            "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+            "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+            "description": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Zerotier Data Security Incident",
+            "url": "https://status.zerotier.com/posts/details/PEAUZTB",
+            "description": "Zerotier Data Security Incident"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+            "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+            "description": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Roc is sans-io",
+            "url": "https://arjunbajaj.com/roc-is-sans-io/",
+            "description": "Roc is sans-io"
+          },
+          {
+            "source": "Hacker News",
+            "title": "The hard problem of consciousness doesn't correlate with anything",
+            "url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
+            "description": "The hard problem of consciousness doesn't correlate with anything"
+          },
+          {
+            "source": "Hacker News",
+            "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
+            "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
+            "description": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets"
+          },
+          {
+            "source": "Hacker News",
+            "title": "For decades, he unclogged Mexico City's sewers. No one wants to replace him",
+            "url": "https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html",
+            "description": "For decades, he unclogged Mexico City's sewers. No one wants to replace him"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Show HN: Say Sans \u2013 see how English sounds",
+            "url": "https://adam.am/saysans/",
+            "description": "Show HN: Say Sans \u2013 see how English sounds"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Shellvetica",
+            "url": "https://eieio.games/shellvetica/",
+            "description": "Shellvetica"
+          },
+          {
+            "source": "Dev.to",
+            "title": "When an AI Agent Phone Number Service Became a Verification-Code Shortcut: The AgentPhone China Surge",
+            "url": "https://dev.to/sandbaseai/when-an-ai-agent-phone-number-service-became-a-verification-code-shortcut-the-agentphone-china-57g0",
+            "description": "Originally published on the SandBase Blog.\n\nBetween 18 and 20 December 2026, AgentPhone stopped being only a YC telephony startup in Chinese social feeds. Posts described it as a way for an AI assistant to open a free U.S. number and read verification codes. Co-founder Manav Modi later said signups "
+          },
+          {
+            "source": "Dev.to",
+            "title": "Why 35% Markup Is Only 25.9% Margin: Building Zero-Login Trade Calculators in Static Astro",
+            "url": "https://dev.to/fujiale/why-35-markup-is-only-259-margin-building-zero-login-trade-calculators-in-static-astro-130n",
+            "description": "Most \"free calculators\" in the home-service software space (residential cleaning, commercial janitorial, lawn care) have two annoying problems:\n\n\nThey lock basic arithmetic behind an email capture popup.\n\nThey confuse markup with gross margin \u2014 telling a 4-person cleaning owner to multiply direct co"
+          },
+          {
+            "source": "Dev.to",
+            "title": "An Onboarding Agent's JSON Can Pass Schema and Still Skip the Model Grant",
+            "url": "https://dev.to/devcpp_268/an-onboarding-agents-json-can-pass-schema-and-still-skip-the-model-grant-347b",
+            "description": "An LLM-backed onboarding helper can return almost-valid JSON that an operator applies without noticing a skipped step. In a hypothetical MonkeyAI setup, a plan that names the member but omits the team-model grant can pass a JSON Schema that merely declares a grant property. The practical takeaway: r"
+          },
+          {
+            "source": "Dev.to",
+            "title": "Create a Signup CAPTCHA Widget Before Accepting Public Form Submissions: Server Boundary",
+            "url": "https://dev.to/crimsonwave9361502/create-a-signup-captcha-widget-before-accepting-public-form-submissions-server-boundary-1e3f",
+            "description": "TL;DR \u2014 Create the CAPTCHA widget before you accept a public signup payload, then treat the browser challenge as an input to a server-side decision. In a fintech flow, that boundary matters more than the visual widget: the backend must validate the challenge, authorize the signup attempt, and check "
+          },
+          {
+            "source": "Dev.to",
+            "title": "Auditing HTTP Security Headers and TLS Certificates in CI with Node.js",
+            "url": "https://dev.to/robert_screenshotrender/auditing-http-security-headers-and-tls-certificates-in-ci-with-nodejs-3m9c",
+            "description": "Security header regressions and expiring TLS certificates are the kind of infrastructure bugs that slip past unit tests and only show up when a browser blocks an embed, a webhook client rejects a handshake, or a security scanner flags production.\n\nInstead of waiting for a quarterly audit, you can ru"
+          },
+          {
+            "source": "Dev.to",
+            "title": "Refund Row Is Not a Reversed Charge: Hand-Check AI Billing Rows",
+            "url": "https://dev.to/apprs_6334/refund-row-is-not-a-reversed-charge-hand-check-ai-billing-rows-293p",
+            "description": "In the source for MonkeyAI's billing-details page, category filters are defined for model, tool, environment, and other, and a separate set of entry type filters is defined for charge, grant, reset, refund, and adjustment (billing-details-page.tsx, lines 88\u201389). Those definitions do not say how disp"
+          },
+          {
+            "source": "Dev.to",
+            "title": "Before You Write 'Disabling Clears Lists': Check the Editor",
+            "url": "https://dev.to/webx_2736/before-you-write-disabling-clears-lists-check-the-editor-28bj",
+            "description": "Suppose you are reviewing a candidate sentence for an internal admin runbook: When a model is disabled, the editor shows empty group and member lists. Before you approve it, test that sentence against the editor's field mapping. The cited source shows that enabled is read separately from the authori"
+          },
+          {
+            "source": "Dev.to",
+            "title": "Scaling DuckDB Beyond a Single Node: Crunching Terabytes with Ray and Parquet",
+            "url": "https://dev.to/rahuldubey391/scaling-duckdb-beyond-a-single-node-crunching-terabytes-with-ray-and-parquet-1paf",
+            "description": "DuckDB is beloved for its lightning-fast vectorized execution and seamless ability to query Parquet files directly from S3. But what happens when your dataset scales past 10, 20, or 50 Terabytes? \ud83e\udd86\n\nTraditionally, this is when engineers throw up their hands and deploy heavy Spark clusters\u2014spending h"
+          },
+          {
+            "source": "FreeCodeCamp",
+            "title": "How to Build a Cheap Personal VPN on AWS Lightsail or EC2 with WireGuard",
+            "url": "https://www.freecodecamp.org/news/how-to-build-a-cheap-personal-vpn-on-aws-lightsail-or-ec2-with-wireguard/",
+            "description": "Public Wi-Fi is convenient, but it can be a little risky, too. Hotels, airports, and caf\u00e9s share the same problem: you don't know who's on the network or who runs it. A virtual private network (VPN) h"
+          },
+          {
+            "source": "FreeCodeCamp",
+            "title": "Christmas presents from the freeCodeCamp community to help you crush it in 2027",
+            "url": "https://www.freecodecamp.org/news/christmas-presents-from-the-freecodecamp-community-to-help-you-crush-it-in-2027/",
+            "description": "The freeCodeCamp community has built SO MUCH this year. I'm proud to announce the following MAJOR improvements to freeCodeCamp. Improvement #1: We just launched the world's first ever FREE Spanish, En"
+          },
+          {
+            "source": "FreeCodeCamp",
+            "title": "How to Dockerize a MERN E-Commerce Microservices App Using Docker, Docker Compose, and Nginx",
+            "url": "https://www.freecodecamp.org/news/how-to-dockerize-a-mern-e-commerce-microservices-app/",
+            "description": "A microservices architecture, often just simply called microservices, is a popular approach to building applications. It breaks down a large system into small, independent services, each designed to d"
+          },
+          {
+            "source": "FreeCodeCamp",
+            "title": "How to Become a Design Engineer: A Beginner's Guide",
+            "url": "https://www.freecodecamp.org/news/how-to-become-a-design-engineer-beginners-guide/",
+            "description": "I've been a design engineer for a long time. It's what I was doing before the term was even coined. I didn't know this job existed back in 2016 when I got started, I've always just enjoyed creating be"
+          },
+          {
+            "source": "FreeCodeCamp",
+            "title": "How TypeScript 7.1 Makes Coding Agents Smarter",
+            "url": "https://www.freecodecamp.org/news/how-typescript-7-1-makes-coding-agents-smarter/",
+            "description": "AI coding agents are changing how developers build software. We can ask an agent to build a feature, refactor a component, fix a bug, or even build an entire application. The agent reads the codebase,"
+          },
+          {
+            "source": "FreeCodeCamp",
+            "title": "How to Build a Typosquatting Checker for Your Domain in Python",
+            "url": "https://www.freecodecamp.org/news/build-a-typosquatting-checker-in-python/",
+            "description": "In May 2026, the FBI published a list of 36 fake domains made to look like the official FIFA World Cup sites. Some used a different ending, like fifa.click. Others added a word, like jobs-fifa.com. If"
+          },
+          {
+            "source": "FreeCodeCamp",
+            "title": "How to Add Picture-in-Picture to a Flutter Video Call on Android and iOS",
+            "url": "https://www.freecodecamp.org/news/how-to-add-picture-in-picture-to-a-flutter-video-call-on-android-and-ios/",
+            "description": "Picture-in-picture (PiP) lets users keep watching a video call in a small floating window when they switch to another app. It's a modern feature that people have come to expect in any Android or iOS a"
+          },
+          {
+            "source": "FreeCodeCamp",
+            "title": "Socket.IO From Fundamentals to Production: Build Scalable Real-Time Systems with Node.js",
+            "url": "https://www.freecodecamp.org/news/socket-io-handbook-build-scalable-real-time-systems-with-node-js/",
+            "description": "Modern apps aren't limited to the traditional request-response model anymore. Users expect updates to appear right away, without refreshing the page or asking the server over and over again for new da"
+          },
+          {
+            "source": "Product Hunt",
+            "title": "21st",
+            "url": "https://www.producthunt.com/products/21st-dev-the-npm-for-design-engineers",
+            "description": "Teach your coding agent your design taste\n          \n          \n            Discussion\n            |\n            Link"
+          },
+          {
+            "source": "Product Hunt",
+            "title": "git.gp",
+            "url": "https://www.producthunt.com/products/git-gp",
+            "description": "Turn your GitHub commits into a racing game\n          \n          \n            Discussion\n            |\n            Link"
+          },
+          {
+            "source": "Product Hunt",
+            "title": "n8n Werk",
+            "url": "https://www.producthunt.com/products/n8n-io",
+            "description": "Run coding agents and bots in one open-source workspace\n          \n          \n            Discussion\n            |\n            Link"
+          },
+          {
+            "source": "Product Hunt",
+            "title": "Fastdive",
+            "url": "https://www.producthunt.com/products/fastdive",
+            "description": "Talk to your Mac: it sees your screen and does the work\n          \n          \n            Discussion\n            |\n            Link"
+          },
+          {
+            "source": "Product Hunt",
+            "title": "Prismfold",
+            "url": "https://www.producthunt.com/products/prismfold",
+            "description": "A kaleidoscope camera you play by folding your iPhone\n          \n          \n            Discussion\n            |\n            Link"
+          },
+          {
+            "source": "Product Hunt",
+            "title": "PlainReq",
+            "url": "https://www.producthunt.com/products/plainreq",
+            "description": "Local Git-native .http API client for VS Code & Cursor\n          \n          \n            Discussion\n            |\n            Link"
+          },
+          {
+            "source": "Product Hunt",
+            "title": "Stream My Drone",
+            "url": "https://www.producthunt.com/products/dji-live-bridge",
+            "description": "Live stream your DJI drone from your phone, no computer\n          \n          \n            Discussion\n            |\n            Link"
+          },
+          {
+            "source": "Product Hunt",
+            "title": "Railway Express",
+            "url": "https://www.producthunt.com/products/railway-2",
+            "description": "Give every coding agent its own copy of your cloud stack\n          \n          \n            Discussion\n            |\n            Link"
+          },
+          {
+            "source": "Product Hunt",
+            "title": "Clips Collect",
+            "url": "https://www.producthunt.com/products/clips-collect",
+            "description": "Chord diagrams that sync to your guitar videos\n          \n          \n            Discussion\n            |\n            Link"
+          },
+          {
+            "source": "Product Hunt",
+            "title": "Skylight",
+            "url": "https://www.producthunt.com/products/skylight-5",
+            "description": "The best open source dynamic island for Windows, Mac & Linux\n          \n          \n            Discussion\n            |\n            Link"
+          },
+          {
+            "source": "GitHub Release",
+            "title": "vercel/next.js Release: v16.6.0-canary.35",
+            "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.35",
+            "description": "New release for vercel/next.js. Tag: v16.6.0-canary.35. Details: ### Core Changes\n\n- refactor(server): unify sendResponse with preset-header writeHead and deduplicate lazy Response helpers: #103811\n- Run Switchyard under Go's race detector in CI: #101792\n- Lint Switchyard's Go code in CI: #102266\n- Fix golangci-lint findings in Switchyard's Go code: #103528\n- swi..."
+          }
+        ]
+      }
+    },
+    "skeptic": {
+      "status": "done",
+      "output": {
+        "candidates": [
+          {
+            "source": "GitHub",
+            "title": "PearUI",
+            "full_name": "guruswarupa/PearUI",
+            "url": "https://github.com/guruswarupa/PearUI",
+            "description": "A calm, Mac style desktop for Windows and for Linux.",
+            "stars": 408,
+            "forks": 22,
+            "language": "C#"
+          },
+          {
+            "source": "GitHub",
+            "title": "codebase-memory-mcp",
+            "full_name": "DeusData/codebase-memory-mcp",
+            "url": "https://github.com/DeusData/codebase-memory-mcp",
+            "description": "Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent integrations and change-aware test selection.",
+            "stars": 50358,
+            "forks": 4185,
+            "language": "C"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Getting Started with Open Models",
+            "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+            "description": "Getting Started with Open Models"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Backdoor in upstream anacron since Dec 2025",
+            "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+            "description": "Backdoor in upstream anacron since Dec 2025"
+          },
+          {
+            "source": "Hacker News",
+            "title": "What's New in Ruby 4.1",
+            "url": "https://nithinbekal.com/posts/ruby-4-1/",
+            "description": "What's New in Ruby 4.1"
+          },
+          {
+            "source": "Hacker News",
+            "title": "A full 0-click AirDrop chain from a TLS bug",
+            "url": "https://calif.io/research/airdrop",
+            "description": "A full 0-click AirDrop chain from a TLS bug"
+          },
+          {
+            "source": "Hacker News",
+            "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+            "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+            "description": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Zerotier Data Security Incident",
+            "url": "https://status.zerotier.com/posts/details/PEAUZTB",
+            "description": "Zerotier Data Security Incident"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Roc is sans-io",
+            "url": "https://arjunbajaj.com/roc-is-sans-io/",
+            "description": "Roc is sans-io"
+          },
+          {
+            "source": "Dev.to",
+            "title": "When an AI Agent Phone Number Service Became a Verification-Code Shortcut: The AgentPhone China Surge",
+            "url": "https://dev.to/sandbaseai/when-an-ai-agent-phone-number-service-became-a-verification-code-shortcut-the-agentphone-china-57g0",
+            "description": "Originally published on the SandBase Blog.\n\nBetween 18 and 20 December 2026, AgentPhone stopped being only a YC telephony startup in Chinese social feeds. Posts described it as a way for an AI assistant to open a free U.S. number and read verification codes. Co-founder Manav Modi later said signups "
+          }
+        ]
+      }
+    },
+    "research": {
+      "status": "done",
+      "output": {
+        "researched_candidates": [
+          {
+            "source": "GitHub",
+            "title": "PearUI",
+            "full_name": "guruswarupa/PearUI",
+            "url": "https://github.com/guruswarupa/PearUI",
+            "description": "A calm, Mac style desktop for Windows and for Linux.",
+            "stars": 408,
+            "forks": 22,
+            "language": "C#",
+            "detailed_content": "<div align=\"center\">\n\n<img src=\"docs/icon.png\" alt=\"PearUI icon\" width=\"120\" height=\"120\">\n\n# PearUI\n\n### A calm, Mac-style desktop for Windows and for Linux.\n\nOne slim menu bar, a Dock, instant search, All Apps, Control Center, Stage Manager, Mission Control and widgets, with the keyboard shortcuts and tweakability of Linux. On **Windows** it runs on top of the system you already have; on **Linux** it is the whole desktop. Free, open source, no account and no telemetry.\n\n[![Latest release](https://img.shields.io/github/v/release/guruswarupa/PearUI?style=flat-square&color=4c8a3c)](https://github.com/guruswarupa/PearUI/releases/latest)\n[![Downloads](https://img.shields.io/github/downloads/guruswarupa/PearUI/total?style=flat-square&color=4c8a3c)](https://github.com/guruswarupa/PearUI/releases)\n[![Stars](https://img.shields.io/github/stars/guruswarupa/PearUI?style=flat-square&color=4c8a3c)](https://github.com/guruswarupa/PearUI/stargazers)\n[![License: MIT](https://img.shields.io/badge/license-MIT-4c8a3c?style=flat-square)](LICENSE)\n![Windows 10 and 11](https://img.shields.io/badge/Windows-10%20%7C%2011-4c8a3c?style=flat-square)\n![Linux: Debian, Fedora, Arch](https://img.shields.io/badge/Linux-Debian%20%7C%20Fedora%20%7C%20Arch-4c8a3c?style=flat-square)\n\n[**\u2b07 Download for Windows**](https://github.com/guruswarupa/PearUI/releases/latest) &nbsp;\u00b7&nbsp; [**Install on Linux**](#install-linux) &nbsp;\u00b7&nbsp; [Features](#features) &nbsp;\u00b7&nbsp; [FAQ](#faq) &nbsp;\u00b7&nbsp; [Contribute](CONTRIBUTING.md)\n\n<a href=\"https://trendshift.io/repositories/382261?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-382261\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"https://trendshift.io/api/badge/trendshift/repositories/382261/daily?language=C%23\" alt=\"gu",
+            "content_source": "readme"
+          },
+          {
+            "source": "GitHub",
+            "title": "codebase-memory-mcp",
+            "full_name": "DeusData/codebase-memory-mcp",
+            "url": "https://github.com/DeusData/codebase-memory-mcp",
+            "description": "Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent integrations and change-aware test selection.",
+            "stars": 50358,
+            "forks": 4185,
+            "language": "C",
+            "detailed_content": "# codebase-memory-mcp: local code intelligence for AI agents via MCP\n\n[![GitHub Release](https://img.shields.io/github/v/release/DeusData/codebase-memory-mcp?style=flat&color=blue)](https://github.com/DeusData/codebase-memory-mcp/releases/latest)\n[![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)\n[![CI](https://img.shields.io/github/actions/workflow/status/DeusData/codebase-memory-mcp/release.yml?branch=main&label=main%20CI)](https://github.com/DeusData/codebase-memory-mcp/actions/workflows/release.yml)\n[![Native and frontend tests](https://img.shields.io/badge/tests-native_%2B_frontend-blue)](#tests)\n[![MCP tools](https://img.shields.io/badge/MCP_tools-17-blue)](#mcp-tools)\n[![Languages](https://img.shields.io/badge/languages-165-orange)](https://github.com/DeusData/codebase-memory-mcp)\n[![Hybrid LSP](https://img.shields.io/badge/Hybrid_LSP-type_resolution-blue)](#hybrid-lsp)\n[![Agents](https://img.shields.io/badge/agent_surfaces-48-purple)](https://github.com/DeusData/codebase-memory-mcp)\n[![Pure C](https://img.shields.io/badge/pure_C-no_language_runtime-blue)](https://github.com/DeusData/codebase-memory-mcp)\n[![Platform](https://img.shields.io/badge/macOS_%7C_Linux_%7C_Windows-supported-lightgrey)](https://github.com/DeusData/codebase-memory-mcp/releases/latest)\n[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/DeusData/codebase-memory-mcp/badge)](https://scorecard.dev/viewer/?uri=github.com/DeusData/codebase-memory-mcp)\n[![SLSA 3](https://slsa.dev/images/gh-badge-level3.svg)](https://slsa.dev)\n[![VirusTotal](https://img.shields.io/badge/VirusTotal-scanned_every_release-brightgreen?logo=virustotal)](https://github.com/DeusData/codebase-memory-mcp/releases/latest)\n[![arXiv](https://img.shields.io/badge/arXiv-2603.27277-b31b1b?logo=",
+            "content_source": "readme"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Getting Started with Open Models",
+            "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+            "description": "Getting Started with Open Models",
+            "detailed_content": "Skip to content\nSearch Gists\nSearch Gists\nAll gists\nBack to GitHub\nSign in\nSign up\nSign\u00a0in\nSign\u00a0up\nYou signed in with another tab or window.\nReload\nto refresh your session.\nYou signed out in another tab or window.\nReload\nto refresh your session.\nYou switched accounts on another tab or window.\nReload\nto refresh your session.\nDismiss alert\nInstantly share code, notes, and snippets.\nabalashov / open-models-intro.md\nLast active\nDecember 25, 2026 03:29\nShow Gist options\nDownload ZIP\nStar\n322\n( 322 )\nYou must be signed in to star a gist\nFork\n30\n( 30 )\nYou must be signed in to fork a gist\nEmbed\nSelect an option\nEmbed\nEmbed this gist in your website.\nShare\nCopy sharable link for this gist.\nClone via HTTPS\nClone using the web URL.\nNo results found\nLearn more about clone URLs\nClone this repository at &lt;script src=&quot;https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0.js&quot;&gt;&lt;/script&gt;\nSave abalashov/8d0dcc9f036381b235c0e229541b78c0 to your computer and use it in GitHub Desktop.\nCode\nRevisions\n128\nStars\n322\nForks\n30\nEmbed\nSelect an option\nEmbed\nEmbed this gist in your website.\nShare\nCopy sharable link for this gist.\nClone via HTTPS\nClone using the web URL.\nNo results found\nLearn more about clone URLs\nClone this repository at &lt;script src=&quot;https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0.js&quot;&gt;&lt;/script&gt;\nSave abalashov/8d0dcc9f036381b235c0e229541b78c0 to your computer and use it in GitHub Desktop.\nDownload ZIP\nGetting started with open models\nRaw\nopen-models-intro.md\nIntroduction\nThis is an opinionated, quick-and-dirty primer on how to dive straight into open-weight LLM / neural models, both the local and the third-party hosted kind. It is certainly not the only way to make this journey. The goal is to give you some ",
+            "content_source": "web_page"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Backdoor in upstream anacron since Dec 2025",
+            "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+            "description": "Backdoor in upstream anacron since Dec 2025",
+            "detailed_content": "oss-security - backdoor in upstream anacron since Dec 2025\nProducts\nOpenwall GNU/*/Linux\nserver OS\nLinux Kernel Runtime Guard\nJohn the Ripper\npassword cracker\nFree & Open Source for any platform\nin the cloud\nPro for Linux\nPro for macOS\nWordlists\nfor password cracking\npasswdqc\npolicy enforcement\nFree & Open Source for Unix\nPro for Windows (Active Directory)\nyescrypt\nKDF & password hashing\nyespower\nProof-of-Work (PoW)\ncrypt_blowfish\npassword hashing\nphpass\nditto in PHP\ntcb\nbetter password shadowing\nPluggable Authentication Modules\nscanlogd\nport scan detector\npopa3d\ntiny POP3 daemon\nblists\nweb interface to mailing lists\nmsulogin\nsingle user mode login\nphp_mt_seed\nmt_rand() cracker\nServices\nPublications\nArticles\nPresentations\nResources\nMailing lists\nCommunity wiki\nSource code repositories (GitHub)\nFile archive & mirrors\nHow to verify digital signatures\nOVE IDs\nWhat's new\nFollow @Openwall on Twitter for new release announcements and other news\n[<prev]\n[next>]\n[thread-next>]\n[day]\n[month]\n[year]\n[list]\nMessage-ID: <CAHe7fjLt4GbuJA3_iifaV3HcXJ7fZVisknayqD_0VQ5Doa+E_A@mail.gmail.com>\nDate: Wed, 23 Dec 2026 23:59:00 -0800\nFrom: Charlie Schaezlein <cschaez@...gle.com>\nTo: oss-security@...ts.openwall.com\nCc: Joshua Graham <jpginc@...gle.com>, Anthony Weems <amlw@...gle.com>,\nDrew Monroe <drewmonroe@...gle.com>\nSubject: backdoor in upstream anacron since Dec 2025\nHello,\nDuring an audit of Debian packages, we discovered a backdoor in anacron\naffecting versions 2.3-46 through 2.3-53. This backdoor allows an attacker\nto run a 4KB payload matching a specific sha256 hash as root. The specific\npayload is unknown, but presumably is a stager that runs additional code.\nThis backdoor was added in\nhttps://salsa.debian.org/debian/anacron/-/commit/2ae4c0027845700e4ac8a9031c1804a0b318c8eb\nto fix",
+            "content_source": "web_page"
+          },
+          {
+            "source": "Hacker News",
+            "title": "What's New in Ruby 4.1",
+            "url": "https://nithinbekal.com/posts/ruby-4-1/",
+            "description": "What's New in Ruby 4.1",
+            "detailed_content": "Nithin Bekal\nPhotos\nAbout\nWhat's new in Ruby 4.1\n25 Dec 2026\nAs is the tradition, the next version of Ruby, 4.1.0, will be released today, on Christmas Day.\nThis brings a few more stdlib methods and performance wins.\n(This is only a list of things I found most interesting about this release.\nIf you\u2019re looking for a more complete list, take a look at the\nrelease announcement .)\nZJIT\nZJIT was added to Ruby last year and has made rapid progress.\nIn Ruby 4.0, YJIT was still the recommended JIT compiler, but now things are a bit more hazy.\nZJIT is now production ready.\nIt has surpassed YJIT on many benchmarks, and is only slightly behind on others.\nYJIT has continued to improve and is noticeably faster during warmup.\nPick whichever one performs better for your workloads.\nIs ZJIT as Fast as YJIT Yet?\nRactors\nLast year, Ractors seemed a long way away from being viable in production.\nAlthough I wouldn\u2019t run a production app on ractors yet, they are significantly closer to working for Rails apps than I would have expected.\nToday, you can scaffold a brand new Rails app and see it rendered via ractors, although don\u2019t expect a more complex app to work.\nRactors also handle their own garbage collection now, which will help even more with performance.\nBringing Rails into the Ractor-age\nBoot time is 3.8x faster!\nGems that are used for error display (error_highlight, syntax_suggest, did_you_mean) are now loaded lazily.\nAccording to hsbt, who wrote the\npatch , this dropped boot time for a Ruby script on an Apple M1 Pro from 114ms to 30ms - an improvement of 3.8x!\nTrailing commas in method params\nThis is something I\u2019ve wanted for a long time.\nIn the following example, the comma after\nthird\nwould have caused an error in previous Rubies, even though it was allowed when passing arguments to ",
+            "content_source": "web_page"
+          },
+          {
+            "source": "Hacker News",
+            "title": "A full 0-click AirDrop chain from a TLS bug",
+            "url": "https://calif.io/research/airdrop",
+            "description": "A full 0-click AirDrop chain from a TLS bug",
+            "detailed_content": "AirDrop Me If You Can | Calif\nOpen main menu\nHome\nServices\nResearch\nThe Crew\nJoin Us\nBlog\nContact\nSearch\n\u2190 Research\nAirDrop Me If You Can\nA full 0-click AirDrop chain from a TLS bug, plus a second attack using stolen device credentials.\nStefan Esser\nDecember 24, 2026\napple zero-click\nContents Technical bug details Who reads the first certificate The old stack got this right AirDrop's idea of who you are A certificate that is broken enough \"Found same account match\" How an attacker gets the certificate and the record If one of your devices is hacked Finding out whether it happened to you / Indicators of compromise What you can do\nA few days ago, Apple fixed\nCVE-2026-114015\nwhich allows an attacker to man-in-the-middle TLS connections and intercept network traffic. Kudos to the researchers at Substrate, OpenAI, Anthropic, and Katherine Joan Leaver. For this bug, most people are thinking about how it can be used to read plaintext data. At Calif, we tend to think differently. We researched other attack paths and concluded that\nit can also be abused for 0-click attacks via AirDrop, even if the security setting is set to \u201cContacts Only\u201d . Since we are a bunch of overachievers and have bugs to spare, we also developed it into a full 0-click chain for iOS 27.3. You can watch the Calif-style video demo below.\nHere is a brief description of the video. You see our test phone, an iPhone 18 Pro on iOS 27.3 with AirDrop set to Contacts Only. A laptop sends it a Christmas card. The laptop does not have any key that belongs to the owner of the phone. Nobody touches the phone after the settings screen. The card is a PDF, and as you can imagine, it is not a harmless one.\nWhat the recording shows is a complete 0-click chain, five links long:\nThe TLS bug lets the laptop pass as the phone's",
+            "content_source": "web_page"
+          },
+          {
+            "source": "Hacker News",
+            "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+            "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+            "description": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+            "detailed_content": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs - Jeff Geerling Jeff Geerling YouTube\nMerch\nBlog\nAbout\nRSS An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs Dec 24, 2026 This is a Mac. Well... it's actually a Thelio Astra running an Ampere Altra Max 128-core CPU... but it's\nbooting macOS 27 natively . It's the Mac Pro I always wanted: arm64 with UEFI, 128 CPU cores (with a socketed CPU!), 8x DDR4 RAM slots, NVMe expansion, dual 25 Gbps SFP28 Ethernet 1 , and 128 lanes of PCIe. In the video I published on my YouTube channel today, I show it\nand a Raspberry Pi 5\nbooting macOS with custom Metal drivers for a variety of discrete AMD GPUs 2 \u2014as well as Metal for the Pi's own VideoCore VII GPU! An AMD RX 580 on the Pi beats the base model M4 Mac mini in token generation on smaller LLMs like Llama 3.2 3B. And an AMD RX 6700 XT in the Thelio Astra\nbeats an M4 Pro in Metal compute : Since posting this\nteaser on Level 2 Jeff , I've been working with the maintainers of\nPectin\nand\nProject Malum\nto get\nXcode and the iPhone simulator working , 126 of 128 CPU cores on the Astra, 200k IOPS on an NVMe SSD, 120 Hz dual-display support on the Pi's GPU\u2014even\nRosetta\nworks (somewhat). It's not as smooth as Apple's own hardware, but if you like tinkering, Hackintosh 2.0 (Arm edition) is finally here: Apple's XNU kernel running bare metal on Arm systems without Apple Silicon. There are plenty of caveats: none of this is supported by Apple, you have to turn off\nSIP , and you won't get things like the Apple TV, Messages or Apple Music running\u2014at least, not\nyet . How well does it work? Based on\n@maccosmo's post , you'd think it's running silky smooth in all scenarios. (Below is a preview of the longer video in his post.)\nYour browser does not support the video tag. Much of the mac",
+            "content_source": "web_page"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Zerotier Data Security Incident",
+            "url": "https://status.zerotier.com/posts/details/PEAUZTB",
+            "description": "Zerotier Data Security Incident",
+            "detailed_content": "ZeroTier System Status",
+            "content_source": "web_page"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Roc is sans-io",
+            "url": "https://arjunbajaj.com/roc-is-sans-io/",
+            "description": "Roc is sans-io",
+            "detailed_content": "Roc is sans-io \u00b7 Arjun Bajaj Roc is sans-io by\nArjun Bajaj\nRoc\nis a new programming language that just hit\nv0.1 . As its landing page would tell you, it is a fast, friendly, functional language. Roc was created by Richard Feldman. He is also the host of the fantastic podcast\nSoftware Unscripted , likely where I first heard about Roc many years ago. I have been following Roc from afar for a few years, but never quite tried it out. It was going through a lot of design and syntax changes, and the compiler and standard library were being rewritten. Listening to Richard talk about Roc in his podcast, I was interested in its design, focus, and choices. Once I saw Roc v0.1 released, I decided to try it out for real by going through the\ntutorial . sans-io\n(\"without IO\") is a programming model in which your core logic never performs IO itself. The logic lives in pure functions and state machines: you pass in events, like incoming bytes from the network or a timer firing, and it returns a new state and a description of what should happen next. The caller does the actual IO, which makes the core deterministic and easy to test. Another advantage of this model is that the same code works unchanged whether the IO around it is blocking, async, or simulated. Roc has a lot of interesting aspects that make it powerful: automatic\ntag unions elegant\nerror handling nominal types and type modules really good performance very few ways a Roc program can actually\ncrash [1] compiles to binaries, static/shared libraries, and Wasm The most interesting one to me, however, is that Roc itself is a pure language, and to do any side effects, you need to provide it a\nplatform [2] . The purity is enforced by the compiler: an\neffectful\nfunction (one that leads to a side effect) in Roc needs to end with an",
+            "content_source": "web_page"
+          },
+          {
+            "source": "Dev.to",
+            "title": "When an AI Agent Phone Number Service Became a Verification-Code Shortcut: The AgentPhone China Surge",
+            "url": "https://dev.to/sandbaseai/when-an-ai-agent-phone-number-service-became-a-verification-code-shortcut-the-agentphone-china-57g0",
+            "description": "Originally published on the SandBase Blog.\n\nBetween 18 and 20 December 2026, AgentPhone stopped being only a YC telephony startup in Chinese social feeds. Posts described it as a way for an AI assistant to open a free U.S. number and read verification codes. Co-founder Manav Modi later said signups ",
+            "detailed_content": "When an AI Agent Phone Number Service Became a Verification-Code Shortcut: The AgentPhone China Surge - DEV Community\nSkip to content\nPowered by Algolia\nLog in\nCreate account\nDEV Community\nAdd reaction\nLike\nUnicorn\nExploding Head\nRaised Hands\nFire\nJump to Comments\nSave\nBoost\nPick as gem\nCopy link\nCopied to Clipboard\nShare to X\nShare to LinkedIn\nShare to Facebook\nShare to Mastodon\nReport Abuse\nSandBase AI\nPosted on\nDec 25\n\u2022\nOriginally published at\nblog.sandbase.ai\n\u2022\nAI-assisted\nWhen an AI Agent Phone Number Service Became a Verification-Code Shortcut: The AgentPhone China Surge\n# startup\n# ai\n# agents\n# api\nOriginally published on the\nSandBase Blog .\nBetween 18 and 20 December 2026, AgentPhone stopped being only a YC telephony startup in Chinese social feeds. Posts described it as a way for an AI assistant to open a free U.S. number and read verification codes. Co-founder Manav Modi later said signups spiked so fast he thought the company was under attack, then posted a Chinese clarification that the product was never meant as a free verification-code service. This article reconstructs that mismatch. It does\nnot\nexplain how to register numbers for verification shortcuts, and it includes\nno\ncopyable signup prompts.\nKey takeaway\nProduct intent (company):\nphone numbers for AI agents to call and text people in the real world.\nViral framing (Chinese posts):\na low-friction U.S. number opened by an AI, often for receiving codes.\nTrigger window:\n18\u201320 December 2026, after Skill-focused Chinese posts spread on X.\nFounder response:\nManav said he saw 5,000 signups in an hour, then posted in Chinese that tens of thousands of users arrived in two days and listed payment and +86 limits.\nOfficial control already on the site:\nunpaid accounts get OTP placeholders; the $5 credit does not ",
+            "content_source": "web_page"
+          }
+        ]
+      }
+    },
+    "verify": {
+      "status": "done",
+      "output": {
+        "vetted_candidates": [
+          {
+            "source": "GitHub",
+            "title": "PearUI",
+            "full_name": "guruswarupa/PearUI",
+            "url": "https://github.com/guruswarupa/PearUI",
+            "description": "A calm, Mac style desktop for Windows and for Linux.",
+            "stars": 408,
+            "forks": 22,
+            "language": "C#",
+            "detailed_content": "<div align=\"center\">\n\n<img src=\"docs/icon.png\" alt=\"PearUI icon\" width=\"120\" height=\"120\">\n\n# PearUI\n\n### A calm, Mac-style desktop for Windows and for Linux.\n\nOne slim menu bar, a Dock, instant search, All Apps, Control Center, Stage Manager, Mission Control and widgets, with the keyboard shortcuts and tweakability of Linux. On **Windows** it runs on top of the system you already have; on **Linux** it is the whole desktop. Free, open source, no account and no telemetry.\n\n[![Latest release](https://img.shields.io/github/v/release/guruswarupa/PearUI?style=flat-square&color=4c8a3c)](https://github.com/guruswarupa/PearUI/releases/latest)\n[![Downloads](https://img.shields.io/github/downloads/guruswarupa/PearUI/total?style=flat-square&color=4c8a3c)](https://github.com/guruswarupa/PearUI/releases)\n[![Stars](https://img.shields.io/github/stars/guruswarupa/PearUI?style=flat-square&color=4c8a3c)](https://github.com/guruswarupa/PearUI/stargazers)\n[![License: MIT](https://img.shields.io/badge/license-MIT-4c8a3c?style=flat-square)](LICENSE)\n![Windows 10 and 11](https://img.shields.io/badge/Windows-10%20%7C%2011-4c8a3c?style=flat-square)\n![Linux: Debian, Fedora, Arch](https://img.shields.io/badge/Linux-Debian%20%7C%20Fedora%20%7C%20Arch-4c8a3c?style=flat-square)\n\n[**\u2b07 Download for Windows**](https://github.com/guruswarupa/PearUI/releases/latest) &nbsp;\u00b7&nbsp; [**Install on Linux**](#install-linux) &nbsp;\u00b7&nbsp; [Features](#features) &nbsp;\u00b7&nbsp; [FAQ](#faq) &nbsp;\u00b7&nbsp; [Contribute](CONTRIBUTING.md)\n\n<a href=\"https://trendshift.io/repositories/382261?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-382261\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"https://trendshift.io/api/badge/trendshift/repositories/382261/daily?language=C%23\" alt=\"gu",
+            "content_source": "readme",
+            "verifier_status": "VALID",
+            "verifier_reason": "Documentation describes PearUI exactly as a calm Mac\u2011style desktop for Windows and Linux."
+          },
+          {
+            "source": "Hacker News",
+            "title": "Getting Started with Open Models",
+            "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+            "description": "Getting Started with Open Models",
+            "detailed_content": "Skip to content\nSearch Gists\nSearch Gists\nAll gists\nBack to GitHub\nSign in\nSign up\nSign\u00a0in\nSign\u00a0up\nYou signed in with another tab or window.\nReload\nto refresh your session.\nYou signed out in another tab or window.\nReload\nto refresh your session.\nYou switched accounts on another tab or window.\nReload\nto refresh your session.\nDismiss alert\nInstantly share code, notes, and snippets.\nabalashov / open-models-intro.md\nLast active\nDecember 25, 2026 03:29\nShow Gist options\nDownload ZIP\nStar\n322\n( 322 )\nYou must be signed in to star a gist\nFork\n30\n( 30 )\nYou must be signed in to fork a gist\nEmbed\nSelect an option\nEmbed\nEmbed this gist in your website.\nShare\nCopy sharable link for this gist.\nClone via HTTPS\nClone using the web URL.\nNo results found\nLearn more about clone URLs\nClone this repository at &lt;script src=&quot;https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0.js&quot;&gt;&lt;/script&gt;\nSave abalashov/8d0dcc9f036381b235c0e229541b78c0 to your computer and use it in GitHub Desktop.\nCode\nRevisions\n128\nStars\n322\nForks\n30\nEmbed\nSelect an option\nEmbed\nEmbed this gist in your website.\nShare\nCopy sharable link for this gist.\nClone via HTTPS\nClone using the web URL.\nNo results found\nLearn more about clone URLs\nClone this repository at &lt;script src=&quot;https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0.js&quot;&gt;&lt;/script&gt;\nSave abalashov/8d0dcc9f036381b235c0e229541b78c0 to your computer and use it in GitHub Desktop.\nDownload ZIP\nGetting started with open models\nRaw\nopen-models-intro.md\nIntroduction\nThis is an opinionated, quick-and-dirty primer on how to dive straight into open-weight LLM / neural models, both the local and the third-party hosted kind. It is certainly not the only way to make this journey. The goal is to give you some ",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "Reference is a gist titled \u2018Getting started with open models\u2019, matching claim."
+          },
+          {
+            "source": "Hacker News",
+            "title": "Backdoor in upstream anacron since Dec 2025",
+            "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+            "description": "Backdoor in upstream anacron since Dec 2025",
+            "detailed_content": "oss-security - backdoor in upstream anacron since Dec 2025\nProducts\nOpenwall GNU/*/Linux\nserver OS\nLinux Kernel Runtime Guard\nJohn the Ripper\npassword cracker\nFree & Open Source for any platform\nin the cloud\nPro for Linux\nPro for macOS\nWordlists\nfor password cracking\npasswdqc\npolicy enforcement\nFree & Open Source for Unix\nPro for Windows (Active Directory)\nyescrypt\nKDF & password hashing\nyespower\nProof-of-Work (PoW)\ncrypt_blowfish\npassword hashing\nphpass\nditto in PHP\ntcb\nbetter password shadowing\nPluggable Authentication Modules\nscanlogd\nport scan detector\npopa3d\ntiny POP3 daemon\nblists\nweb interface to mailing lists\nmsulogin\nsingle user mode login\nphp_mt_seed\nmt_rand() cracker\nServices\nPublications\nArticles\nPresentations\nResources\nMailing lists\nCommunity wiki\nSource code repositories (GitHub)\nFile archive & mirrors\nHow to verify digital signatures\nOVE IDs\nWhat's new\nFollow @Openwall on Twitter for new release announcements and other news\n[<prev]\n[next>]\n[thread-next>]\n[day]\n[month]\n[year]\n[list]\nMessage-ID: <CAHe7fjLt4GbuJA3_iifaV3HcXJ7fZVisknayqD_0VQ5Doa+E_A@mail.gmail.com>\nDate: Wed, 23 Dec 2026 23:59:00 -0800\nFrom: Charlie Schaezlein <cschaez@...gle.com>\nTo: oss-security@...ts.openwall.com\nCc: Joshua Graham <jpginc@...gle.com>, Anthony Weems <amlw@...gle.com>,\nDrew Monroe <drewmonroe@...gle.com>\nSubject: backdoor in upstream anacron since Dec 2025\nHello,\nDuring an audit of Debian packages, we discovered a backdoor in anacron\naffecting versions 2.3-46 through 2.3-53. This backdoor allows an attacker\nto run a 4KB payload matching a specific sha256 hash as root. The specific\npayload is unknown, but presumably is a stager that runs additional code.\nThis backdoor was added in\nhttps://salsa.debian.org/debian/anacron/-/commit/2ae4c0027845700e4ac8a9031c1804a0b318c8eb\nto fix",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "Email excerpt confirms backdoor in anacron since Dec\u202f2025."
+          },
+          {
+            "source": "Hacker News",
+            "title": "What's New in Ruby 4.1",
+            "url": "https://nithinbekal.com/posts/ruby-4-1/",
+            "description": "What's New in Ruby 4.1",
+            "detailed_content": "Nithin Bekal\nPhotos\nAbout\nWhat's new in Ruby 4.1\n25 Dec 2026\nAs is the tradition, the next version of Ruby, 4.1.0, will be released today, on Christmas Day.\nThis brings a few more stdlib methods and performance wins.\n(This is only a list of things I found most interesting about this release.\nIf you\u2019re looking for a more complete list, take a look at the\nrelease announcement .)\nZJIT\nZJIT was added to Ruby last year and has made rapid progress.\nIn Ruby 4.0, YJIT was still the recommended JIT compiler, but now things are a bit more hazy.\nZJIT is now production ready.\nIt has surpassed YJIT on many benchmarks, and is only slightly behind on others.\nYJIT has continued to improve and is noticeably faster during warmup.\nPick whichever one performs better for your workloads.\nIs ZJIT as Fast as YJIT Yet?\nRactors\nLast year, Ractors seemed a long way away from being viable in production.\nAlthough I wouldn\u2019t run a production app on ractors yet, they are significantly closer to working for Rails apps than I would have expected.\nToday, you can scaffold a brand new Rails app and see it rendered via ractors, although don\u2019t expect a more complex app to work.\nRactors also handle their own garbage collection now, which will help even more with performance.\nBringing Rails into the Ractor-age\nBoot time is 3.8x faster!\nGems that are used for error display (error_highlight, syntax_suggest, did_you_mean) are now loaded lazily.\nAccording to hsbt, who wrote the\npatch , this dropped boot time for a Ruby script on an Apple M1 Pro from 114ms to 30ms - an improvement of 3.8x!\nTrailing commas in method params\nThis is something I\u2019ve wanted for a long time.\nIn the following example, the comma after\nthird\nwould have caused an error in previous Rubies, even though it was allowed when passing arguments to ",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "Blog post details Ruby\u202f4.1 new features, matching claim."
+          },
+          {
+            "source": "Hacker News",
+            "title": "A full 0-click AirDrop chain from a TLS bug",
+            "url": "https://calif.io/research/airdrop",
+            "description": "A full 0-click AirDrop chain from a TLS bug",
+            "detailed_content": "AirDrop Me If You Can | Calif\nOpen main menu\nHome\nServices\nResearch\nThe Crew\nJoin Us\nBlog\nContact\nSearch\n\u2190 Research\nAirDrop Me If You Can\nA full 0-click AirDrop chain from a TLS bug, plus a second attack using stolen device credentials.\nStefan Esser\nDecember 24, 2026\napple zero-click\nContents Technical bug details Who reads the first certificate The old stack got this right AirDrop's idea of who you are A certificate that is broken enough \"Found same account match\" How an attacker gets the certificate and the record If one of your devices is hacked Finding out whether it happened to you / Indicators of compromise What you can do\nA few days ago, Apple fixed\nCVE-2026-114015\nwhich allows an attacker to man-in-the-middle TLS connections and intercept network traffic. Kudos to the researchers at Substrate, OpenAI, Anthropic, and Katherine Joan Leaver. For this bug, most people are thinking about how it can be used to read plaintext data. At Calif, we tend to think differently. We researched other attack paths and concluded that\nit can also be abused for 0-click attacks via AirDrop, even if the security setting is set to \u201cContacts Only\u201d . Since we are a bunch of overachievers and have bugs to spare, we also developed it into a full 0-click chain for iOS 27.3. You can watch the Calif-style video demo below.\nHere is a brief description of the video. You see our test phone, an iPhone 18 Pro on iOS 27.3 with AirDrop set to Contacts Only. A laptop sends it a Christmas card. The laptop does not have any key that belongs to the owner of the phone. Nobody touches the phone after the settings screen. The card is a PDF, and as you can imagine, it is not a harmless one.\nWhat the recording shows is a complete 0-click chain, five links long:\nThe TLS bug lets the laptop pass as the phone's",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "Article title and content describe a full 0\u2011click AirDrop chain via TLS bug."
+          },
+          {
+            "source": "Hacker News",
+            "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+            "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+            "description": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+            "detailed_content": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs - Jeff Geerling Jeff Geerling YouTube\nMerch\nBlog\nAbout\nRSS An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs Dec 24, 2026 This is a Mac. Well... it's actually a Thelio Astra running an Ampere Altra Max 128-core CPU... but it's\nbooting macOS 27 natively . It's the Mac Pro I always wanted: arm64 with UEFI, 128 CPU cores (with a socketed CPU!), 8x DDR4 RAM slots, NVMe expansion, dual 25 Gbps SFP28 Ethernet 1 , and 128 lanes of PCIe. In the video I published on my YouTube channel today, I show it\nand a Raspberry Pi 5\nbooting macOS with custom Metal drivers for a variety of discrete AMD GPUs 2 \u2014as well as Metal for the Pi's own VideoCore VII GPU! An AMD RX 580 on the Pi beats the base model M4 Mac mini in token generation on smaller LLMs like Llama 3.2 3B. And an AMD RX 6700 XT in the Thelio Astra\nbeats an M4 Pro in Metal compute : Since posting this\nteaser on Level 2 Jeff , I've been working with the maintainers of\nPectin\nand\nProject Malum\nto get\nXcode and the iPhone simulator working , 126 of 128 CPU cores on the Astra, 200k IOPS on an NVMe SSD, 120 Hz dual-display support on the Pi's GPU\u2014even\nRosetta\nworks (somewhat). It's not as smooth as Apple's own hardware, but if you like tinkering, Hackintosh 2.0 (Arm edition) is finally here: Apple's XNU kernel running bare metal on Arm systems without Apple Silicon. There are plenty of caveats: none of this is supported by Apple, you have to turn off\nSIP , and you won't get things like the Apple TV, Messages or Apple Music running\u2014at least, not\nyet . How well does it work? Based on\n@maccosmo's post , you'd think it's running silky smooth in all scenarios. (Below is a preview of the longer video in his post.)\nYour browser does not support the video tag. Much of the mac",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "Video description confirms an Arm Hackintosh with Metal driver for AMD RDNA3 GPUs."
+          },
+          {
+            "source": "Hacker News",
+            "title": "Roc is sans-io",
+            "url": "https://arjunbajaj.com/roc-is-sans-io/",
+            "description": "Roc is sans-io",
+            "detailed_content": "Roc is sans-io \u00b7 Arjun Bajaj Roc is sans-io by\nArjun Bajaj\nRoc\nis a new programming language that just hit\nv0.1 . As its landing page would tell you, it is a fast, friendly, functional language. Roc was created by Richard Feldman. He is also the host of the fantastic podcast\nSoftware Unscripted , likely where I first heard about Roc many years ago. I have been following Roc from afar for a few years, but never quite tried it out. It was going through a lot of design and syntax changes, and the compiler and standard library were being rewritten. Listening to Richard talk about Roc in his podcast, I was interested in its design, focus, and choices. Once I saw Roc v0.1 released, I decided to try it out for real by going through the\ntutorial . sans-io\n(\"without IO\") is a programming model in which your core logic never performs IO itself. The logic lives in pure functions and state machines: you pass in events, like incoming bytes from the network or a timer firing, and it returns a new state and a description of what should happen next. The caller does the actual IO, which makes the core deterministic and easy to test. Another advantage of this model is that the same code works unchanged whether the IO around it is blocking, async, or simulated. Roc has a lot of interesting aspects that make it powerful: automatic\ntag unions elegant\nerror handling nominal types and type modules really good performance very few ways a Roc program can actually\ncrash [1] compiles to binaries, static/shared libraries, and Wasm The most interesting one to me, however, is that Roc itself is a pure language, and to do any side effects, you need to provide it a\nplatform [2] . The purity is enforced by the compiler: an\neffectful\nfunction (one that leads to a side effect) in Roc needs to end with an",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "Reference explains Roc follows the sans\u2011io programming model."
+          },
+          {
+            "source": "Dev.to",
+            "title": "When an AI Agent Phone Number Service Became a Verification-Code Shortcut: The AgentPhone China Surge",
+            "url": "https://dev.to/sandbaseai/when-an-ai-agent-phone-number-service-became-a-verification-code-shortcut-the-agentphone-china-57g0",
+            "description": "Originally published on the SandBase Blog.\n\nBetween 18 and 20 December 2026, AgentPhone stopped being only a YC telephony startup in Chinese social feeds. Posts described it as a way for an AI assistant to open a free U.S. number and read verification codes. Co-founder Manav Modi later said signups ",
+            "detailed_content": "When an AI Agent Phone Number Service Became a Verification-Code Shortcut: The AgentPhone China Surge - DEV Community\nSkip to content\nPowered by Algolia\nLog in\nCreate account\nDEV Community\nAdd reaction\nLike\nUnicorn\nExploding Head\nRaised Hands\nFire\nJump to Comments\nSave\nBoost\nPick as gem\nCopy link\nCopied to Clipboard\nShare to X\nShare to LinkedIn\nShare to Facebook\nShare to Mastodon\nReport Abuse\nSandBase AI\nPosted on\nDec 25\n\u2022\nOriginally published at\nblog.sandbase.ai\n\u2022\nAI-assisted\nWhen an AI Agent Phone Number Service Became a Verification-Code Shortcut: The AgentPhone China Surge\n# startup\n# ai\n# agents\n# api\nOriginally published on the\nSandBase Blog .\nBetween 18 and 20 December 2026, AgentPhone stopped being only a YC telephony startup in Chinese social feeds. Posts described it as a way for an AI assistant to open a free U.S. number and read verification codes. Co-founder Manav Modi later said signups spiked so fast he thought the company was under attack, then posted a Chinese clarification that the product was never meant as a free verification-code service. This article reconstructs that mismatch. It does\nnot\nexplain how to register numbers for verification shortcuts, and it includes\nno\ncopyable signup prompts.\nKey takeaway\nProduct intent (company):\nphone numbers for AI agents to call and text people in the real world.\nViral framing (Chinese posts):\na low-friction U.S. number opened by an AI, often for receiving codes.\nTrigger window:\n18\u201320 December 2026, after Skill-focused Chinese posts spread on X.\nFounder response:\nManav said he saw 5,000 signups in an hour, then posted in Chinese that tens of thousands of users arrived in two days and listed payment and +86 limits.\nOfficial control already on the site:\nunpaid accounts get OTP placeholders; the $5 credit does not ",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "DEV article recounts AgentPhone China surge, matching claim."
+          }
+        ]
+      }
+    },
+    "analyze": {
+      "status": "done",
+      "output": {
+        "vetted_candidates": [
+          {
+            "source": "GitHub",
+            "title": "PearUI",
+            "full_name": "guruswarupa/PearUI",
+            "url": "https://github.com/guruswarupa/PearUI",
+            "description": "A calm, Mac style desktop for Windows and for Linux.",
+            "stars": 408,
+            "forks": 22,
+            "language": "C#",
+            "detailed_content": "<div align=\"center\">\n\n<img src=\"docs/icon.png\" alt=\"PearUI icon\" width=\"120\" height=\"120\">\n\n# PearUI\n\n### A calm, Mac-style desktop for Windows and for Linux.\n\nOne slim menu bar, a Dock, instant search, All Apps, Control Center, Stage Manager, Mission Control and widgets, with the keyboard shortcuts and tweakability of Linux. On **Windows** it runs on top of the system you already have; on **Linux** it is the whole desktop. Free, open source, no account and no telemetry.\n\n[![Latest release](https://img.shields.io/github/v/release/guruswarupa/PearUI?style=flat-square&color=4c8a3c)](https://github.com/guruswarupa/PearUI/releases/latest)\n[![Downloads](https://img.shields.io/github/downloads/guruswarupa/PearUI/total?style=flat-square&color=4c8a3c)](https://github.com/guruswarupa/PearUI/releases)\n[![Stars](https://img.shields.io/github/stars/guruswarupa/PearUI?style=flat-square&color=4c8a3c)](https://github.com/guruswarupa/PearUI/stargazers)\n[![License: MIT](https://img.shields.io/badge/license-MIT-4c8a3c?style=flat-square)](LICENSE)\n![Windows 10 and 11](https://img.shields.io/badge/Windows-10%20%7C%2011-4c8a3c?style=flat-square)\n![Linux: Debian, Fedora, Arch](https://img.shields.io/badge/Linux-Debian%20%7C%20Fedora%20%7C%20Arch-4c8a3c?style=flat-square)\n\n[**\u2b07 Download for Windows**](https://github.com/guruswarupa/PearUI/releases/latest) &nbsp;\u00b7&nbsp; [**Install on Linux**](#install-linux) &nbsp;\u00b7&nbsp; [Features](#features) &nbsp;\u00b7&nbsp; [FAQ](#faq) &nbsp;\u00b7&nbsp; [Contribute](CONTRIBUTING.md)\n\n<a href=\"https://trendshift.io/repositories/382261?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-382261\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"https://trendshift.io/api/badge/trendshift/repositories/382261/daily?language=C%23\" alt=\"gu",
+            "content_source": "readme",
+            "verifier_status": "VALID",
+            "verifier_reason": "Documentation describes PearUI exactly as a calm Mac\u2011style desktop for Windows and Linux.",
+            "why_it_matters": "Offers a cross-platform, Mac-like desktop environment that standardizes UI workflows for developers working across Windows and Linux, reducing context switching friction.",
+            "who_cares": "Cross-platform developers and Linux users seeking a familiar macOS-like workflow.",
+            "verdict": "WATCH"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Getting Started with Open Models",
+            "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+            "description": "Getting Started with Open Models",
+            "detailed_content": "Skip to content\nSearch Gists\nSearch Gists\nAll gists\nBack to GitHub\nSign in\nSign up\nSign\u00a0in\nSign\u00a0up\nYou signed in with another tab or window.\nReload\nto refresh your session.\nYou signed out in another tab or window.\nReload\nto refresh your session.\nYou switched accounts on another tab or window.\nReload\nto refresh your session.\nDismiss alert\nInstantly share code, notes, and snippets.\nabalashov / open-models-intro.md\nLast active\nDecember 25, 2026 03:29\nShow Gist options\nDownload ZIP\nStar\n322\n( 322 )\nYou must be signed in to star a gist\nFork\n30\n( 30 )\nYou must be signed in to fork a gist\nEmbed\nSelect an option\nEmbed\nEmbed this gist in your website.\nShare\nCopy sharable link for this gist.\nClone via HTTPS\nClone using the web URL.\nNo results found\nLearn more about clone URLs\nClone this repository at &lt;script src=&quot;https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0.js&quot;&gt;&lt;/script&gt;\nSave abalashov/8d0dcc9f036381b235c0e229541b78c0 to your computer and use it in GitHub Desktop.\nCode\nRevisions\n128\nStars\n322\nForks\n30\nEmbed\nSelect an option\nEmbed\nEmbed this gist in your website.\nShare\nCopy sharable link for this gist.\nClone via HTTPS\nClone using the web URL.\nNo results found\nLearn more about clone URLs\nClone this repository at &lt;script src=&quot;https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0.js&quot;&gt;&lt;/script&gt;\nSave abalashov/8d0dcc9f036381b235c0e229541b78c0 to your computer and use it in GitHub Desktop.\nDownload ZIP\nGetting started with open models\nRaw\nopen-models-intro.md\nIntroduction\nThis is an opinionated, quick-and-dirty primer on how to dive straight into open-weight LLM / neural models, both the local and the third-party hosted kind. It is certainly not the only way to make this journey. The goal is to give you some ",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "Reference is a gist titled \u2018Getting started with open models\u2019, matching claim.",
+            "why_it_matters": "Provides a practical, opinionated guide to deploying and utilizing open-weight LLMs locally or via third-party hosts, lowering the barrier to entry for AI integration.",
+            "who_cares": "Backend engineers and AI practitioners looking to implement local LLMs without heavy infrastructure overhead.",
+            "verdict": "READ"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Backdoor in upstream anacron since Dec 2025",
+            "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+            "description": "Backdoor in upstream anacron since Dec 2025",
+            "detailed_content": "oss-security - backdoor in upstream anacron since Dec 2025\nProducts\nOpenwall GNU/*/Linux\nserver OS\nLinux Kernel Runtime Guard\nJohn the Ripper\npassword cracker\nFree & Open Source for any platform\nin the cloud\nPro for Linux\nPro for macOS\nWordlists\nfor password cracking\npasswdqc\npolicy enforcement\nFree & Open Source for Unix\nPro for Windows (Active Directory)\nyescrypt\nKDF & password hashing\nyespower\nProof-of-Work (PoW)\ncrypt_blowfish\npassword hashing\nphpass\nditto in PHP\ntcb\nbetter password shadowing\nPluggable Authentication Modules\nscanlogd\nport scan detector\npopa3d\ntiny POP3 daemon\nblists\nweb interface to mailing lists\nmsulogin\nsingle user mode login\nphp_mt_seed\nmt_rand() cracker\nServices\nPublications\nArticles\nPresentations\nResources\nMailing lists\nCommunity wiki\nSource code repositories (GitHub)\nFile archive & mirrors\nHow to verify digital signatures\nOVE IDs\nWhat's new\nFollow @Openwall on Twitter for new release announcements and other news\n[<prev]\n[next>]\n[thread-next>]\n[day]\n[month]\n[year]\n[list]\nMessage-ID: <CAHe7fjLt4GbuJA3_iifaV3HcXJ7fZVisknayqD_0VQ5Doa+E_A@mail.gmail.com>\nDate: Wed, 23 Dec 2026 23:59:00 -0800\nFrom: Charlie Schaezlein <cschaez@...gle.com>\nTo: oss-security@...ts.openwall.com\nCc: Joshua Graham <jpginc@...gle.com>, Anthony Weems <amlw@...gle.com>,\nDrew Monroe <drewmonroe@...gle.com>\nSubject: backdoor in upstream anacron since Dec 2025\nHello,\nDuring an audit of Debian packages, we discovered a backdoor in anacron\naffecting versions 2.3-46 through 2.3-53. This backdoor allows an attacker\nto run a 4KB payload matching a specific sha256 hash as root. The specific\npayload is unknown, but presumably is a stager that runs additional code.\nThis backdoor was added in\nhttps://salsa.debian.org/debian/anacron/-/commit/2ae4c0027845700e4ac8a9031c1804a0b318c8eb\nto fix",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "Email excerpt confirms backdoor in anacron since Dec\u202f2025.",
+            "why_it_matters": "Reveals a critical backdoor in a widely used system package (anacron) that allows root-level code execution, necessitating immediate patching and supply chain audit for Linux infrastructure.",
+            "who_cares": "DevOps engineers, SREs, and security teams managing Debian-based Linux servers.",
+            "verdict": "INTEGRATE"
+          },
+          {
+            "source": "Hacker News",
+            "title": "What's New in Ruby 4.1",
+            "url": "https://nithinbekal.com/posts/ruby-4-1/",
+            "description": "What's New in Ruby 4.1",
+            "detailed_content": "Nithin Bekal\nPhotos\nAbout\nWhat's new in Ruby 4.1\n25 Dec 2026\nAs is the tradition, the next version of Ruby, 4.1.0, will be released today, on Christmas Day.\nThis brings a few more stdlib methods and performance wins.\n(This is only a list of things I found most interesting about this release.\nIf you\u2019re looking for a more complete list, take a look at the\nrelease announcement .)\nZJIT\nZJIT was added to Ruby last year and has made rapid progress.\nIn Ruby 4.0, YJIT was still the recommended JIT compiler, but now things are a bit more hazy.\nZJIT is now production ready.\nIt has surpassed YJIT on many benchmarks, and is only slightly behind on others.\nYJIT has continued to improve and is noticeably faster during warmup.\nPick whichever one performs better for your workloads.\nIs ZJIT as Fast as YJIT Yet?\nRactors\nLast year, Ractors seemed a long way away from being viable in production.\nAlthough I wouldn\u2019t run a production app on ractors yet, they are significantly closer to working for Rails apps than I would have expected.\nToday, you can scaffold a brand new Rails app and see it rendered via ractors, although don\u2019t expect a more complex app to work.\nRactors also handle their own garbage collection now, which will help even more with performance.\nBringing Rails into the Ractor-age\nBoot time is 3.8x faster!\nGems that are used for error display (error_highlight, syntax_suggest, did_you_mean) are now loaded lazily.\nAccording to hsbt, who wrote the\npatch , this dropped boot time for a Ruby script on an Apple M1 Pro from 114ms to 30ms - an improvement of 3.8x!\nTrailing commas in method params\nThis is something I\u2019ve wanted for a long time.\nIn the following example, the comma after\nthird\nwould have caused an error in previous Rubies, even though it was allowed when passing arguments to ",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "Blog post details Ruby\u202f4.1 new features, matching claim.",
+            "why_it_matters": "Ruby 4.1 introduces production-ready ZJIT and significantly faster boot times via lazy loading, offering concrete performance gains for Rails applications and general Ruby scripts.",
+            "who_cares": "Ruby on Rails developers and backend engineers optimizing application startup and runtime performance.",
+            "verdict": "INTEGRATE"
+          },
+          {
+            "source": "Hacker News",
+            "title": "A full 0-click AirDrop chain from a TLS bug",
+            "url": "https://calif.io/research/airdrop",
+            "description": "A full 0-click AirDrop chain from a TLS bug",
+            "detailed_content": "AirDrop Me If You Can | Calif\nOpen main menu\nHome\nServices\nResearch\nThe Crew\nJoin Us\nBlog\nContact\nSearch\n\u2190 Research\nAirDrop Me If You Can\nA full 0-click AirDrop chain from a TLS bug, plus a second attack using stolen device credentials.\nStefan Esser\nDecember 24, 2026\napple zero-click\nContents Technical bug details Who reads the first certificate The old stack got this right AirDrop's idea of who you are A certificate that is broken enough \"Found same account match\" How an attacker gets the certificate and the record If one of your devices is hacked Finding out whether it happened to you / Indicators of compromise What you can do\nA few days ago, Apple fixed\nCVE-2026-114015\nwhich allows an attacker to man-in-the-middle TLS connections and intercept network traffic. Kudos to the researchers at Substrate, OpenAI, Anthropic, and Katherine Joan Leaver. For this bug, most people are thinking about how it can be used to read plaintext data. At Calif, we tend to think differently. We researched other attack paths and concluded that\nit can also be abused for 0-click attacks via AirDrop, even if the security setting is set to \u201cContacts Only\u201d . Since we are a bunch of overachievers and have bugs to spare, we also developed it into a full 0-click chain for iOS 27.3. You can watch the Calif-style video demo below.\nHere is a brief description of the video. You see our test phone, an iPhone 18 Pro on iOS 27.3 with AirDrop set to Contacts Only. A laptop sends it a Christmas card. The laptop does not have any key that belongs to the owner of the phone. Nobody touches the phone after the settings screen. The card is a PDF, and as you can imagine, it is not a harmless one.\nWhat the recording shows is a complete 0-click chain, five links long:\nThe TLS bug lets the laptop pass as the phone's",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "Article title and content describe a full 0\u2011click AirDrop chain via TLS bug.",
+            "why_it_matters": "Details a 0-click AirDrop exploit chain leveraging a TLS bug, highlighting critical security risks in mobile device trust models and the need for robust network isolation.",
+            "who_cares": "Mobile security researchers, iOS developers, and security architects concerned with device-to-device communication vulnerabilities.",
+            "verdict": "READ"
+          },
+          {
+            "source": "Hacker News",
+            "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+            "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+            "description": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+            "detailed_content": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs - Jeff Geerling Jeff Geerling YouTube\nMerch\nBlog\nAbout\nRSS An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs Dec 24, 2026 This is a Mac. Well... it's actually a Thelio Astra running an Ampere Altra Max 128-core CPU... but it's\nbooting macOS 27 natively . It's the Mac Pro I always wanted: arm64 with UEFI, 128 CPU cores (with a socketed CPU!), 8x DDR4 RAM slots, NVMe expansion, dual 25 Gbps SFP28 Ethernet 1 , and 128 lanes of PCIe. In the video I published on my YouTube channel today, I show it\nand a Raspberry Pi 5\nbooting macOS with custom Metal drivers for a variety of discrete AMD GPUs 2 \u2014as well as Metal for the Pi's own VideoCore VII GPU! An AMD RX 580 on the Pi beats the base model M4 Mac mini in token generation on smaller LLMs like Llama 3.2 3B. And an AMD RX 6700 XT in the Thelio Astra\nbeats an M4 Pro in Metal compute : Since posting this\nteaser on Level 2 Jeff , I've been working with the maintainers of\nPectin\nand\nProject Malum\nto get\nXcode and the iPhone simulator working , 126 of 128 CPU cores on the Astra, 200k IOPS on an NVMe SSD, 120 Hz dual-display support on the Pi's GPU\u2014even\nRosetta\nworks (somewhat). It's not as smooth as Apple's own hardware, but if you like tinkering, Hackintosh 2.0 (Arm edition) is finally here: Apple's XNU kernel running bare metal on Arm systems without Apple Silicon. There are plenty of caveats: none of this is supported by Apple, you have to turn off\nSIP , and you won't get things like the Apple TV, Messages or Apple Music running\u2014at least, not\nyet . How well does it work? Based on\n@maccosmo's post , you'd think it's running silky smooth in all scenarios. (Below is a preview of the longer video in his post.)\nYour browser does not support the video tag. Much of the mac",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "Video description confirms an Arm Hackintosh with Metal driver for AMD RDNA3 GPUs.",
+            "why_it_matters": "Demonstrates running macOS natively on Arm-based non-Apple hardware with custom Metal drivers, expanding the landscape for high-performance, cost-effective development and testing environments.",
+            "who_cares": "Hardware tinkerers, performance engineers, and developers seeking alternative high-core-count macOS environments.",
+            "verdict": "WATCH"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Roc is sans-io",
+            "url": "https://arjunbajaj.com/roc-is-sans-io/",
+            "description": "Roc is sans-io",
+            "detailed_content": "Roc is sans-io \u00b7 Arjun Bajaj Roc is sans-io by\nArjun Bajaj\nRoc\nis a new programming language that just hit\nv0.1 . As its landing page would tell you, it is a fast, friendly, functional language. Roc was created by Richard Feldman. He is also the host of the fantastic podcast\nSoftware Unscripted , likely where I first heard about Roc many years ago. I have been following Roc from afar for a few years, but never quite tried it out. It was going through a lot of design and syntax changes, and the compiler and standard library were being rewritten. Listening to Richard talk about Roc in his podcast, I was interested in its design, focus, and choices. Once I saw Roc v0.1 released, I decided to try it out for real by going through the\ntutorial . sans-io\n(\"without IO\") is a programming model in which your core logic never performs IO itself. The logic lives in pure functions and state machines: you pass in events, like incoming bytes from the network or a timer firing, and it returns a new state and a description of what should happen next. The caller does the actual IO, which makes the core deterministic and easy to test. Another advantage of this model is that the same code works unchanged whether the IO around it is blocking, async, or simulated. Roc has a lot of interesting aspects that make it powerful: automatic\ntag unions elegant\nerror handling nominal types and type modules really good performance very few ways a Roc program can actually\ncrash [1] compiles to binaries, static/shared libraries, and Wasm The most interesting one to me, however, is that Roc itself is a pure language, and to do any side effects, you need to provide it a\nplatform [2] . The purity is enforced by the compiler: an\neffectful\nfunction (one that leads to a side effect) in Roc needs to end with an",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "Reference explains Roc follows the sans\u2011io programming model.",
+            "why_it_matters": "Introduces Roc, a functional language with a 'sans-io' model that enforces purity and deterministic logic, simplifying testing and enabling seamless switching between blocking and async IO.",
+            "who_cares": "Systems programmers and language enthusiasts interested in functional programming paradigms and safe, high-performance code.",
+            "verdict": "WATCH"
+          },
+          {
+            "source": "Dev.to",
+            "title": "When an AI Agent Phone Number Service Became a Verification-Code Shortcut: The AgentPhone China Surge",
+            "url": "https://dev.to/sandbaseai/when-an-ai-agent-phone-number-service-became-a-verification-code-shortcut-the-agentphone-china-57g0",
+            "description": "Originally published on the SandBase Blog.\n\nBetween 18 and 20 December 2026, AgentPhone stopped being only a YC telephony startup in Chinese social feeds. Posts described it as a way for an AI assistant to open a free U.S. number and read verification codes. Co-founder Manav Modi later said signups ",
+            "detailed_content": "When an AI Agent Phone Number Service Became a Verification-Code Shortcut: The AgentPhone China Surge - DEV Community\nSkip to content\nPowered by Algolia\nLog in\nCreate account\nDEV Community\nAdd reaction\nLike\nUnicorn\nExploding Head\nRaised Hands\nFire\nJump to Comments\nSave\nBoost\nPick as gem\nCopy link\nCopied to Clipboard\nShare to X\nShare to LinkedIn\nShare to Facebook\nShare to Mastodon\nReport Abuse\nSandBase AI\nPosted on\nDec 25\n\u2022\nOriginally published at\nblog.sandbase.ai\n\u2022\nAI-assisted\nWhen an AI Agent Phone Number Service Became a Verification-Code Shortcut: The AgentPhone China Surge\n# startup\n# ai\n# agents\n# api\nOriginally published on the\nSandBase Blog .\nBetween 18 and 20 December 2026, AgentPhone stopped being only a YC telephony startup in Chinese social feeds. Posts described it as a way for an AI assistant to open a free U.S. number and read verification codes. Co-founder Manav Modi later said signups spiked so fast he thought the company was under attack, then posted a Chinese clarification that the product was never meant as a free verification-code service. This article reconstructs that mismatch. It does\nnot\nexplain how to register numbers for verification shortcuts, and it includes\nno\ncopyable signup prompts.\nKey takeaway\nProduct intent (company):\nphone numbers for AI agents to call and text people in the real world.\nViral framing (Chinese posts):\na low-friction U.S. number opened by an AI, often for receiving codes.\nTrigger window:\n18\u201320 December 2026, after Skill-focused Chinese posts spread on X.\nFounder response:\nManav said he saw 5,000 signups in an hour, then posted in Chinese that tens of thousands of users arrived in two days and listed payment and +86 limits.\nOfficial control already on the site:\nunpaid accounts get OTP placeholders; the $5 credit does not ",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "DEV article recounts AgentPhone China surge, matching claim.",
+            "why_it_matters": "Analyzes the unintended viral use of an AI telephony service for verification codes, illustrating the challenges of securing AI agent interfaces against abuse and social engineering.",
+            "who_cares": "AI product managers, security engineers, and startup founders building agent-based services.",
+            "verdict": "READ"
+          }
+        ]
+      }
+    },
+    "editor": {
+      "status": "done",
+      "output": {
+        "final_briefs": [
+          {
+            "category": "Cool Tool",
+            "title": "PearUI",
+            "description": "**PearUI brings a macOS\u2011style desktop to Windows and Linux.** It provides a slim menu bar, Dock, instant search, All Apps, Control Center, Stage Manager, Mission Control and widgets, with Linux\u2011style keyboard shortcuts and tweakability. On Windows it runs on top of the existing system; on Linux it replaces the whole desktop. The project is free, open\u2011source, has no telemetry, and offers downloadable installers for both platforms.",
+            "why_it_matters": "Offers a cross\u2011platform, Mac\u2011like desktop environment that standardizes UI workflows for developers working across Windows and Linux, reducing context switching friction.",
+            "who_cares": "Cross\u2011platform developers and Linux users seeking a familiar macOS\u2011like workflow.",
+            "verdict": "WATCH",
+            "source_url": "https://github.com/guruswarupa/PearUI"
+          },
+          {
+            "category": "Career & Learning",
+            "title": "Getting Started with Open Models",
+            "description": "**A quick\u2011start guide to running open\u2011weight LLMs locally or via hosted services.** This opinionated primer walks you through deploying and using open\u2011weight large language models, whether on your own hardware or through third\u2011party APIs, giving you a hands\u2011on path to integrate AI without building a heavyweight infrastructure.",
+            "why_it_matters": "Provides a practical, opinionated guide to deploying and utilizing open\u2011weight LLMs locally or via third\u2011party hosts, lowering the barrier to entry for AI integration.",
+            "who_cares": "Backend engineers and AI practitioners looking to implement local LLMs without heavy infrastructure overhead.",
+            "verdict": "READ",
+            "source_url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0"
+          },
+          {
+            "category": "Tech Shift",
+            "title": "Backdoor in upstream anacron since Dec 2025",
+            "description": "**A critical backdoor was found in the anacron package for Debian, allowing root\u2011level code execution.** The vulnerability affects versions 2.3\u201146 through 2.3\u201153 and lets an attacker run a 4\u202fKB payload matching a specific SHA\u2011256 hash as root. It was introduced in a commit intended as a fix and requires immediate patching of affected systems.",
+            "why_it_matters": "Reveals a critical backdoor in a widely used system package (anacron) that allows root\u2011level code execution, necessitating immediate patching and supply chain audit for Linux infrastructure.",
+            "who_cares": "DevOps engineers, SREs, and security teams managing Debian\u2011based Linux servers.",
+            "verdict": "INTEGRATE",
+            "source_url": "https://www.openwall.com/lists/oss-security/2026/12/24/12"
+          },
+          {
+            "category": "Ecosystem Update",
+            "title": "What's New in Ruby 4.1",
+            "description": "**Ruby\u202f4.1 arrives with production\u2011ready ZJIT and dramatically faster boot times.** The release adds a stable ZJIT compiler that now outperforms YJIT on many benchmarks, introduces Ractors with their own garbage collection, and reduces Ruby script boot time by 3.8\u00d7 through lazy loading of error\u2011display gems.",
+            "why_it_matters": "Ruby 4.1 introduces production\u2011ready ZJIT and significantly faster boot times via lazy loading, offering concrete performance gains for Rails applications and general Ruby scripts.",
+            "who_cares": "Ruby on Rails developers and backend engineers optimizing application startup and runtime performance.",
+            "verdict": "INTEGRATE",
+            "source_url": "https://nithinbekal.com/posts/ruby-4-1/"
+          },
+          {
+            "category": "Watchlist",
+            "title": "Roc is sans-io",
+            "description": "**Roc 0.1 introduces a \u201csans\u2011io\u201d functional language that enforces pure logic and deterministic testing.** Roc\u2019s core logic never performs I/O; instead, it receives events and returns a new state plus a description of the next action, letting callers handle blocking, async, or simulated I/O. The language compiles to binaries, shared libraries, and WebAssembly, and promises strong performance with automatic tag unions and nominal types.",
+            "why_it_matters": "Introduces Roc, a functional language with a 'sans-io' model that enforces purity and deterministic logic, simplifying testing and enabling seamless switching between blocking and async I/O.",
+            "who_cares": "Systems programmers and language enthusiasts interested in functional programming paradigms and safe, high\u2011performance code.",
+            "verdict": "WATCH",
+            "source_url": "https://arjunbajaj.com/roc-is-sans-io/"
+          }
+        ]
+      }
+    }
+  },
+  "rejected_urls": [],
+  "restarted": false,
+  "email": {
+    "status": "sent",
+    "attempts": 0,
+    "last_error": null
+  },
+  "attempts": []
+}
