@@ -1,7 +1,7 @@
 # Multi-Agent Editorial Team: Design
 
 **Date:** 2026-12-23
-**Status:** Built on `feat/multi-agent`, off by default (`AGENT_MODE=team` turns it on).
+**Status:** Live for scheduled editions from 2026-12-28 (`AGENT_MODE=team` in the workflow turns it on).
 
 ## Why
 
