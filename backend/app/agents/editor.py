@@ -8,6 +8,8 @@ from typing import Dict, Any, List
 from app.agents.state import AgentState
 from app.agents.models import get_llm, invoke_json, escape_untrusted, rate_limit_pause
 from app.agents.researcher import MAX_EVIDENCE_CHARS
+from app.agents.skeptic import best
+from app.checks import normalize_url
 from app.run_health import health
 
 logger = logging.getLogger("DailyDiff.editor")
@@ -37,6 +39,7 @@ def editor_node(state: AgentState) -> Dict[str, Any]:
         docs.append(
             f'<candidate id="{idx}">\n'
             f'<title>{escape_untrusted(c.get("title"))}</title>\n'
+            f'<source>{escape_untrusted(c.get("source"))}</source>\n'
             f'<source_url>{escape_untrusted(c.get("url"))}</source_url>\n'
             f'<description>{escape_untrusted(c.get("description"))}</description>\n'
             f'<evidence>\n{escape_untrusted(ev)}\n</evidence>\n'
@@ -57,7 +60,8 @@ def editor_node(state: AgentState) -> Dict[str, Any]:
         "3. The description MUST start with ONE bold summary sentence, for example: **You can now deploy a React app in one click.**\n"
         "4. Never use the labels \"TL;DR:\" or \"TLDR:\".\n"
         "5. Tone: friendly and conversational, written for developers; explain hard ideas with a simple analogy.\n"
-        "6. source_url must be copied exactly from the candidate's source_url.\n\n"
+        "6. source_url must be copied exactly from the candidate's source_url.\n"
+        "7. At most 2 stories from the same <source>.\n\n"
         f"{chr(10).join(docs)}\n\n"
         "Return ONLY a JSON array of objects like: [{\"category\": \"Cool Tool\", \"title\": \"...\", "
         "\"description\": \"**Bold lead sentence.** More detail.\", \"why_it_matters\": \"...\", \"who_cares\": \"...\", "
@@ -75,6 +79,10 @@ def editor_node(state: AgentState) -> Dict[str, Any]:
             if cat in DESIGNATED_CATEGORIES and cat not in seen_cats and len(final_briefs) < 5:
                 seen_cats.add(cat)
                 final_briefs.append(b)
+        sources = {normalize_url(c.get("url") or ""): c.get("source") for c in vetted}
+        # A story whose source is unknown counts as its own source
+        named = [{"source": sources.get(normalize_url(str(b.get("source_url") or ""))) or f"unknown {i}", "brief": b} for i, b in enumerate(final_briefs)]
+        final_briefs = [n["brief"] for n in best(named, limit=5, per_source=2, at_least=3)]
     except Exception as e:
         logger.error(f"Editor failed: {e}. Failing closed.")
         health.mark_fallback("editor", str(e))

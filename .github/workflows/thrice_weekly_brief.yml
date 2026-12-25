@@ -58,6 +58,7 @@ jobs:
           LANGSMITH_API_KEY: ${{ secrets.LANGCHAIN_API_KEY }}
           LANGSMITH_PROJECT: "DailyDiff"
           EDITION_DATE: ${{ inputs.edition_date }}
+          AGENT_MODE: "team" # the multi-agent team; remove this line to go back to the old pipeline
         run: |
           export PYTHONPATH=backend
           python backend/run_agent.py

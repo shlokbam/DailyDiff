@@ -3,7 +3,7 @@ import { useSeen } from '../lib/motion';
 // One real run: data/runs/2026-12-21.json
 const FOUND = 53;
 const STAGES = [
-  { left: 53, cut: 0, name: 'Scout collects', text: 'It gathers new posts and releases from GitHub, Hacker News, Dev.to, freeCodeCamp, Product Hunt and Reddit. For this edition it found 53.' },
+  { left: 53, cut: 0, name: 'Scout collects', text: 'It gathers new posts, projects and releases from a fixed list of sources, such as GitHub, Hacker News, Dev.to and freeCodeCamp. For this edition it found 53.' },
   { left: 42, cut: 11, name: 'Repeats go first', text: 'Anything DailyDiff has already covered is dropped. 11 went here, without using an AI model.' },
   { left: 10, cut: 32, name: 'Skeptic cuts hardest', text: 'It asks whether a working developer or student would really use this, and keeps at most 10. It cut 32 headlines in 3.7 seconds.' },
   { left: 10, cut: 0, name: 'Researcher and Verifier check the facts', text: 'The Researcher opens each source and reads it. The Verifier compares the claims with what the source says. All 10 passed this time.' },

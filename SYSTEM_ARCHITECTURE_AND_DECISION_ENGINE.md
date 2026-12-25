@@ -27,7 +27,7 @@ flowchart TD
         Src1["🐙 GitHub Trending & New Releases (Atom/REST)"]
         Src2["📰 Hacker News (Firebase Top & Ask HN)"]
         Src3["💻 Dev.to & freeCodeCamp RSS Feeds"]
-        Src4["🚀 Product Hunt & Reddit Tech Subreddits"]
+        Src4["🚀 Show HN, Real Python, Stack Overflow & GitHub blogs"]
         Src1 & Src2 & Src3 & Src4 --> Scout["🔍 Node 1: Scout Agent<br/>Concurrent Async Extraction (~75 Raw Signals)"]
     end
 

@@ -1,7 +1,8 @@
-"""Scout node: gathers tech signals from GitHub, HN, Dev.to, FCC, Product Hunt, Reddit, and releases."""
+"""Scout node: gathers tech signals from GitHub, Hacker News, Dev.to, freeCodeCamp, Real Python, two company blogs, and releases."""
 
 import logging, re, xml.etree.ElementTree as ET
 from datetime import datetime, timezone, timedelta
+from email.utils import parsedate_to_datetime
 from typing import List, Dict, Any, Optional
 import httpx
 from app.config import GITHUB_TOKEN
@@ -21,7 +22,22 @@ def _find_elem(parent: ET.Element, tags: List[str]) -> Optional[ET.Element]:
             return el
     return None
 
-def parse_feed_content(content: bytes, source_name: str, max_items: int = 10) -> List[Dict[str, Any]]:
+def _is_recent(item: ET.Element, max_age_days: Optional[int]) -> bool:
+    """False for an entry older than max_age_days. An entry without a readable date is kept."""
+    if max_age_days is None:
+        return True
+    atom = "{http://www.w3.org/2005/Atom}"
+    found = _find_elem(item, ["pubDate", f"{atom}published", "published", f"{atom}updated", "updated"])
+    text = (found.text or "").strip() if found is not None else ""
+    for parse in (parsedate_to_datetime, lambda t: datetime.fromisoformat(t.replace("Z", "+00:00"))):
+        try:
+            date = parse(text)
+        except (ValueError, TypeError, IndexError):
+            continue
+        return (date if date.tzinfo else date.replace(tzinfo=timezone.utc)) >= datetime.now(timezone.utc) - timedelta(days=max_age_days)
+    return True
+
+def parse_feed_content(content: bytes, source_name: str, max_items: int = 10, max_age_days: Optional[int] = None) -> List[Dict[str, Any]]:
     """Parse RSS or Atom XML content into raw signals."""
     try:
         root = ET.fromstring(content)
@@ -31,7 +47,7 @@ def parse_feed_content(content: bytes, source_name: str, max_items: int = 10) ->
 
     signals, channel = [], root.find("channel")
     if channel is not None:
-        for item in channel.findall("item")[:max_items]:
+        for item in [i for i in channel.findall("item") if _is_recent(i, max_age_days)][:max_items]:
             t, l = item.findtext("title", "").strip(), item.findtext("link", "").strip()
             d = re.sub(r'<[^>]*>', '', item.findtext("description", "")).strip()[:300]
             if t and l:
@@ -40,7 +56,7 @@ def parse_feed_content(content: bytes, source_name: str, max_items: int = 10) ->
         entries = root.findall(".//{http://www.w3.org/2005/Atom}entry")
         if not entries:
             entries = root.findall(".//entry")
-        for entry in entries[:max_items]:
+        for entry in [e for e in entries if _is_recent(e, max_age_days)][:max_items]:
             t_elem = _find_elem(entry, ["{http://www.w3.org/2005/Atom}title", "title"])
             t = (t_elem.text if t_elem is not None and t_elem.text else "").strip()
             l_elem = _find_elem(entry, ["{http://www.w3.org/2005/Atom}link", "link"])
@@ -52,11 +68,11 @@ def parse_feed_content(content: bytes, source_name: str, max_items: int = 10) ->
                 signals.append({"source": source_name, "title": t, "url": link, "description": d or f"{source_name}: {t}"})
     return signals
 
-def fetch_rss(url: str, source_name: str, max_items: int = 10, headers: dict = None) -> List[Dict[str, Any]]:
+def fetch_rss(url: str, source_name: str, max_items: int = 10, headers: dict = None, max_age_days: Optional[int] = None) -> List[Dict[str, Any]]:
     try:
         r = httpx.get(url, headers=headers or {"User-Agent": "DailyDiff-Agent/1.0"}, timeout=12, follow_redirects=True)
         if r.status_code == 200:
-            return parse_feed_content(r.content, source_name, max_items)
+            return parse_feed_content(r.content, source_name, max_items, max_age_days)
     except Exception as e:
         logger.warning(f"Error scouting {source_name}: {e}")
     return []
@@ -114,6 +130,27 @@ def scout_hacker_news() -> List[Dict[str, Any]]:
         logger.warning(f"Hacker News scouting error: {e}")
     return stories
 
+def scout_show_hn(max_items: int = 10, min_score: int = 10) -> List[Dict[str, Any]]:
+    """New projects people are showing on Hacker News, with enough votes to be worth a look."""
+    stories = []
+    try:
+        with httpx.Client(follow_redirects=True) as client:
+            ids = client.get("https://hacker-news.firebaseio.com/v0/showstories.json", timeout=8).json()
+            for sid in ids[:30]:
+                d = client.get(f"https://hacker-news.firebaseio.com/v0/item/{sid}.json", timeout=5).json() or {}
+                if d.get("title") and d.get("url") and d.get("score", 0) >= min_score:
+                    title = re.sub(r"^Show HN:\s*", "", d["title"])
+                    stories.append({"source": "Show HN", "title": title, "url": d["url"], "description": title})
+                if len(stories) == max_items:
+                    break
+    except Exception as e:
+        logger.warning(f"Show HN scouting error: {e}")
+    return stories
+
+def scout_real_python(days: int) -> List[Dict[str, Any]]:
+    found = fetch_rss("https://realpython.com/atom.xml", "Real Python", 10, max_age_days=days)
+    return [s for s in found if not s["title"].startswith("Quiz:")][:6]
+
 def scout_github_releases(days_ago: int) -> List[Dict[str, Any]]:
     targets = ["facebook/react", "vercel/next.js", "fastapi/fastapi", "tailwindlabs/tailwindcss", "golang/go"]
     headers = {"User-Agent": "DailyDiff-Agent", **({"Authorization": f"token {GITHUB_TOKEN}"} if GITHUB_TOKEN else {})}
@@ -138,9 +175,14 @@ def scout_ecosystem_node(state: AgentState) -> Dict[str, Any]:
     signals = (
         scout_github(days) + scout_hacker_news() + fetch_rss("https://dev.to/feed", "Dev.to", 8)
         + fetch_rss("https://www.freecodecamp.org/news/rss/", "FreeCodeCamp", 8)
-        + fetch_rss("https://www.producthunt.com/feed", "Product Hunt", 10)
-        + fetch_rss("https://www.reddit.com/r/webdev/.rss", "Reddit /r/webdev", 6, headers={"User-Agent": "DailyDiff:v1"})
+        + scout_show_hn()
+        # These post rarely, so without a date limit the same old posts would come back every time
+        + scout_real_python(days + 1)
+        + fetch_rss("https://stackoverflow.blog/feed/", "Stack Overflow Blog", 5, max_age_days=days + 1)
+        + fetch_rss("https://github.blog/feed/", "GitHub Blog", 5, max_age_days=days + 1)
         + scout_github_releases(days)
     )
+    # A project can be on both Hacker News lists
+    signals = list({s["url"].rstrip("/").lower(): s for s in reversed(signals)}.values())[::-1]
     health.set_count("raw_signals", len(signals))
     return {"raw_signals": signals}

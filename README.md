@@ -19,7 +19,7 @@
 ## In one minute
 
 - **Problem:** developer feeds are mostly PR posts, patch notes and repeats. Finding the five things worth your time takes an hour.
-- **What this does:** six agents scout GitHub, Hacker News, Dev.to, freeCodeCamp, Product Hunt and Reddit, drop repeats, read the sources, fact-check, and write up to five briefs. A rule-based gate blocks the email if anything looks wrong.
+- **What this does:** six agents scout GitHub, Hacker News, Show HN, Dev.to, freeCodeCamp, Real Python, the Stack Overflow Blog and the GitHub Blog, drop repeats, read the sources, fact-check, and write up to five briefs. A rule-based gate blocks the email if anything looks wrong.
 - **Result:** 70 editions and 315 briefs published since July 2026, Mon/Wed/Fri at 09:00 IST, at four LLM calls per run.
 
 ## The site

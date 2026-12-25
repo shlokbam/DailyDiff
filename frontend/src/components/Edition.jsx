@@ -107,7 +107,6 @@ export default function Edition({ edition, cuts, play }) {
           <p>{longDate(edition.date)}</p>
           {cuts ? <Tally cuts={cuts} cutting={cutting} /> : <h1>{edition.briefs.length} kept.</h1>}
         </div>
-        {cuts && !prefersCalm() && <button className="link" type="button" disabled={cutting} onClick={() => setPhase('found')}>Replay the cut</button>}
       </div>
       <div className={`diff${phase === 'found' ? '' : ' struck'}${phase === 'cutting' ? ' animating' : ''}`}>
         {blocks.map((block, i) => (block.brief

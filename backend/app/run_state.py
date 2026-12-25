@@ -79,6 +79,8 @@ def merged_outputs(state: Dict[str, Any]) -> Dict[str, Any]:
 def reset_stages(state: Dict[str, Any]):
     """Forget all stage results (restart from Scout). Keeps rejected URLs, the restart flag, email and attempts."""
     state["stages"] = {}
+    state.pop("team", None)
+    state.pop("team_failed", None)
 
 
 def add_rejected_urls(state: Dict[str, Any], urls: Iterable[str]):

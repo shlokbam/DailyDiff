@@ -8,6 +8,7 @@ from typing import Dict, Any
 from app.agents.state import AgentState
 from app.agents.models import get_llm, invoke_json, escape_untrusted, rate_limit_pause
 from app.agents.researcher import MAX_EVIDENCE_CHARS
+from app.guard import is_instruction, strip_instructions
 from app.run_health import health
 
 logger = logging.getLogger("DailyDiff.verifier")
@@ -18,7 +19,10 @@ def verifier_node(state: AgentState) -> Dict[str, Any]:
     verifiable = []
     for c in candidates:
         src = c.get("content_source", "")
-        has_ev = bool((c.get("detailed_content") or "").strip())
+        if is_instruction(c.get("title")):
+            health.add_warning(f"Verifier dropped a title that gives orders to an AI: {c.get('title')}")
+            continue
+        has_ev = bool(strip_instructions(c.get("detailed_content")).strip())
         is_rel = "release" in str(c.get("source", "")).lower()
         if not is_rel and (not has_ev or src in ["description_only", "empty", "api_fallback"]):
             health.add_warning(f"Verifier dropped unverifiable candidate: {c.get('title')}")

@@ -10,7 +10,7 @@ import time
 import json
 import re
 import logging
-from typing import Any, Optional, Callable
+from typing import Any, Optional, Callable, List, Tuple
 from langchain_core.language_models.chat_models import BaseChatModel
 from langchain_groq import ChatGroq
 from langchain_mistralai import ChatMistralAI
@@ -19,6 +19,7 @@ from app.config import (
     GROQ_API_KEY, MISTRAL_API_KEY,
     PRIMARY_MODEL_GROQ, GROQ_FALLBACK_MODELS, FALLBACK_MODEL_MISTRAL,
 )
+from app.guard import strip_instructions
 from app.run_health import health
 
 logger = logging.getLogger("DailyDiff.models")
@@ -31,8 +32,8 @@ def rate_limit_pause(node: str, seconds: int = 30):
     logger.info(f"Rate-limit pacing: sleeping {seconds}s before '{node}' node to reset 60s rolling TPM window...")
     time.sleep(seconds)
 
-def get_llm(temperature: float = 0.2) -> BaseChatModel:
-    """Build resilient provider fallback chain across active Groq models -> Mistral (30s timeouts)."""
+def get_models(temperature: float = 0.2) -> List[Tuple[str, BaseChatModel]]:
+    """Every configured model with its name, best first: Groq models, then Mistral (30s timeouts)."""
     providers = []
     if GROQ_API_KEY:
         groq_models = [PRIMARY_MODEL_GROQ] + GROQ_FALLBACK_MODELS
@@ -41,27 +42,30 @@ def get_llm(temperature: float = 0.2) -> BaseChatModel:
             if model_name and model_name not in seen:
                 seen.add(model_name)
                 try:
-                    providers.append(
-                        ChatGroq(
-                            model=model_name,
-                            groq_api_key=GROQ_API_KEY,
-                            temperature=temperature,
-                            request_timeout=30.0,
-                            max_retries=0
-                        )
-                    )
+                    providers.append((model_name, ChatGroq(
+                        model=model_name,
+                        groq_api_key=GROQ_API_KEY,
+                        temperature=temperature,
+                        request_timeout=30.0,
+                        max_retries=0
+                    )))
                 except Exception as e:
                     logger.warning(f"Could not init Groq model {model_name}: {e}")
 
     if MISTRAL_API_KEY:
         try:
-            providers.append(ChatMistralAI(model=FALLBACK_MODEL_MISTRAL, mistral_api_key=MISTRAL_API_KEY, temperature=temperature, timeout=30.0, max_retries=0))
+            providers.append((FALLBACK_MODEL_MISTRAL, ChatMistralAI(model=FALLBACK_MODEL_MISTRAL, mistral_api_key=MISTRAL_API_KEY, temperature=temperature, timeout=30.0, max_retries=0)))
         except Exception as e:
             logger.warning(f"Could not init Mistral: {e}")
 
     if not providers:
         raise ValueError("No valid LLM API key (GROQ or MISTRAL) found.")
-    return providers[0].with_fallbacks(providers[1:]) if len(providers) > 1 else providers[0]
+    return providers
+
+def get_llm(temperature: float = 0.2) -> BaseChatModel:
+    """One model that falls back through the rest of the chain."""
+    first, *rest = [llm for _, llm in get_models(temperature)]
+    return first.with_fallbacks(rest) if rest else first
 
 def invoke_llm(node: str, llm: BaseChatModel, prompt: Any) -> Any:
     """Invokes LLM once without retry; tracks timings and errors."""
@@ -77,10 +81,10 @@ def invoke_llm(node: str, llm: BaseChatModel, prompt: Any) -> Any:
         health.stop_timer(node)
 
 def escape_untrusted(text: Any) -> str:
-    """Removes HTML comments (invisible on the page but readable by the model), then escapes < and >."""
+    """Removes HTML comments (invisible on the page but readable by the model) and orders aimed at an AI, then escapes < and >."""
     s = re.sub(r"<!--.*?-->", "", str(text or ""), flags=re.DOTALL)
     s = re.sub(r"<!--.*", "", s, flags=re.DOTALL)  # an unclosed comment: drop everything after it
-    return s.replace("<", "&lt;").replace(">", "&gt;")
+    return strip_instructions(s).replace("<", "&lt;").replace(">", "&gt;")
 
 def _clean_json_str(text: str) -> str:
     s = text.strip()
