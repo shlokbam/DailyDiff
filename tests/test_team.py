@@ -14,10 +14,10 @@ from app.guard import is_instruction, strip_instructions
 from app.run_health import health
 from app.run_state import load_state, mark_done, new_state
 from app.agents.editor import editor_node
-from app.agents.skeptic import best, deduplicate_and_filter_node, fair_share, ranked
+from app.agents.skeptic import best, deduplicate_and_filter_node, fair_share, ranked, shortlist
 from app.team import web
 from app.team.desk import BadAnswer, Desk, NoModel, OutOfCalls, SECOND_MODEL, SHORT_ANSWER, _rate_limit_seconds
-from app.team.newsroom import Newsroom, _covers, limits, locate, repeats
+from app.team.newsroom import Newsroom, _covers, evidence, limits, locate, repeats
 from run_agent import run_pipeline
 
 CATS = ["Tech Shift", "Cool Tool", "Career & Learning", "Ecosystem Update", "Watchlist"]
@@ -283,6 +283,15 @@ def test_filter_returns_the_next_best_too():
     assert not {c["url"] for c in out["candidates"]} & {c["url"] for c in out["reserve_candidates"]}
 
 
+def test_guides_leave_places_for_news():
+    """28 December: the best 10 were all guides, so the edition had no news."""
+    scored = [{**s, "score": 9, "kind": "guide"} for s in _signals(A=3, B=3, C=3, D=3)] + [{**s, "score": 6, "kind": "news"} for s in _signals(E=4, F=3)]
+    ten = shortlist(scored)
+    assert len(ten) == 10 and sum(s["kind"] == "news" for s in ten) == 5
+    assert [s["score"] for s in ten] == [9] * 5 + [6] * 5
+    assert len(shortlist(scored[:12])) == 10  # no news: the places go to the guides
+
+
 def test_low_scores_are_a_quiet_day_but_a_broken_answer_is_a_failure():
     for answer, failed in (('[{"id": 0, "score": 2}]', False), ("[0]", True)):
         health.reset()
@@ -464,8 +473,9 @@ def test_a_correction_must_cover_every_sentence():
 
 
 def test_a_copied_sentence_is_not_a_reason_to_read():
-    draft = {"description": "**Webhooks fail in production.** Verify the signature on the raw body.", "why_it_matters": "Verify the signature on the raw body."}
-    assert repeats(draft) and not repeats({**draft, "why_it_matters": "You can check your own handler against these rules."})
+    fact = {"kind": "fact", "text": "Restart the service to load the new settings.", "quote": "a"}
+    assert repeats([fact, {"kind": "idea", "text": "Restart the service to load the new settings.", "quote": "b"}])
+    assert not repeats([fact, {"kind": "idea", "text": "You could try it on a test server first.", "quote": "b"}])
 
 
 def test_source_headline_keeps_its_number_and_audience_has_no_for(pages):
@@ -492,6 +502,60 @@ def test_next_best_ten_is_used_once(pages):
     desk = FakeDesk(checker=[_checks(range(5), reject=range(5)), _checks(range(5, 8), reject=range(5, 8))])
     assert Newsroom(_cands(5), desk, reserve=_cands(3, start=5)).run() == []
     assert desk.roles == ["checker", "checker"]
+
+
+def test_with_three_or_four_good_stories_it_checks_a_few_more(pages):
+    """28 December: two sources filled their places, so only 4 of 6 good stories could go in."""
+    same = _cands(4, source="Dev.to")
+    more = _cands(1, start=4, source="Dev.to") + _cands(7, start=5)
+    desk = FakeDesk(checker=[_checks(range(4)), _checks(range(4, 9))], boss=[[]])
+    team = Newsroom(same, desk, reserve=more)
+    briefs = team.run()
+    assert len(briefs) == 5 and sum(s["source"] == "Dev.to" for s in team.having("approved")) == 2
+    assert len(team.stories) == 9 and all(s["source"] != "Dev.to" for s in team.stories[4:])
+
+
+def test_more_stories_are_not_checked_when_calls_are_short(pages):
+    desk = FakeDesk(max_calls=12, checker=[_checks(range(4))])
+    assert len(Newsroom(_cands(4), desk, reserve=_cands(5, start=5)).run()) == 4
+    assert desk.roles.count("checker") == 1
+
+
+def test_two_stories_are_news_even_if_the_boss_picks_guides(pages):
+    cands = [{**c, "source": f"S{i}", "kind": "news" if i > 5 else "guide"} for i, c in enumerate(_cands(8))]
+    desk = FakeDesk(checker=[_checks(range(5)), _checks(range(5, 8))], boss=[[{"id": i, "why": "w"} for i in range(5)]])
+    team = Newsroom(cands, desk)
+    assert len(team.run()) == 5
+    assert sum(s["kind"] == "news" for s in team.having("approved")) == 2
+
+
+def test_a_reason_that_says_a_fact_again_is_found():
+    fact = {"kind": "fact", "text": "Pinning to a full commit SHA is the only way to use an action as an immutable release.", "quote": "q one"}
+    again = {"kind": "idea", "text": "Pinning actions to a full commit SHA makes them immutable, as attackers need a collision.", "quote": "Q one"}
+    assert repeats([fact, again])
+    assert not repeats([fact, {"kind": "idea", "text": "Check your own workflows for actions that use a tag such as v4.", "quote": "q one"}])
+
+
+def test_what_the_author_sells_is_always_shown():
+    page = "\n".join(f"You should not use the lookalike checker for case number {i}." for i in range(9))
+    page += "\n" + "Try the Acme lookalike checker in the browser. " * 9 + "(Disclosure: I work at Acme.) More text follows here."
+    assert limits(page, "lookalike checker")[0] == "(Disclosure: I work at Acme.)"
+
+
+def test_a_number_far_along_a_long_line_still_counts():
+    """28 December: a correct 59% was called unsupported, because only the start of its line was kept."""
+    around = "Many long words come first here. " * 9 + "Usage has almost doubled (59%) since we last asked."
+    story = {"sentences": [{"kind": "fact", "text": "Usage rose to 59%.", "quote": "since we last asked", "around": around}]}
+    assert "(59%)" in evidence(story) and len(evidence(story)) < 300
+
+
+def test_menus_are_not_the_article():
+    """28 December: three good guides were rejected because only the site's menu was read."""
+    links = "".join(f'<li><a href="/{i}">Topic {i}</a></li>' for i in range(30))
+    text = "<p>Real words about HTTPS with <a href='/x'>one link</a> inside.</p>" * 10
+    page = web.html_text(f"<body><nav>Site</nav><div><ul>{links}</ul></div><div>{text}<ul><li>A step</li><li>Next step</li></ul></div><footer>Foot</footer></body>")
+    assert page.startswith("Real words") and "A step" in page and "Topic" not in page and "Foot" not in page
+    assert "Topic 7" in web.html_text(f"<body><ul>{links * 3}</ul></body>")  # a page of links keeps them
 
 
 def test_invented_quotes_and_unreadable_pages_are_rejected(pages):
