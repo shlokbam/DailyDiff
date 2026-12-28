@@ -426,6 +426,37 @@ def test_a_sentence_without_a_real_quote_never_reaches_the_checker(pages):
     assert not any("hired" in prompt for role, prompt in desk.asked if role == "reviewer")
 
 
+def _no_lead(i):
+    """The quote for the first sentence is invented, so code removes that sentence. Two true ones are left."""
+    text = _text(i)
+    text["sentences"] = [{"text": "Tool now has a big new feature.", "quote": "An invented line about a feature."}] + text["sentences"]
+    return text
+
+
+def test_a_story_that_lost_its_news_is_rewritten(pages):
+    """29 December: FastAPI got MCP support, but the sentence that said so was removed and nobody noticed."""
+    desk = FakeDesk(checker=[_checks(range(5))], writer=[_no_lead(0)], boss=[[{"id": 0, "do": "rewrite", "why": "real news"}]])
+    team = Newsroom(_cands(5), desk)
+    assert len(team.run()) == 5 and team.stories[0]["drafts"] == 2
+    assert "gives the news itself" in [prompt for role, prompt in desk.asked if role == "writer"][-1]
+
+
+def test_a_lost_first_sentence_does_not_cost_the_edition(pages):
+    """No spare and no calls: the sentences that are left are still true."""
+    team = Newsroom(_cands(3), FakeDesk(checker=[_checks(range(3))], writer=[_no_lead(0), None, None, _no_lead(0)]))
+    assert len(team.run()) == 3 and team.stories[0]["drafts"] == 2
+    team = Newsroom(_cands(3), FakeDesk(checker=[_checks(range(3))], writer=[None, None, _no_lead(2)]))
+    team.check()
+    team.desk.max_calls = 7  # exactly enough to write and correct each story once
+    assert len(team.run()) == 3 and team.stories[2]["drafts"] == 1
+
+
+def test_the_checker_is_told_its_memory_is_old(pages):
+    desk = FakeDesk(checker=[_checks(range(3))])
+    Newsroom(_cands(3), desk).run()
+    assert "your own memory is out of date" in desk.asked[0][1] and str(__import__("datetime").date.today().year) in desk.asked[0][1]
+
+
 def test_only_the_flagged_story_is_rewritten(pages):
     desk = FakeDesk(checker=[_checks(range(5))], reviewer=[GOOD, GOOD, GOOD, BAD], boss=[[{"id": 3, "do": "rewrite", "why": "good story"}]])
     assert len(Newsroom(_cands(5), desk).run()) == 5

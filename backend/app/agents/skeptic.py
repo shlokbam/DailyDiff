@@ -16,7 +16,7 @@ from app.run_health import health
 logger = logging.getLogger("DailyDiff.skeptic")
 
 MAX_SEEN = 45  # keeps the prompt under Groq's 8,000 tokens a minute
-SOURCE_PLACES = {"GitHub": 10, "Hacker News": 9, "Show HN": 6, "Dev.to": 6, "FreeCodeCamp": 5, "Real Python": 3, "Stack Overflow Blog": 2, "GitHub Blog": 2, "GitHub Release": 2}
+SOURCE_PLACES = {"GitHub": 7, "Hacker News": 14, "Show HN": 5, "Dev.to": 5, "FreeCodeCamp": 5, "Real Python": 3, "Stack Overflow Blog": 2, "GitHub Blog": 2, "GitHub Release": 2}
 MAX_PASSED = 10
 MAX_PER_SOURCE = 3
 MIN_SCORE = 5

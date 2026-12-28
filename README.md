@@ -66,7 +66,7 @@ flowchart LR
 
 | Agent | What it does |
 | :--- | :--- |
-| `scout.py` | Pulls GitHub searches and releases, HN top 15 and RSS feeds from the last 2 days |
+| `scout.py` | Pulls GitHub searches and releases, HN top 30 and RSS feeds from the last 2 days |
 | `skeptic.py` | Drops anything already published and keeps up to 10 new, useful candidates |
 | `researcher.py` | Reads each source (README or page text, capped at 1,800 characters) |
 | `verifier.py` | Rejects items without evidence, then marks each claim valid or invalid |
