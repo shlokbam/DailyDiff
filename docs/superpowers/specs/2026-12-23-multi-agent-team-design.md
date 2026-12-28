@@ -40,8 +40,8 @@ after writing (rewrite, spare or drop).
 ## Rules
 
 - **Fair sources.** In 25 saved editions, 345 stories from Product Hunt, Reddit and new releases were found and 0 kept,
-  because code kept the first 10 answers. Now the Filter sees GitHub 10, Hacker News 9, Show HN 6,
-  Dev.to 6, freeCodeCamp 5, Real Python 3, Stack Overflow Blog 2, GitHub Blog 2, new releases 2 (unused places are shared), and scores each story. At most 3 per source in
+  because code kept the first 10 answers. Now the Filter sees GitHub 7, Hacker News 14, Show HN 5,
+  Dev.to 5, freeCodeCamp 5, Real Python 3, Stack Overflow Blog 2, GitHub Blog 2, new releases 2 (unused places are shared), and scores each story. At most 3 per source in
   each 10 and 2 in the final 5. That last limit gives way only to reach 3 stories. Today's pipeline follows this too.
 - **Sources replaced (2026-12-23).** Product Hunt refuses our requests for its pages (403) and Reddit's feed returned 404, so
   nothing from them could be proven. Show HN, Real Python, the Stack Overflow Blog and the GitHub Blog take their place.
@@ -120,6 +120,15 @@ The first edition was accurate, but had 4 stories, all tutorials, from 2 sources
 - **Smaller corrections.** The Checker returns a right sentence word for word. On the 18 known sentences it fixed all 7 wrong
   ones and removed none of the 11 good ones.
 - **Expert-only papers are rejected.** A rehearsal made an attack on a reduced SHA-512 sound like an attack on the real one.
+
+## After the rehearsal of 2026-12-29
+
+- **The page decides, not the model's memory.** The Checker had rejected a true story about TypeScript 7.1 as "false claims".
+  It now gets today's date, and only the page can contradict a headline.
+- **A story keeps its news.** When the first sentence is removed, the Boss gets the story back, as long as a rewrite or a
+  spare is possible. Before, a FastAPI story was finished without saying what was new.
+- **More Hacker News.** The Collector takes the top 30, not 15, without links our reader can't open (X, New York Times). The Filter
+  sees up to 14 of them, and fewer new GitHub projects.
 
 ## Removing the old pipeline
 

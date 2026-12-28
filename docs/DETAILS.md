@@ -121,7 +121,7 @@ flowchart TD
 
 | Stage | Node | File | Responsibility |
 |:---|:---|:---|:---|
-| **1** | **Scout** | [`backend/app/agents/scout.py`](../backend/app/agents/scout.py) | 5 GitHub repository searches (recently pushed, mostly created in the last 45 days), latest releases of 5 tracked repos, HN top 15, and RSS/Atom feeds. Look-back window is 2 days (3 on Mondays). |
+| **1** | **Scout** | [`backend/app/agents/scout.py`](../backend/app/agents/scout.py) | 5 GitHub repository searches (recently pushed, mostly created in the last 45 days), latest releases of 5 tracked repos, HN top 30, and RSS/Atom feeds. Look-back window is 2 days (3 on Mondays). |
 | **2** | **Skeptic** | [`backend/app/agents/skeptic.py`](../backend/app/agents/skeptic.py) | Drops any URL already in `data/history.json`, keeps the first 45 signals (descriptions cut to 200 chars), shows the model the last 7 editions' titles, and asks for the IDs to keep. Caps output at 10 candidates. |
 | **3** | **Researcher** | [`backend/app/agents/researcher.py`](../backend/app/agents/researcher.py) | GitHub: raw `README.md` from `main`/`master`, falling back to repo metadata. Other links: visible page text via BeautifulSoup. Capped at `MAX_EVIDENCE_CHARS = 1800`. Records the content source per URL. |
 | **4** | **Verifier** | [`backend/app/agents/verifier.py`](../backend/app/agents/verifier.py) | Drops candidates with no usable evidence (`empty`, `description_only`, `api_fallback`; releases are exempt), then **1 batched call** marks each VALID / INVALID. Only VALID items continue. |

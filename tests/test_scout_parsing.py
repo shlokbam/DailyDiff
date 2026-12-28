@@ -115,6 +115,17 @@ def test_hacker_news_description_has_no_unverifiable_score_claim():
     assert "Score" not in stories[0]["description"]
 
 
+def test_hacker_news_skips_links_we_cannot_read():
+    links = {1: "https://twitter.com/a/status/1", 2: "https://www.nytimes.com/a", 3: "https://netflix.com/x.com", 4: "https://x.com/a", 5: "https://b.io"}
+
+    def get(url, **kw):
+        sid = int(url.rsplit("/", 1)[1].split(".")[0]) if "/item/" in url else None
+        return MagicMock(status_code=200, json=lambda: {"title": f"T{sid}", "url": links[sid]} if sid else list(links))
+    with patch("httpx.Client") as client:
+        client.return_value.__enter__.return_value.get.side_effect = get
+        assert [s["title"] for s in scout_hacker_news()] == ["T3", "T5"]
+
+
 def test_old_posts_are_left_out_when_asked():
     from datetime import datetime, timedelta, timezone
     from email.utils import format_datetime

@@ -4,6 +4,8 @@ import logging, re, xml.etree.ElementTree as ET
 from datetime import datetime, timezone, timedelta
 from email.utils import parsedate_to_datetime
 from typing import List, Dict, Any, Optional
+from concurrent.futures import ThreadPoolExecutor
+from urllib.parse import urlparse
 import httpx
 from app.config import GITHUB_TOKEN
 from app.agents.state import AgentState
@@ -112,17 +114,30 @@ def scout_github(days_ago: int) -> List[Dict[str, Any]]:
                 logger.warning(f"GitHub search error for {q}: {e}")
     return repos
 
-def scout_hacker_news() -> List[Dict[str, Any]]:
+# Our page reader gets no text from these, so their stories can never be proven
+UNREADABLE = {"x.com", "twitter.com", "nytimes.com"}
+
+def _readable(url: str) -> bool:
+    host = (urlparse(url).hostname or "").lower()
+    return not any(host == site or host.endswith("." + site) for site in UNREADABLE)
+
+def scout_hacker_news(top: int = 30) -> List[Dict[str, Any]]:
     stories = []
     try:
         with httpx.Client(follow_redirects=True) as client:
             r = client.get("https://hacker-news.firebaseio.com/v0/topstories.json", timeout=8)
             if r.status_code == 200:
-                for sid in r.json()[:15]:
-                    item_resp = client.get(f"https://hacker-news.firebaseio.com/v0/item/{sid}.json", timeout=5)
-                    if item_resp.status_code == 200:
+                def item(sid):
+                    try:
+                        return client.get(f"https://hacker-news.firebaseio.com/v0/item/{sid}.json", timeout=5)
+                    except httpx.HTTPError:
+                        return None  # one slow item doesn't cost the others
+                with ThreadPoolExecutor(max_workers=6) as pool:
+                    items = list(pool.map(item, r.json()[:top]))
+                for item_resp in items:
+                    if item_resp is not None and item_resp.status_code == 200:
                         d = item_resp.json() or {}
-                        if d.get("title") and d.get("url"):
+                        if d.get("title") and d.get("url") and _readable(d["url"]):
                             # Description is the title only: the Verifier rejects claims like "top story (Score: N)"
                             # because the linked page never states them
                             stories.append({"source": "Hacker News", "title": d["title"], "url": d["url"], "description": d["title"]})
