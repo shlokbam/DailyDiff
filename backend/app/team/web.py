@@ -73,6 +73,20 @@ def markdown_text(text: str) -> str:
     return _tidy(re.sub(r"</?[a-zA-Z][^>]*>", " ", text))
 
 
+def _drop_menus(body) -> None:
+    """Removes site menus, tables of contents and forms, which can fill the whole first look at a page."""
+    full = len(body.get_text(strip=True))
+    menus = body.find_all(["nav", "aside", "footer", "form", "button"])
+    for tag in body.find_all(["ul", "ol", "div"]):
+        links = tag.find_all("a")
+        if len(links) >= 4 and sum(len(a.get_text(strip=True)) for a in links) > 0.8 * len(tag.get_text(strip=True)):
+            menus.append(tag)
+    if full - sum(len(t.get_text(strip=True)) for t in menus if not any(p in menus for p in t.parents)) < 300:
+        return  # the page is mostly links, so they are the content
+    for tag in menus:
+        tag.extract()
+
+
 def html_text(page: str) -> str:
     soup = BeautifulSoup(page, "html.parser")
     for tag in soup(["script", "style", "meta", "noscript", "svg", "template"]):
@@ -80,6 +94,7 @@ def html_text(page: str) -> str:
     body = soup.find("article") or soup.find("main") or soup
     if len(body.get_text(strip=True)) < 300:
         body = soup
+    _drop_menus(body)
     for tag in body.find_all(["p", "li", "h1", "h2", "h3", "h4", "pre", "tr", "br", "div"]):
         tag.append("\n")
     return _tidy(body.get_text(" "))

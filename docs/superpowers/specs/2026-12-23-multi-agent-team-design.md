@@ -106,6 +106,21 @@ and wrong sentences, two models that judged a sentence next to its quote still m
 restating the article correctly. Asked to correct the sentences instead, the reviewer fixed or removed all 7 wrong ones and
 also removed 1 of 11 good ones. So the notes are gone, and the Checker corrects.
 
+## After the first live edition (2026-12-28)
+
+The first edition was accurate, but had 4 stories, all tutorials, from 2 sources. What changed:
+
+- **News gets places.** The Filter labels each story news, tool or guide, and keeps up to 5 of its 10 places for news. The Boss
+  puts up to 2 news stories first in the final 5, when good ones exist.
+- **Menus are skipped.** The page reader drops navigation and lists of links. Three good stories had been rejected because
+  only the site's menu was read.
+- **Topping up to 5.** With 3 or 4 usable stories, the Boss checks up to 5 more from the reserve, once, if enough calls are left.
+- **Clearer text.** The Writer leads with the news and explains difficult terms. Code removes sentences that repeat another one.
+- **No promotion.** An author's own product isn't recommended, and disclosure lines are always shown to the Checker.
+- **Smaller corrections.** The Checker returns a right sentence word for word. On the 18 known sentences it fixed all 7 wrong
+  ones and removed none of the 11 good ones.
+- **Expert-only papers are rejected.** A rehearsal made an attack on a reduced SHA-512 sound like an attack on the real one.
+
 ## Removing the old pipeline
 
 After the merge the old pipeline stays only as a backup for crashes in the new code. Once the team has published 6

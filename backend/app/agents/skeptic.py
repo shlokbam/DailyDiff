@@ -20,6 +20,7 @@ SOURCE_PLACES = {"GitHub": 10, "Hacker News": 9, "Show HN": 6, "Dev.to": 6, "Fre
 MAX_PASSED = 10
 MAX_PER_SOURCE = 3
 MIN_SCORE = 5
+NEWS_PLACES = 5  # of the 10, kept for real news when there is enough; guides score well every day and would take them all
 
 def get_published_urls() -> set:
     """Extracts previously published normalized source URLs from history."""
@@ -66,9 +67,9 @@ def deduplicate_and_filter_node(state: AgentState) -> Dict[str, Any]:
         scored = ranked(fresh, rows)
         if rows and not any(isinstance(r, dict) and "score" in r for r in rows):
             raise ValueError("no usable scores in the answer")
-        candidates = best(scored, MAX_PASSED, MAX_PER_SOURCE)
+        candidates = shortlist(scored)
         # The next best, for when too few of the first ones can be proven
-        reserve = best([s for s in scored if s not in candidates], MAX_PASSED, MAX_PER_SOURCE)
+        reserve = shortlist([s for s in scored if s not in candidates])
     except Exception as e:
         logger.error(f"Skeptic failed: {e}. Failing closed.")
         health.mark_fallback("skeptic", str(e))
@@ -101,9 +102,16 @@ def best(scored: List[Dict[str, Any]], limit: int, per_source: int, at_least: in
             extra.append(item)
     return chosen + extra[:max(0, at_least - len(chosen))]
 
+def shortlist(scored: List[Dict[str, Any]]) -> List[Dict[str, Any]]:
+    """The best stories, with places kept for news. Best score first."""
+    news = best([s for s in scored if s.get("kind") == "news"], NEWS_PLACES, MAX_PER_SOURCE)
+    chosen = best(news + [s for s in scored if s not in news], MAX_PASSED, MAX_PER_SOURCE)
+    return [s for s in scored if s in chosen]
+
 def ranked(fresh: List[Dict[str, Any]], rows: List[Any]) -> List[Dict[str, Any]]:
     """The signals the model scored well enough, best first. Ignores unknown ids, repeats and broken scores."""
     scores: Dict[int, float] = {}
+    kinds: Dict[int, str] = {}
     for row in rows:
         try:
             idx, score = int(row["id"]), float(row["score"])
@@ -111,8 +119,9 @@ def ranked(fresh: List[Dict[str, Any]], rows: List[Any]) -> List[Dict[str, Any]]
             continue
         if 0 <= idx < len(fresh) and MIN_SCORE <= score <= 10:
             scores.setdefault(idx, score)
+            kinds.setdefault(idx, str(row.get("kind") or "").lower())
     order = sorted(scores, key=lambda idx: (-scores[idx], idx))
-    return [{**fresh[idx], "score": scores[idx]} for idx in order]
+    return [{**fresh[idx], "score": scores[idx], "kind": kinds[idx]} for idx in order]
 
 def filter_prompt(fresh: List[Dict[str, Any]]) -> str:
     history_summary = extract_history_summary()
@@ -136,13 +145,17 @@ def filter_prompt(fresh: List[Dict[str, Any]]) -> str:
         f"Topics we already covered recently:\n{history_summary}\n\n"
         f"New signals today:\n{chr(10).join(docs)}\n\n"
         "Rules:\n"
-        "1. KEEP: practical tutorials, career and job-search advice, learning roadmaps, system-design guides explained simply, "
+        "1. KEEP: tech news a developer should know about today (security holes, attacks and outages in tools people use, "
+        "important releases, big changes at the companies whose tools they use); practical tutorials, career and job-search advice, learning roadmaps, system-design guides explained simply, "
         "useful open-source tools and libraries, templates, productivity tips, new product launches.\n"
-        "2. REJECT: dense academic or math/ML theory; heavy enterprise infrastructure (database clustering, Kubernetes ingress, "
+        "2. REJECT: dense academic or math/ML theory, and research papers that change nothing for a working developer today; heavy enterprise infrastructure (database clustering, Kubernetes ingress, "
         "compliance standards, massive-scale cloud architecture); corporate business or finance news; clickbait.\n"
         "3. REJECT anything that repeats a topic or release in the list above, or is only a minor version bump of it.\n"
         "4. REJECT items with no substance, pure marketing, or no clear practical takeaway.\n\n"
-        "Score each signal you keep from 1 to 10 (10 = every reader should see it today). Judge every source by the same standard. "
+        "Score each signal you keep from 1 to 10 (10 = every reader should see it today). Judge every source by the same standard, "
+        "and score important news as high as a good guide. "
         "Leave out rejected signals.\n"
-        'Return ONLY a JSON array, for example [{"id": 4, "score": 9}, {"id": 12, "score": 6}].'
+        'Give each one a kind: "news" (something that just happened, was found, announced or released), '
+        '"tool" (a project or product to use) or "guide" (a tutorial, advice or explainer).\n'
+        'Return ONLY a JSON array, for example [{"id": 4, "score": 9, "kind": "news"}, {"id": 12, "score": 6, "kind": "guide"}].'
     )
