@@ -1,0 +1,1357 @@
+{
+  "date": "2026-12-28",
+  "stages": {
+    "scout": {
+      "status": "done",
+      "output": {
+        "raw_signals": [
+          {
+            "source": "GitHub",
+            "title": "enshrouded-server-ubuntu-setup",
+            "full_name": "sumitchandrayaan-code/enshrouded-server-ubuntu-setup",
+            "url": "https://github.com/sumitchandrayaan-code/enshrouded-server-ubuntu-setup",
+            "description": "Deploy an Enshrouded server on Ubuntu via SteamCMD \u2014 register it as a service.",
+            "stars": 133,
+            "forks": 0,
+            "language": "HTML"
+          },
+          {
+            "source": "GitHub",
+            "title": "avela-shell",
+            "full_name": "kalachbeg/avela-shell",
+            "url": "https://github.com/kalachbeg/avela-shell",
+            "description": "\ud83e\udd51 Linux, made simple and beautiful: a desktop shell on KDE's KWin, in the colour you like",
+            "stars": 50,
+            "forks": 0,
+            "language": "QML"
+          },
+          {
+            "source": "GitHub",
+            "title": "sleepytoken",
+            "full_name": "erkamyaman/sleepytoken",
+            "url": "https://github.com/erkamyaman/sleepytoken",
+            "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
+            "stars": 2881,
+            "forks": 265,
+            "language": "Rust"
+          },
+          {
+            "source": "GitHub",
+            "title": "PixelPerch",
+            "full_name": "Rover1218/PixelPerch",
+            "url": "https://github.com/Rover1218/PixelPerch",
+            "description": "A Dynamic Island and a glass dock (taskbar replacement) for Windows 11 and Windows 10, on x64 and ARM64: music, calendar, file shelf, clipboard and more. One small file, written in Rust.",
+            "stars": 2336,
+            "forks": 237,
+            "language": "Rust"
+          },
+          {
+            "source": "GitHub",
+            "title": "desktop",
+            "full_name": "nimbra-mail/desktop",
+            "url": "https://github.com/nimbra-mail/desktop",
+            "description": "A calm, fast email client for macOS, Windows and Linux. Native, keyboard-first and private by default. Works with Gmail, Microsoft, IMAP and JMAP. Built in Rust.",
+            "stars": 1584,
+            "forks": 104,
+            "language": "Rust"
+          },
+          {
+            "source": "GitHub",
+            "title": "claude-multi-desktop",
+            "full_name": "jackson-cmd/claude-multi-desktop",
+            "url": "https://github.com/jackson-cmd/claude-multi-desktop",
+            "description": "Run multiple Claude Desktop accounts at the same time on Mac: separate sign-ins, one shared Claude Code setup, sessions that message across accounts, and a free menu bar item with live usage per account, account switching and one-click Claude updates. brew install jackson-cmd/tap/claude-multi-desktop",
+            "stars": 825,
+            "forks": 34,
+            "language": "Swift"
+          },
+          {
+            "source": "GitHub",
+            "title": "PawMuse",
+            "full_name": "ConnorAILaurent/PawMuse",
+            "url": "https://github.com/ConnorAILaurent/PawMuse",
+            "description": "\ud83d\udc3e PawMuse \u722a\u8bed v2.2.4 \u2014 40 \u6b3e 3D/2D \u6d3b\u4f53\u952e\u9f20\u540c\u6b65\u684c\u5ba0 \u00d7 47 \u9996 Yamaha C5 \u56db\u624b\u8054\u5f39 \u00d7 318px \u82f9\u679c\u78e8\u7802\u60ac\u6d6e\u575e\u4e0e\u4fe1\u4f7f\u9012\u4fe1 \u00d7 \u539f\u751f\u795e\u7ecf\u4eba\u58f0 & \u7075\u7b3a\u8f7b\u8bb0 \u00d7 4 \u5e2d\u771f 3D \u540c\u5c45\u5c0f\u5c4b\uff08macOS / Windows / Web \u00b7 0 \u5b57\u8282\u672c\u5730\u9690\u79c1\uff09",
+            "stars": 804,
+            "forks": 38,
+            "language": "Unknown"
+          },
+          {
+            "source": "GitHub",
+            "title": "graphify",
+            "full_name": "Graphify-Labs/graphify",
+            "url": "https://github.com/Graphify-Labs/graphify",
+            "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
+            "stars": 165644,
+            "forks": 16033,
+            "language": "Python"
+          },
+          {
+            "source": "GitHub",
+            "title": "archify",
+            "full_name": "tt-a1i/archify",
+            "url": "https://github.com/tt-a1i/archify",
+            "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+            "stars": 114718,
+            "forks": 7898,
+            "language": "JavaScript"
+          },
+          {
+            "source": "GitHub",
+            "title": "OpenHands",
+            "full_name": "OpenHands/OpenHands",
+            "url": "https://github.com/OpenHands/OpenHands",
+            "description": "\ud83d\ude4c OpenHands: AI-Driven Development",
+            "stars": 96538,
+            "forks": 13005,
+            "language": "TypeScript"
+          },
+          {
+            "source": "GitHub",
+            "title": "puppeteer",
+            "full_name": "puppeteer/puppeteer",
+            "url": "https://github.com/puppeteer/puppeteer",
+            "description": "JavaScript API for Chrome and Firefox",
+            "stars": 96012,
+            "forks": 9590,
+            "language": "TypeScript"
+          },
+          {
+            "source": "GitHub",
+            "title": "rtk",
+            "full_name": "rtk-ai/rtk",
+            "url": "https://github.com/rtk-ai/rtk",
+            "description": "CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies",
+            "stars": 91404,
+            "forks": 5947,
+            "language": "Rust"
+          },
+          {
+            "source": "Hacker News",
+            "title": "M4 Max on Linux: up to 2.8\u00d7 the battery life",
+            "url": "https://axxzywastaken.github.io/aurora-feed/",
+            "description": "M4 Max on Linux: up to 2.8\u00d7 the battery life"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Pulling up the ladder, locking down the future",
+            "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+            "description": "Pulling up the ladder, locking down the future"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
+            "url": "https://status.ansible.community",
+            "description": "Ansible Galaxy down over 24 hours, no ETA for recovery"
+          },
+          {
+            "source": "Hacker News",
+            "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+            "url": "http://chunkofcoal.com/posts/gpu-json/",
+            "description": "JSON Huang: an algorithm for parsing JSON on GPUs"
+          },
+          {
+            "source": "Hacker News",
+            "title": "AI in 2050: Three obsessions and a utopia",
+            "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+            "description": "AI in 2050: Three obsessions and a utopia"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+            "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+            "description": "Anthropic engineer confirms putting a trojan in Claude Desktop"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
+            "url": "https://echo.ls/smb1-ace/",
+            "description": "Running neural nets in Super Mario Bros. via arbitrary code execution"
+          },
+          {
+            "source": "Hacker News",
+            "title": "New Collision Attacks on SHA-512",
+            "url": "https://eprint.iacr.org/2026/3595",
+            "description": "New Collision Attacks on SHA-512"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Everything I know about arithmetic tensor geometry",
+            "url": "http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html",
+            "description": "Everything I know about arithmetic tensor geometry"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+            "url": "https://tinyapps.org/",
+            "description": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Ove-the-Air Computation Uses Interference to Crunch Data",
+            "url": "https://spectrum.ieee.org/wireless-network-over-air-computation",
+            "description": "Ove-the-Air Computation Uses Interference to Crunch Data"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Why people don't use RSS readers",
+            "url": "https://dynomight.net/feed-readers/",
+            "description": "Why people don't use RSS readers"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Model_Citizens: 40th Chaos Communication Congress",
+            "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
+            "description": "Model_Citizens: 40th Chaos Communication Congress"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Nvidia's AI chips use 6\u20139% of world EUV capacity, up from 1% in 2023",
+            "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+            "description": "Nvidia's AI chips use 6\u20139% of world EUV capacity, up from 1% in 2023"
+          },
+          {
+            "source": "Hacker News",
+            "title": "I want my MTV Rewind",
+            "url": "https://wantmymtv.org/",
+            "description": "I want my MTV Rewind"
+          },
+          {
+            "source": "Dev.to",
+            "title": "GoHighLevel + Make.com Integration Guide (2026)",
+            "url": "https://dev.to/growupwebtech/gohighlevel-makecom-integration-guide-2026-4oao",
+            "description": "Originally published on GrowUpWebTech. How to connect GoHighLevel to Make.com, send events both ways and keep credit costs predictable.\n\nMake (formerly Integromat) is a popular way to connect GoHighLevel to the tools it doesn't talk to natively: accounting software, Google Sheets, Slack, custom data"
+          },
+          {
+            "source": "Dev.to",
+            "title": "5 Scam Messages Every Indian Student Should Recognise Before Clicking",
+            "url": "https://dev.to/vinayak_sharma/5-scam-messages-every-indian-student-should-recognise-before-clicking-o5j",
+            "description": "Students in India get scam messages almost every week: fake KYC alerts, free recharge offers, scholarship-fee demands, part-time job offers, and lottery wins we never entered. They look urgent, and that urgency is the trap. Here are five to recognise before you click.\n\n\n  \n  \n  1. Fake KYC alert\n\n\nH"
+          },
+          {
+            "source": "Dev.to",
+            "title": "Writing curl Commands: Methods, Headers, JSON Bodies, Auth and the Flags You Need",
+            "url": "https://dev.to/pulkitgovrani/writing-curl-commands-methods-headers-json-bodies-auth-and-the-flags-you-need-5emh",
+            "description": "curl is the fastest way to poke an API, reproduce a bug report, or share a request with a teammate. It also has hundreds of options, and a few of the common ones don't do what their names suggest. These are the flags that cover nearly all day-to-day API work, plus the mistakes that cause confusing r"
+          },
+          {
+            "source": "Dev.to",
+            "title": "await import() Passed Every Check and Still Broke the Download Button",
+            "url": "https://dev.to/rajan_elangovan_5f24de9a5/await-import-passed-every-check-and-still-broke-the-download-button-5kg",
+            "description": "Here is a line that passes your build, your linter and your Jest suite, and then fails for the user who clicks the button:\n\n\n\nconst { saveAs } = await import(\"file-saver\");\nsaveAs(blob, \"export.csv\");\n\n\n\n\n\n\nIn a webpack 5 bundle, saveAs is undefined. The click handler throws saveAs is not a function"
+          },
+          {
+            "source": "Dev.to",
+            "title": "Gemini 4 Live, GPT-6 Cyber Tests & Anthropic's Pause",
+            "url": "https://dev.to/deepak_bagada_f7dd47d64ee/gemini-4-live-gpt-6-cyber-tests-anthropics-pause-2hb2",
+            "description": "Originally published at TriqFlow by Deepak Bagada \u2014 Discover. Build. Automate.\n\n\nThree major AI labs shifted the production landscape in early December 2026: Google cut real-time voice latency to 0.39 seconds with Gemini 4 Live, the UK AI Security Institute reported that OpenAI's GPT-6.2 Astra bypas"
+          },
+          {
+            "source": "Dev.to",
+            "title": "GitHub Actions Security Checklist for 2026: Pin SHAs, Lock Down pull_request_target, Use OIDC",
+            "url": "https://dev.to/sarahvarghese/github-actions-security-checklist-for-2026-pin-shas-lock-down-pullrequesttarget-use-oidc-4ek8",
+            "description": "Your CI pipeline holds some of the most valuable things you own: deploy keys, package publishing rights and cloud credentials. In 2026 attackers noticed. A poisoned Trivy GitHub Action in March exposed publishing credentials in the TeamPCP campaign, and Google's Mandiant team reported that multiple "
+          },
+          {
+            "source": "Dev.to",
+            "title": "Self-Hosting Future AGI: Apache-2.0 Core, but Three Bills to Read First",
+            "url": "https://dev.to/euk_ela_a3e7ed01aa3f7314e/self-hosting-future-agi-apache-20-core-but-three-bills-to-read-first-5262",
+            "description": "Future AGI is trending on GitHub this week \u2014 7,021 stars when I checked this morning, latest release v1.68.2 on December 25. It packs tracing, evaluation, simulation, a gateway, and guardrails into one self-hostable platform, with an Apache-2.0 core.\n\nWhether it's worth installing doesn't come down "
+          },
+          {
+            "source": "Dev.to",
+            "title": "How We Built Real-Time File Locks (PreToolUse) and Private Git Snapshots for Parallel Coding Agents (AnY v2.10.4)",
+            "url": "https://dev.to/jungenyan/how-we-built-real-time-file-locks-pretooluse-and-private-git-snapshots-for-parallel-coding-agents-43fj",
+            "description": "Running multiple coding CLI agents\u2014like Claude Code, Codex, and Gemini CLI\u2014in parallel on the same repository quickly surfaces three practical failure modes:\n\n\n\nContext silos: Asking one agent to review another agent's plan means manually copy-pasting terminal output across panes.\n\nConcurrent edit c"
+          },
+          {
+            "source": "FreeCodeCamp",
+            "title": "freeCodeCamp's Top Open Source Contributors of 2026",
+            "url": "https://www.freecodecamp.org/news/freecodecamp-s-top-open-source-contributors-of-2026/",
+            "description": "2026 has been a super productive year for the global freeCodeCamp community. As we enter our 13th year as a community, we\u2019re firing on all cylinders. We're getting more done than ever so we can help e"
+          },
+          {
+            "source": "FreeCodeCamp",
+            "title": "How to Build a Cheap Personal VPN on AWS Lightsail or EC2 with WireGuard",
+            "url": "https://www.freecodecamp.org/news/how-to-build-a-cheap-personal-vpn-on-aws-lightsail-or-ec2-with-wireguard/",
+            "description": "Public Wi-Fi is convenient, but it can be a little risky, too. Hotels, airports, and caf\u00e9s share the same problem: you don't know who's on the network or who runs it. A virtual private network (VPN) h"
+          },
+          {
+            "source": "FreeCodeCamp",
+            "title": "Christmas presents from the freeCodeCamp community to help you crush it in 2027",
+            "url": "https://www.freecodecamp.org/news/christmas-presents-from-the-freecodecamp-community-to-help-you-crush-it-in-2027/",
+            "description": "The freeCodeCamp community has built SO MUCH this year. I'm proud to announce the following MAJOR improvements to freeCodeCamp. Improvement #1: We just launched the world's first ever FREE Spanish, En"
+          },
+          {
+            "source": "FreeCodeCamp",
+            "title": "How to Dockerize a MERN E-Commerce Microservices App Using Docker, Docker Compose, and Nginx",
+            "url": "https://www.freecodecamp.org/news/how-to-dockerize-a-mern-e-commerce-microservices-app/",
+            "description": "A microservices architecture, often just simply called microservices, is a popular approach to building applications. It breaks down a large system into small, independent services, each designed to d"
+          },
+          {
+            "source": "FreeCodeCamp",
+            "title": "How to Become a Design Engineer: A Beginner's Guide",
+            "url": "https://www.freecodecamp.org/news/how-to-become-a-design-engineer-beginners-guide/",
+            "description": "I've been a design engineer for a long time. It's what I was doing before the term was even coined. I didn't know this job existed back in 2016 when I got started, I've always just enjoyed creating be"
+          },
+          {
+            "source": "FreeCodeCamp",
+            "title": "How TypeScript 7.1 Makes Coding Agents Smarter",
+            "url": "https://www.freecodecamp.org/news/how-typescript-7-1-makes-coding-agents-smarter/",
+            "description": "AI coding agents are changing how developers build software. We can ask an agent to build a feature, refactor a component, fix a bug, or even build an entire application. The agent reads the codebase,"
+          },
+          {
+            "source": "FreeCodeCamp",
+            "title": "How to Build a Typosquatting Checker for Your Domain in Python",
+            "url": "https://www.freecodecamp.org/news/build-a-typosquatting-checker-in-python/",
+            "description": "In May 2026, the FBI published a list of 36 fake domains made to look like the official FIFA World Cup sites. Some used a different ending, like fifa.click. Others added a word, like jobs-fifa.com. If"
+          },
+          {
+            "source": "FreeCodeCamp",
+            "title": "How to Add Picture-in-Picture to a Flutter Video Call on Android and iOS",
+            "url": "https://www.freecodecamp.org/news/how-to-add-picture-in-picture-to-a-flutter-video-call-on-android-and-ios/",
+            "description": "Picture-in-picture (PiP) lets users keep watching a video call in a small floating window when they switch to another app. It's a modern feature that people have come to expect in any Android or iOS a"
+          },
+          {
+            "source": "Show HN",
+            "title": "Touch screens for Home Assistant \u2013 esphome / lvgl",
+            "url": "https://github.com/MaxGramser/homeassistant_espscreen",
+            "description": "Touch screens for Home Assistant \u2013 esphome / lvgl"
+          },
+          {
+            "source": "Show HN",
+            "title": "Rogue \u2013 Edit open-weight language models without using a refusal vector",
+            "url": "https://github.com/italianconcerto/roguelm",
+            "description": "Rogue \u2013 Edit open-weight language models without using a refusal vector"
+          },
+          {
+            "source": "Show HN",
+            "title": "NYC Overworld \u2013 a 1:1 free-roam Manhattan in the browser",
+            "url": "https://nycoverworld.volkopat.me",
+            "description": "NYC Overworld \u2013 a 1:1 free-roam Manhattan in the browser"
+          },
+          {
+            "source": "Show HN",
+            "title": "Rejigged - New Designs from Technic sets you already own",
+            "url": "https://rejigged.app/",
+            "description": "Rejigged - New Designs from Technic sets you already own"
+          },
+          {
+            "source": "Show HN",
+            "title": "WholeChip \u2013 Swift Metal 4.1 FP8 training (2.1\u20132.4\u00d7 MLX) & M6 probes",
+            "url": "https://github.com/RavenscarAI/WholeChip",
+            "description": "WholeChip \u2013 Swift Metal 4.1 FP8 training (2.1\u20132.4\u00d7 MLX) & M6 probes"
+          },
+          {
+            "source": "Show HN",
+            "title": "Rarewords \u2013 How rare is your voacbulary?",
+            "url": "https://pzlgames.com/games/rarewords/",
+            "description": "Rarewords \u2013 How rare is your voacbulary?"
+          },
+          {
+            "source": "Show HN",
+            "title": "Last Page",
+            "url": "https://last-page-game.vercel.app",
+            "description": "Last Page"
+          },
+          {
+            "source": "Show HN",
+            "title": "An ESP32 Car Gauge",
+            "url": "https://github.com/zhengnanli/round-gauge",
+            "description": "An ESP32 Car Gauge"
+          },
+          {
+            "source": "Show HN",
+            "title": "Open-source Pixel Art games harness",
+            "url": "https://pixelart.studio/",
+            "description": "Open-source Pixel Art games harness"
+          },
+          {
+            "source": "Show HN",
+            "title": "\"Full Weights\" DeepSeek v4.1 Flash, 2x M5 Ultra 256GB, Tensor Parallel",
+            "url": "https://github.com/cr0sh/leo-public",
+            "description": "\"Full Weights\" DeepSeek v4.1 Flash, 2x M5 Ultra 256GB, Tensor Parallel"
+          },
+          {
+            "source": "Real Python",
+            "title": "Exploring HTTPS With Python",
+            "url": "https://realpython.com/python-https/",
+            "description": "See how HTTPS keeps your data safe on the internet, then use cryptography to build your own Python HTTPS application and certificate authority."
+          },
+          {
+            "source": "Real Python",
+            "title": "MCP vs API Calls: Which Should You Use for Python LLM Apps?",
+            "url": "https://realpython.com/mcp-vs-api/",
+            "description": "MCP vs API calls: build one Python tool, integrate it both ways, and compare. Learn what each approach costs and when an MCP server pays for itself."
+          },
+          {
+            "source": "Real Python",
+            "title": "How to Build a Python GUI Application With wxPython",
+            "url": "https://realpython.com/python-gui-with-wxpython/",
+            "description": "Build a cross-platform Python GUI with wxPython in this tutorial, from buttons and sizers to a working MP3 tag editor application."
+          },
+          {
+            "source": "Real Python",
+            "title": "Plot With pandas: Python Data Visualization for Beginners",
+            "url": "https://realpython.com/pandas-plot-python/",
+            "description": "Create a pandas plot to explore your data. Learn which plot types pandas offers and when to use histograms, scatter plots, bar charts, and pie plots."
+          },
+          {
+            "source": "Real Python",
+            "title": "Flask Project Structure: Build a Scalable Web App",
+            "url": "https://realpython.com/flask-project/",
+            "description": "Set up a scalable Flask project structure for your Python web app using packages, an application factory, blueprints, and Jinja templates."
+          },
+          {
+            "source": "Real Python",
+            "title": "Build a Platform Game in Python With Arcade",
+            "url": "https://realpython.com/platformer-python-arcade/",
+            "description": "Build a platform game with the Python arcade library. You'll design levels, source game assets, and add advanced features like enemies and joysticks."
+          },
+          {
+            "source": "Stack Overflow Blog",
+            "title": "AI is becoming a second brain at the expense of your first one",
+            "url": "https://stackoverflow.blog/2026/12/25/ai-is-becoming-a-second-brain-at-the-expense-of-your-first-one/",
+            "description": "The risk isn\u2019t just that we\u2019ll get lazy and become lousy at critical thinking; the risk is that we\u2019ll outsource our judgement and lose the ability to make qualitative, moral, and interpersonal judgments altogether."
+          },
+          {
+            "source": "Stack Overflow Blog",
+            "title": "A Markdown file isn\u2019t a guardrail",
+            "url": "https://stackoverflow.blog/2026/12/25/a-markdown-file-isn-t-a-guardrail/",
+            "description": "Ryan chats with DV Lamba, Chief Product and Technology Officer at OneTrust, about moving agentic governance from static policy documents into runtime execution."
+          },
+          {
+            "source": "Stack Overflow Blog",
+            "title": "Agents on a leash: Agentic AI remains mostly single-agent and monitored at work",
+            "url": "https://stackoverflow.blog/2026/12/24/agents-on-a-leash-agentic-ai-remains-mostly-monitored-at-work/",
+            "description": "AI\u2019s impact on software engineering continues, and more and more of that AI is packaged as agents as results from our newest pulse survey show agentic usage has almost doubled (59%) since we last asked about it in our annual Developer Survey"
+          },
+          {
+            "source": "GitHub Release",
+            "title": "vercel/next.js Release: v16.6.0-canary.38",
+            "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.38",
+            "description": "New release for vercel/next.js. Tag: v16.6.0-canary.38. Details: ### Core Changes\n\n- Warn in Turbopack when root app/not-found is defined without a root layout: #103886\n- fix(next-codemod): write Yarn resolutions to workspace root package.json: #103891\n- Set cwd and NODE_ENV and fall back safely when next upgrade loads next.config: #103888\n- fix(next-codemod): re..."
+          },
+          {
+            "source": "GitHub Release",
+            "title": "fastapi/fastapi Release: 0.169.1",
+            "url": "https://github.com/fastapi/fastapi/releases/tag/0.169.1",
+            "description": "New release for fastapi/fastapi. Tag: 0.169.1. Details: > FastAPI includes an official skill that helps coding agents use new features and recommended patterns for your installed version. Install it with `uvx library-skills` in your project. See [Develop with AI](https://fastapi.tiangolo.com/ai-development/).\n\n### Fixes\n\n* \ud83d\udc1b Validate individual request p..."
+          }
+        ]
+      }
+    },
+    "skeptic": {
+      "status": "done",
+      "output": {
+        "candidates": [
+          {
+            "source": "Dev.to",
+            "title": "Writing curl Commands: Methods, Headers, JSON Bodies, Auth and the Flags You Need",
+            "url": "https://dev.to/pulkitgovrani/writing-curl-commands-methods-headers-json-bodies-auth-and-the-flags-you-need-5emh",
+            "description": "curl is the fastest way to poke an API, reproduce a bug report, or share a request with a teammate. It also has hundreds of options, and a few of the common ones don't do what their names suggest. These are the flags that cover nearly all day-to-day API work, plus the mistakes that cause confusing r",
+            "score": 9.0
+          },
+          {
+            "source": "Dev.to",
+            "title": "GitHub Actions Security Checklist for 2026: Pin SHAs, Lock Down pull_request_target, Use OIDC",
+            "url": "https://dev.to/sarahvarghese/github-actions-security-checklist-for-2026-pin-shas-lock-down-pullrequesttarget-use-oidc-4ek8",
+            "description": "Your CI pipeline holds some of the most valuable things you own: deploy keys, package publishing rights and cloud credentials. In 2026 attackers noticed. A poisoned Trivy GitHub Action in March exposed publishing credentials in the TeamPCP campaign, and Google's Mandiant team reported that multiple ",
+            "score": 9.0
+          },
+          {
+            "source": "FreeCodeCamp",
+            "title": "How to Build a Cheap Personal VPN on AWS Lightsail or EC2 with WireGuard",
+            "url": "https://www.freecodecamp.org/news/how-to-build-a-cheap-personal-vpn-on-aws-lightsail-or-ec2-with-wireguard/",
+            "description": "Public Wi-Fi is convenient, but it can be a little risky, too. Hotels, airports, and caf\u00e9s share the same problem: you don't know who's on the network or who runs it. A virtual private network (VPN) h",
+            "score": 9.0
+          },
+          {
+            "source": "FreeCodeCamp",
+            "title": "How to Dockerize a MERN E-Commerce Microservices App Using Docker, Docker Compose, and Nginx",
+            "url": "https://www.freecodecamp.org/news/how-to-dockerize-a-mern-e-commerce-microservices-app/",
+            "description": "A microservices architecture, often just simply called microservices, is a popular approach to building applications. It breaks down a large system into small, independent services, each designed to d",
+            "score": 9.0
+          },
+          {
+            "source": "Dev.to",
+            "title": "GoHighLevel + Make.com Integration Guide (2026)",
+            "url": "https://dev.to/growupwebtech/gohighlevel-makecom-integration-guide-2026-4oao",
+            "description": "Originally published on GrowUpWebTech. How to connect GoHighLevel to Make.com, send events both ways and keep credit costs predictable.\n\nMake (formerly Integromat) is a popular way to connect GoHighLevel to the tools it doesn't talk to natively: accounting software, Google Sheets, Slack, custom data",
+            "score": 8.0
+          },
+          {
+            "source": "FreeCodeCamp",
+            "title": "How to Build a Typosquatting Checker for Your Domain in Python",
+            "url": "https://www.freecodecamp.org/news/build-a-typosquatting-checker-in-python/",
+            "description": "In May 2026, the FBI published a list of 36 fake domains made to look like the official FIFA World Cup sites. Some used a different ending, like fifa.click. Others added a word, like jobs-fifa.com. If",
+            "score": 8.0
+          },
+          {
+            "source": "Real Python",
+            "title": "Exploring HTTPS With Python",
+            "url": "https://realpython.com/python-https/",
+            "description": "See how HTTPS keeps your data safe on the internet, then use cryptography to build your own Python HTTPS application and certificate authority.",
+            "score": 8.0
+          },
+          {
+            "source": "Real Python",
+            "title": "MCP vs API Calls: Which Should You Use for Python LLM Apps?",
+            "url": "https://realpython.com/mcp-vs-api/",
+            "description": "MCP vs API calls: build one Python tool, integrate it both ways, and compare. Learn what each approach costs and when an MCP server pays for itself.",
+            "score": 8.0
+          },
+          {
+            "source": "Real Python",
+            "title": "How to Build a Python GUI Application With wxPython",
+            "url": "https://realpython.com/python-gui-with-wxpython/",
+            "description": "Build a cross-platform Python GUI with wxPython in this tutorial, from buttons and sizers to a working MP3 tag editor application.",
+            "score": 8.0
+          },
+          {
+            "source": "GitHub",
+            "title": "avela-shell",
+            "full_name": "kalachbeg/avela-shell",
+            "url": "https://github.com/kalachbeg/avela-shell",
+            "description": "\ud83e\udd51 Linux, made simple and beautiful: a desktop shell on KDE's KWin, in the colour you like",
+            "stars": 50,
+            "forks": 0,
+            "language": "QML",
+            "score": 7.0
+          }
+        ],
+        "reserve_candidates": [
+          {
+            "source": "Dev.to",
+            "title": "How We Built Real-Time File Locks (PreToolUse) and Private Git Snapshots for Parallel Coding Agents (AnY v2.10.4)",
+            "url": "https://dev.to/jungenyan/how-we-built-real-time-file-locks-pretooluse-and-private-git-snapshots-for-parallel-coding-agents-43fj",
+            "description": "Running multiple coding CLI agents\u2014like Claude Code, Codex, and Gemini CLI\u2014in parallel on the same repository quickly surfaces three practical failure modes:\n\n\n\nContext silos: Asking one agent to review another agent's plan means manually copy-pasting terminal output across panes.\n\nConcurrent edit c",
+            "score": 8.0
+          },
+          {
+            "source": "Real Python",
+            "title": "Plot With pandas: Python Data Visualization for Beginners",
+            "url": "https://realpython.com/pandas-plot-python/",
+            "description": "Create a pandas plot to explore your data. Learn which plot types pandas offers and when to use histograms, scatter plots, bar charts, and pie plots.",
+            "score": 8.0
+          },
+          {
+            "source": "Dev.to",
+            "title": "5 Scam Messages Every Indian Student Should Recognise Before Clicking",
+            "url": "https://dev.to/vinayak_sharma/5-scam-messages-every-indian-student-should-recognise-before-clicking-o5j",
+            "description": "Students in India get scam messages almost every week: fake KYC alerts, free recharge offers, scholarship-fee demands, part-time job offers, and lottery wins we never entered. They look urgent, and that urgency is the trap. Here are five to recognise before you click.\n\n\n  \n  \n  1. Fake KYC alert\n\n\nH",
+            "score": 7.0
+          },
+          {
+            "source": "Dev.to",
+            "title": "await import() Passed Every Check and Still Broke the Download Button",
+            "url": "https://dev.to/rajan_elangovan_5f24de9a5/await-import-passed-every-check-and-still-broke-the-download-button-5kg",
+            "description": "Here is a line that passes your build, your linter and your Jest suite, and then fails for the user who clicks the button:\n\n\n\nconst { saveAs } = await import(\"file-saver\");\nsaveAs(blob, \"export.csv\");\n\n\n\n\n\n\nIn a webpack 5 bundle, saveAs is undefined. The click handler throws saveAs is not a function",
+            "score": 7.0
+          },
+          {
+            "source": "FreeCodeCamp",
+            "title": "How to Become a Design Engineer: A Beginner's Guide",
+            "url": "https://www.freecodecamp.org/news/how-to-become-a-design-engineer-beginners-guide/",
+            "description": "I've been a design engineer for a long time. It's what I was doing before the term was even coined. I didn't know this job existed back in 2016 when I got started, I've always just enjoyed creating be",
+            "score": 7.0
+          },
+          {
+            "source": "FreeCodeCamp",
+            "title": "How TypeScript 7.1 Makes Coding Agents Smarter",
+            "url": "https://www.freecodecamp.org/news/how-typescript-7-1-makes-coding-agents-smarter/",
+            "description": "AI coding agents are changing how developers build software. We can ask an agent to build a feature, refactor a component, fix a bug, or even build an entire application. The agent reads the codebase,",
+            "score": 7.0
+          },
+          {
+            "source": "Show HN",
+            "title": "Touch screens for Home Assistant \u2013 esphome / lvgl",
+            "url": "https://github.com/MaxGramser/homeassistant_espscreen",
+            "description": "Touch screens for Home Assistant \u2013 esphome / lvgl",
+            "score": 7.0
+          },
+          {
+            "source": "Hacker News",
+            "title": "M4 Max on Linux: up to 2.8\u00d7 the battery life",
+            "url": "https://axxzywastaken.github.io/aurora-feed/",
+            "description": "M4 Max on Linux: up to 2.8\u00d7 the battery life",
+            "score": 6.0
+          },
+          {
+            "source": "Hacker News",
+            "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+            "url": "https://tinyapps.org/",
+            "description": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+            "score": 6.0
+          },
+          {
+            "source": "Show HN",
+            "title": "Rogue \u2013 Edit open-weight language models without using a refusal vector",
+            "url": "https://github.com/italianconcerto/roguelm",
+            "description": "Rogue \u2013 Edit open-weight language models without using a refusal vector",
+            "score": 6.0
+          }
+        ]
+      }
+    },
+    "research": {
+      "status": "done",
+      "output": {
+        "researched_candidates": [
+          {
+            "title": "Writing curl Commands: Methods, Headers, JSON Bodies, Auth and the Flags You Need",
+            "url": "https://dev.to/pulkitgovrani/writing-curl-commands-methods-headers-json-bodies-auth-and-the-flags-you-need-5emh",
+            "source": "Dev.to",
+            "description": "",
+            "detailed_content": "Writing curl Commands: Methods, Headers, JSON Bodies, Auth and the Flags You Need\ncurl prints the response body to stdout and nothing else: no status code, no headers\nv (verbose) shows everything: DNS resolution, the TLS handshake, the request headers curl sent (lines starting with > ), and the response headers (lines starting with\nX HEAD is not the same as -I . It changes the method name but curl still waits for a response body that never arrives, so the command hangs. Use -I\nWhen something doesn't work, -v is the first thing to try",
+            "content_source": "web_page"
+          },
+          {
+            "title": "GitHub Actions Security Checklist for 2026: Pin SHAs, Lock Down pull_request_target, Use OIDC",
+            "url": "https://dev.to/sarahvarghese/github-actions-security-checklist-for-2026-pin-shas-lock-down-pullrequesttarget-use-oidc-4ek8",
+            "source": "Dev.to",
+            "description": "",
+            "detailed_content": "GitHub Actions Security Checklist for 2026: Pin SHAs, Lock Down pull_request_target, Use OIDC\nGitHub's documentation says pinning to a full-length commit SHA is currently the only way to use an action as an immutable release, because an attacker would need a SHA-1 collision to slip in different code\nGitHub's documentation also notes a platform change: it adds a default policy that blocks pull_request_target in public repositories, with enforcement for affected repositories on 2 December 2026\nMandiant recommends replacing long-lived admin tokens in automation with dedicated GitHub Apps or short-lived OIDC tokens that expire in minutes",
+            "content_source": "web_page"
+          },
+          {
+            "title": "How to Build a Cheap Personal VPN on AWS Lightsail or EC2 with WireGuard",
+            "url": "https://www.freecodecamp.org/news/how-to-build-a-cheap-personal-vpn-on-aws-lightsail-or-ec2-with-wireguard/",
+            "source": "FreeCodeCamp",
+            "description": "Public Wi-Fi is convenient, but it can be a little risky, too. Hotels, airports, and caf\u00e9s share the same problem: you don't know who's on the network or who runs it. A virtual private network (VPN) h",
+            "detailed_content": "December 23, 2026\n/\n#vpn\nHow to Build a Cheap Personal VPN on AWS Lightsail or EC2 with WireGuard\nSamuel Emediong Thomas\nPublic Wi-Fi is convenient, but it can be a little risky, too. Hotels, airports, and caf\u00e9s share the same problem: you don't know who's on the network or who runs it.\nA virtual private network (VPN) helps by sending your traffic through an encrypted tunnel to a server that you trust. Most people get that trust from a commercial VPN company. You can also build your own, and it takes less time than you might think.\nIn this tutorial, you'll use WireGuard and a small Amazon Web Services (AWS) server to build a VPN for about $5 a month. Along the way, you will:\nLaunch a small Ubuntu server on AWS Lightsail\nGive it a fixed IP address and open the right port\nInstall and configure WireGuard\nConnect your phone by scanning a QR code\nCheck that the VPN works, then clean up so you don't pay for a server you're not using\nI also cover what changes if you would rather use Elastic Compute Cloud (EC2).\nA self-hosted VPN protects your traffic on networks you don't trust. It also makes your connection appear to come from the AWS region you picked.\nBut keep in mind that it doesn't make you anonymous. Your traffic leaves from an AWS address that's tied to your account, and some websites treat data center addresses with suspicion.\nI built this in December 2026 on Ubuntu 24.04 Long Term Support (LTS). I used the browser terminal that Lightsail provides, so you don't need to install anything on your computer.\nTable of Contents\nPrerequisites\nWhat This Will Cost\nLightsail vs. EC2\nHow to Create the Lightsail Instance\nHow to Attach a Static IP Address\nHow to Open the VPN Port in the Firewall\nHow to Connect to the Server and Update It\nHow to Install WireGuard and Enable IP Forwarding\nHow to Generate the Keys\nHow to Write the Server Configuration\nHow to Start WireGuard\nHow to Create the Phone Configuration and QR Code\nHow to Connect Your Phone\nHow to Test the VPN\nHow to Add More Devices\nHow to Use EC2 Instead of Lightsail\nHow to Fix Common Problems\nHow to Keep the Bill Small and Clean Up\nSecurity Notes\nSources and Further Reading\nConclusion\nPrerequisites\nBefore you start, make sure you have:\nAn AWS account. If it's new, you'll see a banner in the Lightsail console about free credits.\nA phone (iOS or Android) where you can install the WireGuard app. I used an iPhone.\nA \nYou can run this VPN on either service, and the WireGuard setup is the same on both. The difference is the console around it.\nLightsail gives you a fixed monthly price, a simple console, a built-in firewall, and a browser terminal. EC2 gives you more instance types and more control. In return, you manage more pieces yourself, such as security groups, an Elastic IP, and key pairs. You also pay for compute, storage, public IPv4 addresses, and data transfer separately.\nFor a personal VPN, Lightsail is the easier choice, so the main steps use it. If you prefer EC2, jump to How to Use EC2 Instead o",
+            "content_source": "web_page"
+          },
+          {
+            "title": "How to Dockerize a MERN E-Commerce Microservices App Using Docker, Docker Compose, and Nginx",
+            "url": "https://www.freecodecamp.org/news/how-to-dockerize-a-mern-e-commerce-microservices-app/",
+            "source": "FreeCodeCamp",
+            "description": "",
+            "detailed_content": "How to Dockerize a MERN E-Commerce Microservices App Using Docker, Docker Compose, and Nginx\nYou'll create Dockerfiles for each service, configure Nginx to serve the frontend and route requests to the backend services, and use Docker Compose to bring everything together\nChanging environment variables after the image has been built won't change the URLs already embedded in the frontend bundle\nBy the end of this tutorial, you'll know how to containerize an existing microservices application and run its services together using Docker Compose and Nginx",
+            "content_source": "web_page"
+          },
+          {
+            "title": "GoHighLevel + Make.com Integration Guide (2026)",
+            "url": "https://dev.to/growupwebtech/gohighlevel-makecom-integration-guide-2026-4oao",
+            "source": "Dev.to",
+            "description": "Originally published on GrowUpWebTech. How to connect GoHighLevel to Make.com, send events both ways and keep credit costs predictable.\n\nMake (formerly Integromat) is a popular way to connect GoHighLevel to the tools it doesn't talk to natively: accounting software, Google Sheets, Slack, custom data",
+            "detailed_content": "GrowUpWebTech\nPosted on Dec 28\n\u2022\nOriginally published at growupwebtech.com\nGoHighLevel + Make.com Integration Guide (2026)\n# automation\n# api\n# nocode\n# crm\nOriginally published on GrowUpWebTech . How to connect GoHighLevel to Make.com, send events both ways and keep credit costs predictable.\nMake (formerly Integromat) is a popular way to connect GoHighLevel to the tools it doesn't talk to natively: accounting software, Google Sheets, Slack, custom databases and payment tools. It's visual like Zapier, but it handles branching, loops and data mapping better, and it usually costs less per run.\nThis guide covers how to connect the two, the two ways to send GoHighLevel events to Make, how to write data back, and how Make counts credits so your bill stays predictable. Platform details are from Make's and HighLevel's documentation as of December 2026.\nQuick Summary: GoHighLevel + Make\nConnect with Make's HighLevel app using a Location (sub-account) or Company OAuth 2.0 connection. The old API-key connections are deprecated.\nGoHighLevel \u2192 Make: use Make's Watch Events trigger, or send a webhook from a HighLevel workflow to a Make Custom Webhook .\nMake \u2192 GoHighLevel: use the Contact, Opportunity, Task and Note modules, or Make an API Call for anything else.\nControl cost: Make charges credits per module run. Filters and routers are free, so filter right after the trigger.\nSee Our Make.com Automation Service\nWhen to Use Make With GoHighLevel\nStart with GoHighLevel's own workflows. Lead follow-up, tags, pipeline moves, internal notifications and reminders all run inside HighLevel at no extra cost. Add Make when data has to move between HighLevel and another system, for example:\nNew leads or won deals copied to Google Sheets, Airtable or a reporting database.\nPaid invoices in Stripe, Razorpay or QuickBooks updating an opportunity in HighLevel.\nBookings, form tools or e-commerce orders creating or updating contacts.\nMulti-step logic with branches, loops and lookups that would be awkward in a HighLevel workflow.\nIf you're still choosing a platform, our n8n vs Make vs Zapier comparison covers pricing and trade-offs, and our GoHighLevel + n8n guide covers the self-hosted route.\nStep 1: Connect Make to GoHighLevel\nIn a Make scenario, add any module from the HighLevel app (Make lists it as HighLevel LeadConnector), click Create a connection and pick a connection type:\nHighLev\nKeep simple automation inside GoHighLevel and use Make for the data that has to cross into other systems. Send events from a workflow so you choose what Make sees, filter early, and upsert instead of search-then-create.\nDo that and the integration stays cheap to run and easy to debug when something changes on either side.\nSources\nMake Help Center: HighLevel LeadConnector app\nMake Apps: GoHighLevel modules\nMake Help Center: How features use credits\nMake: Pricing\nHighLevel Help Center: Workflow Action: Webhook (Outbound)",
+            "content_source": "web_page"
+          },
+          {
+            "title": "How to Build a Typosquatting Checker for Your Domain in Python",
+            "url": "https://www.freecodecamp.org/news/build-a-typosquatting-checker-in-python/",
+            "source": "FreeCodeCamp",
+            "description": "",
+            "detailed_content": "How to Build a Typosquatting Checker for Your Domain in Python\ngenerates the likely typos and lookalikes of your domain\nchecks which of them are registered and live right now\nreads their DNS (Domain Name System) records to tell a parked domain (one that only shows ads or a \"for sale\" page) from one that can receive email\nIf you'd rather not run a script, the WhoisFreaks Typosquatting Checker searches registered domains for lookalikes of yours from the browser",
+            "content_source": "web_page"
+          },
+          {
+            "title": "Exploring HTTPS With Python",
+            "url": "https://realpython.com/python-https/",
+            "source": "Real Python",
+            "description": "See how HTTPS keeps your data safe on the internet, then use cryptography to build your own Python HTTPS application and certificate authority.",
+            "detailed_content": "\u2014 FREE Email Series \u2014 \ud83d\udc0d Python Tricks \ud83d\udc8c\nGet Python Tricks \u00bb\n\ud83d\udd12 No spam. Unsubscribe any time.\nBrowse Topics\nGuided Learning Paths\nBasics\nIntermediate\nAdvanced\nai\nalgorithms\napi\nbest-practices\ncareer\ncommunity\ndatabases\ndata-science\ndata-structures\ndata-viz\ndevops\ndjango\ndocker\neditors\nflask\nfront-end\ngamedev\ngui\nmachine-learning\nnews\nnumpy\nprojects\npython\nstdlib\ntesting\ntools\nweb-dev\nweb-scraping\nTable of Contents\nWhat Is HTTP?\nWhat Is HTTPS?\nWhy Is HTTPS Important?\nCreating an Example Application\nSetting Up Wireshark\nSeeing That Your Data Is Not Safe\nHow Does Cryptography Help?\nUnderstanding Cryptography Basics\nUsing Cryptography in Python HTTPS Applications\nSeeing That Your Data Is Safe\nHow Are Keys Shared?\nWhat Is HTTPS Like in the Real World?\nWhat Does a Python HTTPS Application Look Like?\nBecoming a Certificate Authority\nTrusting Your Server\nRunning Your Python HTTPS Application\nConclusion\nFrequently Asked Questions\nMark as Completed\nShare\nRecommended Course\nExploring HTTPS and Cryptography in Python\n2h 7m \u00b7 13 lessons\nExploring HTTPS With Python\nby Logan Jones\nUpdated Dec 27, 2026\nReading time estimate 51m\nComments\nintermediate\nweb-dev\nMark as Completed\nShare\nTable of Contents\nWhat Is HTTP?\nWhat Is HTTPS?\nWhy Is HTTPS Important?\nCreating an Example Application\nSetting Up Wireshark\nSeeing That Your Data Is Not Safe\nHow Does Cryptography Help?\nUnderstanding Cryptography Basics\nUsing Cryptography in Python HTTPS Applications\nSeeing That Your Data Is Safe\nHow Are Keys Shared?\nWhat Is HTTPS Like in the Real World?\nWhat Does a Python HTTPS Application Look Like?\nBecoming a Certificate Authority\nTrusting Your Server\nRunning Your Python HTTPS Application\nConclusion\nFrequently Asked Questions\nRemove ads\nRecommended Course\nExploring HTTPS and Cryptography in Python\n(2h 7m)\nHave you ever wondered why it\u2019s okay for you to send your credit card information over the internet? You may have noticed the https:// on URLs in your browser, but what is it, and how does it keep your information safe ? Or perhaps you want to create a Python HTTPS application, but you\u2019re not exactly sure what that means. How can you be sure that your web application is safe?\nIt may surprise you to know that you don\u2019t have to be an expert in security to answer these questions! In this tutorial, you\u2019ll get a working knowledge of the various factors that combine to keep communications over the in\nIn this section, you\u2019ll learn one way to keep your data safe by creating your own cryptography keys and using them on both your server and your client. While this won\u2019t be your final step, it will help you get a solid foundation for how to build Python HTTPS applications.\nUnderstanding Cryptography Basics\nCryptography is a way to secure communications from eavesdroppers, or adversaries. Another way to state this is that you\u2019re taking normal information, called plaintext , and converting it to scrambled text, called ciphertext .\nCryptography can be intimidating at first, but the fundamental con",
+            "content_source": "web_page"
+          },
+          {
+            "title": "MCP vs API Calls: Which Should You Use for Python LLM Apps?",
+            "url": "https://realpython.com/mcp-vs-api/",
+            "source": "Real Python",
+            "description": "MCP vs API calls: build one Python tool, integrate it both ways, and compare. Learn what each approach costs and when an MCP server pays for itself.",
+            "detailed_content": "\u2014 FREE Email Series \u2014 \ud83d\udc0d Python Tricks \ud83d\udc8c\nGet Python Tricks \u00bb\n\ud83d\udd12 No spam. Unsubscribe any time.\nBrowse Topics\nGuided Learning Paths\nBasics\nIntermediate\nAdvanced\nai\nalgorithms\napi\nbest-practices\ncareer\ncommunity\ndatabases\ndata-science\ndata-structures\ndata-viz\ndevops\ndjango\ndocker\neditors\nflask\nfront-end\ngamedev\ngui\nmachine-learning\nnews\nnumpy\nprojects\npython\nstdlib\ntesting\ntools\nweb-dev\nweb-scraping\nTable of Contents\nMetrics Comparison: MCP vs API Calls\nFeature Comparison 1: Integration Effort and Reusability\nWith Direct API Calls\nWith an MCP Server\nFeature Comparison 2: Standardization and Interoperability\nWith Direct API Calls\nWith an MCP Server\nFeature Comparison 3: Overhead, Control, and Maturity\nWith Direct API Calls\nWith an MCP Server\nDecision Table: MCP vs API Calls\nConclusion\nFrequently Asked Questions\nMark as Completed\nShare\nMCP vs API Calls: Which Should You Use for Python LLM Apps?\nby Valerio Maggio\nUpdated Dec 27, 2026\nReading time estimate 28m\nComments\nintermediate\nai\napi\nbest-practices\nMark as Completed\nShare\nTable of Contents\nMetrics Comparison: MCP vs API Calls\nFeature Comparison 1: Integration Effort and Reusability\nWith Direct API Calls\nWith an MCP Server\nFeature Comparison 2: Standardization and Interoperability\nWith Direct API Calls\nWith an MCP Server\nFeature Comparison 3: Overhead, Control, and Maturity\nWith Direct API Calls\nWith an MCP Server\nDecision Table: MCP vs API Calls\nConclusion\nFrequently Asked Questions\nRemove ads\nAnthropic open-sourced the Model Context Protocol (MCP) in November 2024 to fix a scaling problem: every new tool a model reached for needed its own integration, built on direct API calls. Building that integration today involves a decision usually framed as MCP vs API calls.\nOne year later, more than 10,000 public MCP servers were running. ChatGPT, Gemini, Cursor, and Microsoft Copilot had all added support, and Anthropic had donated the protocol to the Linux Foundation. So it\u2019s tempting to see direct API calls as the old way to connect a tool and MCP as what comes next.\nWith direct API calls, you describe the tool to the model provider\u2019s API yourself, and your own function-calling code runs that tool whenever the model requests it. With MCP, you put that same tool behind a small standard server that any MCP-aware client can discover and call. To see the difference up close, you\u2019ll build one small tool that looks up a pa\nYou\u2019ve integrated one Python function, get_package_info() , into an LLM app two ways: once with direct API calls and once through an MCP server. Both apps ran the same conversation loop and gave the same answer. What changed was where the tool lived and where its schema came from.\nIn this tutorial, you\u2019ve:\nIntegrated a PyPI lookup tool with direct API calls and a handwritten JSON schema\nRegistered the same function on an MCP server that derives the schema for you\nBuilt an MCP client that discovers and runs tools with list_tools() and call_tool()\nCompared both approaches on reusability , intero",
+            "content_source": "web_page"
+          },
+          {
+            "title": "How to Build a Python GUI Application With wxPython",
+            "url": "https://realpython.com/python-gui-with-wxpython/",
+            "source": "Real Python",
+            "description": "Build a cross-platform Python GUI with wxPython in this tutorial, from buttons and sizers to a working MP3 tag editor application.",
+            "detailed_content": "\u2014 FREE Email Series \u2014 \ud83d\udc0d Python Tricks \ud83d\udc8c\nGet Python Tricks \u00bb\n\ud83d\udd12 No spam. Unsubscribe any time.\nBrowse Topics\nGuided Learning Paths\nBasics\nIntermediate\nAdvanced\nai\nalgorithms\napi\nbest-practices\ncareer\ncommunity\ndatabases\ndata-science\ndata-structures\ndata-viz\ndevops\ndjango\ndocker\neditors\nflask\nfront-end\ngamedev\ngui\nmachine-learning\nnews\nnumpy\nprojects\npython\nstdlib\ntesting\ntools\nweb-dev\nweb-scraping\nTable of Contents\nGetting Started With wxPython\nInstalling wxPython\nDefinition of a GUI\nEvent Loops\nCreating a Skeleton Application\nWidgets\nAbsolute Positioning\nSizers (Dynamic Sizing)\nAdding an Event\nCreating a Working Application\nDesigning the User Interface\nCreating the User Interface\nMake a Functioning Application\nConclusion\nFurther Reading\nMark as Completed\nShare\nHow to Build a Python GUI Application With wxPython\nby Mike Driscoll\nUpdated Dec 27, 2026\nReading time estimate 29m\nComments\nintermediate\ngui\nMark as Completed\nShare\nTable of Contents\nGetting Started With wxPython\nInstalling wxPython\nDefinition of a GUI\nEvent Loops\nCreating a Skeleton Application\nWidgets\nAbsolute Positioning\nSizers (Dynamic Sizing)\nAdding an Event\nCreating a Working Application\nDesigning the User Interface\nCreating the User Interface\nMake a Functioning Application\nConclusion\nFurther Reading\nRemove ads\nThere are many graphical user interface (GUI) toolkits that you can use with the Python programming language. The big three are Tkinter , wxPython, and PyQt . Each of these toolkits will work with Windows, macOS, and Linux, with PyQt having the additional capability of working on mobile.\nA graphical user interface is an application that has buttons, windows, and lots of other widgets that the user can use to interact with your application. A good example would be a web browser. It has buttons, tabs, and a main window where all the content loads.\nIn this article, you\u2019ll learn how to build a graphical user interface with Python using the wxPython GUI toolkit.\nHere are the topics covered:\nGetting Started with wxPython\nDefinition of a GUI\nCreating a Skeleton Application\nCreating a Working Application\nLet\u2019s start learning!\nGet Your Code: Click here to download the free sample code for the MP3 tag editor you\u2019ll build with wxPython.\nGetting Started With wxPython\nThe wxPython GUI toolkit is a Python wrapper around a C++ library called wxWidgets . The initial release of wxPython was in 1998, so wxP\nThe wxPython GUI toolkit is robust and full of interesting widgets that you can use to build cross-platform applications. You are limited by only your imagination.\nGet Your Code: Click here to download the free sample code for the MP3 tag editor you\u2019ll build with wxPython.\nFurther Reading\nIf you would like to learn more about wxPython, you can check out some of the following links:\nThe Official wxPython website\nZetcode\u2019s wxPython tutorial\nMouse Vs Python Blog\nFor more information on what else you can do with Python, you might want to check out What Can I Do with Python? If you\u2019d like to learn",
+            "content_source": "web_page"
+          },
+          {
+            "title": "avela-shell",
+            "url": "https://github.com/kalachbeg/avela-shell",
+            "source": "GitHub",
+            "description": "\ud83e\udd51 Linux, made simple and beautiful: a desktop shell on KDE's KWin, in the colour you like",
+            "detailed_content": "The pictures show Avela's own desktop , which is still experimental . Avela on your Plasma looks similar but is not the same.\nA finished desktop from one command, in the colour you like.\nEnglish | T\u00fcrk\u00e7e | Dansk\n&nbsp;Look&nbsp; &nbsp;\n&nbsp;Install&nbsp; &nbsp;\n&nbsp;Tour&nbsp; &nbsp;\n&nbsp;Avela&nbsp;session&nbsp; &nbsp;\n&nbsp;Commands&nbsp; &nbsp;\n&nbsp;Safety&nbsp; &nbsp;\n&nbsp;Questions&nbsp;\n## Have a look\nThe menu behind the logo\nClick the logo in the bar to see how the computer is doing, with graphs, temperatures and programs.\nCalendar\nClick the clock for the weather, your plans, notes and notifications.\nLaunchpad\nPress Super for every program and one search field.\nSettings\nColours, icons, devices and the rest of the computer in one window, with a search field.\nSix icon packs\nColourful, bright, dark, glass, paper and fine line, with nearly 300 programs and games drawn for them.\nTwelve mouse pointers\nFrom plain black and white to a bee, a ladybird and a rocket. They move while you wait, and the fun ones a little beside the arrow too.\nWidgets\nTwenty-three kinds, from a poster clock to a cat that knows the time. Arrange them right on the desktop. None is there until you add it.\nYour pet\nCats, dogs, a fox, rabbits, a duck, a penguin and a hedgehog live on the dock or in the bar, if you want them. They play, sleep and like to be stroked.\n## What Avela is\nSetting up a good-looking Linux desktop usually means a week of themes, icon packs and\nconfig files that do not match. Avela Shell does it in one go: bar, dock, start menu, control\npanel, settings, icons, wallpaper, terminal and the programs you need to get going, all drawn\nin one calm style.\nIt is not a new system. It builds on KDE Plasma, so everything you know from KDE still\nworks, and one command takes it off again. If you are new to Linux, this is for you.\nThere are two ways to use it, and you can have both:\n| | On your Plasma | A desktop of its own |\n| :-- | :-- | :-- |\n| **What you see** | Plasma's panels, dressed as Avela | Avela's own bar, dock, launchpad, notifications and settings instead of Plasma's |\n| **Who looks after the windows** | KWin, as always | KWin, as always |\n| **How far it is** | the one to start with | experimental, and where the new things happen |\n| | Install | Have a look |\n## Install\nOne command, and a guide in the terminal asks you the rest: Avela as a desktop of its own or\nChoose **Avela** on the login screen and you get a shell written for it: the bar, dock, launchpad, control panel, notifications, settings and the face of the lock screen are Avela's. The rest is the KDE you know. KWin manages the windows, KDE's services look after shortcuts, screens and sound, and all of them keep the settings you already have. Plasma stays on the login screen as it was.\n> [!WARNING]\n> This part is **experimental**. It has passed automatic tests on a virtual screen, and one real computer uses the shell, switched on inside a running Plasma session. It has not yet been tried as",
+            "content_source": "web_page"
+          }
+        ]
+      }
+    },
+    "verify": {
+      "status": "done",
+      "output": {
+        "vetted_candidates": [
+          {
+            "title": "Writing curl Commands: Methods, Headers, JSON Bodies, Auth and the Flags You Need",
+            "url": "https://dev.to/pulkitgovrani/writing-curl-commands-methods-headers-json-bodies-auth-and-the-flags-you-need-5emh",
+            "source": "Dev.to",
+            "description": "",
+            "detailed_content": "Writing curl Commands: Methods, Headers, JSON Bodies, Auth and the Flags You Need\ncurl prints the response body to stdout and nothing else: no status code, no headers\nv (verbose) shows everything: DNS resolution, the TLS handshake, the request headers curl sent (lines starting with > ), and the response headers (lines starting with\nX HEAD is not the same as -I . It changes the method name but curl still waits for a response body that never arrives, so the command hangs. Use -I\nWhen something doesn't work, -v is the first thing to try",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "The page supports the headline"
+          },
+          {
+            "title": "GitHub Actions Security Checklist for 2026: Pin SHAs, Lock Down pull_request_target, Use OIDC",
+            "url": "https://dev.to/sarahvarghese/github-actions-security-checklist-for-2026-pin-shas-lock-down-pullrequesttarget-use-oidc-4ek8",
+            "source": "Dev.to",
+            "description": "",
+            "detailed_content": "GitHub Actions Security Checklist for 2026: Pin SHAs, Lock Down pull_request_target, Use OIDC\nGitHub's documentation says pinning to a full-length commit SHA is currently the only way to use an action as an immutable release, because an attacker would need a SHA-1 collision to slip in different code\nGitHub's documentation also notes a platform change: it adds a default policy that blocks pull_request_target in public repositories, with enforcement for affected repositories on 2 December 2026\nMandiant recommends replacing long-lived admin tokens in automation with dedicated GitHub Apps or short-lived OIDC tokens that expire in minutes",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "The page supports the headline"
+          },
+          {
+            "title": "How to Build a Cheap Personal VPN on AWS Lightsail or EC2 with WireGuard",
+            "url": "https://www.freecodecamp.org/news/how-to-build-a-cheap-personal-vpn-on-aws-lightsail-or-ec2-with-wireguard/",
+            "source": "FreeCodeCamp",
+            "description": "Public Wi-Fi is convenient, but it can be a little risky, too. Hotels, airports, and caf\u00e9s share the same problem: you don't know who's on the network or who runs it. A virtual private network (VPN) h",
+            "detailed_content": "December 23, 2026\n/\n#vpn\nHow to Build a Cheap Personal VPN on AWS Lightsail or EC2 with WireGuard\nSamuel Emediong Thomas\nPublic Wi-Fi is convenient, but it can be a little risky, too. Hotels, airports, and caf\u00e9s share the same problem: you don't know who's on the network or who runs it.\nA virtual private network (VPN) helps by sending your traffic through an encrypted tunnel to a server that you trust. Most people get that trust from a commercial VPN company. You can also build your own, and it takes less time than you might think.\nIn this tutorial, you'll use WireGuard and a small Amazon Web Services (AWS) server to build a VPN for about $5 a month. Along the way, you will:\nLaunch a small Ubuntu server on AWS Lightsail\nGive it a fixed IP address and open the right port\nInstall and configure WireGuard\nConnect your phone by scanning a QR code\nCheck that the VPN works, then clean up so you don't pay for a server you're not using\nI also cover what changes if you would rather use Elastic Compute Cloud (EC2).\nA self-hosted VPN protects your traffic on networks you don't trust. It also makes your connection appear to come from the AWS region you picked.\nBut keep in mind that it doesn't make you anonymous. Your traffic leaves from an AWS address that's tied to your account, and some websites treat data center addresses with suspicion.\nI built this in December 2026 on Ubuntu 24.04 Long Term Support (LTS). I used the browser terminal that Lightsail provides, so you don't need to install anything on your computer.\nTable of Contents\nPrerequisites\nWhat This Will Cost\nLightsail vs. EC2\nHow to Create the Lightsail Instance\nHow to Attach a Static IP Address\nHow to Open the VPN Port in the Firewall\nHow to Connect to the Server and Update It\nHow to Install WireGuard and Enable IP Forwarding\nHow to Generate the Keys\nHow to Write the Server Configuration\nHow to Start WireGuard\nHow to Create the Phone Configuration and QR Code\nHow to Connect Your Phone\nHow to Test the VPN\nHow to Add More Devices\nHow to Use EC2 Instead of Lightsail\nHow to Fix Common Problems\nHow to Keep the Bill Small and Clean Up\nSecurity Notes\nSources and Further Reading\nConclusion\nPrerequisites\nBefore you start, make sure you have:\nAn AWS account. If it's new, you'll see a banner in the Lightsail console about free credits.\nA phone (iOS or Android) where you can install the WireGuard app. I used an iPhone.\nA \nYou can run this VPN on either service, and the WireGuard setup is the same on both. The difference is the console around it.\nLightsail gives you a fixed monthly price, a simple console, a built-in firewall, and a browser terminal. EC2 gives you more instance types and more control. In return, you manage more pieces yourself, such as security groups, an Elastic IP, and key pairs. You also pay for compute, storage, public IPv4 addresses, and data transfer separately.\nFor a personal VPN, Lightsail is the easier choice, so the main steps use it. If you prefer EC2, jump to How to Use EC2 Instead o",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "The page supports the headline"
+          },
+          {
+            "title": "How to Dockerize a MERN E-Commerce Microservices App Using Docker, Docker Compose, and Nginx",
+            "url": "https://www.freecodecamp.org/news/how-to-dockerize-a-mern-e-commerce-microservices-app/",
+            "source": "FreeCodeCamp",
+            "description": "",
+            "detailed_content": "How to Dockerize a MERN E-Commerce Microservices App Using Docker, Docker Compose, and Nginx\nYou'll create Dockerfiles for each service, configure Nginx to serve the frontend and route requests to the backend services, and use Docker Compose to bring everything together\nChanging environment variables after the image has been built won't change the URLs already embedded in the frontend bundle\nBy the end of this tutorial, you'll know how to containerize an existing microservices application and run its services together using Docker Compose and Nginx",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "The page supports the headline"
+          },
+          {
+            "title": "GoHighLevel + Make.com Integration Guide (2026)",
+            "url": "https://dev.to/growupwebtech/gohighlevel-makecom-integration-guide-2026-4oao",
+            "source": "Dev.to",
+            "description": "Originally published on GrowUpWebTech. How to connect GoHighLevel to Make.com, send events both ways and keep credit costs predictable.\n\nMake (formerly Integromat) is a popular way to connect GoHighLevel to the tools it doesn't talk to natively: accounting software, Google Sheets, Slack, custom data",
+            "detailed_content": "GrowUpWebTech\nPosted on Dec 28\n\u2022\nOriginally published at growupwebtech.com\nGoHighLevel + Make.com Integration Guide (2026)\n# automation\n# api\n# nocode\n# crm\nOriginally published on GrowUpWebTech . How to connect GoHighLevel to Make.com, send events both ways and keep credit costs predictable.\nMake (formerly Integromat) is a popular way to connect GoHighLevel to the tools it doesn't talk to natively: accounting software, Google Sheets, Slack, custom databases and payment tools. It's visual like Zapier, but it handles branching, loops and data mapping better, and it usually costs less per run.\nThis guide covers how to connect the two, the two ways to send GoHighLevel events to Make, how to write data back, and how Make counts credits so your bill stays predictable. Platform details are from Make's and HighLevel's documentation as of December 2026.\nQuick Summary: GoHighLevel + Make\nConnect with Make's HighLevel app using a Location (sub-account) or Company OAuth 2.0 connection. The old API-key connections are deprecated.\nGoHighLevel \u2192 Make: use Make's Watch Events trigger, or send a webhook from a HighLevel workflow to a Make Custom Webhook .\nMake \u2192 GoHighLevel: use the Contact, Opportunity, Task and Note modules, or Make an API Call for anything else.\nControl cost: Make charges credits per module run. Filters and routers are free, so filter right after the trigger.\nSee Our Make.com Automation Service\nWhen to Use Make With GoHighLevel\nStart with GoHighLevel's own workflows. Lead follow-up, tags, pipeline moves, internal notifications and reminders all run inside HighLevel at no extra cost. Add Make when data has to move between HighLevel and another system, for example:\nNew leads or won deals copied to Google Sheets, Airtable or a reporting database.\nPaid invoices in Stripe, Razorpay or QuickBooks updating an opportunity in HighLevel.\nBookings, form tools or e-commerce orders creating or updating contacts.\nMulti-step logic with branches, loops and lookups that would be awkward in a HighLevel workflow.\nIf you're still choosing a platform, our n8n vs Make vs Zapier comparison covers pricing and trade-offs, and our GoHighLevel + n8n guide covers the self-hosted route.\nStep 1: Connect Make to GoHighLevel\nIn a Make scenario, add any module from the HighLevel app (Make lists it as HighLevel LeadConnector), click Create a connection and pick a connection type:\nHighLev\nKeep simple automation inside GoHighLevel and use Make for the data that has to cross into other systems. Send events from a workflow so you choose what Make sees, filter early, and upsert instead of search-then-create.\nDo that and the integration stays cheap to run and easy to debug when something changes on either side.\nSources\nMake Help Center: HighLevel LeadConnector app\nMake Apps: GoHighLevel modules\nMake Help Center: How features use credits\nMake: Pricing\nHighLevel Help Center: Workflow Action: Webhook (Outbound)",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "The page supports the headline"
+          },
+          {
+            "title": "How to Build a Typosquatting Checker for Your Domain in Python",
+            "url": "https://www.freecodecamp.org/news/build-a-typosquatting-checker-in-python/",
+            "source": "FreeCodeCamp",
+            "description": "",
+            "detailed_content": "How to Build a Typosquatting Checker for Your Domain in Python\ngenerates the likely typos and lookalikes of your domain\nchecks which of them are registered and live right now\nreads their DNS (Domain Name System) records to tell a parked domain (one that only shows ads or a \"for sale\" page) from one that can receive email\nIf you'd rather not run a script, the WhoisFreaks Typosquatting Checker searches registered domains for lookalikes of yours from the browser",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "The page supports the headline"
+          }
+        ]
+      }
+    },
+    "analyze": {
+      "status": "done",
+      "output": {
+        "vetted_candidates": [
+          {
+            "title": "Writing curl Commands: Methods, Headers, JSON Bodies, Auth and the Flags You Need",
+            "url": "https://dev.to/pulkitgovrani/writing-curl-commands-methods-headers-json-bodies-auth-and-the-flags-you-need-5emh",
+            "source": "Dev.to",
+            "description": "",
+            "detailed_content": "Writing curl Commands: Methods, Headers, JSON Bodies, Auth and the Flags You Need\ncurl prints the response body to stdout and nothing else: no status code, no headers\nv (verbose) shows everything: DNS resolution, the TLS handshake, the request headers curl sent (lines starting with > ), and the response headers (lines starting with\nX HEAD is not the same as -I . It changes the method name but curl still waits for a response body that never arrives, so the command hangs. Use -I\nWhen something doesn't work, -v is the first thing to try",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "The page supports the headline"
+          },
+          {
+            "title": "GitHub Actions Security Checklist for 2026: Pin SHAs, Lock Down pull_request_target, Use OIDC",
+            "url": "https://dev.to/sarahvarghese/github-actions-security-checklist-for-2026-pin-shas-lock-down-pullrequesttarget-use-oidc-4ek8",
+            "source": "Dev.to",
+            "description": "",
+            "detailed_content": "GitHub Actions Security Checklist for 2026: Pin SHAs, Lock Down pull_request_target, Use OIDC\nGitHub's documentation says pinning to a full-length commit SHA is currently the only way to use an action as an immutable release, because an attacker would need a SHA-1 collision to slip in different code\nGitHub's documentation also notes a platform change: it adds a default policy that blocks pull_request_target in public repositories, with enforcement for affected repositories on 2 December 2026\nMandiant recommends replacing long-lived admin tokens in automation with dedicated GitHub Apps or short-lived OIDC tokens that expire in minutes",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "The page supports the headline"
+          },
+          {
+            "title": "How to Build a Cheap Personal VPN on AWS Lightsail or EC2 with WireGuard",
+            "url": "https://www.freecodecamp.org/news/how-to-build-a-cheap-personal-vpn-on-aws-lightsail-or-ec2-with-wireguard/",
+            "source": "FreeCodeCamp",
+            "description": "Public Wi-Fi is convenient, but it can be a little risky, too. Hotels, airports, and caf\u00e9s share the same problem: you don't know who's on the network or who runs it. A virtual private network (VPN) h",
+            "detailed_content": "December 23, 2026\n/\n#vpn\nHow to Build a Cheap Personal VPN on AWS Lightsail or EC2 with WireGuard\nSamuel Emediong Thomas\nPublic Wi-Fi is convenient, but it can be a little risky, too. Hotels, airports, and caf\u00e9s share the same problem: you don't know who's on the network or who runs it.\nA virtual private network (VPN) helps by sending your traffic through an encrypted tunnel to a server that you trust. Most people get that trust from a commercial VPN company. You can also build your own, and it takes less time than you might think.\nIn this tutorial, you'll use WireGuard and a small Amazon Web Services (AWS) server to build a VPN for about $5 a month. Along the way, you will:\nLaunch a small Ubuntu server on AWS Lightsail\nGive it a fixed IP address and open the right port\nInstall and configure WireGuard\nConnect your phone by scanning a QR code\nCheck that the VPN works, then clean up so you don't pay for a server you're not using\nI also cover what changes if you would rather use Elastic Compute Cloud (EC2).\nA self-hosted VPN protects your traffic on networks you don't trust. It also makes your connection appear to come from the AWS region you picked.\nBut keep in mind that it doesn't make you anonymous. Your traffic leaves from an AWS address that's tied to your account, and some websites treat data center addresses with suspicion.\nI built this in December 2026 on Ubuntu 24.04 Long Term Support (LTS). I used the browser terminal that Lightsail provides, so you don't need to install anything on your computer.\nTable of Contents\nPrerequisites\nWhat This Will Cost\nLightsail vs. EC2\nHow to Create the Lightsail Instance\nHow to Attach a Static IP Address\nHow to Open the VPN Port in the Firewall\nHow to Connect to the Server and Update It\nHow to Install WireGuard and Enable IP Forwarding\nHow to Generate the Keys\nHow to Write the Server Configuration\nHow to Start WireGuard\nHow to Create the Phone Configuration and QR Code\nHow to Connect Your Phone\nHow to Test the VPN\nHow to Add More Devices\nHow to Use EC2 Instead of Lightsail\nHow to Fix Common Problems\nHow to Keep the Bill Small and Clean Up\nSecurity Notes\nSources and Further Reading\nConclusion\nPrerequisites\nBefore you start, make sure you have:\nAn AWS account. If it's new, you'll see a banner in the Lightsail console about free credits.\nA phone (iOS or Android) where you can install the WireGuard app. I used an iPhone.\nA \nYou can run this VPN on either service, and the WireGuard setup is the same on both. The difference is the console around it.\nLightsail gives you a fixed monthly price, a simple console, a built-in firewall, and a browser terminal. EC2 gives you more instance types and more control. In return, you manage more pieces yourself, such as security groups, an Elastic IP, and key pairs. You also pay for compute, storage, public IPv4 addresses, and data transfer separately.\nFor a personal VPN, Lightsail is the easier choice, so the main steps use it. If you prefer EC2, jump to How to Use EC2 Instead o",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "The page supports the headline"
+          },
+          {
+            "title": "How to Dockerize a MERN E-Commerce Microservices App Using Docker, Docker Compose, and Nginx",
+            "url": "https://www.freecodecamp.org/news/how-to-dockerize-a-mern-e-commerce-microservices-app/",
+            "source": "FreeCodeCamp",
+            "description": "",
+            "detailed_content": "How to Dockerize a MERN E-Commerce Microservices App Using Docker, Docker Compose, and Nginx\nYou'll create Dockerfiles for each service, configure Nginx to serve the frontend and route requests to the backend services, and use Docker Compose to bring everything together\nChanging environment variables after the image has been built won't change the URLs already embedded in the frontend bundle\nBy the end of this tutorial, you'll know how to containerize an existing microservices application and run its services together using Docker Compose and Nginx",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "The page supports the headline"
+          },
+          {
+            "title": "GoHighLevel + Make.com Integration Guide (2026)",
+            "url": "https://dev.to/growupwebtech/gohighlevel-makecom-integration-guide-2026-4oao",
+            "source": "Dev.to",
+            "description": "Originally published on GrowUpWebTech. How to connect GoHighLevel to Make.com, send events both ways and keep credit costs predictable.\n\nMake (formerly Integromat) is a popular way to connect GoHighLevel to the tools it doesn't talk to natively: accounting software, Google Sheets, Slack, custom data",
+            "detailed_content": "GrowUpWebTech\nPosted on Dec 28\n\u2022\nOriginally published at growupwebtech.com\nGoHighLevel + Make.com Integration Guide (2026)\n# automation\n# api\n# nocode\n# crm\nOriginally published on GrowUpWebTech . How to connect GoHighLevel to Make.com, send events both ways and keep credit costs predictable.\nMake (formerly Integromat) is a popular way to connect GoHighLevel to the tools it doesn't talk to natively: accounting software, Google Sheets, Slack, custom databases and payment tools. It's visual like Zapier, but it handles branching, loops and data mapping better, and it usually costs less per run.\nThis guide covers how to connect the two, the two ways to send GoHighLevel events to Make, how to write data back, and how Make counts credits so your bill stays predictable. Platform details are from Make's and HighLevel's documentation as of December 2026.\nQuick Summary: GoHighLevel + Make\nConnect with Make's HighLevel app using a Location (sub-account) or Company OAuth 2.0 connection. The old API-key connections are deprecated.\nGoHighLevel \u2192 Make: use Make's Watch Events trigger, or send a webhook from a HighLevel workflow to a Make Custom Webhook .\nMake \u2192 GoHighLevel: use the Contact, Opportunity, Task and Note modules, or Make an API Call for anything else.\nControl cost: Make charges credits per module run. Filters and routers are free, so filter right after the trigger.\nSee Our Make.com Automation Service\nWhen to Use Make With GoHighLevel\nStart with GoHighLevel's own workflows. Lead follow-up, tags, pipeline moves, internal notifications and reminders all run inside HighLevel at no extra cost. Add Make when data has to move between HighLevel and another system, for example:\nNew leads or won deals copied to Google Sheets, Airtable or a reporting database.\nPaid invoices in Stripe, Razorpay or QuickBooks updating an opportunity in HighLevel.\nBookings, form tools or e-commerce orders creating or updating contacts.\nMulti-step logic with branches, loops and lookups that would be awkward in a HighLevel workflow.\nIf you're still choosing a platform, our n8n vs Make vs Zapier comparison covers pricing and trade-offs, and our GoHighLevel + n8n guide covers the self-hosted route.\nStep 1: Connect Make to GoHighLevel\nIn a Make scenario, add any module from the HighLevel app (Make lists it as HighLevel LeadConnector), click Create a connection and pick a connection type:\nHighLev\nKeep simple automation inside GoHighLevel and use Make for the data that has to cross into other systems. Send events from a workflow so you choose what Make sees, filter early, and upsert instead of search-then-create.\nDo that and the integration stays cheap to run and easy to debug when something changes on either side.\nSources\nMake Help Center: HighLevel LeadConnector app\nMake Apps: GoHighLevel modules\nMake Help Center: How features use credits\nMake: Pricing\nHighLevel Help Center: Workflow Action: Webhook (Outbound)",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "The page supports the headline"
+          },
+          {
+            "title": "How to Build a Typosquatting Checker for Your Domain in Python",
+            "url": "https://www.freecodecamp.org/news/build-a-typosquatting-checker-in-python/",
+            "source": "FreeCodeCamp",
+            "description": "",
+            "detailed_content": "How to Build a Typosquatting Checker for Your Domain in Python\ngenerates the likely typos and lookalikes of your domain\nchecks which of them are registered and live right now\nreads their DNS (Domain Name System) records to tell a parked domain (one that only shows ads or a \"for sale\" page) from one that can receive email\nIf you'd rather not run a script, the WhoisFreaks Typosquatting Checker searches registered domains for lookalikes of yours from the browser",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "The page supports the headline"
+          }
+        ]
+      }
+    },
+    "editor": {
+      "status": "done",
+      "output": {
+        "final_briefs": [
+          {
+            "category": "Cool Tool",
+            "who_cares": "tech students and early\u2011career developers",
+            "verdict": "READ",
+            "title": "Writing curl Commands: Methods, Headers, JSON Bodies, Auth and the Flags You Need",
+            "source_url": "https://dev.to/pulkitgovrani/writing-curl-commands-methods-headers-json-bodies-auth-and-the-flags-you-need-5emh",
+            "description": "**This guide covers curl commands, methods, headers, JSON bodies, auth, and the flags you need.** By default, curl prints only the response body to stdout, omitting the status code and headers. Adding -v makes curl verbose, showing DNS resolution, TLS handshake, request headers, and response headers. Using -X HEAD differs from -I because curl waits for a body that never arrives, causing the command to hang.",
+            "why_it_matters": "If a request fails, running it with -v helps you spot missing headers or unexpected redirects."
+          },
+          {
+            "category": "Tech Shift",
+            "who_cares": "devops engineers managing CI pipelines",
+            "verdict": "INTEGRATE",
+            "title": "GitHub Actions Security Checklist for 2026: Pin SHAs, Lock Down pull_request_target, Use OIDC",
+            "source_url": "https://dev.to/sarahvarghese/github-actions-security-checklist-for-2026-pin-shas-lock-down-pullrequesttarget-use-oidc-4ek8",
+            "description": "**The article presents a 2026 GitHub Actions Security Checklist covering SHA pinning, pull_request_target lockdown, and OIDC usage.** GitHub documentation says pinning to a full commit SHA is the only way to use an action as an immutable release. GitHub documentation notes a default policy blocks pull_request_target in public repositories, with enforcement on 2 December 2026. Mandiant recommends replacing long-lived admin tokens with dedicated GitHub Apps or short-lived OIDC tokens that expire in minutes.",
+            "why_it_matters": "Pinning actions to a full commit SHA makes them immutable, as attackers would need a SHA-1 collision to change the code."
+          },
+          {
+            "category": "Career & Learning",
+            "who_cares": "early\u2011career developers learning Docker",
+            "verdict": "READ",
+            "title": "How to Dockerize a MERN E-Commerce Microservices App Using Docker, Docker Compose, and Nginx",
+            "source_url": "https://www.freecodecamp.org/news/how-to-dockerize-a-mern-e-commerce-microservices-app/",
+            "description": "**This tutorial shows how to Dockerize a MERN e-commerce app built with microservices.** You'll create Dockerfiles for each service, configure Nginx to serve the frontend, and use Docker Compose to bring everything together. Changing environment variables after the image is built won't change the URLs already embedded in the frontend bundle.",
+            "why_it_matters": "You'll learn how to containerize an existing microservices application and run its services together using Docker Compose and Nginx."
+          },
+          {
+            "category": "Ecosystem Update",
+            "who_cares": "developers who own a domain",
+            "verdict": "READ",
+            "title": "How to Build a Typosquatting Checker for Your Domain in Python",
+            "source_url": "https://www.freecodecamp.org/news/build-a-typosquatting-checker-in-python/",
+            "description": "**This story shows how to build a Python tool that finds lookalike domains for your own site.** It generates the likely typos and lookalikes of your domain. It checks which of them are registered and live right now. It reads DNS records to tell a parked domain from one that can receive email.",
+            "why_it_matters": "You can try the WhoisFreaks Typosquatting Checker to search for lookalikes from the browser."
+          }
+        ]
+      }
+    }
+  },
+  "rejected_urls": [],
+  "restarted": false,
+  "email": {
+    "status": "sent",
+    "attempts": 0,
+    "last_error": null
+  },
+  "attempts": [],
+  "team": {
+    "stories": [
+      {
+        "id": 0,
+        "title": "Writing curl Commands: Methods, Headers, JSON Bodies, Auth and the Flags You Need",
+        "url": "https://dev.to/pulkitgovrani/writing-curl-commands-methods-headers-json-bodies-auth-and-the-flags-you-need-5emh",
+        "source": "Dev.to",
+        "description": "curl is the fastest way to poke an API, reproduce a bug report, or share a request with a teammate. It also has hundreds of options, and a few of the common ones don't do what their names suggest. These are the flags that cover nearly all day-to-day API work, plus the mistakes that cause confusing r",
+        "status": "approved",
+        "drafts": 1,
+        "excerpt": "pulkitgovrani\nPosted on Dec 28\nWriting curl Commands: Methods, Headers, JSON Bodies, Auth and the Flags You Need\n# api\n# webdev\n# devops\n# tutorial\ncurl is the fastest way to poke an API, reproduce a bug report, or share a request with a teammate. It also has hundreds of options, and a few of the common ones don't do what their names suggest. These are the flags that cover nearly all day-to-day API work, plus the mistakes that cause confusing results.\nThe simplest request\ncurl https://api.example.com/users/42\nThat's a GET request. curl prints the response body to stdout and nothing else: no status code, no headers. Most of the flags below exist to see more, or send more.\nSeeing what happened\n-i includes the response headers in the output, before the body.\n-I sends a HEAD request and shows only the headers.\n-v (verbose) shows everything: DNS resolution, the TLS handshake, the request headers curl sent (lines starting with > ), and the response headers (lines starting with < ).\nWhen something doesn't work, -v is the first thing to try. Nine times out of ten the problem is visible in the request headers: a missing Content-Type , the wrong Authorization , or a redirect you didn't expect.\nTo print just the status code, use -w (write-out) and discard the body:\ncurl -s -o /dev/null -w \"%{http_code}\\n\" https://api.example.com/health\n-s silences the progress meter, -o /dev/null throws away the body, and -w prints variables after the transfer. %{time_total} is another useful one for rough timing.\nChoosing the method\n-X sets the method:\ncurl -X DELETE https://api.example.com/users/42\nBut you often don't need it. curl picks the method from the other flags: -d and --json imply POST, -I implies HEAD, -F implies POST. Writing -X POST -d '...' is harmless but redundant.\nTwo places where -X causes trouble:\n-X HEAD is not the same as -I . It changes the method name but curl still waits for a response body that never arrives, so the command hangs. Use -I .\nCombining -X POST with -L (follow redirects) forces every request in the redirect chain to be a POST. Normally, curl follows the HTTP convention that a 301, 302 or 303 response to a POST is followed with a GET. Forcing POST on the redirect target is rarely what you want.\nSending headers\n-H adds a header. Repeat it for each one:\ncurl https://api.example.com/users \\\n-H \"Accept: application/json\" \\\n-H \"X-Request-Id: test-123\"\nF\nYou rarely need to write a complex command from scratch. Browser DevTools can export any request: in the Network tab, right-click a request and choose Copy as cURL. You get every header and cookie the browser sent, which is perfect for reproducing a bug (and also a reason to remove the cookies before sharing it).\nWhen I'm writing one from an API doc instead, I use a curl command generator : choose the method, add headers and a JSON body, and copy a correctly quoted command.\nThe generator is part of ilovekit , a collection of free developer tools. It runs in your browser, so the URLs and tokens",
+        "proven": true,
+        "note": "Essential curl flags and common mistakes for daily API work.",
+        "sentences": [
+          {
+            "kind": "fact",
+            "text": "This guide covers curl commands, methods, headers, JSON bodies, auth, and the flags you need.",
+            "quote": "Writing curl Commands: Methods, Headers, JSON Bodies, Auth and the Flags You Need",
+            "around": "pulkitgovrani\nPosted on Dec 28\nWriting curl Commands: Methods, Headers, JSON Bodies, Auth and the Flags You Need\n# api\n# webdev\n# devops\n# tutorial\ncurl is the fastest way to poke an API, reproduce a bug report, or share a request with a teammate. It also has hundreds of options, and a few of the common ones don't do what their names suggest. These are the flags that cover nearly all day-to-day API work, plus the mistakes that cause confusing results.\nThe simplest request\ncurl https://api.example.com/users/42\nThat's a GET request. curl prints the response "
+          },
+          {
+            "kind": "fact",
+            "text": "By default, curl prints only the response body to stdout, omitting the status code and headers.",
+            "quote": "curl prints the response body to stdout and nothing else: no status code, no headers",
+            "around": "th and the Flags You Need\n# api\n# webdev\n# devops\n# tutorial\ncurl is the fastest way to poke an API, reproduce a bug report, or share a request with a teammate. It also has hundreds of options, and a few of the common ones don't do what their names suggest. These are the flags that cover nearly all day-to-day API work, plus the mistakes that cause confusing results.\nThe simplest request\ncurl https://api.example.com/users/42\nThat's a GET request. curl prints the response body to stdout and nothing else: no status code, no headers. Most of the flags below exist to see more, or send more.\nSeeing what happened\n-i includes the response headers in the output, before the body.\n-I sends a HEAD request and shows only the headers.\n-v (verbose) shows everything: DNS resolution, the TLS handshake, the request headers curl sent (lines starting with > ), and the response headers (lines starting with < ).\nWhen something doesn't work, -v is the first thing to try. Nine times out of ten"
+          },
+          {
+            "kind": "fact",
+            "text": "Adding -v makes curl verbose, showing DNS resolution, TLS handshake, request headers, and response headers.",
+            "quote": "v (verbose) shows everything: DNS resolution, the TLS handshake, the request headers curl sent (lines starting with > ), and the response headers (lines starting with",
+            "around": " cover nearly all day-to-day API work, plus the mistakes that cause confusing results.\nThe simplest request\ncurl https://api.example.com/users/42\nThat's a GET request. curl prints the response body to stdout and nothing else: no status code, no headers. Most of the flags below exist to see more, or send more.\nSeeing what happened\n-i includes the response headers in the output, before the body.\n-I sends a HEAD request and shows only the headers.\n-v (verbose) shows everything: DNS resolution, the TLS handshake, the request headers curl sent (lines starting with > ), and the response headers (lines starting with < ).\nWhen something doesn't work, -v is the first thing to try. Nine times out of ten the problem is visible in the request headers: a missing Content-Type , the wrong Authorization , or a redirect you didn't expect.\nTo print just the status code, use -w (write-out) and discard the body:\ncurl -s -o /dev/null -w \"%{http_code}\\n\" https://api.example.com/health\n-s silences the progress meter, -o /dev/null throws away the body, and -w prints variabl"
+          },
+          {
+            "kind": "fact",
+            "text": "Using -X HEAD differs from -I because curl waits for a body that never arrives, causing the command to hang.",
+            "quote": "X HEAD is not the same as -I . It changes the method name but curl still waits for a response body that never arrives, so the command hangs. Use -I",
+            "around": "meter, -o /dev/null throws away the body, and -w prints variables after the transfer. %{time_total} is another useful one for rough timing.\nChoosing the method\n-X sets the method:\ncurl -X DELETE https://api.example.com/users/42\nBut you often don't need it. curl picks the method from the other flags: -d and --json imply POST, -I implies HEAD, -F implies POST. Writing -X POST -d '...' is harmless but redundant.\nTwo places where -X causes trouble:\n-X HEAD is not the same as -I . It changes the method name but curl still waits for a response body that never arrives, so the command hangs. Use -I .\nCombining -X POST with -L (follow redirects) forces every request in the redirect chain to be a POST. Normally, curl follows the HTTP convention that a 301, 302 or 303 response to a POST is followed with a GET. Forcing POST on the redirect target is rarely what you want.\nSending headers\n-H adds a header. Repeat it for each one:\ncurl https://api.example.com/users \\\n-H \"Accept: application/json\" \\\n-H \"X-Request-Id: test-123\"\nFor bearer tokens, u"
+          },
+          {
+            "kind": "idea",
+            "text": "If a request fails, running it with -v helps you spot missing headers or unexpected redirects.",
+            "quote": "When something doesn't work, -v is the first thing to try",
+            "around": " prints the response body to stdout and nothing else: no status code, no headers. Most of the flags below exist to see more, or send more.\nSeeing what happened\n-i includes the response headers in the output, before the body.\n-I sends a HEAD request and shows only the headers.\n-v (verbose) shows everything: DNS resolution, the TLS handshake, the request headers curl sent (lines starting with > ), and the response headers (lines starting with < ).\nWhen something doesn't work, -v is the first thing to try. Nine times out of ten the problem is visible in the request headers: a missing Content-Type , the wrong Authorization , or a redirect you didn't expect.\nTo print just the status code, use -w (write-out) and discard the body:\ncurl -s -o /dev/null -w \"%{http_code}\\n\" https://api.example.com/health\n-s silences the progress meter, -o /dev/null throws away the body, and -w prints variables after the transfer. %{time_total} is another useful one for "
+          }
+        ],
+        "problems": [],
+        "draft": {
+          "category": "Cool Tool",
+          "who_cares": "tech students and early\u2011career developers",
+          "verdict": "READ",
+          "title": "Writing curl Commands: Methods, Headers, JSON Bodies, Auth and the Flags You Need",
+          "source_url": "https://dev.to/pulkitgovrani/writing-curl-commands-methods-headers-json-bodies-auth-and-the-flags-you-need-5emh",
+          "description": "**This guide covers curl commands, methods, headers, JSON bodies, auth, and the flags you need.** By default, curl prints only the response body to stdout, omitting the status code and headers. Adding -v makes curl verbose, showing DNS resolution, TLS handshake, request headers, and response headers. Using -X HEAD differs from -I because curl waits for a body that never arrives, causing the command to hang.",
+          "why_it_matters": "If a request fails, running it with -v helps you spot missing headers or unexpected redirects."
+        }
+      },
+      {
+        "id": 1,
+        "title": "GitHub Actions Security Checklist for 2026: Pin SHAs, Lock Down pull_request_target, Use OIDC",
+        "url": "https://dev.to/sarahvarghese/github-actions-security-checklist-for-2026-pin-shas-lock-down-pullrequesttarget-use-oidc-4ek8",
+        "source": "Dev.to",
+        "description": "Your CI pipeline holds some of the most valuable things you own: deploy keys, package publishing rights and cloud credentials. In 2026 attackers noticed. A poisoned Trivy GitHub Action in March exposed publishing credentials in the TeamPCP campaign, and Google's Mandiant team reported that multiple ",
+        "status": "approved",
+        "drafts": 1,
+        "excerpt": "Sarah Varghese\nPosted on Dec 28\n\u2022\nAI-assisted\nGitHub Actions Security Checklist for 2026: Pin SHAs, Lock Down pull_request_target, Use OIDC\n# github\n# devops\n# security\n# cicd\nYour CI pipeline holds some of the most valuable things you own: deploy keys, package publishing rights and cloud credentials. In 2026 attackers noticed. A poisoned Trivy GitHub Action in March exposed publishing credentials in the TeamPCP campaign, and Google's Mandiant team reported that multiple supply chain campaigns used the pull_request_target trigger as their initial entry point. In December, Redis disclosed that an attacker used stolen GitHub tokens to add malicious workflows. This post is a practical checklist for hardening GitHub Actions, drawn from GitHub's own documentation, the OWASP cheat sheet and Mandiant's guidance.\n1. Pin third-party actions to a full commit SHA\nA tag such as @v4 can be moved by whoever controls that repository. GitHub's documentation says pinning to a full-length commit SHA is currently the only way to use an action as an immutable release, because an attacker would need a SHA-1 collision to slip in different code.\n# Before\n- uses : actions/checkout@v4\n# After (keep the version in a comment so humans and Dependabot understand it)\n- uses : actions/checkout@<full-40-character-commit-sha> # v4.x.y\nTwo tips from the docs: verify the SHA belongs to the action's own repository and not a fork, and use the repository or organisation policy that requires actions to be pinned to a full-length SHA, so nobody forgets. Enable Dependabot for the github-actions ecosystem so pins keep moving forward.\n2. Give the token the least privilege\nSet permissions at the top of each workflow, and grant more only to the job that needs it:\npermissions :\ncontents : read\njobs :\nrelease :\npermissions :\ncontents : write\nid-token : write # only for jobs that deploy with OIDC\nAlso set the repository default for GITHUB_TOKEN to read-only in the settings.\n3. Treat pull_request_target as dangerous\nA normal pull_request workflow from a fork runs with limited permissions. pull_request_target is different: GitHub's documentation explains that the workflow comes from the base repository's default branch , and the job receives the base repository's GITHUB_TOKEN and access to repository and organisation secrets.\nThe classic mistake, often called a \"pwn request\", is to check out the pull reques\nIf you only need to label or comment on pull requests, keep the workflow from running any code from the pull request. If you need to run tests, use the regular pull_request trigger, and move any privileged follow-up step into a separate workflow_run job that only handles trusted artifacts. GitHub's documentation also notes a platform change: it adds a default policy that blocks pull_request_target in public repositories, with enforcement for affected repositories on 2 December 2026. If you truly need the trigger, create an explicit Actions policy that allows it and review it carefully. If your",
+        "proven": true,
+        "note": "Critical CI/CD security practices for 2026, highly relevant for developers.",
+        "sentences": [
+          {
+            "kind": "fact",
+            "text": "The article presents a 2026 GitHub Actions Security Checklist covering SHA pinning, pull_request_target lockdown, and OIDC usage.",
+            "quote": "GitHub Actions Security Checklist for 2026: Pin SHAs, Lock Down pull_request_target, Use OIDC",
+            "around": "Sarah Varghese\nPosted on Dec 28\n\u2022\nAI-assisted\nGitHub Actions Security Checklist for 2026: Pin SHAs, Lock Down pull_request_target, Use OIDC\n# github\n# devops\n# security\n# cicd\nYour CI pipeline holds some of the most valuable things you own: deploy keys, package publishing rights and cloud credentials. In 2026 attackers noticed. A poisoned Trivy GitHub Action in March exposed publishing credentials in the TeamPCP campaign, and Google's Mandiant team reported that multiple supply chain campaigns used the pull_request_target trigger as their initial entry point. In December, Redis disc"
+          },
+          {
+            "kind": "fact",
+            "text": "GitHub documentation says pinning to a full commit SHA is the only way to use an action as an immutable release.",
+            "quote": "GitHub's documentation says pinning to a full-length commit SHA is currently the only way to use an action as an immutable release, because an attacker would need a SHA-1 collision to slip in different code",
+            "around": "chain campaigns used the pull_request_target trigger as their initial entry point. In December, Redis disclosed that an attacker used stolen GitHub tokens to add malicious workflows. This post is a practical checklist for hardening GitHub Actions, drawn from GitHub's own documentation, the OWASP cheat sheet and Mandiant's guidance.\n1. Pin third-party actions to a full commit SHA\nA tag such as @v4 can be moved by whoever controls that repository. GitHub's documentation says pinning to a full-length commit SHA is currently the only way to use an action as an immutable release, because an attacker would need a SHA-1 collision to slip in different code.\n# Before\n- uses : actions/checkout@v4\n# After (keep the version in a comment so humans and Dependabot understand it)\n- uses : actions/checkout@<full-40-character-commit-sha> # v4.x.y\nTwo tips from the docs: verify the SHA belongs to the action's own repository and not a fork, and use the repository or organisation policy that requires actions to be pinned to a full-length SHA, so nobody forgets. Enable Dependabot for the github-actions ecosyste"
+          },
+          {
+            "kind": "fact",
+            "text": "GitHub documentation notes a default policy blocks pull_request_target in public repositories, with enforcement on 2 December 2026.",
+            "quote": "GitHub's documentation also notes a platform change: it adds a default policy that blocks pull_request_target in public repositories, with enforcement for affected repositories on 2 December 2026",
+            "around": "\nsteps :\n- uses : actions/checkout@<sha>\nwith :\nref : ${{ github.event.pull_request.head.sha }}\n- run : make test # runs the attacker's code with your secrets\nIf you only need to label or comment on pull requests, keep the workflow from running any code from the pull request. If you need to run tests, use the regular pull_request trigger, and move any privileged follow-up step into a separate workflow_run job that only handles trusted artifacts. GitHub's documentation also notes a platform change: it adds a default policy that blocks pull_request_target in public repositories, with enforcement for affected repositories on 2 December 2026. If you truly need the trigger, create an explicit Actions policy that allows it and review it carefully. If your repository has no legitimate use for it, restricting the event removes the risk.\n4. Stop script injection\nExpressions such as ${{ github.event.pull_request.title }} are expanded before the shell runs, so a pull request title containing shell syntax can run commands. Pass untrusted values through environment variables instead:\n# Risky"
+          },
+          {
+            "kind": "fact",
+            "text": "Mandiant recommends replacing long-lived admin tokens with dedicated GitHub Apps or short-lived OIDC tokens that expire in minutes.",
+            "quote": "Mandiant recommends replacing long-lived admin tokens in automation with dedicated GitHub Apps or short-lived OIDC tokens that expire in minutes",
+            "around": "ands. Pass untrusted values through environment variables instead:\n# Risky\n- run : echo \"Title: ${{ github.event.pull_request.title }}\"\n# Safer\n- env :\nPR_TITLE : ${{ github.event.pull_request.title }}\nrun : echo \"Title: $PR_TITLE\"\nTreat branch names, issue titles, comments and commit messages as untrusted input too.\n5. Replace long-lived secrets with OIDC\nStatic cloud keys and personal access tokens stored in secrets are what attackers harvest. Mandiant recommends replacing long-lived admin tokens in automation with dedicated GitHub Apps or short-lived OIDC tokens that expire in minutes. Most major cloud providers let you trust your workflow's OIDC identity and restrict it to a specific repository, branch or environment.\nFor the tokens you cannot remove, cap their lifetime. Mandiant's example is a maximum of seven days for personal access tokens and API keys.\n6. Use environments and approvals for production\nStore production secrets in a GitHub environment with required reviewers, not in repository-wide secrets. A malicious work"
+          },
+          {
+            "kind": "idea",
+            "text": "Pinning actions to a full commit SHA makes them immutable, as attackers would need a SHA-1 collision to change the code.",
+            "quote": "GitHub's documentation says pinning to a full-length commit SHA is currently the only way to use an action as an immutable release, because an attacker would need a SHA-1 collision to slip in different code",
+            "around": "chain campaigns used the pull_request_target trigger as their initial entry point. In December, Redis disclosed that an attacker used stolen GitHub tokens to add malicious workflows. This post is a practical checklist for hardening GitHub Actions, drawn from GitHub's own documentation, the OWASP cheat sheet and Mandiant's guidance.\n1. Pin third-party actions to a full commit SHA\nA tag such as @v4 can be moved by whoever controls that repository. GitHub's documentation says pinning to a full-length commit SHA is currently the only way to use an action as an immutable release, because an attacker would need a SHA-1 collision to slip in different code.\n# Before\n- uses : actions/checkout@v4\n# After (keep the version in a comment so humans and Dependabot understand it)\n- uses : actions/checkout@<full-40-character-commit-sha> # v4.x.y\nTwo tips from the docs: verify the SHA belongs to the action's own repository and not a fork, and use the repository or organisation policy that requires actions to be pinned to a full-length SHA, so nobody forgets. Enable Dependabot for the github-actions ecosyste"
+          }
+        ],
+        "problems": [],
+        "draft": {
+          "category": "Tech Shift",
+          "who_cares": "devops engineers managing CI pipelines",
+          "verdict": "INTEGRATE",
+          "title": "GitHub Actions Security Checklist for 2026: Pin SHAs, Lock Down pull_request_target, Use OIDC",
+          "source_url": "https://dev.to/sarahvarghese/github-actions-security-checklist-for-2026-pin-shas-lock-down-pullrequesttarget-use-oidc-4ek8",
+          "description": "**The article presents a 2026 GitHub Actions Security Checklist covering SHA pinning, pull_request_target lockdown, and OIDC usage.** GitHub documentation says pinning to a full commit SHA is the only way to use an action as an immutable release. GitHub documentation notes a default policy blocks pull_request_target in public repositories, with enforcement on 2 December 2026. Mandiant recommends replacing long-lived admin tokens with dedicated GitHub Apps or short-lived OIDC tokens that expire in minutes.",
+          "why_it_matters": "Pinning actions to a full commit SHA makes them immutable, as attackers would need a SHA-1 collision to change the code."
+        }
+      },
+      {
+        "id": 2,
+        "title": "How to Build a Cheap Personal VPN on AWS Lightsail or EC2 with WireGuard",
+        "url": "https://www.freecodecamp.org/news/how-to-build-a-cheap-personal-vpn-on-aws-lightsail-or-ec2-with-wireguard/",
+        "source": "FreeCodeCamp",
+        "description": "Public Wi-Fi is convenient, but it can be a little risky, too. Hotels, airports, and caf\u00e9s share the same problem: you don't know who's on the network or who runs it. A virtual private network (VPN) h",
+        "status": "accepted",
+        "drafts": 0,
+        "excerpt": "December 23, 2026\n/\n#vpn\nHow to Build a Cheap Personal VPN on AWS Lightsail or EC2 with WireGuard\nSamuel Emediong Thomas\nPublic Wi-Fi is convenient, but it can be a little risky, too. Hotels, airports, and caf\u00e9s share the same problem: you don't know who's on the network or who runs it.\nA virtual private network (VPN) helps by sending your traffic through an encrypted tunnel to a server that you trust. Most people get that trust from a commercial VPN company. You can also build your own, and it takes less time than you might think.\nIn this tutorial, you'll use WireGuard and a small Amazon Web Services (AWS) server to build a VPN for about $5 a month. Along the way, you will:\nLaunch a small Ubuntu server on AWS Lightsail\nGive it a fixed IP address and open the right port\nInstall and configure WireGuard\nConnect your phone by scanning a QR code\nCheck that the VPN works, then clean up so you don't pay for a server you're not using\nI also cover what changes if you would rather use Elastic Compute Cloud (EC2).\nA self-hosted VPN protects your traffic on networks you don't trust. It also makes your connection appear to come from the AWS region you picked.\nBut keep in mind that it doesn't make you anonymous. Your traffic leaves from an AWS address that's tied to your account, and some websites treat data center addresses with suspicion.\nI built this in December 2026 on Ubuntu 24.04 Long Term Support (LTS). I used the browser terminal that Lightsail provides, so you don't need to install anything on your computer.\nTable of Contents\nPrerequisites\nWhat This Will Cost\nLightsail vs. EC2\nHow to Create the Lightsail Instance\nHow to Attach a Static IP Address\nHow to Open the VPN Port in the Firewall\nHow to Connect to the Server and Update It\nHow to Install WireGuard and Enable IP Forwarding\nHow to Generate the Keys\nHow to Write the Server Configuration\nHow to Start WireGuard\nHow to Create the Phone Configuration and QR Code\nHow to Connect Your Phone\nHow to Test the VPN\nHow to Add More Devices\nHow to Use EC2 Instead of Lightsail\nHow to Fix Common Problems\nHow to Keep the Bill Small and Clean Up\nSecurity Notes\nSources and Further Reading\nConclusion\nPrerequisites\nBefore you start, make sure you have:\nAn AWS account. If it's new, you'll see a banner in the Lightsail console about free credits.\nA phone (iOS or Android) where you can install the WireGuard app. I used an iPhone.\nA \nYou can run this VPN on either service, and the WireGuard setup is the same on both. The difference is the console around it.\nLightsail gives you a fixed monthly price, a simple console, a built-in firewall, and a browser terminal. EC2 gives you more instance types and more control. In return, you manage more pieces yourself, such as security groups, an Elastic IP, and key pairs. You also pay for compute, storage, public IPv4 addresses, and data transfer separately.\nFor a personal VPN, Lightsail is the easier choice, so the main steps use it. If you prefer EC2, jump to How to Use EC2 Instead o",
+        "proven": true
+      },
+      {
+        "id": 3,
+        "title": "How to Dockerize a MERN E-Commerce Microservices App Using Docker, Docker Compose, and Nginx",
+        "url": "https://www.freecodecamp.org/news/how-to-dockerize-a-mern-e-commerce-microservices-app/",
+        "source": "FreeCodeCamp",
+        "description": "A microservices architecture, often just simply called microservices, is a popular approach to building applications. It breaks down a large system into small, independent services, each designed to d",
+        "status": "approved",
+        "drafts": 1,
+        "excerpt": "December 23, 2026\n/\n#Docker\nHow to Dockerize a MERN E-Commerce Microservices App Using Docker, Docker Compose, and Nginx\nTaiwo Adefowope Shobo\nA microservices architecture, often just simply called microservices, is a popular approach to building applications. It breaks down a large system into small, independent services, each designed to do one job well. When a user makes a request, these services work together behind the scenes to deliver the final response.\nIn this tutorial, you'll containerize an existing MERN stack e-commerce application built on a microservices architecture. The application, cloned from this GitHub repository , consists of four backend services and a React frontend.\nYou'll create Dockerfiles for each service, configure Nginx to serve the frontend and route requests to the backend services, and use Docker Compose to bring everything together.\nBy the end of this tutorial, you'll know how to containerize an existing microservices application and run its services together using Docker Compose and Nginx.\nTable of Contents\nPrerequisites\nClone and Explore the Application\nInstall the Dependencies\nConfigure MongoDB Atlas\nStep 1: Create a MongoDB Atlas Cluster\nStep 2: Create the Databases\nStep 3: Configure the Connection URIs\nStep 4: Verify the Database Connections\nDockerize the Backend Microservices\nUnderstanding the Dockerfile\nDockerfiles for the Other Microservices\nBuild the Backend Docker Images\nVerify the Docker Images\nConfigure Nginx as the Backend API Gateway\nUnderstanding the Nginx Configuration\nHow the API Gateway Works\nDockerize the React Frontend\nUnderstanding the Frontend Dockerfile\nConfigure Nginx for the React Frontend\nHandle React client-side routing\nConfigure Frontend Health Checks\nUnderstand How the Frontend and Backend Work Together\nBuild and Verify the Frontend Image\nConfigure Docker Compose\nDefine Reusable Service Configurations\nConfigure the Backend Microservices\nConfigure Service Dependencies\nConfigure the Frontend Service\nConfigure the Nginx API Gateway\nDefine the Docker Network\nManage Environment Variables Securely\nStart and Test the Complete Application\nVerify the Containers\nTest the Application\nStop the Application\nConclusion\nPrerequisites\nBefore following this tutorial, make sure you have the following tools installed and configured:\nNode.js and npm: To install the dependencies for the backend microservices and React \nIn this tutorial, you've taken an existing MERN e-commerce microservices application and containerized it using Docker and Docker Compose.\nYou created multi-stage Dockerfiles for the backend microservices and React frontend, configured Nginx to route requests between the frontend and backend services, and used Docker Compose to manage the application as a single environment.\nBy completing this project, you've gained practical experience working with an existing application and preparing it to run in containers. These concepts provide a foundation for exploring more advanced deployment workflow",
+        "proven": true,
+        "note": "Comprehensive guide to containerizing MERN microservices with Docker.",
+        "sentences": [
+          {
+            "kind": "fact",
+            "text": "This tutorial shows how to Dockerize a MERN e-commerce app built with microservices.",
+            "quote": "How to Dockerize a MERN E-Commerce Microservices App Using Docker, Docker Compose, and Nginx",
+            "around": "December 23, 2026\n/\n#Docker\nHow to Dockerize a MERN E-Commerce Microservices App Using Docker, Docker Compose, and Nginx\nTaiwo Adefowope Shobo\nA microservices architecture, often just simply called microservices, is a popular approach to building applications. It breaks down a large system into small, independent services, each designed to do one job well. When a user makes a request, these services work together behind the scenes to deliver the final response.\nIn this tutorial, you'll containerize an existing MERN stack e-commerce application built on a microserv"
+          },
+          {
+            "kind": "fact",
+            "text": "You'll create Dockerfiles for each service, configure Nginx to serve the frontend, and use Docker Compose to bring everything together.",
+            "quote": "You'll create Dockerfiles for each service, configure Nginx to serve the frontend and route requests to the backend services, and use Docker Compose to bring everything together",
+            "around": "plications. It breaks down a large system into small, independent services, each designed to do one job well. When a user makes a request, these services work together behind the scenes to deliver the final response.\nIn this tutorial, you'll containerize an existing MERN stack e-commerce application built on a microservices architecture. The application, cloned from this GitHub repository , consists of four backend services and a React frontend.\nYou'll create Dockerfiles for each service, configure Nginx to serve the frontend and route requests to the backend services, and use Docker Compose to bring everything together.\nBy the end of this tutorial, you'll know how to containerize an existing microservices application and run its services together using Docker Compose and Nginx.\nTable of Contents\nPrerequisites\nClone and Explore the Application\nInstall the Dependencies\nConfigure MongoDB Atlas\nStep 1: Create a MongoDB Atlas Cluster\nStep 2: Create the Databases\nStep 3: Configure the Connection URIs\nStep 4: Verify the Database Connections\nDockerize the Backend Micr"
+          },
+          {
+            "kind": "fact",
+            "text": "Changing environment variables after the image is built won't change the URLs already embedded in the frontend bundle.",
+            "quote": "Changing environment variables after the image has been built won't change the URLs already embedded in the frontend bundle",
+            "around": "PRODUCT_SERVICE_URL\nENV REACT_APP_CART_SERVICE_URL=$REACT_APP_CART_SERVICE_URL\nENV REACT_APP_ORDER_SERVICE_URL=$REACT_APP_ORDER_SERVICE_URL\nFinally, you build the React application:\nRUN npm run build\nThis generates the production files in the /app/build directory. These are the files you'll copy into the production Nginx image.\nNote: Because you're using REACT_APP_ variables, their values are embedded into the React application during the build. Changing environment variables after the image has been built won't change the URLs already embedded in the frontend bundle.\nStage 2: Create the production Nginx image\nNext, you start a second stage using the Nginx 1.27 Alpine image:\nFROM nginx:1.27-alpine AS production\nYou don't need the Node.js environment to serve the completed React application. Instead, Nginx serves the static files generated in the first stage.\nYou first remove the default static files from the Nginx image:\nRUN rm -rf /usr/share/nginx/html/*\nThen, you copy your React production build into Nginx"
+          },
+          {
+            "kind": "idea",
+            "text": "You'll learn how to containerize an existing microservices application and run its services together using Docker Compose and Nginx.",
+            "quote": "By the end of this tutorial, you'll know how to containerize an existing microservices application and run its services together using Docker Compose and Nginx",
+            "around": "scenes to deliver the final response.\nIn this tutorial, you'll containerize an existing MERN stack e-commerce application built on a microservices architecture. The application, cloned from this GitHub repository , consists of four backend services and a React frontend.\nYou'll create Dockerfiles for each service, configure Nginx to serve the frontend and route requests to the backend services, and use Docker Compose to bring everything together.\nBy the end of this tutorial, you'll know how to containerize an existing microservices application and run its services together using Docker Compose and Nginx.\nTable of Contents\nPrerequisites\nClone and Explore the Application\nInstall the Dependencies\nConfigure MongoDB Atlas\nStep 1: Create a MongoDB Atlas Cluster\nStep 2: Create the Databases\nStep 3: Configure the Connection URIs\nStep 4: Verify the Database Connections\nDockerize the Backend Microservices\nUnderstanding the Dockerfile\nDockerfiles for the Other Microservices\nBuild the Backend Docker Images\nVerify the Docker Images\nConfigure Nginx as the Ba"
+          }
+        ],
+        "problems": [],
+        "draft": {
+          "category": "Career & Learning",
+          "who_cares": "early\u2011career developers learning Docker",
+          "verdict": "READ",
+          "title": "How to Dockerize a MERN E-Commerce Microservices App Using Docker, Docker Compose, and Nginx",
+          "source_url": "https://www.freecodecamp.org/news/how-to-dockerize-a-mern-e-commerce-microservices-app/",
+          "description": "**This tutorial shows how to Dockerize a MERN e-commerce app built with microservices.** You'll create Dockerfiles for each service, configure Nginx to serve the frontend, and use Docker Compose to bring everything together. Changing environment variables after the image is built won't change the URLs already embedded in the frontend bundle.",
+          "why_it_matters": "You'll learn how to containerize an existing microservices application and run its services together using Docker Compose and Nginx."
+        }
+      },
+      {
+        "id": 4,
+        "title": "GoHighLevel + Make.com Integration Guide (2026)",
+        "url": "https://dev.to/growupwebtech/gohighlevel-makecom-integration-guide-2026-4oao",
+        "source": "Dev.to",
+        "description": "Originally published on GrowUpWebTech. How to connect GoHighLevel to Make.com, send events both ways and keep credit costs predictable.\n\nMake (formerly Integromat) is a popular way to connect GoHighLevel to the tools it doesn't talk to natively: accounting software, Google Sheets, Slack, custom data",
+        "status": "accepted",
+        "drafts": 0,
+        "excerpt": "GrowUpWebTech\nPosted on Dec 28\n\u2022\nOriginally published at growupwebtech.com\nGoHighLevel + Make.com Integration Guide (2026)\n# automation\n# api\n# nocode\n# crm\nOriginally published on GrowUpWebTech . How to connect GoHighLevel to Make.com, send events both ways and keep credit costs predictable.\nMake (formerly Integromat) is a popular way to connect GoHighLevel to the tools it doesn't talk to natively: accounting software, Google Sheets, Slack, custom databases and payment tools. It's visual like Zapier, but it handles branching, loops and data mapping better, and it usually costs less per run.\nThis guide covers how to connect the two, the two ways to send GoHighLevel events to Make, how to write data back, and how Make counts credits so your bill stays predictable. Platform details are from Make's and HighLevel's documentation as of December 2026.\nQuick Summary: GoHighLevel + Make\nConnect with Make's HighLevel app using a Location (sub-account) or Company OAuth 2.0 connection. The old API-key connections are deprecated.\nGoHighLevel \u2192 Make: use Make's Watch Events trigger, or send a webhook from a HighLevel workflow to a Make Custom Webhook .\nMake \u2192 GoHighLevel: use the Contact, Opportunity, Task and Note modules, or Make an API Call for anything else.\nControl cost: Make charges credits per module run. Filters and routers are free, so filter right after the trigger.\nSee Our Make.com Automation Service\nWhen to Use Make With GoHighLevel\nStart with GoHighLevel's own workflows. Lead follow-up, tags, pipeline moves, internal notifications and reminders all run inside HighLevel at no extra cost. Add Make when data has to move between HighLevel and another system, for example:\nNew leads or won deals copied to Google Sheets, Airtable or a reporting database.\nPaid invoices in Stripe, Razorpay or QuickBooks updating an opportunity in HighLevel.\nBookings, form tools or e-commerce orders creating or updating contacts.\nMulti-step logic with branches, loops and lookups that would be awkward in a HighLevel workflow.\nIf you're still choosing a platform, our n8n vs Make vs Zapier comparison covers pricing and trade-offs, and our GoHighLevel + n8n guide covers the self-hosted route.\nStep 1: Connect Make to GoHighLevel\nIn a Make scenario, add any module from the HighLevel app (Make lists it as HighLevel LeadConnector), click Create a connection and pick a connection type:\nHighLev\nKeep simple automation inside GoHighLevel and use Make for the data that has to cross into other systems. Send events from a workflow so you choose what Make sees, filter early, and upsert instead of search-then-create.\nDo that and the integration stays cheap to run and easy to debug when something changes on either side.\nSources\nMake Help Center: HighLevel LeadConnector app\nMake Apps: GoHighLevel modules\nMake Help Center: How features use credits\nMake: Pricing\nHighLevel Help Center: Workflow Action: Webhook (Outbound)",
+        "proven": true
+      },
+      {
+        "id": 5,
+        "title": "How to Build a Typosquatting Checker for Your Domain in Python",
+        "url": "https://www.freecodecamp.org/news/build-a-typosquatting-checker-in-python/",
+        "source": "FreeCodeCamp",
+        "description": "In May 2026, the FBI published a list of 36 fake domains made to look like the official FIFA World Cup sites. Some used a different ending, like fifa.click. Others added a word, like jobs-fifa.com. If",
+        "status": "approved",
+        "drafts": 1,
+        "excerpt": "December 22, 2026\n/\n#Security\nHow to Build a Typosquatting Checker for Your Domain in Python\nFurqan Ashraf\nIn May 2026, the FBI published a list of 36 fake domains made to look like the official FIFA World Cup sites. Some used a different ending, like fifa.click . Others added a word, like jobs-fifa.com . If you typed one of those by mistake, or clicked one in an email, you'd land on a site that had nothing to do with FIFA.\nThis is called typosquatting: someone registers a domain that looks like a real one and waits for people to land on it by mistake, or trust it at a glance. And it doesn't only happen to FIFA. If you run a website, a small SaaS (software as a service) product, or an open source project with its own domain, someone may already own a few names that look like yours.\nMost articles on this topic teach you how to spot a fake link, but this one goes the other way. Instead of checking one link, you'll check your own domain for lookalikes, with a small Python tool that does the following:\ngenerates the likely typos and lookalikes of your domain\nchecks which of them are registered and live right now\nreads their DNS (Domain Name System) records to tell a parked domain (one that only shows ads or a \"for sale\" page) from one that can receive email\nsorts them by registration date so the new ones come first\nruns again later and shows you only what changed\nI'll use github.com as the example throughout, because almost every developer knows it. You can follow along with your own domain instead. The script only uses the Python standard library, so there's nothing to install.\nTable of Contents\nPrerequisites\nWhat Counts as a Lookalike Domain?\nStep 1: Set Up the Project\nStep 2: Generate the Typos\nStep 3: Check Which Ones Exist\nStep 4: Read the DNS Records\nStep 5: Find Out When Each One Was Registered\nStep 6: Run the Full Check\nStep 7: Only See What Changed\nThe Complete Script\nWhat the Script Doesn't Catch\nWhat to Do When You Find a Lookalike\nWrapping Up\nPrerequisites\nTo follow along, you'll need:\nPython 3.9 or later. Run python --version to check (on macOS and Linux, the command may be python3 ).\nA terminal: PowerShell or Command Prompt on Windows, Terminal on macOS or Linux.\nBasic Python knowledge: functions, loops, and dictionaries.\nA domain to check. Use one you own or work on. The script only makes public lookups that anyone can make, but it's good manners \nStart reading from the top. Four domains were registered in October 2026, about two months before my run. Three of them are combos built from words.txt : account- , -verify , and secure- . None of them can receive email, but all four point to a live server, and none of them use a name server from the parking list. That doesn't prove anything bad. It just means a person should go and look. Do it safely, with a free scanner like urlscan.io that loads the page for you, instead of opening it in your own browser.\nOne more domain is worth noticing: githubsecure.com was registered on December 14, 202",
+        "proven": true,
+        "note": "Practical Python security tool to protect against typosquatting attacks.",
+        "sentences": [
+          {
+            "kind": "fact",
+            "text": "This story shows how to build a Python tool that finds lookalike domains for your own site.",
+            "quote": "How to Build a Typosquatting Checker for Your Domain in Python",
+            "around": "December 22, 2026\n/\n#Security\nHow to Build a Typosquatting Checker for Your Domain in Python\nFurqan Ashraf\nIn May 2026, the FBI published a list of 36 fake domains made to look like the official FIFA World Cup sites. Some used a different ending, like fifa.click . Others added a word, like jobs-fifa.com . If you typed one of those by mistake, or clicked one in an email, you'd land on a site that had nothing to do with FIFA.\nThis is called typosquatting: someone registers a domain that looks like a real one and waits for people to land o"
+          },
+          {
+            "kind": "fact",
+            "text": "It generates the likely typos and lookalikes of your domain.",
+            "quote": "generates the likely typos and lookalikes of your domain",
+            "around": "ust it at a glance. And it doesn't only happen to FIFA. If you run a website, a small SaaS (software as a service) product, or an open source project with its own domain, someone may already own a few names that look like yours.\nMost articles on this topic teach you how to spot a fake link, but this one goes the other way. Instead of checking one link, you'll check your own domain for lookalikes, with a small Python tool that does the following:\ngenerates the likely typos and lookalikes of your domain\nchecks which of them are registered and live right now\nreads their DNS (Domain Name System) records to tell a parked domain (one that only shows ads or a \"for sale\" page) from one that can receive email\nsorts them by registration date so the new ones come first\nruns again later and shows you only what changed\nI'll use github.com as the example throughout, because almost every developer knows it. You can follow along with your own domain instead."
+          },
+          {
+            "kind": "fact",
+            "text": "It checks which of them are registered and live right now.",
+            "quote": "checks which of them are registered and live right now",
+            "around": "f you run a website, a small SaaS (software as a service) product, or an open source project with its own domain, someone may already own a few names that look like yours.\nMost articles on this topic teach you how to spot a fake link, but this one goes the other way. Instead of checking one link, you'll check your own domain for lookalikes, with a small Python tool that does the following:\ngenerates the likely typos and lookalikes of your domain\nchecks which of them are registered and live right now\nreads their DNS (Domain Name System) records to tell a parked domain (one that only shows ads or a \"for sale\" page) from one that can receive email\nsorts them by registration date so the new ones come first\nruns again later and shows you only what changed\nI'll use github.com as the example throughout, because almost every developer knows it. You can follow along with your own domain instead. The script only uses the Python standard library, so t"
+          },
+          {
+            "kind": "fact",
+            "text": "It reads DNS records to tell a parked domain from one that can receive email.",
+            "quote": "reads their DNS (Domain Name System) records to tell a parked domain (one that only shows ads or a \"for sale\" page) from one that can receive email",
+            "around": "e) product, or an open source project with its own domain, someone may already own a few names that look like yours.\nMost articles on this topic teach you how to spot a fake link, but this one goes the other way. Instead of checking one link, you'll check your own domain for lookalikes, with a small Python tool that does the following:\ngenerates the likely typos and lookalikes of your domain\nchecks which of them are registered and live right now\nreads their DNS (Domain Name System) records to tell a parked domain (one that only shows ads or a \"for sale\" page) from one that can receive email\nsorts them by registration date so the new ones come first\nruns again later and shows you only what changed\nI'll use github.com as the example throughout, because almost every developer knows it. You can follow along with your own domain instead. The script only uses the Python standard library, so there's nothing to install.\nTable of Contents\nPrerequisites\nWhat Counts as a Lookalike Domain?\nStep 1: Set Up the Project\nStep 2: Generate the Typos\n"
+          },
+          {
+            "kind": "idea",
+            "text": "You can try the WhoisFreaks Typosquatting Checker to search for lookalikes from the browser.",
+            "quote": "If you'd rather not run a script, the WhoisFreaks Typosquatting Checker searches registered domains for lookalikes of yours from the browser",
+            "around": "TPS to find which lookalikes exist\nread NS and MX records to separate parked domains, your own domains, and domains that can receive email\nused RDAP to find out when each domain was registered\nadded a weekly comparison, so you only see what's new or changed\nIf you want to take it further, you could send the report to Slack or by email when something changes, keep each run with the date in the file name, or add a check for what the website shows.\nIf you'd rather not run a script, the WhoisFreaks Typosquatting Checker searches registered domains for lookalikes of yours from the browser. (Disclosure: I work at JFreaks, the company behind WhoisFreaks.)\nAnd if you want to check a single suspicious link instead, including the Unicode tricks this script skips, I wrote about that in a separate guide . If you haven't set up DMARC for your own domain yet, this guide covers the 2026 changes .\nThanks for reading!\nRecommended courses from our partners (sidebar, 1 of 11)\n(opens in a new tab)\nADVERTISEMENT\nOn Scrimba\nDeploying with Netlify"
+          }
+        ],
+        "problems": [],
+        "draft": {
+          "category": "Ecosystem Update",
+          "who_cares": "developers who own a domain",
+          "verdict": "READ",
+          "title": "How to Build a Typosquatting Checker for Your Domain in Python",
+          "source_url": "https://www.freecodecamp.org/news/build-a-typosquatting-checker-in-python/",
+          "description": "**This story shows how to build a Python tool that finds lookalike domains for your own site.** It generates the likely typos and lookalikes of your domain. It checks which of them are registered and live right now. It reads DNS records to tell a parked domain from one that can receive email.",
+          "why_it_matters": "You can try the WhoisFreaks Typosquatting Checker to search for lookalikes from the browser."
+        }
+      },
+      {
+        "id": 6,
+        "title": "Exploring HTTPS With Python",
+        "url": "https://realpython.com/python-https/",
+        "source": "Real Python",
+        "description": "See how HTTPS keeps your data safe on the internet, then use cryptography to build your own Python HTTPS application and certificate authority.",
+        "status": "rejected",
+        "drafts": 0,
+        "excerpt": "\u2014 FREE Email Series \u2014 \ud83d\udc0d Python Tricks \ud83d\udc8c\nGet Python Tricks \u00bb\n\ud83d\udd12 No spam. Unsubscribe any time.\nBrowse Topics\nGuided Learning Paths\nBasics\nIntermediate\nAdvanced\nai\nalgorithms\napi\nbest-practices\ncareer\ncommunity\ndatabases\ndata-science\ndata-structures\ndata-viz\ndevops\ndjango\ndocker\neditors\nflask\nfront-end\ngamedev\ngui\nmachine-learning\nnews\nnumpy\nprojects\npython\nstdlib\ntesting\ntools\nweb-dev\nweb-scraping\nTable of Contents\nWhat Is HTTP?\nWhat Is HTTPS?\nWhy Is HTTPS Important?\nCreating an Example Application\nSetting Up Wireshark\nSeeing That Your Data Is Not Safe\nHow Does Cryptography Help?\nUnderstanding Cryptography Basics\nUsing Cryptography in Python HTTPS Applications\nSeeing That Your Data Is Safe\nHow Are Keys Shared?\nWhat Is HTTPS Like in the Real World?\nWhat Does a Python HTTPS Application Look Like?\nBecoming a Certificate Authority\nTrusting Your Server\nRunning Your Python HTTPS Application\nConclusion\nFrequently Asked Questions\nMark as Completed\nShare\nRecommended Course\nExploring HTTPS and Cryptography in Python\n2h 7m \u00b7 13 lessons\nExploring HTTPS With Python\nby Logan Jones\nUpdated Dec 27, 2026\nReading time estimate 51m\nComments\nintermediate\nweb-dev\nMark as Completed\nShare\nTable of Contents\nWhat Is HTTP?\nWhat Is HTTPS?\nWhy Is HTTPS Important?\nCreating an Example Application\nSetting Up Wireshark\nSeeing That Your Data Is Not Safe\nHow Does Cryptography Help?\nUnderstanding Cryptography Basics\nUsing Cryptography in Python HTTPS Applications\nSeeing That Your Data Is Safe\nHow Are Keys Shared?\nWhat Is HTTPS Like in the Real World?\nWhat Does a Python HTTPS Application Look Like?\nBecoming a Certificate Authority\nTrusting Your Server\nRunning Your Python HTTPS Application\nConclusion\nFrequently Asked Questions\nRemove ads\nRecommended Course\nExploring HTTPS and Cryptography in Python\n(2h 7m)\nHave you ever wondered why it\u2019s okay for you to send your credit card information over the internet? You may have noticed the https:// on URLs in your browser, but what is it, and how does it keep your information safe ? Or perhaps you want to create a Python HTTPS application, but you\u2019re not exactly sure what that means. How can you be sure that your web application is safe?\nIt may surprise you to know that you don\u2019t have to be an expert in security to answer these questions! In this tutorial, you\u2019ll get a working knowledge of the various factors that combine to keep communications over the in\nIn this section, you\u2019ll learn one way to keep your data safe by creating your own cryptography keys and using them on both your server and your client. While this won\u2019t be your final step, it will help you get a solid foundation for how to build Python HTTPS applications.\nUnderstanding Cryptography Basics\nCryptography is a way to secure communications from eavesdroppers, or adversaries. Another way to state this is that you\u2019re taking normal information, called plaintext , and converting it to scrambled text, called ciphertext .\nCryptography can be intimidating at first, but the fundamental con",
+        "why": "Content is promotional course listing, no concrete HTTPS tutorial."
+      },
+      {
+        "id": 7,
+        "title": "MCP vs API Calls: Which Should You Use for Python LLM Apps?",
+        "url": "https://realpython.com/mcp-vs-api/",
+        "source": "Real Python",
+        "description": "MCP vs API calls: build one Python tool, integrate it both ways, and compare. Learn what each approach costs and when an MCP server pays for itself.",
+        "status": "rejected",
+        "drafts": 0,
+        "excerpt": "\u2014 FREE Email Series \u2014 \ud83d\udc0d Python Tricks \ud83d\udc8c\nGet Python Tricks \u00bb\n\ud83d\udd12 No spam. Unsubscribe any time.\nBrowse Topics\nGuided Learning Paths\nBasics\nIntermediate\nAdvanced\nai\nalgorithms\napi\nbest-practices\ncareer\ncommunity\ndatabases\ndata-science\ndata-structures\ndata-viz\ndevops\ndjango\ndocker\neditors\nflask\nfront-end\ngamedev\ngui\nmachine-learning\nnews\nnumpy\nprojects\npython\nstdlib\ntesting\ntools\nweb-dev\nweb-scraping\nTable of Contents\nMetrics Comparison: MCP vs API Calls\nFeature Comparison 1: Integration Effort and Reusability\nWith Direct API Calls\nWith an MCP Server\nFeature Comparison 2: Standardization and Interoperability\nWith Direct API Calls\nWith an MCP Server\nFeature Comparison 3: Overhead, Control, and Maturity\nWith Direct API Calls\nWith an MCP Server\nDecision Table: MCP vs API Calls\nConclusion\nFrequently Asked Questions\nMark as Completed\nShare\nMCP vs API Calls: Which Should You Use for Python LLM Apps?\nby Valerio Maggio\nUpdated Dec 27, 2026\nReading time estimate 28m\nComments\nintermediate\nai\napi\nbest-practices\nMark as Completed\nShare\nTable of Contents\nMetrics Comparison: MCP vs API Calls\nFeature Comparison 1: Integration Effort and Reusability\nWith Direct API Calls\nWith an MCP Server\nFeature Comparison 2: Standardization and Interoperability\nWith Direct API Calls\nWith an MCP Server\nFeature Comparison 3: Overhead, Control, and Maturity\nWith Direct API Calls\nWith an MCP Server\nDecision Table: MCP vs API Calls\nConclusion\nFrequently Asked Questions\nRemove ads\nAnthropic open-sourced the Model Context Protocol (MCP) in November 2024 to fix a scaling problem: every new tool a model reached for needed its own integration, built on direct API calls. Building that integration today involves a decision usually framed as MCP vs API calls.\nOne year later, more than 10,000 public MCP servers were running. ChatGPT, Gemini, Cursor, and Microsoft Copilot had all added support, and Anthropic had donated the protocol to the Linux Foundation. So it\u2019s tempting to see direct API calls as the old way to connect a tool and MCP as what comes next.\nWith direct API calls, you describe the tool to the model provider\u2019s API yourself, and your own function-calling code runs that tool whenever the model requests it. With MCP, you put that same tool behind a small standard server that any MCP-aware client can discover and call. To see the difference up close, you\u2019ll build one small tool that looks up a pa\nYou\u2019ve integrated one Python function, get_package_info() , into an LLM app two ways: once with direct API calls and once through an MCP server. Both apps ran the same conversation loop and gave the same answer. What changed was where the tool lived and where its schema came from.\nIn this tutorial, you\u2019ve:\nIntegrated a PyPI lookup tool with direct API calls and a handwritten JSON schema\nRegistered the same function on an MCP server that derives the schema for you\nBuilt an MCP client that discovers and runs tools with list_tools() and call_tool()\nCompared both approaches on reusability , intero",
+        "why": "Mostly marketing outline, lacks concrete MCP vs API comparison implementation."
+      },
+      {
+        "id": 8,
+        "title": "How to Build a Python GUI Application With wxPython",
+        "url": "https://realpython.com/python-gui-with-wxpython/",
+        "source": "Real Python",
+        "description": "Build a cross-platform Python GUI with wxPython in this tutorial, from buttons and sizers to a working MP3 tag editor application.",
+        "status": "rejected",
+        "drafts": 0,
+        "excerpt": "\u2014 FREE Email Series \u2014 \ud83d\udc0d Python Tricks \ud83d\udc8c\nGet Python Tricks \u00bb\n\ud83d\udd12 No spam. Unsubscribe any time.\nBrowse Topics\nGuided Learning Paths\nBasics\nIntermediate\nAdvanced\nai\nalgorithms\napi\nbest-practices\ncareer\ncommunity\ndatabases\ndata-science\ndata-structures\ndata-viz\ndevops\ndjango\ndocker\neditors\nflask\nfront-end\ngamedev\ngui\nmachine-learning\nnews\nnumpy\nprojects\npython\nstdlib\ntesting\ntools\nweb-dev\nweb-scraping\nTable of Contents\nGetting Started With wxPython\nInstalling wxPython\nDefinition of a GUI\nEvent Loops\nCreating a Skeleton Application\nWidgets\nAbsolute Positioning\nSizers (Dynamic Sizing)\nAdding an Event\nCreating a Working Application\nDesigning the User Interface\nCreating the User Interface\nMake a Functioning Application\nConclusion\nFurther Reading\nMark as Completed\nShare\nHow to Build a Python GUI Application With wxPython\nby Mike Driscoll\nUpdated Dec 27, 2026\nReading time estimate 29m\nComments\nintermediate\ngui\nMark as Completed\nShare\nTable of Contents\nGetting Started With wxPython\nInstalling wxPython\nDefinition of a GUI\nEvent Loops\nCreating a Skeleton Application\nWidgets\nAbsolute Positioning\nSizers (Dynamic Sizing)\nAdding an Event\nCreating a Working Application\nDesigning the User Interface\nCreating the User Interface\nMake a Functioning Application\nConclusion\nFurther Reading\nRemove ads\nThere are many graphical user interface (GUI) toolkits that you can use with the Python programming language. The big three are Tkinter , wxPython, and PyQt . Each of these toolkits will work with Windows, macOS, and Linux, with PyQt having the additional capability of working on mobile.\nA graphical user interface is an application that has buttons, windows, and lots of other widgets that the user can use to interact with your application. A good example would be a web browser. It has buttons, tabs, and a main window where all the content loads.\nIn this article, you\u2019ll learn how to build a graphical user interface with Python using the wxPython GUI toolkit.\nHere are the topics covered:\nGetting Started with wxPython\nDefinition of a GUI\nCreating a Skeleton Application\nCreating a Working Application\nLet\u2019s start learning!\nGet Your Code: Click here to download the free sample code for the MP3 tag editor you\u2019ll build with wxPython.\nGetting Started With wxPython\nThe wxPython GUI toolkit is a Python wrapper around a C++ library called wxWidgets . The initial release of wxPython was in 1998, so wxP\nThe wxPython GUI toolkit is robust and full of interesting widgets that you can use to build cross-platform applications. You are limited by only your imagination.\nGet Your Code: Click here to download the free sample code for the MP3 tag editor you\u2019ll build with wxPython.\nFurther Reading\nIf you would like to learn more about wxPython, you can check out some of the following links:\nThe Official wxPython website\nZetcode\u2019s wxPython tutorial\nMouse Vs Python Blog\nFor more information on what else you can do with Python, you might want to check out What Can I Do with Python? If you\u2019d like to learn",
+        "why": "Marketing overview, no actual wxPython code or tutorial details."
+      },
+      {
+        "id": 9,
+        "title": "avela-shell",
+        "url": "https://github.com/kalachbeg/avela-shell",
+        "source": "GitHub",
+        "description": "\ud83e\udd51 Linux, made simple and beautiful: a desktop shell on KDE's KWin, in the colour you like",
+        "status": "rejected",
+        "drafts": 0,
+        "excerpt": "The pictures show Avela's own desktop , which is still experimental . Avela on your Plasma looks similar but is not the same.\nA finished desktop from one command, in the colour you like.\nEnglish | T\u00fcrk\u00e7e | Dansk\n&nbsp;Look&nbsp; &nbsp;\n&nbsp;Install&nbsp; &nbsp;\n&nbsp;Tour&nbsp; &nbsp;\n&nbsp;Avela&nbsp;session&nbsp; &nbsp;\n&nbsp;Commands&nbsp; &nbsp;\n&nbsp;Safety&nbsp; &nbsp;\n&nbsp;Questions&nbsp;\n## Have a look\nThe menu behind the logo\nClick the logo in the bar to see how the computer is doing, with graphs, temperatures and programs.\nCalendar\nClick the clock for the weather, your plans, notes and notifications.\nLaunchpad\nPress Super for every program and one search field.\nSettings\nColours, icons, devices and the rest of the computer in one window, with a search field.\nSix icon packs\nColourful, bright, dark, glass, paper and fine line, with nearly 300 programs and games drawn for them.\nTwelve mouse pointers\nFrom plain black and white to a bee, a ladybird and a rocket. They move while you wait, and the fun ones a little beside the arrow too.\nWidgets\nTwenty-three kinds, from a poster clock to a cat that knows the time. Arrange them right on the desktop. None is there until you add it.\nYour pet\nCats, dogs, a fox, rabbits, a duck, a penguin and a hedgehog live on the dock or in the bar, if you want them. They play, sleep and like to be stroked.\n## What Avela is\nSetting up a good-looking Linux desktop usually means a week of themes, icon packs and\nconfig files that do not match. Avela Shell does it in one go: bar, dock, start menu, control\npanel, settings, icons, wallpaper, terminal and the programs you need to get going, all drawn\nin one calm style.\nIt is not a new system. It builds on KDE Plasma, so everything you know from KDE still\nworks, and one command takes it off again. If you are new to Linux, this is for you.\nThere are two ways to use it, and you can have both:\n| | On your Plasma | A desktop of its own |\n| :-- | :-- | :-- |\n| **What you see** | Plasma's panels, dressed as Avela | Avela's own bar, dock, launchpad, notifications and settings instead of Plasma's |\n| **Who looks after the windows** | KWin, as always | KWin, as always |\n| **How far it is** | the one to start with | experimental, and where the new things happen |\n| | Install | Have a look |\n## Install\nOne command, and a guide in the terminal asks you the rest: Avela as a desktop of its own or\nChoose **Avela** on the login screen and you get a shell written for it: the bar, dock, launchpad, control panel, notifications, settings and the face of the lock screen are Avela's. The rest is the KDE you know. KWin manages the windows, KDE's services look after shortcuts, screens and sound, and all of them keep the settings you already have. Plasma stays on the login screen as it was.\n> [!WARNING]\n> This part is **experimental**. It has passed automatic tests on a virtual screen, and one real computer uses the shell, switched on inside a running Plasma session. It has not yet been tried as",
+        "why": "Product description lacks actual install command or usable instructions."
+      }
+    ],
+    "log": [
+      {
+        "agent": "Checker",
+        "did": "accepted 'Writing curl Commands: Methods, Headers, JSON Bodies, Auth and the Flags You Need'",
+        "why": "Detailed curl flag guide matching title."
+      },
+      {
+        "agent": "Checker",
+        "did": "accepted 'GitHub Actions Security Checklist for 2026: Pin SHAs, Lock Down pull_request_target, Use OIDC'",
+        "why": "Comprehensive GitHub Actions security checklist as described."
+      },
+      {
+        "agent": "Checker",
+        "did": "accepted 'How to Build a Cheap Personal VPN on AWS Lightsail or EC2 with WireGuard'",
+        "why": "Step-by-step WireGuard VPN tutorial aligns with headline."
+      },
+      {
+        "agent": "Checker",
+        "did": "accepted 'How to Dockerize a MERN E-Commerce Microservices App Using Docker, Docker Compose, and Nginx'",
+        "why": "Docker and Nginx tutorial for MERN app matches title."
+      },
+      {
+        "agent": "Checker",
+        "did": "accepted 'GoHighLevel + Make.com Integration Guide (2026)'",
+        "why": "Integration guide for GoHighLevel and Make.com as advertised."
+      },
+      {
+        "agent": "Checker",
+        "did": "accepted 'How to Build a Typosquatting Checker for Your Domain in Python'",
+        "why": "Provides step-by-step Python typosquatting checker tutorial as headline promises."
+      },
+      {
+        "agent": "Checker",
+        "did": "rejected 'Exploring HTTPS With Python'",
+        "why": "Content is promotional course listing, no concrete HTTPS tutorial."
+      },
+      {
+        "agent": "Checker",
+        "did": "rejected 'MCP vs API Calls: Which Should You Use for Python LLM Apps?'",
+        "why": "Mostly marketing outline, lacks concrete MCP vs API comparison implementation."
+      },
+      {
+        "agent": "Checker",
+        "did": "rejected 'How to Build a Python GUI Application With wxPython'",
+        "why": "Marketing overview, no actual wxPython code or tutorial details."
+      },
+      {
+        "agent": "Checker",
+        "did": "rejected 'avela-shell'",
+        "why": "Product description lacks actual install command or usable instructions."
+      },
+      {
+        "agent": "Boss",
+        "did": "picked 'GitHub Actions Security Checklist for 2026: Pin SHAs, Lock Down pull_request_target, Use OIDC'",
+        "why": "Critical CI/CD security practices for 2026, highly relevant for developers."
+      },
+      {
+        "agent": "Boss",
+        "did": "picked 'Writing curl Commands: Methods, Headers, JSON Bodies, Auth and the Flags You Need'",
+        "why": "Essential curl flags and common mistakes for daily API work."
+      },
+      {
+        "agent": "Boss",
+        "did": "picked 'How to Build a Typosquatting Checker for Your Domain in Python'",
+        "why": "Practical Python security tool to protect against typosquatting attacks."
+      },
+      {
+        "agent": "Boss",
+        "did": "picked 'How to Dockerize a MERN E-Commerce Microservices App Using Docker, Docker Compose, and Nginx'",
+        "why": "Comprehensive guide to containerizing MERN microservices with Docker."
+      },
+      {
+        "agent": "Writer",
+        "did": "wrote 'Writing curl Commands: Methods, Headers, JSON Bodies, Auth and the Flags You Need'",
+        "why": ""
+      },
+      {
+        "agent": "Checker",
+        "did": "corrected 'This guide covers the curl commands, methods, headers, JSON bodies, auth and the flags you need.'",
+        "why": "This guide covers curl commands, methods, headers, JSON bodies, auth, and the flags you need."
+      },
+      {
+        "agent": "Checker",
+        "did": "corrected 'By default curl only prints the response body to stdout and omits the status code and headers.'",
+        "why": "By default, curl prints only the response body to stdout, omitting the status code and headers."
+      },
+      {
+        "agent": "Checker",
+        "did": "corrected 'Adding -v makes curl verbose, showing DNS lookup, TLS handshake, the request headers (lines starting with >) and the response headers (lines'",
+        "why": "Adding -v makes curl verbose, showing DNS resolution, TLS handshake, request headers, and response headers."
+      },
+      {
+        "agent": "Checker",
+        "did": "corrected 'Using -X HEAD is different from -I because curl waits for a body that never comes, causing the command to hang, so you should use -I instead'",
+        "why": "Using -X HEAD differs from -I because curl waits for a body that never arrives, causing the command to hang."
+      },
+      {
+        "agent": "Checker",
+        "did": "corrected 'If a request fails, running it with -v helps you spot missing headers or redirects.'",
+        "why": "If a request fails, running it with -v helps you spot missing headers or unexpected redirects."
+      },
+      {
+        "agent": "Checker",
+        "did": "approved 'Writing curl Commands: Methods, Headers, JSON Bodies, Auth and the Flags You Need'",
+        "why": "5 sentences, each with its quote"
+      },
+      {
+        "agent": "Writer",
+        "did": "wrote 'GitHub Actions Security Checklist for 2026: Pin SHAs, Lock Down pull_request_target, Use OIDC'",
+        "why": ""
+      },
+      {
+        "agent": "Checker",
+        "did": "corrected 'The article presents a GitHub Actions Security Checklist for 2026, covering SHA pinning, pull_request_target lockdown, and OIDC usage.'",
+        "why": "The article presents a 2026 GitHub Actions Security Checklist covering SHA pinning, pull_request_target lockdown, and OIDC usage."
+      },
+      {
+        "agent": "Checker",
+        "did": "corrected 'Pinning an action to its full 40\u2011character commit SHA makes it immutable, because an attacker would need a SHA\u20111 collision to change the cod'",
+        "why": "GitHub documentation says pinning to a full commit SHA is the only way to use an action as an immutable release."
+      },
+      {
+        "agent": "Checker",
+        "did": "corrected 'GitHub will block the pull_request_target event in public repositories from 2 December 2026 unless you add an explicit policy.'",
+        "why": "GitHub documentation notes a default policy blocks pull_request_target in public repositories, with enforcement on 2 December 2026."
+      },
+      {
+        "agent": "Checker",
+        "did": "corrected 'Mandiant recommends swapping long\u2011lived admin tokens for short\u2011lived OIDC tokens that expire in minutes.'",
+        "why": "Mandiant recommends replacing long-lived admin tokens with dedicated GitHub Apps or short-lived OIDC tokens that expire in minutes."
+      },
+      {
+        "agent": "Checker",
+        "did": "corrected 'Pinning actions to a full SHA lets you verify the code can\u2019t be swapped without a SHA\u20111 collision.'",
+        "why": "Pinning actions to a full commit SHA makes them immutable, as attackers would need a SHA-1 collision to change the code."
+      },
+      {
+        "agent": "Checker",
+        "did": "approved 'GitHub Actions Security Checklist for 2026: Pin SHAs, Lock Down pull_request_target, Use OIDC'",
+        "why": "5 sentences, each with its quote"
+      },
+      {
+        "agent": "Writer",
+        "did": "wrote 'How to Dockerize a MERN E-Commerce Microservices App Using Docker, Docker Compose, and Nginx'",
+        "why": ""
+      },
+      {
+        "agent": "Checker",
+        "did": "corrected 'This story shows how to Dockerize a MERN e\u2011commerce app built with microservices.'",
+        "why": "This tutorial shows how to Dockerize a MERN e-commerce app built with microservices."
+      },
+      {
+        "agent": "Checker",
+        "did": "corrected 'It walks you through writing Dockerfiles for each service, setting up Nginx as a gateway, and linking everything with Docker Compose.'",
+        "why": "You'll create Dockerfiles for each service, configure Nginx to serve the frontend, and use Docker Compose to bring everything together."
+      },
+      {
+        "agent": "Checker",
+        "did": "corrected 'Be aware that REACT_APP_ variables are baked into the React build, so changing them after the image is built won\u2019t affect the running app.'",
+        "why": "Changing environment variables after the image is built won't change the URLs already embedded in the frontend bundle."
+      },
+      {
+        "agent": "Checker",
+        "did": "corrected 'You\u2019ll learn to containerize a full microservices stack and launch it with Docker Compose and Nginx.'",
+        "why": "You'll learn how to containerize an existing microservices application and run its services together using Docker Compose and Nginx."
+      },
+      {
+        "agent": "Checker",
+        "did": "approved 'How to Dockerize a MERN E-Commerce Microservices App Using Docker, Docker Compose, and Nginx'",
+        "why": "4 sentences, each with its quote"
+      },
+      {
+        "agent": "Writer",
+        "did": "wrote 'How to Build a Typosquatting Checker for Your Domain in Python'",
+        "why": ""
+      },
+      {
+        "agent": "Checker",
+        "did": "corrected 'This story shows how to build a Python tool that finds look\u2011alike domains for your own site.'",
+        "why": "This story shows how to build a Python tool that finds lookalike domains for your own site."
+      },
+      {
+        "agent": "Checker",
+        "did": "corrected 'It creates possible typo versions of your domain.'",
+        "why": "It generates the likely typos and lookalikes of your domain."
+      },
+      {
+        "agent": "Checker",
+        "did": "corrected 'It then checks which of those domains are actually registered and live.'",
+        "why": "It checks which of them are registered and live right now."
+      },
+      {
+        "agent": "Checker",
+        "did": "corrected 'Finally it reads their DNS records to tell a parked domain from one that can receive email.'",
+        "why": "It reads DNS records to tell a parked domain from one that can receive email."
+      },
+      {
+        "agent": "Checker",
+        "did": "corrected 'You can try a ready\u2011made checker like WhoisFreaks to spot lookalikes without writing code.'",
+        "why": "You can try the WhoisFreaks Typosquatting Checker to search for lookalikes from the browser."
+      },
+      {
+        "agent": "Checker",
+        "did": "approved 'How to Build a Typosquatting Checker for Your Domain in Python'",
+        "why": "5 sentences, each with its quote"
+      }
+    ],
+    "second_batch": false
+  }
+}

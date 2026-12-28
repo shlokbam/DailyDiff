@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-28",
+  "timestamp": "2026-12-28T03:36:46.344417+00:00",
+  "git_sha": "a7b4d2f828629f81825a36633ccd8db2e6d2e39c",
+  "counts": {
+    "raw_signals": 64,
+    "after_dedup": 54,
+    "skeptic_passed": 10,
+    "researched": 10,
+    "verified": 6,
+    "analyzed": 4,
+    "final": 4
+  },
+  "content_sources": {
+    "https://dev.to/pulkitgovrani/writing-curl-commands-methods-headers-json-bodies-auth-and-the-flags-you-need-5emh": "web_page",
+    "https://dev.to/sarahvarghese/github-actions-security-checklist-for-2026-pin-shas-lock-down-pullrequesttarget-use-oidc-4ek8": "web_page",
+    "https://www.freecodecamp.org/news/how-to-build-a-cheap-personal-vpn-on-aws-lightsail-or-ec2-with-wireguard/": "web_page",
+    "https://www.freecodecamp.org/news/how-to-dockerize-a-mern-e-commerce-microservices-app/": "web_page",
+    "https://dev.to/growupwebtech/gohighlevel-makecom-integration-guide-2026-4oao": "web_page",
+    "https://www.freecodecamp.org/news/build-a-typosquatting-checker-in-python/": "web_page",
+    "https://realpython.com/python-https/": "web_page",
+    "https://realpython.com/mcp-vs-api/": "web_page",
+    "https://realpython.com/python-gui-with-wxpython/": "web_page",
+    "https://github.com/kalachbeg/avela-shell": "web_page"
+  },
+  "models_used": {
+    "openai/gpt-oss-120b": 7,
+    "qwen/qwen3.8-27b": 5
+  },
+  "llm_calls": 13,
+  "durations_seconds": {
+    "skeptic": 4.14,
+    "checker": 31.82,
+    "boss": 0.87,
+    "writer": 11.19,
+    "reviewer": 3.04
+  },
+  "hard_failures": [],
+  "warnings": [],
+  "final_briefs": [
+    {
+      "category": "Cool Tool",
+      "who_cares": "tech students and early\u2011career developers",
+      "verdict": "READ",
+      "title": "Writing curl Commands: Methods, Headers, JSON Bodies, Auth and the Flags You Need",
+      "source_url": "https://dev.to/pulkitgovrani/writing-curl-commands-methods-headers-json-bodies-auth-and-the-flags-you-need-5emh",
+      "description": "**This guide covers curl commands, methods, headers, JSON bodies, auth, and the flags you need.** By default, curl prints only the response body to stdout, omitting the status code and headers. Adding -v makes curl verbose, showing DNS resolution, TLS handshake, request headers, and response headers. Using -X HEAD differs from -I because curl waits for a body that never arrives, causing the command to hang.",
+      "why_it_matters": "If a request fails, running it with -v helps you spot missing headers or unexpected redirects."
+    },
+    {
+      "category": "Tech Shift",
+      "who_cares": "devops engineers managing CI pipelines",
+      "verdict": "INTEGRATE",
+      "title": "GitHub Actions Security Checklist for 2026: Pin SHAs, Lock Down pull_request_target, Use OIDC",
+      "source_url": "https://dev.to/sarahvarghese/github-actions-security-checklist-for-2026-pin-shas-lock-down-pullrequesttarget-use-oidc-4ek8",
+      "description": "**The article presents a 2026 GitHub Actions Security Checklist covering SHA pinning, pull_request_target lockdown, and OIDC usage.** GitHub documentation says pinning to a full commit SHA is the only way to use an action as an immutable release. GitHub documentation notes a default policy blocks pull_request_target in public repositories, with enforcement on 2 December 2026. Mandiant recommends replacing long-lived admin tokens with dedicated GitHub Apps or short-lived OIDC tokens that expire in minutes.",
+      "why_it_matters": "Pinning actions to a full commit SHA makes them immutable, as attackers would need a SHA-1 collision to change the code."
+    },
+    {
+      "category": "Career & Learning",
+      "who_cares": "early\u2011career developers learning Docker",
+      "verdict": "READ",
+      "title": "How to Dockerize a MERN E-Commerce Microservices App Using Docker, Docker Compose, and Nginx",
+      "source_url": "https://www.freecodecamp.org/news/how-to-dockerize-a-mern-e-commerce-microservices-app/",
+      "description": "**This tutorial shows how to Dockerize a MERN e-commerce app built with microservices.** You'll create Dockerfiles for each service, configure Nginx to serve the frontend, and use Docker Compose to bring everything together. Changing environment variables after the image is built won't change the URLs already embedded in the frontend bundle.",
+      "why_it_matters": "You'll learn how to containerize an existing microservices application and run its services together using Docker Compose and Nginx."
+    },
+    {
+      "category": "Ecosystem Update",
+      "who_cares": "developers who own a domain",
+      "verdict": "READ",
+      "title": "How to Build a Typosquatting Checker for Your Domain in Python",
+      "source_url": "https://www.freecodecamp.org/news/build-a-typosquatting-checker-in-python/",
+      "description": "**This story shows how to build a Python tool that finds lookalike domains for your own site.** It generates the likely typos and lookalikes of your domain. It checks which of them are registered and live right now. It reads DNS records to tell a parked domain from one that can receive email.",
+      "why_it_matters": "You can try the WhoisFreaks Typosquatting Checker to search for lookalikes from the browser."
+    }
+  ],
+  "status": "healthy"
+}
