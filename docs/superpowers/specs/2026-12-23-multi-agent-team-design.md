@@ -46,8 +46,9 @@ after writing (rewrite, spare or drop).
 - **Sources replaced (2026-12-23).** Product Hunt refuses our requests for its pages (403) and Reddit's feed returned 404, so
   nothing from them could be proven. Show HN, Real Python, the Stack Overflow Blog and the GitHub Blog take their place.
 - **Proof** is a word-for-word quote that code finds in the page. A sentence without one is removed before anyone reads it.
-- **The Checker corrects, it doesn't judge.** It gets each sentence, its quote and the text around it, plus the article's own
-  warnings, and writes what the sentence should say, or null. Its version is what we publish.
+- **The Checker compares, then corrects.** It gets each sentence, its quote and the text around it, plus the article's own
+  warnings. It writes what the article says and what a reader of the sentence would believe. If they agree, the Writer's
+  sentence is published as it is. If not, the Checker's correction is published, or the sentence is removed.
 - **The headline is the source's own,** so it can't add a claim.
 - **Unproven text is never published.** The Boss can choose rewrite, spare or drop, but can't overrule the Checker.
 - **One bad sentence doesn't cost a story.** It is left out. With fewer than 2 sentences or no reason to read, the Boss decides.
@@ -129,6 +130,11 @@ The first edition was accurate, but had 4 stories, all tutorials, from 2 sources
   spare is possible. Before, a FastAPI story was finished without saying what was new.
 - **More Hacker News.** The Collector takes the top 30, not 15, without links our reader can't open (X, New York Times). The Filter
   sees up to 14 of them, and fewer new GitHub projects.
+
+- **The Checker compares before it corrects.** It had reworded 17 of 21 sentences in a rehearsal, mostly by copying the article.
+  Now code keeps the Writer's sentence when the Checker finds no difference in meaning: 11 of 21 stayed the same on those
+  stories. On 25 known sentences it kept 11 of 13 good ones word for word and fixed or removed 11 of 12 wrong ones.
+  Known weak spot: a correction can drop who made a product.
 
 ## Removing the old pipeline
 

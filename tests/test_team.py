@@ -17,7 +17,7 @@ from app.agents.editor import editor_node
 from app.agents.skeptic import best, deduplicate_and_filter_node, fair_share, ranked, shortlist
 from app.team import web
 from app.team.desk import BadAnswer, Desk, NoModel, OutOfCalls, SECOND_MODEL, SHORT_ANSWER, _rate_limit_seconds
-from app.team.newsroom import Newsroom, _covers, evidence, limits, locate, repeats
+from app.team.newsroom import Newsroom, _all_judged, evidence, limits, locate, repeats
 from run_agent import run_pipeline
 
 CATS = ["Tech Shift", "Cool Tool", "Career & Learning", "Ecosystem Update", "Watchlist"]
@@ -327,8 +327,12 @@ def _text(i, **kw):
             "sentences": [{"text": f"Tool {i} is a free editor.", "quote": f"Tool {i} is a free editor for students."}, {"text": "It works without internet.", "quote": QUOTE}], **kw}
 
 
+OK = object()
+
+
 def _fix(*texts):
-    return [{"id": n, "fixed": text} for n, text in enumerate(texts)]
+    """The Checker's answer. OK leaves the Writer's sentence alone, None removes it, and a text replaces it."""
+    return [{"id": n, "article": "a", "reader": "b", "agree": text is OK, "fixed": None if text is OK else text} for n, text in enumerate(texts)]
 
 
 GOOD = _fix("Tool is a free editor for students.", "It works offline.", "You could try it offline.")
@@ -418,6 +422,14 @@ def test_the_corrected_sentence_is_published_not_the_writers(pages):
     assert any(row["did"].startswith("corrected") for row in team.notebook["log"])
 
 
+def test_a_sentence_that_agrees_stays_word_for_word(pages):
+    """29 December: the Checker reworded 17 of 21 sentences, so the edition read like the articles and even said "we"."""
+    copied = [{**row, "fixed": "Copied from the article."} for row in _fix(OK, OK)] + _fix(OK, OK, "You could write with it on a train.")[2:]  # agrees, but still sends a text
+    team = Newsroom(_cands(3), FakeDesk(checker=[_checks(range(3))], reviewer=[copied]))
+    assert team.run()[0]["description"] == "**Tool 0 is a free editor.** It works without internet."
+    assert not any(row["did"].startswith("corrected 'Tool 0") for row in team.notebook["log"])
+
+
 def test_a_sentence_without_a_real_quote_never_reaches_the_checker(pages):
     fake = _text(0)
     fake["sentences"].append({"text": "It will get you hired.", "quote": "Everyone who uses it gets hired."})
@@ -498,9 +510,10 @@ def test_text_nobody_checked_is_never_published(pages):
 
 
 def test_a_correction_must_cover_every_sentence():
-    fixed = _covers([{"id": 0}, {"id": 1}], "fixed")
-    assert not fixed([]) and not fixed([{"id": 0, "fixed": "x"}]) and not fixed([{"id": 0}, {"id": 1}])
-    assert fixed([{"id": "0", "fixed": None}, {"id": 1, "fixed": "x"}])
+    judged = _all_judged([{"id": 0}, {"id": 1}])
+    assert not judged([]) and not judged([{"id": 0, "agree": True}]) and not judged([{"id": 0, "agree": True}, {"id": 1}])
+    assert not judged([{"id": 0, "agree": True}, {"id": 1, "agree": False}])  # wrong, but neither corrected nor removed
+    assert judged([{"id": "0", "agree": False, "fixed": None}, {"id": 1, "agree": True}])
 
 
 def test_a_copied_sentence_is_not_a_reason_to_read():
