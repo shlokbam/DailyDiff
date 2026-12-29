@@ -135,6 +135,8 @@ The first edition was accurate, but had 4 stories, all tutorials, from 2 sources
   Now code keeps the Writer's sentence when the Checker finds no difference in meaning: 11 of 21 stayed the same on those
   stories. On 25 known sentences it kept 11 of 13 good ones word for word and fixed or removed 11 of 12 wrong ones.
   Known weak spot: a correction can drop who made a product.
+- **Good news isn't lost to our own rules.** A quote keeps the % or + after its last number, "number two" supports "No. 2", and
+  a fact that "why it matters" says again is left out instead of the whole story. A rehearsal had lost two news stories to these.
 
 ## Removing the old pipeline
 

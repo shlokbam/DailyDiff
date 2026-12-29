@@ -69,12 +69,21 @@ def _numbers(text: str) -> set:
     return {n.rstrip(".") for n in re.findall(r"\d[\d.]*", re.sub(r"(?<=\d),(?=\d)", "", str(text)))}
 
 
+NUMBER_WORDS = {w: str(n) for n, w in enumerate("two three four five six seven eight nine ten eleven twelve".split(), 2)}
+
+
+def _numbers_said(text: str) -> set:
+    """The numbers an article gives, also as words, so "number two" supports "No. 2". Not "one", which is rarely a number."""
+    return _numbers(text) | {NUMBER_WORDS[w] for w in re.findall(r"[a-z]+", str(text).lower()) if w in NUMBER_WORDS}
+
+
 def locate(quote: str, page: str) -> Optional[re.Match]:
-    """Finds the quote's words, in order, in the page. Only punctuation, spacing and capitals may differ."""
+    """Finds the quote's words, in order, in the page. Only punctuation, spacing and capitals may differ.
+    A % or + right after a last number belongs to it: "from 4% to 10%" must not become "from 4% to 10"."""
     words = re.findall(r"\w+", html.unescape(str(quote or ""))[:MAX_QUOTE * 2])
     if len(words) < 3 or len(quote) > MAX_QUOTE:
         return None
-    return re.search(r"(?<!\w)" + r"[\W_]+".join(map(re.escape, words)) + r"(?!\w)", page, re.IGNORECASE)
+    return re.search(r"(?<!\w)" + r"[\W_]+".join(map(re.escape, words)) + r"(?!\w)(?:(?<=\d)[%+])?", page, re.IGNORECASE)
 
 
 LIMIT = re.compile(r"\b(?:not|never|only|except|unless|cannot|limits?|limitations?|limited|warning|requires?|beta|experimental)\b|n['’]t\b", re.IGNORECASE)
@@ -137,15 +146,16 @@ def _content(text: str) -> set:
     return {w.rstrip("s") for w in re.findall(r"[a-z0-9][a-z0-9-]{2,}", _plain(text))} - {"the", "and", "for", "you", "your", "with", "that", "this", "can", "are", "how", "from", "them", "it"}
 
 
-def repeats(sentences: List[dict]) -> bool:
-    """The reason to read only says one of the facts again."""
+def repeats(sentences: List[dict]) -> List[dict]:
+    """The facts that the reason to read only says again."""
+    found = []
     for idea in (s for s in sentences if s["kind"] == "idea"):
         said = _content(idea["text"])
         for fact in (s for s in sentences if s["kind"] == "fact"):
             shared = len(said & _content(fact["text"])) / max(1, len(said))
             if len(said) > 3 and (shared >= 0.7 or shared >= 0.4 and _plain(idea["quote"]) == _plain(fact["quote"])):
-                return True
-    return False
+                found.append(fact)
+    return found
 
 
 def _support(sentence: dict) -> str:
@@ -526,7 +536,7 @@ class Newsroom:
             text = sentence["text"] if row["agree"] else _clean(row["fixed"])  # a sentence that agrees stays the Writer's own
             if not text or text.lower() in ("null", "none") or REMARK.search(text):
                 story["problems"].append(f'The article does not support: "{sentence["text"][:200]}"')
-            elif is_instruction(text) or not _numbers(text) <= _numbers(sentence["around"]):
+            elif is_instruction(text) or not _numbers(text) <= _numbers_said(sentence["around"]):
                 story["problems"].append(f'A number is not in the article: "{text[:200]}"')
             else:
                 if _plain(text) != _plain(sentence["text"]):
@@ -555,6 +565,11 @@ class Newsroom:
 
     def _finish(self, story: dict):
         """Puts the checked sentences together, or flags the story when too little is left."""
+        again = [s for s in repeats(story["sentences"]) if not s.get("lead")]
+        rest = [s for s in story["sentences"] if s not in again]
+        if again and sum(s["kind"] == "fact" for s in rest) >= MIN_SENTENCES and not repeats(rest):  # saying it once is enough
+            story["sentences"] = rest
+            self._log("Checker", f"left out '{again[0]['text'][:140]}'", "why_it_matters says the same")
         facts = [s["text"] for s in story["sentences"] if s["kind"] == "fact"]
         why = [s["text"] for s in story["sentences"] if s["kind"] == "idea"]
         draft, wrong = story["draft"], []

@@ -17,7 +17,7 @@ from app.agents.editor import editor_node
 from app.agents.skeptic import best, deduplicate_and_filter_node, fair_share, ranked, shortlist
 from app.team import web
 from app.team.desk import BadAnswer, Desk, NoModel, OutOfCalls, SECOND_MODEL, SHORT_ANSWER, _rate_limit_seconds
-from app.team.newsroom import Newsroom, _all_judged, evidence, limits, locate, repeats
+from app.team.newsroom import Newsroom, _all_judged, _numbers_said, evidence, limits, locate, repeats
 from run_agent import run_pipeline
 
 CATS = ["Tech Shift", "Cool Tool", "Career & Learning", "Ecosystem Update", "Watchlist"]
@@ -748,3 +748,36 @@ def test_team_is_off_by_default(day):
     with patch.dict(os.environ, {"AGENT_MODE": ""}), patch("run_agent.create_agent_graph", return_value=graph) as factory:
         run_pipeline(day.state, day.dir, 3, "sha")
     factory.assert_called_once_with("research")
+
+
+# 29 December: two good news stories were lost to our own rules
+
+@pytest.mark.parametrize("quote,found", [("jumped from 4% to 10%", "jumped from 4% to 10%"), ("jumped from 4% to 10", "jumped from 4% to 10%"),
+                                         ("GitHub Copilot (59%", "GitHub Copilot (59%"), ("more than 280+", "more than 280+"), ("they moved up fast", "they moved up fast")])
+def test_a_quote_keeps_the_sign_after_its_last_number(quote, found):
+    page = "It jumped from 4% to 10%. People use Claude Code (66%) and GitHub Copilot (59%). We asked more than 280+ teams, and they moved up fast + well."
+    assert locate(quote, page)[0] == found
+
+
+def test_number_words_support_digits():
+    assert {"2", "12"} <= _numbers_said("SQL took the number two spot, and Rust is the 12th.") | _numbers_said("twelve")
+    assert "1" not in _numbers_said("one of them") and "3" not in _numbers_said("the number two spot")
+
+
+def _repeating(facts):
+    """A checked story whose reason to read says its last fact again."""
+    texts = ["Acme lost the code of two models in a break-in.", "The attacker used an employee credential to get in.", "Acme combines automated detection and rapid enforcement in its framework."][3 - facts:]
+    sentences = [{"kind": "fact", "lead": n == 0, "text": t, "quote": t, "around": t} for n, t in enumerate(texts)]
+    idea = "You could combine automated detection and rapid enforcement in your framework."
+    return sentences + [{"kind": "idea", "lead": False, "text": idea, "quote": texts[-1], "around": texts[-1]}]
+
+
+@pytest.mark.parametrize("facts,status,left", [(3, "approved", 2), (2, "flagged", 2)])
+def test_a_repeated_fact_is_left_out_when_enough_is_left(facts, status, left):
+    team = Newsroom(_cands(1), FakeDesk())
+    story = team.stories[0]
+    story.update(sentences=_repeating(facts), problems=[], drafts=2, draft={"category": CATS[0], "title": story["title"], "who_cares": "Students", "verdict": "READ", "source_url": story["url"]})
+    team._finish(story)
+    assert story["status"] == status and sum(s["kind"] == "fact" for s in story["sentences"]) == left
+    if status == "approved":
+        assert "rapid enforcement" not in story["draft"]["description"] and "rapid enforcement" in story["draft"]["why_it_matters"]
