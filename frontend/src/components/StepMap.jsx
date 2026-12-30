@@ -54,7 +54,7 @@ export default function StepMap({ n, date, moreAsked, onChoose }) {
           </li>
         ))}
       </ol>
-      <p className="key">
+      <p className="legend">
         <span>Each square is one story from {plainDate(date)}.</span>
         <span><i /> Still in</span><span><i className="s" /> Spare</span><span><i className="f" /> Failed the check</span><span><i className="c" /> Cut</span><span><i className="k" /> Published</span>
       </p>

@@ -139,7 +139,7 @@ def _page(title: str, body: str, sign: str = "minus") -> str:
 <title>{title} | DailyDiff</title>
 <style>
 :root{{color-scheme:light dark;--paper:#FAFCFD;--ink:#14233B;--soft:#51617A;--keep:#0B6B3A;--keep-bg:#DFF5E6;--keep-gutter:#BFE8CC;--cut:#A6303C;--cut-bg:#FBE6E8;--cut-gutter:#F6D3D7;--btn:#14233B;--btn-ink:#fff;--faint:.13}}
-@media(prefers-color-scheme:dark){{:root{{--paper:#13203A;--ink:#EDF3F9;--soft:#A9B9CD;--keep:#7EDCA6;--keep-bg:#17443F;--keep-gutter:#1F5A4C;--cut:#FF9DA8;--cut-bg:#3B2540;--cut-gutter:#51304B;--btn:#EDF3F9;--btn-ink:#13203A;--faint:.2}}}}
+@media(prefers-color-scheme:dark){{:root{{--paper:#17181B;--ink:#F3F3F1;--soft:#B2B4B9;--keep:#6FE3A0;--keep-bg:#16382A;--keep-gutter:#1E4D38;--cut:#FF8F9B;--cut-bg:#40222A;--cut-gutter:#5A2D37;--btn:#F3F3F1;--btn-ink:#17181B;--faint:.2}}}}
 *{{box-sizing:border-box}}
 body{{margin:0;padding:22px 24px 60px;background:var(--paper);color:var(--ink);font:400 17px/1.55 'Schibsted Grotesk',Arial,sans-serif}}
 .logo{{display:inline-flex;align-items:center;gap:11px;font-weight:800;font-size:22px;letter-spacing:-.03em;text-decoration:none}}

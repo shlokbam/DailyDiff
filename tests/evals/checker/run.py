@@ -72,7 +72,7 @@ def main():
     saved["score"] = score(rows, done)
     saved["by_mistake"] = {m: sum(done[str(r["id"])]["flagged"] for r in rows if r["mistake"] == m) for m in ("side", "bigger", "condition", "claim", "unsupported")}
     saved["finished"] = datetime.now().isoformat(timespec="minutes")
-    saved["code"] = subprocess.run("echo 560170f; git diff 560170f -- backend ':!backend/app/made.py' | shasum | cut -c1-10", shell=True, capture_output=True, text=True).stdout.split()
+    saved["code"] = subprocess.run("echo 560170f; git diff 560170f -- backend ':!backend/app/made.py' ':!backend/app/email_links.py' ':!backend/app/email_templates.py' | shasum | cut -c1-10", shell=True, capture_output=True, text=True).stdout.split()
     json.dump(saved, open(OUT, "w"), ensure_ascii=False, indent=1)
     print(json.dumps(saved["score"]), saved["by_mistake"], "calls", saved["calls"], "splits", saved["splits"])
     for r in rows:

@@ -14,7 +14,7 @@ function ThemeButton() {
   const [theme, setTheme] = useState(root.dataset.theme || 'light');
   useEffect(() => {
     root.dataset.theme = theme;
-    document.querySelector('meta[name=theme-color]')?.setAttribute('content', theme === 'dark' ? '#13203A' : '#FAFCFD');
+    document.querySelector('meta[name=theme-color]')?.setAttribute('content', theme === 'dark' ? '#17181B' : '#FAFCFD');
   }, [theme]);
   useEffect(() => {
     const device = window.matchMedia('(prefers-color-scheme: dark)');

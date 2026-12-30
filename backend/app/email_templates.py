@@ -18,11 +18,11 @@ FONT = "font-family:'Schibsted Grotesk',Arial,Helvetica,sans-serif"
 TABLE = 'role="presentation" cellpadding="0" cellspacing="0" border="0"'
 
 DARK = """
-.page{background:#0E1930!important}.card{background:#13203A!important}
-.ink{color:#EDF3F9!important}.soft{color:#A9B9CD!important}.line{border-color:#2C3D5C!important}
-.keep{color:#7EDCA6!important}.keep-bg{background:#17443F!important}.keep-gutter{background:#1F5A4C!important}
-.cut{color:#FF9DA8!important}.cut-bg{background:#3B2540!important}.cut-gutter{background:#51304B!important}.cut-ink{color:#E3B3BF!important}
-.btn{background:#EDF3F9!important}.btn a{color:#13203A!important}
+.page{background:#101113!important}.card{background:#17181B!important}
+.ink{color:#F3F3F1!important}.soft{color:#B2B4B9!important}.line{border-color:#35373D!important}
+.keep{color:#6FE3A0!important}.keep-bg{background:#16382A!important}.keep-gutter{background:#1E4D38!important}
+.cut{color:#FF8F9B!important}.cut-bg{background:#40222A!important}.cut-gutter{background:#5A2D37!important}.cut-ink{color:#E9B4BC!important}
+.btn{background:#F3F3F1!important}.btn a{color:#17181B!important}
 """
 
 VERDICTS = {"INTEGRATE": "Use it", "READ": "Read it", "WATCH": "Watch it"}
