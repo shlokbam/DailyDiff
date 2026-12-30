@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-30",
+  "timestamp": "2026-12-30T03:37:52.265267+00:00",
+  "git_sha": "a12f047d3f3752911fa0a7afda48509b75ea88be",
+  "counts": {
+    "raw_signals": 77,
+    "after_dedup": 64,
+    "skeptic_passed": 10,
+    "researched": 10,
+    "verified": 9,
+    "analyzed": 4,
+    "final": 4
+  },
+  "content_sources": {
+    "https://wakefield.co/research/glibc-local-privilege-escalation": "web_page",
+    "https://www.openwall.com/lists/oss-security/2026/12/29/9": "web_page",
+    "https://dev.to/miller_8/why-1m-token-tables-lie-estimating-real-monthly-llm-api-costs-with-caching-36": "web_page",
+    "https://realpython.com/ruff-python/": "web_page",
+    "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/": "web_page",
+    "https://dev.to/getdigitrove/csv-exports-that-break-imports-encoding-delimiters-and-leading-zeros-16ha": "web_page",
+    "https://www.freecodecamp.org/news/how-to-build-a-cheap-personal-vpn-on-aws-lightsail-or-ec2-with-wireguard/": "web_page",
+    "https://www.freecodecamp.org/news/how-typescript-7-1-makes-coding-agents-smarter/": "web_page",
+    "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.40": "web_page",
+    "https://github.com/fastapi/fastapi/releases/tag/0.170.4": "web_page"
+  },
+  "models_used": {
+    "openai/gpt-oss-120b": 10,
+    "qwen/qwen3.8-27b": 9
+  },
+  "llm_calls": 21,
+  "durations_seconds": {
+    "skeptic": 3.96,
+    "checker": 30.23,
+    "boss": 16.77,
+    "writer": 16.22,
+    "reviewer": 8.65
+  },
+  "hard_failures": [],
+  "warnings": [],
+  "final_briefs": [
+    {
+      "category": "Tech Shift",
+      "who_cares": "Linux system administrators",
+      "verdict": "READ",
+      "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+      "source_url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+      "description": "**A critical kernel bug called ConfusedTCP (CVE-2026-157840) that lets remote attackers corrupt memory was fixed in Linux 7.4, so updating to that version or applying the patch protects your servers.** The flaw is a type-confusion in the TCP/IP stack where IPv4 ICMP error handling fails to verify the socket's IP version, letting a crafted packet trick the kernel into reading the wrong pointer. You can block the malicious ICMP pattern on each host with an iptables rule like the one below, which drops the offending destination-unreachable messages. If left unpatched, an attacker can at least force a kernel panic and, in rare cases, achieve remote code execution.",
+      "why_it_matters": "Check whether your machines run IPv4-IPv6 dual-stack, because those servers are the ones the bug can reach."
+    },
+    {
+      "category": "Cool Tool",
+      "who_cares": "backend developers building LLM features",
+      "verdict": "READ",
+      "title": "Why $/1M Token Tables Lie: Estimating Real Monthly LLM API Costs (With Caching)",
+      "source_url": "https://dev.to/miller_8/why-1m-token-tables-lie-estimating-real-monthly-llm-api-costs-with-caching-36",
+      "description": "**Teams can now estimate their real monthly LLM API bill by looking beyond the simple $/1M token price and factoring the four hidden cost drivers.** Because most models charge several times more for output tokens than for inputs, the amount of generated text often decides the cost. Enabling prompt caching can slash the price of repeated input tokens by up to 90%, turning an apparently expensive model into a cheaper choice. Watch out for long-context pricing cliffs, where a single large request can double the per-token rate for the whole prompt.",
+      "why_it_matters": "Before launch, test both median (p50) and high-percentile (p95) prompt sizes to see if long-context tiers will spike your spend."
+    },
+    {
+      "category": "Career & Learning",
+      "who_cares": "backend developers who import CSV data",
+      "verdict": "READ",
+      "title": "CSV Exports That Break Imports: Encoding, Delimiters, and Leading Zeros",
+      "source_url": "https://dev.to/getdigitrove/csv-exports-that-break-imports-encoding-delimiters-and-leading-zeros-16ha",
+      "description": "**When building tools that accept customer CSV uploads, watch for three recurring problems that can silently break your importer.** Excel on Windows often saves files in older encodings, so accented characters become garbled and a hidden byte-order mark can stick to the first header, making column names unrecognizable. In many European locales Excel uses semicolons instead of commas because commas serve as decimal points, so you must detect the delimiter from the header row rather than assume commas. Values like ZIP codes or SKUs lose leading zeros as soon as the spreadsheet treats them as numbers, so keep identifier columns as text from start to finish.",
+      "why_it_matters": "Adding a preview that shows the first rows and flags unmatched columns can cut support tickets more than any validation rule."
+    },
+    {
+      "category": "Ecosystem Update",
+      "who_cares": "students and early\u2011career developers",
+      "verdict": "INTEGRATE",
+      "title": "How to Build a Cheap Personal VPN on AWS Lightsail or EC2 with WireGuard",
+      "source_url": "https://www.freecodecamp.org/news/how-to-build-a-cheap-personal-vpn-on-aws-lightsail-or-ec2-with-wireguard/",
+      "description": "**You can set up your own personal VPN on AWS Lightsail or EC2 using WireGuard for roughly five dollars a month.** A VPN creates an encrypted tunnel that routes your traffic through a trusted server, protecting you on public Wi-Fi. Lightsail makes the process simple with a fixed price, built-in firewall and a browser-based terminal, so you don't need a local Linux machine. Because WireGuard is lightweight, the $5 plan's 512 MB RAM is more than enough to run the service smoothly.",
+      "why_it_matters": "At $5 a month\u2014and with possible AWS credits\u2014this setup lets you secure your connection on untrusted networks without breaking the bank."
+    }
+  ],
+  "status": "healthy"
+}
