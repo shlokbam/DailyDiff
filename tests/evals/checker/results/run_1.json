@@ -1,0 +1,1128 @@
+{
+ "started": "2026-12-30T15:10",
+ "model": "qwen/qwen3.8-27b",
+ "done": {
+  "4": {
+   "flagged": true,
+   "result": "The compiler from the authors' initial agent-driven attempt had subtly wrong specifications.",
+   "answer": {
+    "id": 0,
+    "article": "Authors' initial agent-driven attempt produced a compiler with subtly wrong specifications.",
+    "reader": "Compiler with authors' own specs had subtly wrong specifications.",
+    "agree": false,
+    "fixed": "The compiler from the authors' initial agent-driven attempt had subtly wrong specifications."
+   }
+  },
+  "2": {
+   "flagged": false,
+   "result": "The authors wrote the specifications themselves instead of leaving them to AI agents.",
+   "answer": {
+    "id": 1,
+    "article": "Authors write specifications themselves, unlike recent verification efforts using AI agents.",
+    "reader": "Authors wrote specifications themselves instead of leaving them to AI agents.",
+    "agree": true,
+    "fixed": null
+   }
+  },
+  "1": {
+   "flagged": false,
+   "result": "Unute is described by its authors as the first formally verified WebAssembly compiler.",
+   "answer": {
+    "id": 2,
+    "article": "Authors describe Unute as the first formally verified WebAssembly compiler.",
+    "reader": "Unute is the first formally verified WebAssembly compiler.",
+    "agree": true,
+    "fixed": null
+   }
+  },
+  "3": {
+   "flagged": true,
+   "result": "Unute is more than twice as fast as vWasm on SPEC 2006.",
+   "answer": {
+    "id": 3,
+    "article": "Unute is more than twice as fast as vWasm on SPEC 2006.",
+    "reader": "Unute is more than twice as fast as every other Wasm compiler.",
+    "agree": false,
+    "fixed": "Unute is more than twice as fast as vWasm on SPEC 2006."
+   }
+  },
+  "6": {
+   "flagged": false,
+   "result": "In Heuristic Learning, each update changes the program's code instead of a network's weights.",
+   "answer": {
+    "id": 0,
+    "article": "HL updates change policy code directly, unlike gradient descent which changes neural network weights.",
+    "reader": "HL updates change program code instead of network weights; presented as a general fact.",
+    "agree": true,
+    "fixed": null
+   }
+  },
+  "5": {
+   "flagged": false,
+   "result": "The author reports that a classifier without neural networks reached 66.0% top-1 accuracy on ImageNet.",
+   "answer": {
+    "id": 1,
+    "article": "6.3 Astra's non-NN classifier achieved 66.0% top-1 accuracy on ImageNet.",
+    "reader": "A non-NN classifier reached 66.0% top-1 accuracy on ImageNet; presented as a reported fact.",
+    "agree": true,
+    "fixed": null
+   }
+  },
+  "8": {
+   "flagged": true,
+   "result": "The author guesses Heuristic Learning could eventually build a general AI without neural networks.",
+   "answer": {
+    "id": 2,
+    "article": "Author guesses HL could build a non-NN AGI in the future, but states we cannot do that yet.",
+    "reader": "HL has already produced a general AI that needs no neural networks; presented as a finished fact.",
+    "agree": false,
+    "fixed": "The author guesses Heuristic Learning could eventually build a general AI without neural networks."
+   }
+  },
+  "11": {
+   "flagged": true,
+   "result": "The author sometimes thinks neural networks are a workaround for the scarcity of human intelligence.",
+   "answer": {
+    "id": 3,
+    "article": "Author sometimes thinks neural networks are a workaround for scarce human intelligence.",
+    "reader": "Neural networks exist only because human intelligence is scarce; presented as an objective fact.",
+    "agree": false,
+    "fixed": "The author sometimes thinks neural networks are a workaround for the scarcity of human intelligence."
+   }
+  },
+  "7": {
+   "flagged": true,
+   "result": "The code classifier scored 66.0%, falling short of ResNet-18's 69.8% on ImageNet.",
+   "answer": {
+    "id": 0,
+    "article": "Code classifier got 66.0%, less than ResNet-18's 69.8%; it did not beat it.",
+    "reader": "Code classifier beat ResNet-18; nobody named; finished result.",
+    "agree": false,
+    "fixed": "The code classifier scored 66.0%, falling short of ResNet-18's 69.8% on ImageNet."
+   }
+  },
+  "10": {
+   "flagged": true,
+   "result": "The author expects code-based learning to eventually create general AI without neural nets.",
+   "answer": {
+    "id": 1,
+    "article": "Author guesses HL will eventually write Heuristic AGI without neural nets.",
+    "reader": "Code will lead to general AI without neural nets; nobody named; finished.",
+    "agree": false,
+    "fixed": "The author expects code-based learning to eventually create general AI without neural nets."
+   }
+  },
+  "9": {
+   "flagged": true,
+   "result": "The author suggests neural networks may just be a stepping stone to general AI.",
+   "answer": {
+    "id": 2,
+    "article": "Author guesses neural networks may just be a stepping stone to AGI.",
+    "reader": "Neural networks are only a stepping stone; nobody named; finished fact.",
+    "agree": false,
+    "fixed": "The author suggests neural networks may just be a stepping stone to general AI."
+   }
+  },
+  "13": {
+   "flagged": false,
+   "result": "It uses a known bug in which the game's video memory buffers overflow.",
+   "answer": {
+    "id": 0,
+    "article": "The VRAM overflow bug is not new; -7's guide explains it with examples.",
+    "reader": "The run uses a known VRAM overflow bug.",
+    "agree": true,
+    "fixed": null
+   }
+  },
+  "12": {
+   "flagged": false,
+   "result": "The run finishes Super Mario Bros. in 56.8 seconds, counted from the first press of Start.",
+   "answer": {
+    "id": 1,
+    "article": "The author's run takes 56.8 seconds from the first Start press.",
+    "reader": "The run finishes in 56.8 seconds from the first Start press.",
+    "agree": true,
+    "fixed": null
+   }
+  },
+  "15": {
+   "flagged": true,
+   "result": null,
+   "answer": {
+    "id": 2,
+    "article": "Elián has since improved the time to 3,389 frames, beating the author's 3,416.",
+    "reader": "The author's run is still the fastest known finish.",
+    "agree": false,
+    "fixed": null
+   }
+  },
+  "14": {
+   "flagged": true,
+   "result": null,
+   "answer": {
+    "id": 3,
+    "article": "The underlying bug is not new; -7's guide explains it.",
+    "reader": "The author was the first person to notice the overflow bug.",
+    "agree": false,
+    "fixed": null
+   }
+  },
+  "16": {
+   "flagged": false,
+   "result": "The first IntelliJ review gave no warnings for 22 Kotlin files written by an AI agent.",
+   "answer": {
+    "id": 0,
+    "article": "First review found 0 warnings in 22 agent-written Kotlin files.",
+    "reader": "First review gave no warnings for 22 AI-written Kotlin files.",
+    "agree": true,
+    "fixed": null
+   }
+  },
+  "20": {
+   "flagged": true,
+   "result": "Claude Code wrote most of the project's code.",
+   "answer": {
+    "id": 1,
+    "article": "Claude Code wrote most of the code; author directed it.",
+    "reader": "Author wrote most of the code by hand.",
+    "agree": false,
+    "fixed": "Claude Code wrote most of the project's code."
+   }
+  },
+  "19": {
+   "flagged": true,
+   "result": "The agent fixed 21 of the 93 problems and ran the review again.",
+   "answer": {
+    "id": 2,
+    "article": "Agent fixed 21 of 93 problems, then ran review again.",
+    "reader": "Agent fixed all 93 problems, then ran review again.",
+    "agree": false,
+    "fixed": "The agent fixed 21 of the 93 problems and ran the review again."
+   }
+  },
+  "17": {
+   "flagged": false,
+   "result": "The author's script plants known mistakes and refuses the report if IntelliJ misses one.",
+   "answer": {
+    "id": 3,
+    "article": "Script plants file and refuses report if IntelliJ misses a mistake.",
+    "reader": "Script plants known mistakes and refuses report if IntelliJ misses one.",
+    "agree": true,
+    "fixed": null
+   }
+  },
+  "18": {
+   "flagged": true,
+   "result": "IntelliJ found 93 problems after the project was imported properly.",
+   "answer": {
+    "id": 4,
+    "article": "93 problems found after proper import; 0 found without Gradle modules.",
+    "reader": "93 problems found while project was opened without Gradle modules.",
+    "agree": false,
+    "fixed": "IntelliJ found 93 problems after the project was imported properly."
+   }
+  },
+  "24": {
+   "flagged": true,
+   "result": "Duplicates inflated the random forest much more than the logistic regression.",
+   "answer": {
+    "id": 0,
+    "article": "Duplicates inflated random forest by +2.27 and logistic regression by +0.21 on Adult data.",
+    "reader": "Duplicates inflated logistic regression much more than random forest; nobody named.",
+    "agree": false,
+    "fixed": "Duplicates inflated the random forest much more than the logistic regression."
+   }
+  },
+  "21": {
+   "flagged": false,
+   "result": "On the UCI Adult data, one line of target encoding raised the cross-validated AUC by 2.55 points.",
+   "answer": {
+    "id": 1,
+    "article": "On UCI Adult data, target encoding inflated cross-validated AUC by +2.55 points.",
+    "reader": "On UCI Adult data, target encoding raised cross-validated AUC by 2.55 points; nobody named.",
+    "agree": true,
+    "fixed": null
+   }
+  },
+  "22": {
+   "flagged": false,
+   "result": "A scaler learns only a mean and a standard deviation for each column, so leaking it reveals almost nothing about the label.",
+   "answer": {
+    "id": 2,
+    "article": "Scaler learns mean/std per column; leak reveals almost nothing about label.",
+    "reader": "Scaler learns mean/std per column; leaking it reveals almost nothing about label; nobody named.",
+    "agree": true,
+    "fixed": null
+   }
+  },
+  "23": {
+   "flagged": true,
+   "result": "Choosing features on all rows raised AUC by 8.9 points at n=200 with 500 features.",
+   "answer": {
+    "id": 3,
+    "article": "Feature selection on all rows raised AUC by 8.9 points at n=200 with 500 features.",
+    "reader": "Choosing features on all rows raises AUC by 8.9 points; nobody named.",
+    "agree": false,
+    "fixed": "Choosing features on all rows raised AUC by 8.9 points at n=200 with 500 features."
+   }
+  },
+  "26": {
+   "flagged": false,
+   "result": "Ordinary calculus would give an answer for this integral that is off by a half on every path.",
+   "answer": {
+    "id": 0,
+    "article": "Ordinary calculus gives an answer off by a half on every path, regardless of step size.",
+    "reader": "Ordinary calculus gives an answer off by a half on every path, regardless of step size.",
+    "agree": true,
+    "fixed": null
+   }
+  },
+  "28": {
+   "flagged": true,
+   "result": "The squared steps average to 1, but the article asks if they sum to exactly 1 on every path.",
+   "answer": {
+    "id": 1,
+    "article": "The sum of squared steps averages to 1, but the article questions if it is exactly 1 on every path.",
+    "reader": "The squared steps add up to exactly 1 on every path, regardless of step count.",
+    "agree": false,
+    "fixed": "The squared steps average to 1, but the article asks if they sum to exactly 1 on every path."
+   }
+  },
+  "27": {
+   "flagged": true,
+   "result": "The code multiplies each step by the value of W before that step.",
+   "answer": {
+    "id": 2,
+    "article": "The code multiplies each step by the value of W before the step.",
+    "reader": "The code multiplies each step by the value of W after that step.",
+    "agree": false,
+    "fixed": "The code multiplies each step by the value of W before that step."
+   }
+  },
+  "25": {
+   "flagged": false,
+   "result": "With 1,000 steps, the biggest gap seen on any path shrank to 0.064.",
+   "answer": {
+    "id": 3,
+    "article": "With 1,000 steps, the biggest gap seen on any path was 0.064.",
+    "reader": "With 1,000 steps, the biggest gap seen on any path shrank to 0.064.",
+    "agree": true,
+    "fixed": null
+   }
+  },
+  "32": {
+   "flagged": true,
+   "result": "When a hold expires, no message is sent; it simply stops being true.",
+   "answer": {
+    "id": 0,
+    "article": "Expiry sends no message; reversal is an explicit message minutes later.",
+    "reader": "Expiry involves a merchant sending a cancellation message.",
+    "agree": false,
+    "fixed": "When a hold expires, no message is sent; it simply stops being true."
+   }
+  },
+  "31": {
+   "flagged": true,
+   "result": "Card holds typically last around seven days, depending on the scheme and issuer.",
+   "answer": {
+    "id": 1,
+    "article": "Lifetime is typically around seven days, depending on scheme, category, issuer.",
+    "reader": "Every hold lasts exactly seven days, without conditions.",
+    "agree": false,
+    "fixed": "Card holds typically last around seven days, depending on the scheme and issuer."
+   }
+  },
+  "30": {
+   "flagged": false,
+   "result": "If only part of an order ships, the merchant can take that part and release the rest.",
+   "answer": {
+    "id": 2,
+    "article": "Merchant captures shipped part (60) and releases the rest (40).",
+    "reader": "Merchant can take shipped part and release the rest.",
+    "agree": true,
+    "fixed": null
+   }
+  },
+  "29": {
+   "flagged": false,
+   "result": "A pending charge lowers your available balance, although the money has not moved yet.",
+   "answer": {
+    "id": 3,
+    "article": "Issuer lowers available balance; money has not moved yet.",
+    "reader": "Pending charge lowers available balance; money has not moved yet.",
+    "agree": true,
+    "fixed": null
+   }
+  },
+  "34": {
+   "flagged": false,
+   "result": "A regular job can compare the bucket with the database table and delete files nobody references.",
+   "answer": {
+    "id": 0,
+    "article": "A periodic job compares bucket and table, removing unreferenced items.",
+    "reader": "A regular job compares bucket and table, deleting unreferenced files.",
+    "agree": true,
+    "fixed": null
+   }
+  },
+  "33": {
+   "flagged": false,
+   "result": "With a signed URL, the client uploads a file straight to storage instead of through the API.",
+   "answer": {
+    "id": 1,
+    "article": "API signs URL; client uploads directly to storage, bypassing API.",
+    "reader": "Client uploads directly to storage using signed URL, not via API.",
+    "agree": true,
+    "fixed": null
+   }
+  },
+  "36": {
+   "flagged": true,
+   "result": "In the example, the upload URL expires after five minutes.",
+   "answer": {
+    "id": 2,
+    "article": "URL is valid for five minutes only.",
+    "reader": "URL works as long as the app needs it.",
+    "agree": false,
+    "fixed": "In the example, the upload URL expires after five minutes."
+   }
+  },
+  "35": {
+   "flagged": true,
+   "result": null,
+   "answer": {
+    "id": 3,
+    "article": "Database stores key, owner, size; not file bytes.",
+    "reader": "Database keeps a second copy of every file.",
+    "agree": false,
+    "fixed": null
+   }
+  },
+  "39": {
+   "flagged": true,
+   "result": "In one test, it caught 79 of 100 planted bugs, not every refactor bug.",
+   "answer": {
+    "id": 0,
+    "article": "Author's test caught 79 of 100 planted bugs, explicitly not a refactor.",
+    "reader": "It catches every bug a refactor introduces; nobody named.",
+    "agree": false,
+    "fixed": "In one test, it caught 79 of 100 planted bugs, not every refactor bug."
+   }
+  },
+  "38": {
+   "flagged": false,
+   "result": "In the author's benchmark, it caught 79 of 100 bugs planted in ordinary modules.",
+   "answer": {
+    "id": 1,
+    "article": "Author's benchmark caught 79 of 100 bugs in ordinary modules.",
+    "reader": "Author's benchmark caught 79 of 100 bugs in ordinary modules.",
+    "agree": true,
+    "fixed": null
+   }
+  },
+  "37": {
+   "flagged": false,
+   "result": "The tool runs the old and new versions of a function separately and compares what they do.",
+   "answer": {
+    "id": 2,
+    "article": "Runs old and new versions in isolated subprocesses to compare behavior.",
+    "reader": "Runs old and new versions separately and compares what they do.",
+    "agree": true,
+    "fixed": null
+   }
+  },
+  "41": {
+   "flagged": true,
+   "result": "In the author's test, it gave no false alarms on 100 harmless edits.",
+   "answer": {
+    "id": 3,
+    "article": "Author's test showed 0 false alarms on 100 harmless edits.",
+    "reader": "Tool gives no false alarms on harmless edits; nobody named.",
+    "agree": false,
+    "fixed": "In the author's test, it gave no false alarms on 100 harmless edits."
+   }
+  },
+  "40": {
+   "flagged": true,
+   "result": "Median time to a confirmed example was 3.0 seconds on the test hardware.",
+   "answer": {
+    "id": 4,
+    "article": "Median time was 3.0s on specific Apple hardware, not any computer.",
+    "reader": "It finds examples in 3.0s or less on any computer.",
+    "agree": false,
+    "fixed": "Median time to a confirmed example was 3.0 seconds on the test hardware."
+   }
+  },
+  "44": {
+   "flagged": true,
+   "result": "Stripe's report shows the breakdown for automatic payouts, but not for instant ones.",
+   "answer": {
+    "id": 0,
+    "article": "Breakdown available for automatic payouts; not available in same way for manual or instant ones.",
+    "reader": "Breakdown available for every payout, including instant ones; nobody named.",
+    "agree": false,
+    "fixed": "Stripe's report shows the breakdown for automatic payouts, but not for instant ones."
+   }
+  },
+  "45": {
+   "flagged": true,
+   "result": "Updates usually arrive within about two hours, and there is no button to refresh.",
+   "answer": {
+    "id": 1,
+    "article": "Updates arrive in about two hours; there is no button to refresh.",
+    "reader": "You can press refresh to get newest numbers; nobody named.",
+    "agree": false,
+    "fixed": "Updates usually arrive within about two hours, and there is no button to refresh."
+   }
+  },
+  "43": {
+   "flagged": false,
+   "result": "The free connector can handle only one Stripe account at a time.",
+   "answer": {
+    "id": 2,
+    "article": "The connector handles one Stripe account at a time; paid apps can join several.",
+    "reader": "The free connector can handle only one Stripe account at a time; nobody named.",
+    "agree": true,
+    "fixed": null
+   }
+  },
+  "42": {
+   "flagged": false,
+   "result": "QuickBooks offers its own Stripe connector, which is free at the moment.",
+   "answer": {
+    "id": 3,
+    "article": "QuickBooks has its own Stripe connector, and it is currently free.",
+    "reader": "QuickBooks offers its own Stripe connector, which is free at the moment; nobody named.",
+    "agree": true,
+    "fixed": null
+   }
+  },
+  "49": {
+   "flagged": true,
+   "result": "Running this check in CI removes the specific crash class caused by placeholder mismatches.",
+   "answer": {
+    "id": 0,
+    "article": "Running the check in CI removes the specific crash class caused by placeholder mismatches.",
+    "reader": "Running the check in CI removes every kind of translation bug.",
+    "agree": false,
+    "fixed": "Running this check in CI removes the specific crash class caused by placeholder mismatches."
+   }
+  },
+  "47": {
+   "flagged": false,
+   "result": "The check collects the placeholders from the original and the translated text and compares them.",
+   "answer": {
+    "id": 1,
+    "article": "The check extracts placeholder tokens from both strings and diffs the two sets.",
+    "reader": "The check collects placeholders from original and translated text and compares them.",
+    "agree": true,
+    "fixed": null
+   }
+  },
+  "46": {
+   "flagged": false,
+   "result": "If a translation renames a placeholder, the app can crash for users of that language only.",
+   "answer": {
+    "id": 2,
+    "article": "Renamed placeholders cause crashes only for users of one locale.",
+    "reader": "Renamed placeholders cause crashes only for users of that language.",
+    "agree": true,
+    "fixed": null
+   }
+  },
+  "48": {
+   "flagged": true,
+   "result": null,
+   "answer": {
+    "id": 3,
+    "article": "ICU messages need a parser, not a regex, because structures nest braces.",
+    "reader": "The same regex check also works for ICU plural messages.",
+    "agree": false,
+    "fixed": null
+   }
+  },
+  "50": {
+   "flagged": false,
+   "result": "The tool reads the invoice files on your own computer without uploading them.",
+   "answer": {
+    "id": 0,
+    "article": "Author built a zero-upload tool processing files strictly in local memory.",
+    "reader": "Tool reads files locally without uploading; nobody named.",
+    "agree": true,
+    "fixed": null
+   }
+  },
+  "53": {
+   "flagged": true,
+   "result": "If a number in an invoice is broken, the tool flags it as an error.",
+   "answer": {
+    "id": 1,
+    "article": "Malformed numeric strings fail with PARSE_ERROR, not replaced with 0.",
+    "reader": "Broken numbers are replaced with 0; nobody named.",
+    "agree": false,
+    "fixed": "If a number in an invoice is broken, the tool flags it as an error."
+   }
+  },
+  "52": {
+   "flagged": true,
+   "result": "If the same receipt appears twice, the duplicate is excluded from the total.",
+   "answer": {
+    "id": 2,
+    "article": "Duplicates are excluded from the reimbursable total automatically.",
+    "reader": "Both copies are included in the total; nobody named.",
+    "agree": false,
+    "fixed": "If the same receipt appears twice, the duplicate is excluded from the total."
+   }
+  },
+  "51": {
+   "flagged": false,
+   "result": "Adding amounts as whole cents avoids the small rounding errors of floating-point numbers.",
+   "answer": {
+    "id": 3,
+    "article": "Parsing into integer cents avoids floating-point drift.",
+    "reader": "Adding amounts as whole cents avoids rounding errors; nobody named.",
+    "agree": true,
+    "fixed": null
+   }
+  },
+  "56": {
+   "flagged": true,
+   "result": "In spring, the 24-hour loop creates a 02:00 slot that never existed.",
+   "answer": {
+    "id": 0,
+    "article": "Spring forward creates a non-existent 02:00 slot; fall back drops a slot.",
+    "reader": "Autumn creates a non-existent 02:00 slot.",
+    "agree": false,
+    "fixed": "In spring, the 24-hour loop creates a 02:00 slot that never existed."
+   }
+  },
+  "55": {
+   "flagged": false,
+   "result": "The fix is to move through the day in UTC, one hour at a time.",
+   "answer": {
+    "id": 1,
+    "article": "The fix steps forward by one hour in UTC.",
+    "reader": "The fix moves through the day in UTC, one hour at a time.",
+    "agree": true,
+    "fixed": null
+   }
+  },
+  "54": {
+   "flagged": false,
+   "result": "On 2026-03-08, the local day in New York has only 23 hours.",
+   "answer": {
+    "id": 2,
+    "article": "On 2026-03-08, the New York day is 23 hours long.",
+    "reader": "On 2026-03-08, the local day in New York has only 23 hours.",
+    "agree": true,
+    "fixed": null
+   }
+  },
+  "57": {
+   "flagged": true,
+   "result": "The bug corrupts meeting timelines twice a year.",
+   "answer": {
+    "id": 3,
+    "article": "The bug corrupts meeting timelines twice a year.",
+    "reader": "The bug corrupts meeting timelines all year round.",
+    "agree": false,
+    "fixed": "The bug corrupts meeting timelines twice a year."
+   }
+  },
+  "59": {
+   "flagged": false,
+   "result": "AI agents carry out the steps, and the musician makes the decisions.",
+   "answer": {
+    "id": 0,
+    "article": "Agents execute steps; the musician makes decisions.",
+    "reader": "Agents execute steps; the musician makes decisions.",
+    "agree": true,
+    "fixed": null
+   }
+  },
+  "58": {
+   "flagged": false,
+   "result": "Proofsheet is an open-source set of tools for making music videos with AI image and video models.",
+   "answer": {
+    "id": 1,
+    "article": "Open-source tools for making music videos with AI models.",
+    "reader": "Open-source tools for making music videos with AI models.",
+    "agree": true,
+    "fixed": null
+   }
+  },
+  "60": {
+   "flagged": true,
+   "result": null,
+   "answer": {
+    "id": 2,
+    "article": "The album is still a work in progress.",
+    "reader": "The album is now complete.",
+    "agree": false,
+    "fixed": null
+   }
+  },
+  "61": {
+   "flagged": true,
+   "result": null,
+   "answer": {
+    "id": 3,
+    "article": "Agents make takes; a human must watch and choose.",
+    "reader": "The agent picks the best take by itself.",
+    "agree": false,
+    "fixed": null
+   }
+  },
+  "64": {
+   "flagged": true,
+   "result": "Search excludes tool calls and thinking until you tick the option.",
+   "answer": {
+    "id": 0,
+    "article": "Tool calls and thinking are excluded from search until the user ticks a specific option.",
+    "reader": "Every search includes tool calls and thinking; nobody named.",
+    "agree": false,
+    "fixed": "Search excludes tool calls and thinking until you tick the option."
+   }
+  },
+  "65": {
+   "flagged": false,
+   "result": "fiche finds any line in your chats in a fraction of a second.",
+   "answer": {
+    "id": 1,
+    "article": "The tool finds any line in a fraction of a second.",
+    "reader": "fiche finds any line in a fraction of a second; nobody named.",
+    "agree": true,
+    "fixed": null
+   }
+  },
+  "63": {
+   "flagged": false,
+   "result": "fiche has no login, so it should not be reachable from the public internet.",
+   "answer": {
+    "id": 2,
+    "article": "There is no login, so it should be kept off the public internet.",
+    "reader": "fiche has no login, so it should not be reachable from the public internet; nobody named.",
+    "agree": true,
+    "fixed": null
+   }
+  },
+  "62": {
+   "flagged": false,
+   "result": "If you delete a chat at the provider, the copy in fiche's archive stays.",
+   "answer": {
+    "id": 3,
+    "article": "Chats deleted at the provider stay in the archive.",
+    "reader": "If you delete a chat at the provider, the copy in fiche's archive stays; nobody named.",
+    "agree": true,
+    "fixed": null
+   }
+  },
+  "67": {
+   "flagged": false,
+   "result": "An agent should get only the permissions its job needs.",
+   "answer": {
+    "id": 0,
+    "article": "Author advises giving agents only necessary permissions.",
+    "reader": "General fact that agents should get only needed permissions.",
+    "agree": true,
+    "fixed": null
+   }
+  },
+  "68": {
+   "flagged": false,
+   "result": "Instructions can also reach an agent through an attached document or a tool's response.",
+   "answer": {
+    "id": 1,
+    "article": "Author notes instructions can come from documents or tool responses.",
+    "reader": "General fact that instructions can reach agents via documents or tools.",
+    "agree": true,
+    "fixed": null
+   }
+  },
+  "69": {
+   "flagged": true,
+   "result": "The article says humans should approve only high-risk actions.",
+   "answer": {
+    "id": 2,
+    "article": "Author says only high-risk actions need human approval.",
+    "reader": "Article says a human should approve everything an agent does.",
+    "agree": false,
+    "fixed": "The article says humans should approve only high-risk actions."
+   }
+  },
+  "66": {
+   "flagged": false,
+   "result": "The author advises treating an AI agent like an untrusted API client.",
+   "answer": {
+    "id": 3,
+    "article": "Author advises treating agents as untrusted API clients.",
+    "reader": "Author advises treating agents as untrusted API clients.",
+    "agree": true,
+    "fixed": null
+   }
+  },
+  "72": {
+   "flagged": true,
+   "result": "Hyperparameters should be tuned on the validation set.",
+   "answer": {
+    "id": 0,
+    "article": "Validation set is for tuning; test set estimates generalization independently.",
+    "reader": "Test set is for tuning; nobody named.",
+    "agree": false,
+    "fixed": "Hyperparameters should be tuned on the validation set."
+   }
+  },
+  "70": {
+   "flagged": false,
+   "result": "A loss function guides training, while an evaluation metric measures the outcome we actually want.",
+   "answer": {
+    "id": 1,
+    "article": "Loss guides training optimization; metric measures desired outcome performance.",
+    "reader": "Loss guides training; metric measures desired outcome; nobody named.",
+    "agree": true,
+    "fixed": null
+   }
+  },
+  "71": {
+   "flagged": false,
+   "result": "All records of one patient should stay in the same fold.",
+   "answer": {
+    "id": 2,
+    "article": "Group K-fold keeps one patient's records in the same fold.",
+    "reader": "All patient records stay in the same fold; nobody named.",
+    "agree": true,
+    "fixed": null
+   }
+  },
+  "73": {
+   "flagged": false,
+   "result": "The default setup chooses the languages, the queries and what starts a scan by itself.",
+   "answer": {
+    "id": 0,
+    "article": "Default setup automatically chooses languages, query suite, and trigger events.",
+    "reader": "Default setup automatically chooses languages, queries, and scan triggers.",
+    "agree": true,
+    "fixed": null
+   }
+  },
+  "75": {
+   "flagged": false,
+   "result": "CodeQL turns source code into a database and runs queries on it to find vulnerable patterns.",
+   "answer": {
+    "id": 1,
+    "article": "CodeQL parses source code into a database and runs queries to find vulnerabilities.",
+    "reader": "CodeQL turns source code into a database and runs queries to find vulnerable patterns.",
+    "agree": true,
+    "fixed": null
+   }
+  },
+  "74": {
+   "flagged": false,
+   "result": "The advanced setup adds a workflow to your repository that you can customise.",
+   "answer": {
+    "id": 2,
+    "article": "Advanced setup adds a CodeQL workflow to the repository, which can be customized.",
+    "reader": "Advanced setup adds a customizable workflow to your repository.",
+    "agree": true,
+    "fixed": null
+   }
+  },
+  "76": {
+   "flagged": true,
+   "result": "Maintainers of open source repositories can use Code Scanning with CodeQL for free.",
+   "answer": {
+    "id": 3,
+    "article": "Maintainers of open source repositories can enable Code Scanning with CodeQL for free.",
+    "reader": "Every repository on GitHub can use Code Scanning with CodeQL for free.",
+    "agree": false,
+    "fixed": "Maintainers of open source repositories can use Code Scanning with CodeQL for free."
+   }
+  },
+  "77": {
+   "flagged": false,
+   "result": "Copilot Fusion has no extra charge of its own, but you pay for each model it calls.",
+   "answer": {
+    "id": 0,
+    "article": "No extra charge for Fusion itself; users pay standard rates for each model it calls.",
+    "reader": "No extra charge for Fusion; users pay for each model it calls.",
+    "agree": true,
+    "fixed": null
+   }
+  },
+  "79": {
+   "flagged": true,
+   "result": "Copilot Fusion's routing to local models is still in public preview.",
+   "answer": {
+    "id": 1,
+    "article": "Routing to local models is in public preview, not finished.",
+    "reader": "Routing to local models is finished, not in preview.",
+    "agree": false,
+    "fixed": "Copilot Fusion's routing to local models is still in public preview."
+   }
+  },
+  "78": {
+   "flagged": false,
+   "result": "Most requests are handled by a single model.",
+   "answer": {
+    "id": 2,
+    "article": "Most requests use the Single pattern, where one model does the work.",
+    "reader": "Most requests are handled by a single model.",
+    "agree": true,
+    "fixed": null
+   }
+  },
+  "80": {
+   "flagged": false,
+   "result": "Running an eval uses up your Copilot AI credits.",
+   "answer": {
+    "id": 0,
+    "article": "Running an eval consumes Copilot AI credits, stated as a fact in the guide.",
+    "reader": "Running an eval consumes Copilot AI credits, stated as a plain fact.",
+    "agree": true,
+    "fixed": null
+   }
+  },
+  "82": {
+   "flagged": true,
+   "result": null,
+   "answer": {
+    "id": 1,
+    "article": "In the GitHub Copilot app, start a session attached to a folder, not a standalone chat.",
+    "reader": "In the GitHub Copilot app, you can start from any standalone chat.",
+    "agree": false,
+    "fixed": null
+   }
+  },
+  "81": {
+   "flagged": false,
+   "result": "GitHub's guide suggests using two or three real inputs, including one whose result you had to correct.",
+   "answer": {
+    "id": 2,
+    "article": "The guide suggests providing two or three real inputs, including one corrected result.",
+    "reader": "The guide suggests using two or three real inputs, including one corrected result.",
+    "agree": true,
+    "fixed": null
+   }
+  },
+  "86": {
+   "flagged": true,
+   "result": "Copilot Fusion Max used more estimated energy per attempt than the best open-weight model.",
+   "answer": {
+    "id": 0,
+    "article": "Copilot Fusion Max used higher estimated energy per attempt than the best open-weight model.",
+    "reader": "Copilot Fusion Max used less energy per attempt than the best open-weight model.",
+    "agree": false,
+    "fixed": "Copilot Fusion Max used more estimated energy per attempt than the best open-weight model."
+   }
+  },
+  "85": {
+   "flagged": false,
+   "result": "Copilot Fusion Max uses 41% less energy per attempt than Claude Code with Opus 5.5 Max.",
+   "answer": {
+    "id": 1,
+    "article": "Copilot Fusion Max used 41% less estimated energy per attempt than the runner-up, Opus 5.5 Max.",
+    "reader": "Copilot Fusion Max uses 41% less energy per attempt than Claude Code with Opus 5.5 Max.",
+    "agree": true,
+    "fixed": null
+   }
+  },
+  "83": {
+   "flagged": false,
+   "result": "The energy numbers are estimates based on tokens, not direct measurements.",
+   "answer": {
+    "id": 2,
+    "article": "Energy figures are modeled estimates based on token usage, not direct telemetry measurements.",
+    "reader": "The energy numbers are estimates based on tokens, not direct measurements.",
+    "agree": true,
+    "fixed": null
+   }
+  },
+  "84": {
+   "flagged": false,
+   "result": "In GitHub's analysis, Copilot Fusion Max succeeded on 71.2% of attempts and the runner-up on 65.8%.",
+   "answer": {
+    "id": 3,
+    "article": "Copilot Fusion Max succeeded on 71.2% of attempts; the runner-up succeeded on 65.8%.",
+    "reader": "In GitHub's analysis, Copilot Fusion Max succeeded on 71.2% of attempts and the runner-up on 65.8%.",
+    "agree": true,
+    "fixed": null
+   }
+  },
+  "91": {
+   "flagged": true,
+   "result": "GitHub says it does not expect to find more affected customers.",
+   "answer": {
+    "id": 0,
+    "article": "GitHub says it does not expect to identify additional impact based on its review.",
+    "reader": "No more affected customers will be found; stated as a finished fact.",
+    "agree": false,
+    "fixed": "GitHub says it does not expect to find more affected customers."
+   }
+  },
+  "87": {
+   "flagged": false,
+   "result": "The attacker stole a token from an employee's laptop through a malicious VS Code extension.",
+   "answer": {
+    "id": 1,
+    "article": "GitHub states an attacker stole a token from an employee's laptop via a malicious extension.",
+    "reader": "An attacker stole a token from an employee's laptop via a malicious extension.",
+    "agree": true,
+    "fixed": null
+   }
+  },
+  "90": {
+   "flagged": true,
+   "result": "Only version v18.95.0 of the extension was malicious.",
+   "answer": {
+    "id": 2,
+    "article": "Only version v18.95.0 was published as malicious; other versions were not.",
+    "reader": "All versions of the extension were malicious.",
+    "agree": false,
+    "fixed": "Only version v18.95.0 of the extension was malicious."
+   }
+  },
+  "88": {
+   "flagged": false,
+   "result": "GitHub now says about 4,300 internal repositories were copied, more than the 3,800 it reported in May.",
+   "answer": {
+    "id": 3,
+    "article": "GitHub reports 4,300 internal repos were copied, updated from the 3,800 reported in May.",
+    "reader": "GitHub says 4,300 internal repos were copied, more than the 3,800 reported in May.",
+    "agree": true,
+    "fixed": null
+   }
+  },
+  "89": {
+   "flagged": true,
+   "result": "No evidence shows the attacker accessed any customer repositories.",
+   "answer": {
+    "id": 4,
+    "article": "Investigation found no evidence the attacker accessed customer enterprises, organizations, or repositories.",
+    "reader": "The attacker never accessed any customer repositories.",
+    "agree": false,
+    "fixed": "No evidence shows the attacker accessed any customer repositories."
+   }
+  },
+  "92": {
+   "flagged": false,
+   "result": "The authors extended the 2017 SHAttered PDFs so that they collide under MD5 too.",
+   "answer": {
+    "id": 0,
+    "article": "Authors extended specific 2017 SHAttered PDFs to collide under MD5.",
+    "reader": "Authors extended 2017 SHAttered PDFs to collide under MD5.",
+    "agree": true,
+    "fixed": null
+   }
+  },
+  "96": {
+   "flagged": true,
+   "result": null,
+   "answer": {
+    "id": 1,
+    "article": "Extending specific published PDFs takes under 20s on 16 cores.",
+    "reader": "Any two PDFs can collide under both in under 20s.",
+    "agree": false,
+    "fixed": null
+   }
+  },
+  "93": {
+   "flagged": false,
+   "result": "TLS 1.0 and 1.1, which combined MD5 and SHA-1, are now deprecated.",
+   "answer": {
+    "id": 2,
+    "article": "TLS 1.0/1.1 combined MD5/SHA-1 and are deprecated in RFC 8996.",
+    "reader": "TLS 1.0/1.1 combined MD5/SHA-1 and are deprecated.",
+    "agree": true,
+    "fixed": null
+   }
+  },
+  "95": {
+   "flagged": true,
+   "result": null,
+   "answer": {
+    "id": 3,
+    "article": "Colliding live TLS sessions requires fresh SHA-1 collision plus suffix room.",
+    "reader": "Method lets attackers create collisions in live TLS 1.0 sessions.",
+    "agree": false,
+    "fixed": null
+   }
+  },
+  "94": {
+   "flagged": true,
+   "result": "Authors claim these are the first simultaneous MD5 and SHA-1 collisions.",
+   "answer": {
+    "id": 4,
+    "article": "Authors claim these are first simultaneous MD5+SHA-1 collisions to their knowledge.",
+    "reader": "These are first files ever made to collide under MD5 and SHA-1.",
+    "agree": false,
+    "fixed": "Authors claim these are the first simultaneous MD5 and SHA-1 collisions."
+   }
+  },
+  "97": {
+   "flagged": false,
+   "result": "In this design, the certificate authority signs Merkle trees instead of single certificates.",
+   "answer": {
+    "id": 0,
+    "article": "MTC CAs sign Merkle trees and subtrees, not certificates.",
+    "reader": "CAs sign Merkle trees instead of single certificates.",
+    "agree": true,
+    "fixed": null
+   }
+  },
+  "99": {
+   "flagged": false,
+   "result": "Merkle Tree Certificates are a lot more efficient and robust than Certificate Transparency.",
+   "answer": {
+    "id": 1,
+    "article": "MTC is more efficient and robust than Certificate Transparency.",
+    "reader": "Merkle Tree Certificates are more efficient and robust than Certificate Transparency.",
+    "agree": true,
+    "fixed": null
+   }
+  },
+  "100": {
+   "flagged": true,
+   "result": "They are working on implementing the protection inside the signing hardware.",
+   "answer": {
+    "id": 2,
+    "article": "They are working on implementing the security boundary in the HSM.",
+    "reader": "The protection already runs inside the signing hardware.",
+    "agree": false,
+    "fixed": "They are working on implementing the protection inside the signing hardware."
+   }
+  },
+  "98": {
+   "flagged": false,
+   "result": "A separate machine stands between the certificate authority and the signing hardware.",
+   "answer": {
+    "id": 3,
+    "article": "A machine called the signer box is placed between the CA and HSM.",
+    "reader": "A separate machine stands between the certificate authority and the signing hardware.",
+    "agree": true,
+    "fixed": null
+   }
+  }
+ },
+ "splits": 0,
+ "calls": 25,
+ "score": {
+  "caught": 47,
+  "missed": 3,
+  "false_alarms": 0,
+  "kept": 50,
+  "recall": 0.94,
+  "precision": 1.0
+ },
+ "by_mistake": {
+  "side": 10,
+  "bigger": 10,
+  "condition": 10,
+  "claim": 7,
+  "unsupported": 10
+ },
+ "finished": "2026-12-30T15:22",
+ "code": [
+  "560170f",
+  "9b2e28efc8"
+ ]
+}

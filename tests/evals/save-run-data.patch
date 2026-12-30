@@ -1,0 +1,113 @@
+diff -ru a/backend/app/run_health.py b/backend/app/run_health.py
+--- a/backend/app/run_health.py	2026-12-30 16:09:28
++++ b/backend/app/run_health.py	2026-12-30 16:09:28
+@@ -16,7 +16,9 @@
+         self.counts: Dict[str, int] = {}            # Stage counts
+         self.content_sources: Dict[str, str] = {}   # Tracked content source kinds
+         self.models_used: Dict[str, int] = {}       # Model names and call counts
++        self.tokens: Dict[str, Dict[str, int]] = {} # Tokens read and written per model
+         self.durations: Dict[str, float] = {}       # Seconds elapsed per node
++        self.started = time.time()
+         self.llm_calls_count = 0
+         self.llm_errors_count = 0
+         self._timers: Dict[str, float] = {}
+@@ -49,6 +51,15 @@
+             meta = getattr(response, "response_metadata", {}) or {}
+             model = meta.get("model_name") or meta.get("model") or getattr(response, "model_name", None) or "live-model"
+         self.models_used[str(model)] = self.models_used.get(str(model), 0) + 1
++        usage = (getattr(response, "response_metadata", None) or {}).get("token_usage")
++        if isinstance(usage, dict):
++            used = self.tokens.setdefault(str(model), {"read": 0, "written": 0})
++            used["read"] += usage.get("prompt_tokens") or 0
++            used["written"] += usage.get("completion_tokens") or 0
++
++    def used(self) -> Dict[str, Any]:
++        """What this run has cost so far."""
++        return {"llm_calls": self.llm_calls_count, "tokens": self.tokens, "seconds": round(time.time() - self.started)}
+ 
+     def set_count(self, stage: str, n: int):
+         self.counts[stage] = int(n)
+diff -ru a/backend/app/run_state.py b/backend/app/run_state.py
+--- a/backend/app/run_state.py	2026-12-30 16:09:29
++++ b/backend/app/run_state.py	2026-12-30 16:09:29
+@@ -10,6 +10,8 @@
+ from pathlib import Path
+ from typing import Dict, Any, Iterable, Optional
+ 
++from app.run_health import health
++
+ logger = logging.getLogger("DailyDiff.run_state")
+ 
+ # Graph node names, in execution order
+@@ -95,4 +97,5 @@
+         "git_sha": git_sha,
+         "failed_stage": failed_stage,
+         "reason": reason,
++        "used": health.used(),  # a paused run writes no run record
+     })
+diff -ru a/backend/app/team/newsroom.py b/backend/app/team/newsroom.py
+--- a/backend/app/team/newsroom.py	2026-12-30 16:09:29
++++ b/backend/app/team/newsroom.py	2026-12-30 16:09:29
+@@ -614,6 +614,8 @@
+         rows = [{"id": n, **s} for n, s in enumerate(story["sentences"]) if not s.get("checked")]
+         if not rows:
+             return
++        # The Writer's own words, kept for the evals: they show what the Checker changed
++        story.setdefault("before_check", {})[str(story.get("drafts", 0))] = [{k: s[k] for k in ("kind", "text", "quote")} for s in rows]
+         try:
+             answer = _rows(self.desk.ask("reviewer", self._correct_prompt(story, rows), _all_judged(rows)))
+         except BadAnswer as error:
+diff -ru a/backend/run_agent.py b/backend/run_agent.py
+--- a/backend/run_agent.py	2026-12-30 16:09:29
++++ b/backend/run_agent.py	2026-12-30 16:09:29
+@@ -67,7 +67,7 @@
+         "counts": health.counts,
+         "content_sources": health.content_sources,
+         "models_used": health.models_used,
+-        "llm_calls": health.llm_calls_count,
++        **health.used(),
+         "durations_seconds": health.durations,
+         "hard_failures": health.fallbacks,
+         "warnings": health.warnings,
+diff -ru a/tests/test_gate.py b/tests/test_gate.py
+--- a/tests/test_gate.py	2026-12-30 16:09:29
++++ b/tests/test_gate.py	2026-12-30 16:09:29
+@@ -260,3 +260,19 @@
+     assert snapshot["content_sources"].get("https://github.com/example/tool") == "readme"
+ 
+ 
++def test_tokens_and_time_are_saved_even_when_a_run_pauses():
++    from run_agent import build_run_snapshot
++    from app.run_state import new_state, record_attempt
++    from types import SimpleNamespace
++    health.reset()
++    answer = SimpleNamespace(response_metadata={"model_name": "m", "token_usage": {"prompt_tokens": 100, "completion_tokens": 20}})
++    health.record_llm_call("writer", response=answer)
++    health.record_llm_call("writer", response=answer)
++    health.record_llm_call("writer", response=SimpleNamespace(response_metadata={}))  # a model that gives no numbers
++    snapshot, state = build_run_snapshot("2026-12-31", []), new_state("2026-12-31")
++    record_attempt(state, "sha", "research", "out of calls")
++    for saved in (snapshot, state["attempts"][0]["used"]):
++        assert saved["tokens"]["m"] == {"read": 200, "written": 40} and saved["llm_calls"] == 3 and saved["seconds"] >= 0
++    health.reset()
++
++
+diff -ru a/tests/test_team.py b/tests/test_team.py
+--- a/tests/test_team.py	2026-12-30 16:09:29
++++ b/tests/test_team.py	2026-12-30 16:09:29
+@@ -422,6 +422,15 @@
+     assert any(row["did"].startswith("corrected") for row in team.notebook["log"])
+ 
+ 
++def test_the_writers_own_words_are_saved_for_the_evals(pages):
++    fixed = _fix("A normal export shows the key.", None, "You could try it offline.")
++    team = Newsroom(_cands(3), FakeDesk(checker=[_checks(range(3))], reviewer=[fixed]))
++    team.run()
++    first = next(s for s in team.stories if s.get("before_check"))["before_check"]["1"]
++    assert [s["text"] for s in first] == ["Tool 0 is a free editor.", "It works without internet.", "You could try it without internet."]
++    assert json.dumps(team.notebook) and first[0]["quote"].startswith("Tool 0 is a free editor")
++
++
+ def test_a_sentence_that_agrees_stays_word_for_word(pages):
+     """29 December: the Checker reworded 17 of 21 sentences, so the edition read like the articles and even said "we"."""
+     copied = [{**row, "fixed": "Copied from the article."} for row in _fix(OK, OK)] + _fix(OK, OK, "You could write with it on a train.")[2:]  # agrees, but still sends a text

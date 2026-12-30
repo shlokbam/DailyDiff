@@ -35,3 +35,9 @@ tests/evals/.cache/
 tests/evals/smoke_results.json
 tests/evals/eval_results*.json
 
+
+# Checker test: these hold long passages of other people's articles, so they stay local
+tests/evals/checker/pages.json
+tests/evals/checker/hard_pages.json
+tests/evals/checker/answer_key.json
+tests/evals/checker/hard_key.json
