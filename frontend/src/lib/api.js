@@ -39,7 +39,17 @@ export async function loadCuts(date) {
   }
 }
 
+// How an edition was made. The index lists the dates the team finished, newest first
+export const loadMadeDates = () => getJson('/data/made/index.json');
+export const loadMade = async (date) => {
+  const [made, headlines] = await Promise.all([getJson(`/data/made/${date}.json`), loadCuts(date)]);
+  return { ...made, headlines: headlines || made.stories };
+};
+
 export const loadEvaluations = () => getJson('/eval_results.json');
+export const loadCheckerTest = () => getJson('/checker_eval.json');
+export const loadHardTest = () => getJson('/checker_hard.json');
+export const loadRuns = () => getJson('/eval_runs.json');
 
 const wait = (ms) => new Promise((resolve) => { setTimeout(resolve, ms); });
 

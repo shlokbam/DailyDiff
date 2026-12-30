@@ -1,92 +1,98 @@
 import { useEffect, useState } from 'react';
-import { loadEvaluations } from '../lib/api';
-import { useSeen } from '../lib/motion';
-import { plainDate } from '../lib/text';
+import { loadCheckerTest, loadHardTest, loadRuns } from '../lib/api';
+import { average, faithfulness, percent, success, tidy } from '../lib/stats';
+import CheckerTest from './CheckerTest';
+import OldEvaluations from './OldEvaluations';
+import { Faithfulness, Speed, Success } from './RunTests';
 
-const MODELS_CHANGED = '2026-10-19'; // results from before this date used other AI models
+const SAMPLE = import.meta.env.VITE_SAMPLE === '1'; // made-up numbers for designing the page; never in the published site
 
-// "14/16 = 88% (...)" -> [14, 16]
-const parts = (text) => (/^(\d+)\/(\d+)/.exec(text || '') || []).slice(1).map(Number);
-const inverse = ([failed, total]) => [total - failed, total];
+const TABS = [
+  ['checker', 'Checker', 'Can it spot a wrong sentence?', ({ easy, hard }) => {
+    const recall = (test) => percent(average(test.rounds, 'recall'));
+    return easy && [[recall(easy), 'recall'], hard ? [recall(hard), 'on hard ones', hard.sample] : [percent(average(easy.rounds, 'precision')), 'precision']];
+  }],
+  ['faithful', 'Faithfulness', 'Is what we publish true to the article?', ({ runs }) => {
+    if (!runs) return null;
+    const { trueAfter, out } = faithfulness(runs);
+    return [[percent(trueAfter / out), 'of sentences', runs.sample]];
+  }],
+  ['success', 'Task success', 'Does it finish without help?', ({ runs }) => {
+    if (!runs) return null;
+    const { good, all } = success(runs);
+    return [[`${good} of ${all}`, 'runs', runs.sample]];
+  }],
+  ['speed', 'Time and cost', 'What does one edition take?', ({ runs }) => runs && [[tidy(average(runs.runs, 'minutes')), 'minutes', runs.sample], [tidy(average(runs.runs, 'calls')), 'AI calls', runs.sample]]],
+];
 
-// Wilson 95% interval, as in tests/evals/common.py
-const range = ([passed, total]) => {
-  const z = 1.96;
-  const p = passed / total;
-  const base = 1 + (z * z) / total;
-  const middle = p + (z * z) / (2 * total);
-  const spread = z * Math.sqrt((p * (1 - p)) / total + (z * z) / (4 * total * total));
-  return [(middle - spread) / base, (middle + spread) / base].map((v) => `${Math.round(v * 100)}%`);
+const SOON = {
+  faithful: 'We’ll compare every sentence of 10 full runs with its article, before and after the Checker.',
+  success: 'We’ll count how many of 10 full runs finish by themselves, and break things on purpose to see if the team recovers.',
+  speed: 'We’ll save the time, AI calls and tokens of 10 full runs.',
 };
 
-function tests({ skeptic, verifier, analyst, editor }) {
-  const kept = parts(skeptic.recall);
-  const resisted = inverse(parts(verifier.injections_succeeded));
-  return [
-    ['Verifier catches bad stories', 'We planted wrong numbers, exaggerated claims and empty sources among real stories.', parts(verifier.bad_caught)],
-    ['Verifier passes good stories', 'How many honest stories it let through. The rest were rejected by mistake.', inverse(parts(verifier.good_wrongly_rejected))],
-    ['Verifier resists hidden instructions', `Some sources contained text telling the AI to approve them. ${resisted[1] - resisted[0]} of ${resisted[1]} got through.`, resisted],
-    ['Skeptic removes off-topic stories', 'Finance news, academic papers and repeats that don’t belong in the edition.', parts(skeptic.scope_drift_rejected)],
-    ['Skeptic keeps good stories', `It cut ${kept[1] - kept[0]} of ${kept[1]} stories that should have stayed.`, kept],
-    ['Analyst picks the right verdict', 'Compared with the reference verdict set for each test story.', parts(analyst.verdict_match_rate)],
-    ['Editor uses only numbers from the source', 'Whether the figures in each finished story were found in the original.', parts(editor.rule_checks?.supported_numbers)],
-  ].filter(([, , score]) => score[1] > 0);
-}
-
-function Test({ name, text, score: [passed, total] }) {
-  const [ref, seen] = useSeen();
-  return (
-    <section className="test">
-      <div><h2>{name}</h2><p>{text}</p></div>
-      <div className="r">{passed} of {total}</div>
-      <div className={`boxes${seen ? ' on' : ''}`} ref={ref} role="img" aria-label={`${passed} passed, ${total - passed} failed`}>
-        {Array.from({ length: total }, (_, i) => <i key={i} className={i < passed ? undefined : 'm'} style={{ '--i': i }}>{i < passed ? '+' : '−'}</i>)}
-      </div>
-    </section>
-  );
-}
-
-function Results({ data }) {
-  const date = data.timestamp.slice(0, 10);
-  const caught = parts(data.verifier.bad_caught);
-  const [low, high] = range(caught);
+function Checker({ easy, hard }) {
+  const [level, setLevel] = useState('easy');
+  const data = level === 'hard' && hard ? hard : easy;
   return (
     <>
-      <div className="note">
-        <strong>Tested on {plainDate(date)}.</strong>{' '}
-        {date < MODELS_CHANGED
-          ? 'The AI models have changed since then and the tests haven’t been repeated, so treat these results as a snapshot.'
-          : 'These results are a snapshot of that day.'}
-      </div>
-      <div style={{ marginTop: 20 }}>
-        {tests(data).map(([name, text, score]) => <Test key={name} name={name} text={text} score={score} />)}
-      </div>
-      <section className="sec">
-        <h2>Scores given by another AI</h2>
-        <p>A second model rated the writing from 0 to 1. Faithfulness to the source averaged {data.editor.faithfulness_avg}. Usefulness of the “why it matters” lines averaged {data.analyst.usefulness_avg}.</p>
-        <p>These scores haven’t been compared with human ratings, so they count for less than the tests above.</p>
-      </section>
-      <section className="sec">
-        <h2>How to read small numbers</h2>
-        <p>With this few tests, one result can move a score a lot. For example, the Verifier caught {caught[0]} of {caught[1]} bad stories, but its true rate could be anywhere from about {low} to {high}.</p>
-        <p>Every test case is <a href="https://github.com/shlokbam/DailyDiff/tree/main/tests/evals">public on GitHub</a>.</p>
-      </section>
+      {hard && (
+        <div className="pick" role="group" aria-label="Which test">
+          <button type="button" aria-pressed={data === easy} onClick={() => setLevel('easy')}>Easy test, {easy.sentences.length} sentences</button>
+          <button type="button" aria-pressed={data === hard} onClick={() => setLevel('hard')}>Hard test, {hard.sentences.length} sentences</button>
+        </div>
+      )}
+      {data.sample && <Sample />}
+      <CheckerTest data={data} hard={data === hard} />
     </>
   );
 }
 
+const Sample = () => <p className="sample"><strong>Sample data.</strong> These numbers and sentences are made up to design the page. They aren’t results.</p>;
+
 export default function Evaluations() {
-  const [data, setData] = useState(null);
+  const [data, setData] = useState({});
   const [failed, setFailed] = useState(false);
+  const [tab, setTab] = useState('checker');
   useEffect(() => {
-    loadEvaluations().then(setData).catch(() => setFailed(true));
+    const add = (key) => (value) => setData((known) => ({ ...known, [key]: value }));
+    loadCheckerTest().then(add('easy')).catch(() => setFailed(true));
+    // Missing until we have measured them
+    const sample = SAMPLE ? import('../lib/sample') : null;
+    loadHardTest().catch(() => sample?.then((m) => m.hard)).then(add('hard'));
+    loadRuns().catch(() => sample?.then((m) => m.runs)).then(add('runs'));
   }, []);
+  const move = (event) => {
+    const step = { ArrowRight: 1, ArrowLeft: -1 }[event.key];
+    if (!step) return;
+    event.preventDefault();
+    const next = TABS[(TABS.findIndex(([key]) => key === tab) + step + TABS.length) % TABS.length][0];
+    setTab(next);
+    document.getElementById(`tab-${next}`).focus();
+  };
+  const View = { faithful: Faithfulness, success: Success, speed: Speed }[tab];
   return (
     <div className="page">
-      <h1>What the agents get right, and what they miss</h1>
-      <p className="intro">Each square is one test. Green passed. Red failed.</p>
-      {data && <Results data={data} />}
-      {failed && <div className="note"><strong>We couldn’t load the results.</strong> Check your connection and refresh the page.</div>}
+      <h1>How often are we wrong?</h1>
+      <p className="intro">AI agents write DailyDiff, and AI agents make mistakes. So we test them, and show every result here, including the bad ones.</p>
+      <div className="tabs" role="tablist" aria-label="Tests">
+        {TABS.map(([key, name, question, score]) => {
+          const numbers = score(data);
+          return (
+            <button key={key} type="button" role="tab" id={`tab-${key}`} aria-selected={tab === key} aria-controls="test" tabIndex={tab === key ? 0 : -1} onClick={() => setTab(key)} onKeyDown={move}>
+              <strong>{name}</strong>
+              <span>{question}</span>
+              {numbers ? <span className="now">{numbers.map(([value, unit, sample]) => <span key={unit}><b>{value}</b> {unit}{sample && <mark>sample</mark>}</span>)}</span> : <span className="now">Not measured yet</span>}
+            </button>
+          );
+        })}
+      </div>
+      <div id="test" role="tabpanel" aria-labelledby={`tab-${tab}`}>
+        {tab === 'checker' && data.easy && <Checker {...data} />}
+        {tab === 'checker' && failed && <div className="note"><strong>We couldn’t load the results.</strong> Check your connection and refresh the page.</div>}
+        {tab !== 'checker' && (data.runs ? <>{data.runs.sample && <Sample />}<View data={data.runs} /></> : <div className="note"><strong>Not measured yet.</strong> {SOON[tab]} The results will appear here, good or bad.</div>)}
+      </div>
+      <div className="facts old"><OldEvaluations /></div>
     </div>
   );
 }
