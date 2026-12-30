@@ -17,7 +17,7 @@ from app.agents.editor import editor_node
 from app.agents.skeptic import best, deduplicate_and_filter_node, fair_share, ranked, shortlist
 from app.team import web
 from app.team.desk import BadAnswer, Desk, NoModel, OutOfCalls, SECOND_MODEL, SHORT_ANSWER, _rate_limit_seconds
-from app.team.newsroom import Newsroom, _all_judged, _numbers_said, evidence, limits, locate, repeats
+from app.team.newsroom import POINTER, POINTS, SELLER, SELLER_NOTE, Newsroom, _all_judged, _numbers_said, evidence, limits, locate, lost_point, repeats
 from run_agent import run_pipeline
 
 CATS = ["Tech Shift", "Cool Tool", "Career & Learning", "Ecosystem Update", "Watchlist"]
@@ -781,3 +781,155 @@ def test_a_repeated_fact_is_left_out_when_enough_is_left(facts, status, left):
     assert story["status"] == status and sum(s["kind"] == "fact" for s in story["sentences"]) == left
     if status == "approved":
         assert "rapid enforcement" not in story["draft"]["description"] and "rapid enforcement" in story["draft"]["why_it_matters"]
+
+
+# 30 December: the two biggest stories were lost, and a true one was called false
+
+WHY = {"why_it_matters": {"text": "Students can use the editor on a train.", "quote": QUOTE}}
+
+
+def test_only_why_it_matters_is_rewritten(pages):
+    desk = FakeDesk(checker=[_checks(range(3))], reviewer=[_fix(OK, OK, None), GOOD, GOOD, _fix(OK, OK, OK)], writer=[None, None, None, WHY])
+    team = Newsroom(_cands(3), desk)
+    briefs = team.run()
+    assert len(briefs) == 3 and desk.roles[-2:] == ["writer", "reviewer"]
+    story = next(b for b in briefs if b["title"] == "Tool 0")
+    assert story["description"] == "**Tool 0 is a free editor.** It works without internet." and story["why_it_matters"] == "Students can use the editor on a train."
+    assert "<finished_text>" in desk.asked[-2][1] and '<item id="0"' not in desk.asked[-1][1] and "<headline>\n" not in desk.asked[-1][1]
+
+
+def _three_facts(i):
+    text = _text(i)
+    text["sentences"].append({"text": "Laptops of every kind can run it.", "quote": QUOTE})
+    return text
+
+
+def test_a_story_is_not_lost_when_no_reason_to_read_passes(pages):
+    """The Google break-in and the glibc bug were dropped over this one line."""
+    desk = FakeDesk(checker=[_checks(range(3))], reviewer=[_fix(OK, OK, OK, None), GOOD, GOOD, _fix(OK, OK, OK, None)], writer=[_three_facts(0), None, None, WHY])
+    briefs = Newsroom(_cands(3), desk).run()
+    assert len(briefs) == 3
+    story = next(b for b in briefs if b["title"] == "Tool 0")
+    assert story["why_it_matters"] == "Laptops of every kind can run it." and "every kind" not in story["description"]
+
+
+@pytest.mark.parametrize("row,status", [
+    ({"because": "contradicts", "proof": "", "reason": "Contains false claims about non\u2011existent TypeScript 7.x; contradicts reality."}, "accepted"),
+    ({"because": "expert", "reason": "This version does not exist."}, "accepted"),
+    ({"because": "contradicts", "proof": "An invented line that is not there.", "reason": "The page says otherwise."}, "accepted"),
+    ({"because": "contradicts", "proof": QUOTE, "reason": "The page says it works offline."}, "rejected"),
+    ({"because": "marketing", "reason": "Only promotes a product."}, "rejected"),
+    ({"because": "expert", "reason": "Only an expert could follow it."}, "rejected")])
+def test_a_rejection_needs_proof_from_the_page(pages, row, status):
+    desk = FakeDesk(checker=[[{"id": 0, "status": "REJECT", **row}, *_checks([1, 2])]])
+    team = Newsroom(_cands(3), desk)
+    team.check()
+    assert team.stories[0]["status"] == status
+
+
+def test_an_unclear_answer_is_still_a_rejection(pages):
+    team = Newsroom(_cands(3), FakeDesk(checker=[[{"id": 0, "status": "MAYBE"}, *_checks([1, 2])]]))
+    team.check()
+    assert team.stories[0]["status"] == "rejected"
+
+
+def test_a_story_without_its_headlines_main_point_goes_back(pages):
+    """29 December: "Anthropic ignores training opt-out if your account is flagged" was finished without saying so."""
+    missing = _fix(OK, OK, OK) + [{"id": "headline", "article": "Flagged accounts are used anyway", "reader": "You can opt out", "agree": False, "fixed": None}]
+    desk = FakeDesk(checker=[_checks(range(5))], reviewer=[missing], boss=[[{"id": 0, "do": "rewrite", "why": "news"}]])
+    team = Newsroom(_cands(5), desk)
+    assert len(team.run()) == 5 and team.stories[0]["drafts"] == 2
+    assert "Flagged accounts are used anyway" in [prompt for role, prompt in desk.asked if role == "writer"][-1]
+
+    desk = FakeDesk(checker=[_checks(range(5))], reviewer=[missing, GOOD, GOOD, GOOD, GOOD, missing], boss=[[{"id": 0, "do": "rewrite"}]])
+    assert "Tool 0" not in _titles(Newsroom(_cands(5), desk).run())  # still missing: not published
+
+
+def test_a_removed_sentence_that_carried_the_headline_is_noticed():
+    title = "Anthropic ignores training opt-out if your account is flagged for safety review"
+    kept = [{"text": "Anthropic can use your data for training unless you opt out."}]
+    assert lost_point(title, kept, ["If your account is flagged for a safety review, it is used anyway."])
+    assert not lost_point(title, kept, ["Anthropic may use it for training."])
+
+
+def test_the_writer_and_checker_see_the_passage_about_the_headline(pages):
+    """That rule stood at character 10,000, and the Writer saw the first 7,000."""
+    cands = _cands(3)
+    cands[0]["title"] = "Tool 0 ignores the opt-out when an account is flagged"
+    pages["https://example.com/0"] = "\n".join(["Tool 0 is a free editor for students.", QUOTE] + ["intro words here"] * 900 + ["Even after an opt-out, a flagged account is used."])
+    desk = FakeDesk(checker=[_checks(range(3))], writer=[_text(0)])
+    Newsroom(cands, desk).run()
+    assert "a flagged account is used" in desk.asked[1][1] and "a flagged account is used" in desk.asked[2][1]
+
+
+@pytest.mark.parametrize("text,left", [
+    ("You can block it with an iptables rule like the one below, which drops the messages.", "You can block it with an iptables rule, which drops the messages."),
+    ("Run the script as shown above.", "Run the script."), ("Prices fell below $5 last year.", None), ("The score is one below the record.", None)])
+def test_a_sentence_never_points_to_something_we_do_not_show(text, left):
+    assert POINTER.sub("", text) == (left or text) and not POINTS.search(left or text)
+
+
+def test_a_sentence_that_still_points_is_left_out(pages):
+    text = _text(0)
+    text["sentences"].append({"text": "The rule below stops it.", "quote": QUOTE})
+    briefs = Newsroom(_cands(3), FakeDesk(checker=[_checks(range(3))], writer=[text])).run()
+    assert len(briefs) == 3 and not any("below" in b["description"] for b in briefs)
+
+
+def test_an_authors_own_business_is_mentioned(pages):
+    pages["https://example.com/0"] = f"Tool 0 is a free editor for students. {QUOTE} " + "more words " * 30 + "Disclosure: I run Acme, where we sell editors."
+    briefs = Newsroom(_cands(3), FakeDesk(checker=[_checks(range(3))])).run()
+    assert [b["title"] for b in briefs if SELLER_NOTE in b["description"]] == ["Tool 0"]
+    assert SELLER.search("(Disclosure: I work at Acme.)") and not SELLER.search("Disclosure of the bug took a week. I run Linux.")
+
+
+@pytest.mark.parametrize("row", [{"article": "Free editor", "reader": "NOT SAID: only the price", "agree": True}, {"article": "Free editor", "reader": "OPPOSITE: it costs money", "agree": True}])
+def test_the_word_counts_even_if_the_checker_then_agrees(pages, row):
+    """30 December: it wrote down the right point, saw the text didn't give it, and still agreed."""
+    desk = FakeDesk(checker=[_checks(range(5))], reviewer=[_fix(OK, OK, OK) + [{"id": "headline", "fixed": None, **row}]], boss=[[{"id": 0, "do": "rewrite"}]])
+    team = Newsroom(_cands(5), desk)
+    assert len(team.run()) == 5 and team.stories[0]["drafts"] == 2
+
+
+def test_news_that_shares_no_words_with_its_headline_goes_back(pages):
+    said = _fix(OK, OK, "You could write with it on a train.") + [{"id": "headline", "article": "Attacker copied Gemini Hydrogen code", "reader": "SAID", "agree": True, "fixed": None}]
+    for kind, drafts in (("news", 2), ("guide", 1)):
+        cands = [{**c, "kind": kind} for c in _cands(5)]
+        cands[0]["title"] = "Attacker copied secret Gemini Hydrogen code"
+        desk = FakeDesk(checker=[_checks(range(5))], writer=[_text(0), None, None, None, None, _text(0)], reviewer=[said], boss=[[{"id": 0, "do": "rewrite"}]])
+        team = Newsroom(cands, desk)
+        team.run()
+        assert team.stories[0]["drafts"] == drafts
+
+
+def test_a_number_in_the_headline_may_be_used(pages):
+    cands = _cands(3)
+    cands[0]["title"] = "A 26-year-old bug in the editor"
+    text = _text(0)
+    text["sentences"][0]["text"] = "A 26-year-old bug is in the free editor."
+    briefs = Newsroom(cands, FakeDesk(checker=[_checks(range(3))], writer=[text], reviewer=[_fix(OK, OK, "You could write with it on a train.")])).run()
+    assert briefs[0]["description"].startswith("**A 26-year-old bug")
+
+
+def test_a_removed_reason_to_read_is_not_a_missing_headline(pages):
+    """A rehearsal lost the glibc story because the removed advice shared words with the headline."""
+    cands = _cands(3)
+    cands[0]["title"] = "Tool 0 gives root without a password"
+    text = _text(0)
+    text["why_it_matters"]["text"] = "Update it, or someone gets root without a password."
+    team = Newsroom(cands, FakeDesk(checker=[_checks(range(3))], writer=[text, None, None, WHY], reviewer=[_fix(OK, OK, None), GOOD, GOOD, _fix(OK, OK, OK)]))
+    assert len(team.run()) == 3 and "<finished_text>" in team.desk.asked[-2][1]
+
+
+def test_a_new_reason_about_something_else_is_refused(pages):
+    """The interview about an OpenBSD bug ended with how many devices Safe Browsing protects."""
+    other = {"why_it_matters": {"text": "Safe Browsing protects five billion devices.", "quote": QUOTE}}
+    desk = FakeDesk(checker=[_checks(range(3))], reviewer=[_fix(OK, OK, OK, None)], writer=[_three_facts(0), None, None, other])
+    briefs = Newsroom(_cands(3), desk).run()
+    assert len(briefs) == 3 and not any("billion" in b["why_it_matters"] for b in briefs)
+
+
+def test_headlines_our_readers_cannot_read_are_left_out():
+    from app.agents.skeptic import in_latin_letters
+    assert not in_latin_letters("Ansible Galaxy \u0e16\u0e39\u0e01\u0e40\u0e08\u0e32\u0e30\u0e1c\u0e48\u0e32\u0e19 zero-day: 16 \u0e19\u0e32\u0e17\u0e35 6 \u0e04\u0e2d\u0e25\u0e40\u0e25\u0e01\u0e0a\u0e31\u0e19")
+    assert in_latin_letters("Caf\u00e9 M\u00fcller: \u03bb-calculus in 10 minutes") and in_latin_letters("7.4")

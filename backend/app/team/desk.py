@@ -31,7 +31,7 @@ REST_SECONDS = 180  # how long to leave a model alone after an outage
 # A second opinion: the model that reviews the text is not the one that writes it.
 # It allows only 1,000 output tokens a minute, so it gets the jobs with short answers,
 # and refuses a request that doesn't promise one.
-SHORT_ANSWER = 600
+SHORT_ANSWER = 700
 SECOND_MODEL = os.getenv("TEAM_SECOND_MODEL", GROQ_FALLBACK_MODELS[0])
 PREFERRED = {"reviewer": SECOND_MODEL, "boss": SECOND_MODEL}
 

@@ -138,6 +138,20 @@ The first edition was accurate, but had 4 stories, all tutorials, from 2 sources
 - **Good news isn't lost to our own rules.** A quote keeps the % or + after its last number, "number two" supports "No. 2", and
   a fact that "why it matters" says again is left out instead of the whole story. A rehearsal had lost two news stories to these.
 
+## After the edition of 2026-12-30
+
+The edition had no wrong facts, but the two biggest stories were dropped, and a true story was called false again.
+
+- **"Why it matters" can't cost a story.** If only that line fails, only that line is written again. If it can't be, a checked fact
+  takes its place when there are more than 2.
+- **A rejection needs proof.** To call a story false or fake, the Checker copies the line that shows it. Without a real quote, or
+  when its reason rests on its own memory ("non-existent"), code keeps the story.
+- **The text must give the headline's main point.** The Checker compares the finished text with the headline. For news, code also counts
+  how many of the headline's words the text has. The Writer and the Checker now get the passage that matches the headline, wherever it is on the page.
+- **No pointing to things we don't show,** such as "the rule below".
+- **Headlines in another script are left out** before the Filter, because we publish the source's own headline.
+- **An author's own business is mentioned** when the article has a disclosure.
+
 ## Removing the old pipeline
 
 After the merge the old pipeline stays only as a backup for crashes in the new code. Once the team has published 6

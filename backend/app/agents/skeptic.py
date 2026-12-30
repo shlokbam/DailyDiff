@@ -43,6 +43,11 @@ def extract_history_summary() -> str:
             lines.append(f"- [{day.get('date', '?')}] {b.get('category', 'UPDATE')}: {b.get('title')}")
     return "\n".join(lines)
 
+def in_latin_letters(title: Any) -> bool:
+    """Our readers read English, and the headline is published as it is. A few foreign letters are fine."""
+    letters = [c for c in str(title or "") if c.isalpha()]
+    return sum(c < "\u0250" for c in letters) >= 0.7 * len(letters)
+
 def deduplicate_and_filter_node(state: AgentState) -> Dict[str, Any]:
     """Filters raw signals for relevance and novelty. Fails closed on error."""
     raw_signals = state.get("raw_signals", [])
@@ -53,7 +58,7 @@ def deduplicate_and_filter_node(state: AgentState) -> Dict[str, Any]:
     # Skip already-published URLs and URLs rejected by an earlier run today
     published_urls = get_published_urls()
     excluded = published_urls | {u.strip().rstrip("/").lower() for u in state.get("exclude_urls", []) if u}
-    fresh = [s for s in raw_signals if s.get("url", "").strip().rstrip("/").lower() not in excluded and not is_instruction(s.get("title"))]
+    fresh = [s for s in raw_signals if s.get("url", "").strip().rstrip("/").lower() not in excluded and not is_instruction(s.get("title")) and in_latin_letters(s.get("title"))]
     health.set_count("after_dedup", len(fresh))
 
     if not fresh:
