@@ -52,7 +52,7 @@ flowchart TD
             LLM1["Groq openai/gpt-oss-120b"]
             LLM2["Groq qwen/qwen3.8-27b"]
             LLM3["Groq openai/gpt-oss-20b"]
-            LLM4["Mistral mistral-small-latest"]
+            LLM4["Mistral ministral-14b-latest"]
             LLM1 -.->|on error| LLM2 -.->|on error| LLM3 -.->|on error| LLM4
         end
 
@@ -135,7 +135,7 @@ flowchart TD
 
 - **Fail-closed nodes**: every LLM node catches its own failure, records it in [`run_health.py`](../backend/app/run_health.py), and returns an empty list. Any recorded failure blocks publication.
 - **Retries**: API errors (429, 413, timeouts) are not retried by the app. The provider chain moves on to the next model instead. Malformed JSON or a wrong output shape is retried **exactly once** with a "return only valid JSON" reminder ([`models.py`](../backend/app/agents/models.py)).
-- **Provider fallback chain**: Groq `openai/gpt-oss-120b` → `qwen/qwen3.8-27b` → `openai/gpt-oss-20b` → Mistral `mistral-small-latest`. Each model has a 30s timeout, and SDK retries are off. The primary Groq model and the Mistral model can be overridden with `GROQ_MODEL` / `MISTRAL_MODEL`.
+- **Provider fallback chain**: Groq `openai/gpt-oss-120b` → `qwen/qwen3.8-27b` → `openai/gpt-oss-20b` → Mistral `ministral-14b-latest`. Each model has a 30s timeout, and SDK retries are off. The primary Groq model and the Mistral model can be overridden with `GROQ_MODEL` / `MISTRAL_MODEL`.
 - **Free-tier pacing**: to stay under Groq's 8,000 tokens-per-minute limit, the pipeline sleeps **35s before Verifier, 30s before Analyst, and 50s before Editor**. Set `SKIP_PIPELINE_PAUSE=1` to disable (pauses are skipped automatically under pytest).
 - **Four LLM calls per run**: Skeptic, Verifier, Analyst, and Editor make one call each, plus a retry if the JSON was malformed.
 - **Prompt-injection hardening**: scraped text is wrapped in tags the model is told to treat as data. HTML comments are stripped and `<` / `>` are escaped (`escape_untrusted`).
@@ -257,7 +257,7 @@ GROQ_API_KEY=gsk_your_groq_api_key_here
 MISTRAL_API_KEY=your_mistral_api_key_here
 # Optional model overrides
 # GROQ_MODEL=openai/gpt-oss-120b
-# MISTRAL_MODEL=mistral-small-latest
+# MISTRAL_MODEL=ministral-14b-latest
 
 # Optional: raises GitHub API rate limits for Scout and Researcher
 GITHUB_TOKEN=your_github_token

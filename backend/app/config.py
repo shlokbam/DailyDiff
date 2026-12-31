@@ -45,5 +45,5 @@ DB_PATH = BASE_DIR / "backend" / "subscribers.db"
 # Model Selection Defaults (Active Groq Models)
 PRIMARY_MODEL_GROQ = os.getenv("GROQ_MODEL", "openai/gpt-oss-120b")
 GROQ_FALLBACK_MODELS = ["qwen/qwen3.8-27b", "openai/gpt-oss-20b"]
-FALLBACK_MODEL_MISTRAL = os.getenv("MISTRAL_MODEL", "mistral-small-latest")
+FALLBACK_MODEL_MISTRAL = os.getenv("MISTRAL_MODEL", "ministral-14b-latest")  # the free plan allows no requests to the bigger ones
 

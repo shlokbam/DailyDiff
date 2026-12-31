@@ -12,7 +12,7 @@ from collections import defaultdict, deque
 from typing import Any, Callable, Dict, List
 
 from app.agents.models import get_models
-from app.config import GROQ_FALLBACK_MODELS
+from app.config import FALLBACK_MODEL_MISTRAL, GROQ_FALLBACK_MODELS
 from app.run_health import health
 
 logger = logging.getLogger("DailyDiff.team")
@@ -20,6 +20,7 @@ logger = logging.getLogger("DailyDiff.team")
 MAX_CALLS = 19  # per run, after the Skeptic's one
 TOKENS_PER_MINUTE = 7000  # the limit is 8,000 per model; our estimates are rough
 ANSWER_TOKENS = 1200
+REQUESTS_PER_MINUTE = {FALLBACK_MODEL_MISTRAL: 2}  # Mistral's free plan; Groq's limit is never reached
 CHECK_ANSWER = 2500  # its question is long, and the two count together
 LONG_ANSWER = 4000  # the default cut long answers off; with our longest question this stays under the limit
 WINDOW = 62
@@ -94,6 +95,9 @@ class Desk:
                 break
             total -= n
             wait = WINDOW - (now - at)
+        most = REQUESTS_PER_MINUTE.get(model)
+        if most and len(used) >= most:
+            wait = max(wait, WINDOW - (now - used[-most][0]))
         return wait
 
     def ask(self, role: str, prompt: str, valid: Callable[[Any], bool], temperature: float = 0.0, keep: int = 0) -> Any:

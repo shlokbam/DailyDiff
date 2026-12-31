@@ -16,7 +16,7 @@ from app.run_state import load_state, mark_done, new_state
 from app.agents.editor import editor_node
 from app.agents.skeptic import best, deduplicate_and_filter_node, fair_share, ranked, shortlist
 from app.team import web
-from app.team.desk import BadAnswer, Desk, NoModel, OutOfCalls, SECOND_MODEL, SHORT_ANSWER, _rate_limit_seconds
+from app.team.desk import REQUESTS_PER_MINUTE, BadAnswer, Desk, NoModel, OutOfCalls, SECOND_MODEL, SHORT_ANSWER, _rate_limit_seconds
 from app.team.newsroom import POINTER, POINTS, SELLER, SELLER_NOTE, Newsroom, _all_judged, _numbers_said, evidence, limits, locate, lost_point, repeats
 from run_agent import run_pipeline
 
@@ -263,6 +263,15 @@ def test_every_source_gets_its_places():
     assert len(seen) == 45 and count["GitHub Release"] == 1 and count["Show HN"] >= 6 and count["FreeCodeCamp"] >= 5
     assert seen == [s for s in signals if s in seen]  # order is kept
     assert fair_share(signals[:45]) == signals[:45]
+
+
+def test_the_last_backup_waits_for_its_two_requests_a_minute():
+    desk, clock = _desk()
+    name = next(iter(REQUESTS_PER_MINUTE))
+    with _models(**{name: Model("[1]", "[1]", "[1]")}):
+        for _ in range(3):
+            desk.ask("writer", "p", is_list)
+    assert sum(clock.slept) == pytest.approx(62)
 
 
 def test_best_scores_win_with_a_source_limit():
