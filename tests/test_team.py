@@ -422,6 +422,15 @@ def test_the_corrected_sentence_is_published_not_the_writers(pages):
     assert any(row["did"].startswith("corrected") for row in team.notebook["log"])
 
 
+def test_the_writers_own_words_are_saved_for_the_evals(pages):
+    fixed = _fix("A normal export shows the key.", None, "You could try it offline.")
+    team = Newsroom(_cands(3), FakeDesk(checker=[_checks(range(3))], reviewer=[fixed]))
+    team.run()
+    first = next(s for s in team.stories if s.get("before_check"))["before_check"]["1"]
+    assert [s["text"] for s in first] == ["Tool 0 is a free editor.", "It works without internet.", "You could try it without internet."]
+    assert json.dumps(team.notebook) and first[0]["quote"].startswith("Tool 0 is a free editor")
+
+
 def test_a_sentence_that_agrees_stays_word_for_word(pages):
     """29 December: the Checker reworded 17 of 21 sentences, so the edition read like the articles and even said "we"."""
     copied = [{**row, "fixed": "Copied from the article."} for row in _fix(OK, OK)] + _fix(OK, OK, "You could write with it on a train.")[2:]  # agrees, but still sends a text

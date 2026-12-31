@@ -10,6 +10,8 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Dict, Any, Iterable, Optional
 
+from app.run_health import health
+
 logger = logging.getLogger("DailyDiff.run_state")
 
 # Graph node names, in execution order
@@ -95,4 +97,5 @@ def record_attempt(state: Dict[str, Any], git_sha: str, failed_stage: Optional[s
         "git_sha": git_sha,
         "failed_stage": failed_stage,
         "reason": reason,
+        "used": health.used(),  # a paused run writes no run record
     })

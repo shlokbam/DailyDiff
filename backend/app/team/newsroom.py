@@ -614,6 +614,8 @@ class Newsroom:
         rows = [{"id": n, **s} for n, s in enumerate(story["sentences"]) if not s.get("checked")]
         if not rows:
             return
+        # The Writer's own words, kept for the evals: they show what the Checker changed
+        story.setdefault("before_check", {})[str(story.get("drafts", 0))] = [{k: s[k] for k in ("kind", "text", "quote")} for s in rows]
         try:
             answer = _rows(self.desk.ask("reviewer", self._correct_prompt(story, rows), _all_judged(rows)))
         except BadAnswer as error:

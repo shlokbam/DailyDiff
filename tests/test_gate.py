@@ -260,3 +260,19 @@ def test_run_health_set_content_source_and_snapshot():
     assert snapshot["content_sources"].get("https://github.com/example/tool") == "readme"
 
 
+def test_tokens_and_time_are_saved_even_when_a_run_pauses():
+    from run_agent import build_run_snapshot
+    from app.run_state import new_state, record_attempt
+    from types import SimpleNamespace
+    health.reset()
+    answer = SimpleNamespace(response_metadata={"model_name": "m", "token_usage": {"prompt_tokens": 100, "completion_tokens": 20}})
+    health.record_llm_call("writer", response=answer)
+    health.record_llm_call("writer", response=answer)
+    health.record_llm_call("writer", response=SimpleNamespace(response_metadata={}))  # a model that gives no numbers
+    snapshot, state = build_run_snapshot("2026-12-31", []), new_state("2026-12-31")
+    record_attempt(state, "sha", "research", "out of calls")
+    for saved in (snapshot, state["attempts"][0]["used"]):
+        assert saved["tokens"]["m"] == {"read": 200, "written": 40} and saved["llm_calls"] == 3 and saved["seconds"] >= 0
+    health.reset()
+
+

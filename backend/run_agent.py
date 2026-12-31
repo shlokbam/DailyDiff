@@ -67,7 +67,7 @@ def build_run_snapshot(date_str: str, briefs: list, failure_reasons: list = None
         "counts": health.counts,
         "content_sources": health.content_sources,
         "models_used": health.models_used,
-        "llm_calls": health.llm_calls_count,
+        **health.used(),
         "durations_seconds": health.durations,
         "hard_failures": health.fallbacks,
         "warnings": health.warnings,

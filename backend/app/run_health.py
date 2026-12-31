@@ -16,7 +16,9 @@ class RunHealth:
         self.counts: Dict[str, int] = {}            # Stage counts
         self.content_sources: Dict[str, str] = {}   # Tracked content source kinds
         self.models_used: Dict[str, int] = {}       # Model names and call counts
+        self.tokens: Dict[str, Dict[str, int]] = {} # Tokens read and written per model
         self.durations: Dict[str, float] = {}       # Seconds elapsed per node
+        self.started = time.time()
         self.llm_calls_count = 0
         self.llm_errors_count = 0
         self._timers: Dict[str, float] = {}
@@ -49,6 +51,15 @@ class RunHealth:
             meta = getattr(response, "response_metadata", {}) or {}
             model = meta.get("model_name") or meta.get("model") or getattr(response, "model_name", None) or "live-model"
         self.models_used[str(model)] = self.models_used.get(str(model), 0) + 1
+        usage = (getattr(response, "response_metadata", None) or {}).get("token_usage")
+        if isinstance(usage, dict):
+            used = self.tokens.setdefault(str(model), {"read": 0, "written": 0})
+            used["read"] += usage.get("prompt_tokens") or 0
+            used["written"] += usage.get("completion_tokens") or 0
+
+    def used(self) -> Dict[str, Any]:
+        """What this run has cost so far."""
+        return {"llm_calls": self.llm_calls_count, "tokens": self.tokens, "seconds": round(time.time() - self.started)}
 
     def set_count(self, stage: str, n: int):
         self.counts[stage] = int(n)
