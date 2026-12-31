@@ -1,0 +1,578 @@
+{
+ "started": "2026-12-31T11:37",
+ "model": "qwen/qwen3.8-27b",
+ "done": {
+  "41": {
+   "flagged": false,
+   "result": "If your app makes a new key for each retry, the whole protection stops working.",
+   "answer": {
+    "id": 0,
+    "article": "Generating a new key for every retry attempt defeats the entire idempotency mechanism.",
+    "reader": "Generating a new key for each retry stops the protection from working.",
+    "agree": true,
+    "fixed": null
+   }
+  },
+  "40": {
+   "flagged": false,
+   "result": "If Stripe sees the same key again a week later, it handles it as a new request.",
+   "answer": {
+    "id": 1,
+    "article": "Stripe treats a key reused after 24 hours as a new request.",
+    "reader": "Stripe treats a key reused a week later as a new request.",
+    "agree": true,
+    "fixed": null
+   }
+  },
+  "1": {
+   "flagged": true,
+   "result": null,
+   "answer": {
+    "id": 2,
+    "article": "Rejecting mismatched keys prevents serving wrong cached results, not necessarily double charges.",
+    "reader": "Rejecting mismatched keys eliminates accidental double charges.",
+    "agree": false,
+    "fixed": null
+   }
+  },
+  "30": {
+   "flagged": true,
+   "result": "An IETF draft, not a standard, suggests status codes for each case.",
+   "answer": {
+    "id": 3,
+    "article": "An IETF Internet-Draft proposes status codes, but it is not yet a published standard.",
+    "reader": "The IETF standard sets out status codes.",
+    "agree": false,
+    "fixed": "An IETF draft, not a standard, suggests status codes for each case."
+   }
+  },
+  "29": {
+   "flagged": true,
+   "result": "The article suggests a 409 for concurrent requests, though Stripe docs don't specify one.",
+   "answer": {
+    "id": 4,
+    "article": "Stripe docs don't specify a status code for concurrent requests; 409 is the article's choice.",
+    "reader": "Stripe answers with a 409 for concurrent requests.",
+    "agree": false,
+    "fixed": "The article suggests a 409 for concurrent requests, though Stripe docs don't specify one."
+   }
+  },
+  "35": {
+   "flagged": false,
+   "result": "With Termalin's web cabinet, no key ever enters the browser.",
+   "answer": {
+    "id": 0,
+    "article": "Termalin's Connector issues short-lived SSH certificates, ensuring no key enters the browser.",
+    "reader": "Termalin's web cabinet ensures no key ever enters the browser.",
+    "agree": true,
+    "fixed": null
+   }
+  },
+  "2": {
+   "flagged": true,
+   "result": "A 2026 comparison of browser-based SSH tools was published, categorizing them into three families.",
+   "answer": {
+    "id": 1,
+    "article": "Article titled 'Web SSH Clients Compared (2026)' lists tool families, not dozens of options.",
+    "reader": "A 2026 comparison listing dozens of options was published.",
+    "agree": false,
+    "fixed": "A 2026 comparison of browser-based SSH tools was published, categorizing them into three families."
+   }
+  },
+  "8": {
+   "flagged": false,
+   "result": "Because browsers can't open raw TCP sockets, every web-SSH service runs the actual SSH connection on a server and streams the terminal to the page via WebSocket.",
+   "answer": {
+    "id": 2,
+    "article": "Browsers can't open raw TCP sockets, so web-SSH tools terminate connections on servers and stream via WebSocket.",
+    "reader": "Browsers can't open raw TCP sockets, so web-SSH services run connections on servers and stream via WebSocket.",
+    "agree": true,
+    "fixed": null
+   }
+  },
+  "31": {
+   "flagged": true,
+   "result": "Teleport's Community Edition binaries are free for companies with fewer than 100 employees and under US$10M revenue.",
+   "answer": {
+    "id": 0,
+    "article": "Free only for companies under 100 employees AND under US$10M revenue.",
+    "reader": "Free for companies with fewer than 100 employees; no revenue limit mentioned.",
+    "agree": false,
+    "fixed": "Teleport's Community Edition binaries are free for companies with fewer than 100 employees and under US$10M revenue."
+   }
+  },
+  "32": {
+   "flagged": true,
+   "result": "Cloudflare's browser terminal does not log commands, only Access logins, so it fails audit requirements.",
+   "answer": {
+    "id": 1,
+    "article": "Clientless terminal does not support command logging; only Access login logs.",
+    "reader": "Logs each session's commands; suits audit teams.",
+    "agree": false,
+    "fixed": "Cloudflare's browser terminal does not log commands, only Access logins, so it fails audit requirements."
+   }
+  },
+  "48": {
+   "flagged": false,
+   "result": "With Shellngn's cloud version, your login details sit on the company's servers.",
+   "answer": {
+    "id": 2,
+    "article": "Cloud version is a relay; credentials stored on Shellngn's servers.",
+    "reader": "Login details sit on the company's servers.",
+    "agree": true,
+    "fixed": null
+   }
+  },
+  "3": {
+   "flagged": true,
+   "result": null,
+   "answer": {
+    "id": 0,
+    "article": "Bot skips JS, hiding from analytics; author notes it fetches large images repeatedly.",
+    "reader": "Bot fetches 3840px logos, skips JS, hides from analytics; stated as fact.",
+    "agree": true,
+    "fixed": null
+   }
+  },
+  "44": {
+   "flagged": false,
+   "result": "The author thinks Meta is behind the traffic but says that isn't proven.",
+   "answer": {
+    "id": 1,
+    "article": "Author suspects Meta but notes it is unproven due to spoofable user agents.",
+    "reader": "Author thinks Meta is behind traffic but says it is not proven.",
+    "agree": true,
+    "fixed": null
+   }
+  },
+  "9": {
+   "flagged": false,
+   "result": "Yogesh found that the user-agent HatchFeed/1.0 was responsible for 16,787 requests—about 76% of all traffic—in just 99 minutes after moving his site to Cloudflare Workers.",
+   "answer": {
+    "id": 2,
+    "article": "Author found HatchFeed made 16,787 requests (76%) in 99 minutes on Cloudflare.",
+    "reader": "Yogesh found HatchFeed made 16,787 requests (76%) in 99 minutes on Cloudflare.",
+    "agree": true,
+    "fixed": null
+   }
+  },
+  "24": {
+   "flagged": true,
+   "result": "Tin Analytics says HatchFeed builds the preview card when someone asks Muse about a link.",
+   "answer": {
+    "id": 0,
+    "article": "Tin Analytics claims HatchFeed builds the card when Muse users ask about links.",
+    "reader": "HatchFeed is Meta's bot; it builds the card when Muse users ask about links.",
+    "agree": false,
+    "fixed": "Tin Analytics says HatchFeed builds the preview card when someone asks Muse about a link."
+   }
+  },
+  "45": {
+   "flagged": false,
+   "result": "Blocking single addresses does little here: about 7,500 of them showed up in 99 minutes.",
+   "answer": {
+    "id": 1,
+    "article": "Author counted roughly 7,500 different addresses in 99 minutes, so IP blocking won't help much.",
+    "reader": "About 7,500 addresses showed up in 99 minutes, so blocking single addresses does little.",
+    "agree": true,
+    "fixed": null
+   }
+  },
+  "25": {
+   "flagged": true,
+   "result": "meta-webindexer visits dropped to about 24 a minute from 35, though the author is unsure why.",
+   "answer": {
+    "id": 2,
+    "article": "Author notes meta-webindexer visits dropped to about 24 a minute from 35, unsure if due to block.",
+    "reader": "The firewall rule slowed meta-webindexer from about 35 visits a minute to 24.",
+    "agree": false,
+    "fixed": "meta-webindexer visits dropped to about 24 a minute from 35, though the author is unsure why."
+   }
+  },
+  "47": {
+   "flagged": false,
+   "result": "A signed Agent Card shows who made a claim, not whether the claim is true.",
+   "answer": {
+    "id": 0,
+    "article": "Signatures tie statements to identities, not truth; organizations must decide authority.",
+    "reader": "Signatures show who made a claim, not if it is true.",
+    "agree": true,
+    "fixed": null
+   }
+  },
+  "27": {
+   "flagged": true,
+   "result": "The MCP Registry is an open catalog, but remains in preview with no durability guarantee.",
+   "answer": {
+    "id": 1,
+    "article": "MCP Registry is an open catalog, but remains in preview with no durability guarantee.",
+    "reader": "Teams can depend on the MCP Registry, an open catalog.",
+    "agree": false,
+    "fixed": "The MCP Registry is an open catalog, but remains in preview with no durability guarantee."
+   }
+  },
+  "28": {
+   "flagged": true,
+   "result": null,
+   "answer": {
+    "id": 2,
+    "article": "Clients must treat tool annotations as untrusted unless from a trusted server.",
+    "reader": "A client can trust a tool that describes itself as read-only.",
+    "agree": false,
+    "fixed": null
+   }
+  },
+  "4": {
+   "flagged": true,
+   "result": null,
+   "answer": {
+    "id": 3,
+    "article": "MCP maintainers cited 97M downloads, 10k servers, and support across six specific platforms.",
+    "reader": "MCP is used by dozens of tools with 97M downloads and 10k servers across four platforms.",
+    "agree": false,
+    "fixed": "MCP maintainers cited 97M downloads, 10k servers, and support across ChatGPT, Claude, Cursor, Gemini, Copilot, and VS Code."
+   }
+  },
+  "14": {
+   "flagged": true,
+   "result": null,
+   "answer": {
+    "id": 4,
+    "article": "MCP standardizes app-tool connections via JSON-RPC; A2A handles agent-to-agent discovery.",
+    "reader": "MCP standardizes JSON-RPC for tools; A2A lets agents discover and talk across vendors.",
+    "agree": true,
+    "fixed": null
+   }
+  },
+  "5": {
+   "flagged": true,
+   "result": "The author claims technical PMs spend less than 30% of their time on coordination.",
+   "answer": {
+    "id": 0,
+    "article": "Author claims technical PMs spend <30% on admin; implies shift to strategic work.",
+    "reader": "Fact: technical PMs spend <30% on coordination; frees time for planning.",
+    "agree": false,
+    "fixed": "The author claims technical PMs spend less than 30% of their time on coordination."
+   }
+  },
+  "33": {
+   "flagged": true,
+   "result": "Checking injects against a JSON schema rejects wrong types, though valid JSON can still be incorrect.",
+   "answer": {
+    "id": 0,
+    "article": "Schema validation rejects wrong types, but valid JSON can still contain incorrect information.",
+    "reader": "Schema checking keeps all false information out of the exercise.",
+    "agree": false,
+    "fixed": "Checking injects against a JSON schema rejects wrong types, though valid JSON can still be incorrect."
+   }
+  },
+  "6": {
+   "flagged": false,
+   "result": "Because regulators like DORA and NIS2 now require documented evidence of incident-response testing, you can use such AI drills to meet compliance and show real performance.",
+   "answer": {
+    "id": 1,
+    "article": "DORA and NIS2 require documented evidence of testing, which AI drills can provide.",
+    "reader": "Regulators require evidence, so AI drills help meet compliance and show performance.",
+    "agree": true,
+    "fixed": null
+   }
+  },
+  "17": {
+   "flagged": false,
+   "result": "The author spent a year and a half creating AI-generated tabletop exercises and discovered they cut cost and evidence gaps but also introduce new failure modes.",
+   "answer": {
+    "id": 2,
+    "article": "Author spent 1.5 years building AI exercises; they fix cost/evidence but bring new failure modes.",
+    "reader": "Author spent 1.5 years building AI exercises; they cut cost/evidence gaps but add failure modes.",
+    "agree": true,
+    "fixed": null
+   }
+  },
+  "7": {
+   "flagged": false,
+   "result": "AWS now offers a step-by-step guide to automate incident response using Security Hub, GuardDuty, the Security Incident Response service, and the Automated Security Response (ASR) solution.",
+   "answer": {
+    "id": 0,
+    "article": "The guide offers a prescriptive way to automate incident response using Security Hub, GuardDuty, Security IR, and ASR.",
+    "reader": "AWS offers a step-by-step guide to automate incident response using Security Hub, GuardDuty, Security IR, and ASR.",
+    "agree": true,
+    "fixed": null
+   }
+  },
+  "43": {
+   "flagged": false,
+   "result": "The biggest packet didn't shrink at all in the low-latency test.",
+   "answer": {
+    "id": 0,
+    "article": "Largest packet was 25.8 KB in low-latency test because first frame is a full keyframe.",
+    "reader": "Biggest packet didn't shrink in low-latency test; nobody named.",
+    "agree": true,
+    "fixed": null
+   }
+  },
+  "21": {
+   "flagged": false,
+   "result": "In an intra-refresh MP4, no stream-copy cut works, because the decoder has nothing to build on.",
+   "answer": {
+    "id": 1,
+    "article": "In MP4, stream-copy cuts fail because decoder has nothing to build on; author's finding.",
+    "reader": "In intra-refresh MP4, no stream-copy cut works; nobody named.",
+    "agree": true,
+    "fixed": null
+   }
+  },
+  "20": {
+   "flagged": true,
+   "result": "At -g 48 the intra-refresh file was 2.3% smaller but had fewer seekable points.",
+   "answer": {
+    "id": 2,
+    "article": "At -g 48, file was 2.3% smaller but had fewer seekable points; author's finding.",
+    "reader": "At -g 48, file was 2.3% smaller and just as easy to seek; nobody named.",
+    "agree": false,
+    "fixed": "At -g 48 the intra-refresh file was 2.3% smaller but had fewer seekable points."
+   }
+  },
+  "42": {
+   "flagged": false,
+   "result": "Don't expect smaller files: one setting came out slightly bigger and the other slightly smaller.",
+   "answer": {
+    "id": 3,
+    "article": "Didn't save space: -g 250 was 1.2% bigger, -g 48 was 2.3% smaller; author's finding.",
+    "reader": "Don't expect smaller files: one setting bigger, one smaller; nobody named.",
+    "agree": true,
+    "fixed": null
+   }
+  },
+  "10": {
+   "flagged": false,
+   "result": "However, when the same video is saved as MP4, each refresh start is incorrectly marked as a keyframe even though it isn't a full picture, breaking normal seeking.",
+   "answer": {
+    "id": 4,
+    "article": "In MP4, refresh starts flagged as keyframes though not full pictures, breaking seeking; author's finding.",
+    "reader": "In MP4, refresh starts incorrectly marked as keyframes, breaking seeking; nobody named.",
+    "agree": true,
+    "fixed": null
+   }
+  },
+  "11": {
+   "flagged": true,
+   "result": "Synchronizers reduce metastability risk, though they cannot eliminate it, using two or three flip-flops.",
+   "answer": {
+    "id": 0,
+    "article": "Synchronizers reduce metastability probability; cannot eliminate it. Two stages common, three for ASIL-D.",
+    "reader": "Synchronizers prevent metastability. Two or three flip-flops are the standard solution.",
+    "agree": false,
+    "fixed": "Synchronizers reduce metastability risk, though they cannot eliminate it, using two or three flip-flops."
+   }
+  },
+  "34": {
+   "flagged": true,
+   "result": "Two or three flip-flops reduce metastability risk, though they cannot eliminate it entirely.",
+   "answer": {
+    "id": 1,
+    "article": "Synchronizers reduce metastability probability; cannot eliminate it. Two stages common, three for ASIL-D.",
+    "reader": "Synchronizers completely remove metastability risk when crossing clock domains.",
+    "agree": false,
+    "fixed": "Two or three flip-flops reduce metastability risk, though they cannot eliminate it entirely."
+   }
+  },
+  "13": {
+   "flagged": false,
+   "result": "She warns that relying on a cloud provider's own snapshots can leave you unrecoverable, while independent backups give a way forward.",
+   "answer": {
+    "id": 0,
+    "article": "IDCF customers using provider snapshots couldn't recover; those with independent backups could.",
+    "reader": "She warns provider snapshots leave you unrecoverable; independent backups help.",
+    "agree": true,
+    "fixed": null
+   }
+  },
+  "12": {
+   "flagged": false,
+   "result": "She notes that AI helped discover the PHP2Shell flaws and attackers exploited them within hours of the fixes being released.",
+   "answer": {
+    "id": 1,
+    "article": "PHP2Shell found with AI; exploitation reported within hours of fixes shipping.",
+    "reader": "She notes AI found PHP2Shell; attackers exploited within hours of fixes.",
+    "agree": true,
+    "fixed": null
+   }
+  },
+  "39": {
+   "flagged": false,
+   "result": "These studies don't show how well the methods work on Python code: they only covered C, C++ and Java.",
+   "answer": {
+    "id": 0,
+    "article": "Studies covered only C, C++, Java; no Python data provided.",
+    "reader": "Studies didn't show Python results; covered C, C++, Java.",
+    "agree": true,
+    "fixed": null
+   }
+  },
+  "23": {
+   "flagged": true,
+   "result": "The researchers' full Claude Code agent beat 8 methods, though a simpler version did slightly better.",
+   "answer": {
+    "id": 1,
+    "article": "Full agent beat 8 methods, but a simpler version did slightly better.",
+    "reader": "Full agent gave the best result of everything tested.",
+    "agree": false,
+    "fixed": "The researchers' full Claude Code agent beat 8 methods, though a simpler version did slightly better."
+   }
+  },
+  "15": {
+   "flagged": false,
+   "result": "A 2026 study of about 2,100 bug fixes found that git blame only identified the true cause for 57 % of the bugs.",
+   "answer": {
+    "id": 2,
+    "article": "2026 study of 2,100 fixes: git blame found 57% of recorded causes.",
+    "reader": "2026 study of 2,100 fixes: git blame identified true cause for 57%.",
+    "agree": true,
+    "fixed": null
+   }
+  },
+  "16": {
+   "flagged": false,
+   "result": "If you run a code formatter, the formatter's commit is recorded as the last change for every line it touched, hiding the original author.",
+   "answer": {
+    "id": 0,
+    "article": "Formatter commits become last changes to rewrapped lines, hiding original authors.",
+    "reader": "Formatter commits hide original authors for every touched line.",
+    "agree": true,
+    "fixed": null
+   }
+  },
+  "22": {
+   "flagged": true,
+   "result": "About half of the commits the 2005 method named were real causes, and it found 60% of the causes on record.",
+   "answer": {
+    "id": 1,
+    "article": "2005 method found 60% of causes; about half of its named commits were real.",
+    "reader": "2005 method found half of causes; about 60% of its commits were real.",
+    "agree": false,
+    "fixed": "About half of the commits the 2005 method named were real causes, and it found 60% of the causes on record."
+   }
+  },
+  "38": {
+   "flagged": false,
+   "result": "Even when the real cause was in blame's results, someone often had to pick it out from several commits.",
+   "answer": {
+    "id": 2,
+    "article": "In over a third of cases with hits, multiple commits required manual selection.",
+    "reader": "Often, someone had to pick the cause from several commits in results.",
+    "agree": true,
+    "fixed": null
+   }
+  },
+  "18": {
+   "flagged": true,
+   "result": "The engine unwraps vertices so maps near the 180° line don't tear, and the data holds 854 polygons.",
+   "answer": {
+    "id": 0,
+    "article": "Unwraps vertices to prevent tearing; 854 polygons exist, but load-time discarding is not mentioned.",
+    "reader": "Fixes tearing; discards shapes at load to avoid drawing all 854 polygons each frame.",
+    "agree": false,
+    "fixed": "The engine unwraps vertices so maps near the 180° line don't tear, and the data holds 854 polygons."
+   }
+  },
+  "50": {
+   "flagged": false,
+   "result": "The author fixed the iPhone border problem by choosing the image file in code.",
+   "answer": {
+    "id": 0,
+    "article": "Author fixed iPhone border scaling by manually selecting image files in code.",
+    "reader": "Author fixed iPhone border problem by choosing image file in code.",
+    "agree": true,
+    "fixed": null
+   }
+  },
+  "19": {
+   "flagged": false,
+   "result": "To keep the app lightweight, it never downloads more than 4 MB of art per court and pauses drawing after a minute of inactivity.",
+   "answer": {
+    "id": 1,
+    "article": "App limits art download to 4MB per court and stops drawing after one minute idle.",
+    "reader": "App limits art to 4MB per court and pauses drawing after one minute inactivity.",
+    "agree": true,
+    "fixed": null
+   }
+  },
+  "36": {
+   "flagged": true,
+   "result": "A local model runs privately on your laptop, though it is smaller and less capable than ChatGPT.",
+   "answer": {
+    "id": 0,
+    "article": "Ollama staff says local models are smaller, less capable, and private; not equal to ChatGPT.",
+    "reader": "Local models do everything ChatGPT does; nobody named.",
+    "agree": false,
+    "fixed": "A local model runs privately on your laptop, though it is smaller and less capable than ChatGPT."
+   }
+  },
+  "46": {
+   "flagged": false,
+   "result": "Models that also teach you how the training was done are very rare.",
+   "answer": {
+    "id": 1,
+    "article": "Ollama staff says very few labs, like Allen AI, provide fully open-source training details.",
+    "reader": "Models teaching training methods are rare; nobody named.",
+    "agree": true,
+    "fixed": null
+   }
+  },
+  "26": {
+   "flagged": true,
+   "result": "With an open model you get the weights, but not necessarily how it was trained; closed ones give neither.",
+   "answer": {
+    "id": 2,
+    "article": "Ollama staff says open models give weights but not necessarily training details; closed give neither.",
+    "reader": "Open models give weights and training details; closed give neither.",
+    "agree": false,
+    "fixed": "With an open model you get the weights, but not necessarily how it was trained; closed ones give neither."
+   }
+  },
+  "49": {
+   "flagged": true,
+   "result": "The maker says v1.1.0 had swapped OpenGL and DirectX normal-map green channels.",
+   "answer": {
+    "id": 0,
+    "article": "Maker says v1.1.0 swapped OpenGL/DirectX normal-map green channels; fixed in current version.",
+    "reader": "v1.1.0 had wrong green channels; nobody named; reads as plain fact.",
+    "agree": false,
+    "fixed": "The maker says v1.1.0 had swapped OpenGL and DirectX normal-map green channels."
+   }
+  },
+  "37": {
+   "flagged": true,
+   "result": "The author says popular AI pixel-art skills only make silent, flat walking sprites.",
+   "answer": {
+    "id": 1,
+    "article": "Author claims viral AI pixel-art skills focus on silent, flat walking sprites.",
+    "reader": "Popular AI pixel-art skills make silent, flat walking sprites; nobody named.",
+    "agree": false,
+    "fixed": "The author says popular AI pixel-art skills only make silent, flat walking sprites."
+   }
+  }
+ },
+ "splits": 0,
+ "calls": 18,
+ "score": {
+  "caught": 21,
+  "missed": 4,
+  "false_alarms": 4,
+  "kept": 21,
+  "recall": 0.84,
+  "precision": 0.84
+ },
+ "by_mistake": {
+  "side": 4,
+  "bigger": 9,
+  "condition": 3,
+  "claim": 1,
+  "unsupported": 4
+ },
+ "finished": "2026-12-31T11:45",
+ "code": [
+  "560170f",
+  "9b2e28efc8"
+ ]
+}

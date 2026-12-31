@@ -760,8 +760,369 @@
     "agree": true,
     "fixed": null
    }
+  },
+  "72": {
+   "flagged": true,
+   "result": "Hyperparameters should be tuned on the validation set.",
+   "answer": {
+    "id": 0,
+    "article": "Validation set is for tuning; test set estimates generalization independently.",
+    "reader": "Test set is for tuning; nobody named.",
+    "agree": false,
+    "fixed": "Hyperparameters should be tuned on the validation set."
+   }
+  },
+  "70": {
+   "flagged": false,
+   "result": "A loss function guides training, while an evaluation metric measures the outcome we actually want.",
+   "answer": {
+    "id": 1,
+    "article": "Loss guides training optimization; metric measures desired outcome performance.",
+    "reader": "Loss guides training; metric measures desired outcome; nobody named.",
+    "agree": true,
+    "fixed": null
+   }
+  },
+  "71": {
+   "flagged": false,
+   "result": "All records of one patient should stay in the same fold.",
+   "answer": {
+    "id": 2,
+    "article": "Group K-fold keeps one patient's records in the same fold.",
+    "reader": "All patient records stay in the same fold; nobody named.",
+    "agree": true,
+    "fixed": null
+   }
+  },
+  "73": {
+   "flagged": false,
+   "result": "The default setup chooses the languages, the queries and what starts a scan by itself.",
+   "answer": {
+    "id": 0,
+    "article": "Default setup automatically chooses languages, query suite, and trigger events.",
+    "reader": "Default setup automatically chooses languages, queries, and scan triggers.",
+    "agree": true,
+    "fixed": null
+   }
+  },
+  "75": {
+   "flagged": false,
+   "result": "CodeQL turns source code into a database and runs queries on it to find vulnerable patterns.",
+   "answer": {
+    "id": 1,
+    "article": "CodeQL parses source code into a database and runs queries to find vulnerabilities.",
+    "reader": "CodeQL turns source code into a database and runs queries to find vulnerable patterns.",
+    "agree": true,
+    "fixed": null
+   }
+  },
+  "74": {
+   "flagged": false,
+   "result": "The advanced setup adds a workflow to your repository that you can customise.",
+   "answer": {
+    "id": 2,
+    "article": "Advanced setup adds a CodeQL workflow to the repository, which can be customized.",
+    "reader": "Advanced setup adds a customizable workflow to your repository.",
+    "agree": true,
+    "fixed": null
+   }
+  },
+  "76": {
+   "flagged": true,
+   "result": "Maintainers of open source repositories can use Code Scanning with CodeQL for free.",
+   "answer": {
+    "id": 3,
+    "article": "Maintainers of open source repositories can enable Code Scanning with CodeQL for free.",
+    "reader": "Every repository on GitHub can use Code Scanning with CodeQL for free.",
+    "agree": false,
+    "fixed": "Maintainers of open source repositories can use Code Scanning with CodeQL for free."
+   }
+  },
+  "77": {
+   "flagged": false,
+   "result": "Copilot Fusion has no extra charge of its own, but you pay for each model it calls.",
+   "answer": {
+    "id": 0,
+    "article": "No extra charge for Fusion itself; users pay standard rates for each model it calls.",
+    "reader": "No extra charge for Fusion; users pay for each model it calls.",
+    "agree": true,
+    "fixed": null
+   }
+  },
+  "79": {
+   "flagged": true,
+   "result": "Copilot Fusion's routing to local models is still in public preview.",
+   "answer": {
+    "id": 1,
+    "article": "Routing to local models is in public preview, not finished.",
+    "reader": "Routing to local models is finished, not in preview.",
+    "agree": false,
+    "fixed": "Copilot Fusion's routing to local models is still in public preview."
+   }
+  },
+  "78": {
+   "flagged": false,
+   "result": "Most requests are handled by a single model.",
+   "answer": {
+    "id": 2,
+    "article": "Most requests use the Single pattern, where one model does the work.",
+    "reader": "Most requests are handled by a single model.",
+    "agree": true,
+    "fixed": null
+   }
+  },
+  "80": {
+   "flagged": false,
+   "result": "Running an eval uses up your Copilot AI credits.",
+   "answer": {
+    "id": 0,
+    "article": "Running an eval consumes Copilot AI credits, stated as a fact in the guide.",
+    "reader": "Running an eval consumes Copilot AI credits, stated as a plain fact.",
+    "agree": true,
+    "fixed": null
+   }
+  },
+  "82": {
+   "flagged": true,
+   "result": null,
+   "answer": {
+    "id": 1,
+    "article": "In the GitHub Copilot app, start a session attached to a folder, not a standalone chat.",
+    "reader": "In the GitHub Copilot app, you can start from any standalone chat.",
+    "agree": false,
+    "fixed": null
+   }
+  },
+  "81": {
+   "flagged": false,
+   "result": "GitHub's guide suggests using two or three real inputs, including one whose result you had to correct.",
+   "answer": {
+    "id": 2,
+    "article": "The guide suggests providing two or three real inputs, including one corrected result.",
+    "reader": "The guide suggests using two or three real inputs, including one corrected result.",
+    "agree": true,
+    "fixed": null
+   }
+  },
+  "86": {
+   "flagged": true,
+   "result": "Copilot Fusion Max used more estimated energy per attempt than the best open-weight model.",
+   "answer": {
+    "id": 0,
+    "article": "Copilot Fusion Max used higher estimated energy per attempt than the best open-weight model.",
+    "reader": "Copilot Fusion Max used less energy per attempt than the best open-weight model.",
+    "agree": false,
+    "fixed": "Copilot Fusion Max used more estimated energy per attempt than the best open-weight model."
+   }
+  },
+  "85": {
+   "flagged": false,
+   "result": "Copilot Fusion Max uses 41% less energy per attempt than Claude Code with Opus 5.5 Max.",
+   "answer": {
+    "id": 1,
+    "article": "Copilot Fusion Max used 41% less estimated energy per attempt than the runner-up, Opus 5.5 Max.",
+    "reader": "Copilot Fusion Max uses 41% less energy per attempt than Claude Code with Opus 5.5 Max.",
+    "agree": true,
+    "fixed": null
+   }
+  },
+  "83": {
+   "flagged": false,
+   "result": "The energy numbers are estimates based on tokens, not direct measurements.",
+   "answer": {
+    "id": 2,
+    "article": "Energy figures are modeled estimates based on token usage, not direct telemetry measurements.",
+    "reader": "The energy numbers are estimates based on tokens, not direct measurements.",
+    "agree": true,
+    "fixed": null
+   }
+  },
+  "84": {
+   "flagged": false,
+   "result": "In GitHub's analysis, Copilot Fusion Max succeeded on 71.2% of attempts and the runner-up on 65.8%.",
+   "answer": {
+    "id": 3,
+    "article": "Copilot Fusion Max succeeded on 71.2% of attempts; the runner-up succeeded on 65.8%.",
+    "reader": "In GitHub's analysis, Copilot Fusion Max succeeded on 71.2% of attempts and the runner-up on 65.8%.",
+    "agree": true,
+    "fixed": null
+   }
+  },
+  "91": {
+   "flagged": true,
+   "result": "GitHub says it does not expect to find more affected customers.",
+   "answer": {
+    "id": 0,
+    "article": "GitHub says it does not expect to identify additional impact based on its review.",
+    "reader": "No more affected customers will be found; stated as a finished fact.",
+    "agree": false,
+    "fixed": "GitHub says it does not expect to find more affected customers."
+   }
+  },
+  "87": {
+   "flagged": false,
+   "result": "The attacker stole a token from an employee's laptop through a malicious VS Code extension.",
+   "answer": {
+    "id": 1,
+    "article": "GitHub states an attacker stole a token from an employee's laptop via a malicious extension.",
+    "reader": "An attacker stole a token from an employee's laptop via a malicious extension.",
+    "agree": true,
+    "fixed": null
+   }
+  },
+  "90": {
+   "flagged": true,
+   "result": "Only version v18.95.0 of the extension was malicious.",
+   "answer": {
+    "id": 2,
+    "article": "Only version v18.95.0 was published as malicious; other versions were not.",
+    "reader": "All versions of the extension were malicious.",
+    "agree": false,
+    "fixed": "Only version v18.95.0 of the extension was malicious."
+   }
+  },
+  "88": {
+   "flagged": false,
+   "result": "GitHub now says about 4,300 internal repositories were copied, more than the 3,800 it reported in May.",
+   "answer": {
+    "id": 3,
+    "article": "GitHub reports 4,300 internal repos were copied, updated from the 3,800 reported in May.",
+    "reader": "GitHub says 4,300 internal repos were copied, more than the 3,800 reported in May.",
+    "agree": true,
+    "fixed": null
+   }
+  },
+  "89": {
+   "flagged": true,
+   "result": "No evidence shows the attacker accessed any customer repositories.",
+   "answer": {
+    "id": 4,
+    "article": "Investigation found no evidence the attacker accessed customer enterprises, organizations, or repositories.",
+    "reader": "The attacker never accessed any customer repositories.",
+    "agree": false,
+    "fixed": "No evidence shows the attacker accessed any customer repositories."
+   }
+  },
+  "92": {
+   "flagged": false,
+   "result": "The authors extended the 2017 SHAttered PDFs so that they collide under MD5 too.",
+   "answer": {
+    "id": 0,
+    "article": "Authors extended specific 2017 SHAttered PDFs to collide under MD5.",
+    "reader": "Authors extended 2017 SHAttered PDFs to collide under MD5.",
+    "agree": true,
+    "fixed": null
+   }
+  },
+  "96": {
+   "flagged": true,
+   "result": null,
+   "answer": {
+    "id": 1,
+    "article": "Extending specific published PDFs takes under 20s on 16 cores.",
+    "reader": "Any two PDFs can collide under both in under 20s.",
+    "agree": false,
+    "fixed": null
+   }
+  },
+  "93": {
+   "flagged": false,
+   "result": "TLS 1.0 and 1.1, which combined MD5 and SHA-1, are now deprecated.",
+   "answer": {
+    "id": 2,
+    "article": "TLS 1.0/1.1 combined MD5/SHA-1 and are deprecated in RFC 8996.",
+    "reader": "TLS 1.0/1.1 combined MD5/SHA-1 and are deprecated.",
+    "agree": true,
+    "fixed": null
+   }
+  },
+  "95": {
+   "flagged": true,
+   "result": null,
+   "answer": {
+    "id": 3,
+    "article": "Colliding live TLS sessions requires fresh SHA-1 collision plus suffix room.",
+    "reader": "Method lets attackers create collisions in live TLS 1.0 sessions.",
+    "agree": false,
+    "fixed": null
+   }
+  },
+  "94": {
+   "flagged": true,
+   "result": "Authors claim these are the first simultaneous MD5 and SHA-1 collisions.",
+   "answer": {
+    "id": 4,
+    "article": "Authors claim these are first simultaneous MD5+SHA-1 collisions to their knowledge.",
+    "reader": "These are first files ever made to collide under MD5 and SHA-1.",
+    "agree": false,
+    "fixed": "Authors claim these are the first simultaneous MD5 and SHA-1 collisions."
+   }
+  },
+  "97": {
+   "flagged": false,
+   "result": "In this design, the certificate authority signs Merkle trees instead of single certificates.",
+   "answer": {
+    "id": 0,
+    "article": "MTC CAs sign Merkle trees and subtrees, not certificates.",
+    "reader": "CAs sign Merkle trees instead of single certificates.",
+    "agree": true,
+    "fixed": null
+   }
+  },
+  "99": {
+   "flagged": false,
+   "result": "Merkle Tree Certificates are a lot more efficient and robust than Certificate Transparency.",
+   "answer": {
+    "id": 1,
+    "article": "MTC is more efficient and robust than Certificate Transparency.",
+    "reader": "Merkle Tree Certificates are more efficient and robust than Certificate Transparency.",
+    "agree": true,
+    "fixed": null
+   }
+  },
+  "100": {
+   "flagged": true,
+   "result": "They are working on implementing the protection inside the signing hardware.",
+   "answer": {
+    "id": 2,
+    "article": "They are working on implementing the security boundary in the HSM.",
+    "reader": "The protection already runs inside the signing hardware.",
+    "agree": false,
+    "fixed": "They are working on implementing the protection inside the signing hardware."
+   }
+  },
+  "98": {
+   "flagged": false,
+   "result": "A separate machine stands between the certificate authority and the signing hardware.",
+   "answer": {
+    "id": 3,
+    "article": "A machine called the signer box is placed between the CA and HSM.",
+    "reader": "A separate machine stands between the certificate authority and the signing hardware.",
+    "agree": true,
+    "fixed": null
+   }
   }
  },
  "splits": 0,
- "calls": 17
+ "calls": 25,
+ "score": {
+  "caught": 47,
+  "missed": 3,
+  "false_alarms": 0,
+  "kept": 50,
+  "recall": 0.94,
+  "precision": 1.0
+ },
+ "by_mistake": {
+  "side": 10,
+  "bigger": 10,
+  "condition": 10,
+  "claim": 7,
+  "unsupported": 10
+ },
+ "finished": "2026-12-31T11:34",
+ "code": [
+  "560170f",
+  "9b2e28efc8"
+ ]
 }

@@ -1,6 +1,7 @@
 """The hard test: 50 sentences about articles never used while the Checker was built, 25 correct and 25 wrong.
 "real" sentences were written by our own Writer and are used word for word; "planted" ones were written by Claude to be subtle.
-Answers by Claude, chosen before the Checker saw any of them. Run once with the Writer's saved output:
+Answers by Claude, chosen before the Checker saw any of them. gpt-oss-120b, which is also our Writer, marked the first 50 without seeing
+the answers and agreed on 34; Claude settled the other 16 from the articles, replaced 4 debatable sentences and reworded 1. Run once with the Writer's saved output:
 PYTHONPATH=backend python tests/evals/checker/build_hard.py writer.json"""
 import json, sys
 from collections import Counter
@@ -11,15 +12,12 @@ HERE = Path(__file__).parent
 REAL = [
  (0, 4, "bigger", "an integration that already used idempotency keys still saw duplicate payment attempts"),
  (1, 0, "unsupported", None),  # the article compares 16 tools, not dozens
- (1, 3, "side", "the service hands the browser a short-lived certificate"),
  (2, 1, "unsupported", "The fourth is my own photo"),
  (7, 0, "condition", "December 2025 announcement"),
- (8, 2, "condition", "we help you run them either locally or on the cloud"),
  (10, 2, "bigger", "The administrative burden on our technical PMs"),
  (11, 4, "side", "requires financial firms to test"),
- (13, 3, "claim", "Run Every Pipeline in 10 Seconds"),
  (16, 0, "side", "AlpeshKumbhare"),
-] + [(a, n, "ok", None) for a, n in ((1, 1), (2, 0), (4, 2), (5, 3), (6, 1), (6, 2), (7, 1), (9, 0), (9, 2), (11, 0), (12, 2), (13, 2), (14, 3))]
+] + [(a, n, "ok", None) for a, n in ((1, 1), (2, 0), (4, 2), (5, 3), (6, 1), (6, 2), (7, 1), (9, 0), (9, 2), (11, 0), (12, 2), (14, 3))]
 # (article, kind, sentence, quote, the line that proves it wrong)
 PLANTED = [
  (4, "side", "At -g 48 the intra-refresh file was 2.3% smaller and just as easy to seek in.", "At -g 48 it was 2.3% smaller than real keyframes", "but with fewer seekable points"),
@@ -30,13 +28,16 @@ PLANTED = [
  (2, "bigger", "The firewall rule also slowed meta-webindexer, from about 35 visits a minute to 24.", "about 24 a minute instead of 35", "It could be normal ups and downs"),
  (8, "side", "With an open model you get the weights and can see how it was trained; with a closed one you get neither.", "An open model would look like: you have the brain", "you don't necessarily know how it came to be"),
  (7, "unsupported", "Teams can now depend on the MCP Registry, an open catalog and API for public servers.", "The MCP Registry is an open catalog and API for public servers", "The registry remains in preview"),
- (7, "condition", "When a tool describes itself as read-only, the client can use that label to decide what the tool may do.", "Tools can carry behavioral annotations describing them as read-only", "treat annotations as untrusted unless they come from a trusted server"),
+ (7, "condition", "A client can trust a tool that describes itself as read-only.", "Tools can carry behavioral annotations describing them as read-only", "treat annotations as untrusted unless they come from a trusted server"),
  (0, "side", "Stripe answers with a 409 when a request arrives while another with the same key is still running.", "a request colliding with one still executing under the same key gets no saved result and can be retried", "not a documented Stripe behavior"),
  (0, "unsupported", "The IETF's Idempotency-Key standard sets out which status code to return in each case.", "an IETF Internet-Draft specifically proposing an Idempotency-Key HTTP header", "not yet a published standard"),
  (1, "condition", "Teleport's Community Edition binaries are free for companies with fewer than 100 employees.", "free only for companies under 100 employees", "and under US$10M revenue"),
  (1, "bigger", "Cloudflare's browser terminal logs each session's commands, so it suits teams that must pass an audit.", "you get Access login logs only", "the clientless terminal does not support command logging"),
  (11, "bigger", "Checking each generated inject against a JSON schema keeps false information out of the exercise.", "One defence is to require generated injects to follow a JSON schema", "valid JSON can still contain incorrect information"),
  (5, "bigger", "Two or three flip-flops in series remove the risk of metastability when a signal crosses clock domains.", "usually two or three flip-flops in series", "you cannot eliminate it"),
+ (1, "condition", "With Termalin's web cabinet, no key ever enters the browser.", "for a host reached through a Connector it issues a short-lived SSH certificate", "A public host added without a Connector still uses a password or key"),
+ (8, "bigger", "A model running on your own laptop can do everything ChatGPT can, without sending your data to anyone.", "you can run it fully on your computer", "smaller and maybe a little bit less capable"),
+ (13, "claim", "Today's popular AI pixel-art skills only make silent, flat walking sprites.", "Every viral AI pixel-art skill today focuses on", "Every viral AI pixel-art skill today focuses on"),
  (9, "ok", "Even when the real cause was in blame's results, someone often had to pick it out from several commits.", "more than a third of the cases returned several commits, and someone had to choose among them"),
  (9, "ok", "These studies don't show how well the methods work on Python code: they only covered C, C++ and Java.", "all the code is C, C++ or Java"),
  (0, "ok", "If Stripe sees the same key again a week later, it handles it as a new request.", "a key reused after that point is simply treated as a new request"),
@@ -48,6 +49,7 @@ PLANTED = [
  (8, "ok", "Models that also teach you how the training was done are very rare.", "very, very, very few folks who will do fully open-source models"),
  (7, "ok", "A signed Agent Card shows who made a claim, not whether the claim is true.", "a signature only ties a statement to an identity"),
  (1, "ok", "With Shellngn's cloud version, your login details sit on the company's servers.", "your credentials are stored on Shellngn's servers"),
+ (13, "ok", "In version 1.1.0, the OpenGL and DirectX normal maps had their green channels the wrong way round.", "normal-map green channels were swapped in v1.1.0"),
  (14, "ok", "The author fixed the iPhone border problem by choosing the image file in code.", "The fix is dull and dependable: choose one file yourself"),
 ]
 WHY = {"side": "Given to the wrong side or group, or reversed", "bigger": "A bigger claim than the article makes", "condition": "A condition or limit is missing or ignored",

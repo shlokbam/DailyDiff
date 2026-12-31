@@ -1,24 +1,6 @@
 // MADE-UP numbers for designing the evaluation page. Only loaded when VITE_SAMPLE=1, which the published site never sets.
 const link = { url: 'https://example.com', source: 'Sample source' };
 
-const KINDS = [['side', 7, 6], ['bigger', 9, 7], ['condition', 4, 3], ['claim', 1, 0], ['unsupported', 4, 4], [null, 25, 23]];
-let id = 0;
-const hardSentences = KINDS.flatMap(([mistake, total, right]) => Array.from({ length: total }, (_, i) => {
-  id += 1;
-  const flagged = mistake ? i < right : i >= right;
-  const rounds = [0, 1, 2].map((round) => ({ flagged: id % 11 === 0 && round === 2 ? !flagged : flagged, result: `Made-up sentence ${id}, as the Checker would correct it.` }));
-  return { ...link, id, mistake, label: mistake ? 'wrong' : 'correct', sentence: `Made-up sentence ${id}, long enough to show how a real one would look here.`, quote: 'Made-up words from an article', title: `Sample article ${(id % 15) + 1}`, rounds };
-}));
-const wrong = hardSentences.filter((s) => s.label === 'wrong').length;
-export const hard = {
-  sample: true, model: 'the usual model', sentences: hardSentences, review: { agreed: 41, replaced: 4, real: 23 },
-  rounds: [0, 1, 2].map((n) => {
-    const count = (label, flagged) => hardSentences.filter((s) => s.label === label && s.rounds[n].flagged === flagged).length;
-    const [caught, alarms] = [count('wrong', true), count('correct', true)];
-    return { date: '2026-12-31', caught, missed: wrong - caught, false_alarms: alarms, kept: count('correct', false), recall: caught / wrong, precision: caught / (caught + alarms), calls: 17 };
-  }),
-};
-
 // [how many, true in the draft, true when published (null = removed)]
 const sentences = [[137, true, true], [10, false, true], [7, false, null], [4, false, false], [1, true, false], [2, true, null]].flatMap(([many, before, after], group) => Array.from({ length: many }, (_, i) => {
   const draft = `Made-up sentence ${group + 1}.${i + 1}, as the Writer would write it.`;

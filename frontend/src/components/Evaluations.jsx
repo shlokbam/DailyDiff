@@ -10,7 +10,7 @@ const SAMPLE = import.meta.env.VITE_SAMPLE === '1'; // made-up numbers for desig
 const TABS = [
   ['checker', 'Checker', 'Can it spot a wrong sentence?', ({ easy, hard }) => {
     const recall = (test) => percent(average(test.rounds, 'recall'));
-    return easy && [[recall(easy), 'recall'], hard ? [recall(hard), 'on hard ones', hard.sample] : [percent(average(easy.rounds, 'precision')), 'precision']];
+    return easy && [[recall(easy), 'recall'], hard ? [recall(hard), 'on hard ones'] : [percent(average(easy.rounds, 'precision')), 'precision']];
   }],
   ['faithful', 'Faithfulness', 'Is what we publish true to the article?', ({ runs }) => {
     if (!runs) return null;
@@ -59,7 +59,7 @@ export default function Evaluations() {
     loadCheckerTest().then(add('easy')).catch(() => setFailed(true));
     // Missing until we have measured them
     const sample = SAMPLE ? import('../lib/sample') : null;
-    loadHardTest().catch(() => sample?.then((m) => m.hard)).then(add('hard'));
+    loadHardTest().catch(() => undefined).then(add('hard'));
     loadRuns().catch(() => sample?.then((m) => m.runs)).then(add('runs'));
   }, []);
   const move = (event) => {

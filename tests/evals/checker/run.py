@@ -1,5 +1,5 @@
-"""Recall and precision of the real Checker (Newsroom._correct) on the 100 labelled sentences. Only the reviewer model answers, no backup.
-A sentence counts as flagged when the Checker changes or removes it. Run: PYTHONPATH=backend python tests/evals/checker/run.py 1"""
+"""Recall and precision of the real Checker (Newsroom._correct) on the labelled sentences: 100 easy or 50 hard ones. Only the reviewer model answers, no backup.
+A sentence counts as flagged when the Checker changes or removes it. Run: PYTHONPATH=backend python tests/evals/checker/run.py 1 (add: hard)"""
 import json, random, subprocess, sys, time
 from collections import Counter, defaultdict
 from datetime import datetime
@@ -8,7 +8,8 @@ from app.team import desk as D
 from app.team.newsroom import Newsroom, _plain
 
 HERE = Path(__file__).parent
-OUT = HERE / "results" / f"run_{sys.argv[1]}.json"
+HARD = "hard" in sys.argv
+OUT = HERE / "results" / f"{'hard' if HARD else 'run'}_{sys.argv[1]}.json"
 MOST = 5  # sentences in one question, like a real story
 
 def score(rows, done):
@@ -18,7 +19,7 @@ def score(rows, done):
             "recall": round(caught / (caught + missed), 3), "precision": round(caught / (caught + alarms), 3) if caught + alarms else None}
 
 def main():
-    rows, pages = json.load(open(HERE / "answer_key.json")), {p["url"]: p for p in json.load(open(HERE / "pages.json"))}
+    rows, pages = json.load(open(HERE / ("hard_key.json" if HARD else "answer_key.json"))), {p["url"]: p for p in json.load(open(HERE / ("hard_pages.json" if HARD else "pages.json")))}
     OUT.parent.mkdir(exist_ok=True)
     saved = json.load(open(OUT)) if OUT.exists() else {"started": datetime.now().isoformat(timespec="minutes"), "model": D.SECOND_MODEL, "done": {}, "splits": 0, "calls": 0}
     every = D.get_models

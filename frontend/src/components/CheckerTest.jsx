@@ -11,7 +11,7 @@ const KINDS = [
   [null, 'Correct sentences', 'The Checker should leave these alone.'],
 ];
 
-const FIRST = 7; // an example anyone can follow: a claim about who won
+const FIRST = { easy: 7, hard: 31 }; // examples anyone can follow: who won, and who gets it for free
 
 const alwaysRight = (row) => row.rounds.every((round) => round.flagged === (row.label === 'wrong'));
 
@@ -50,7 +50,7 @@ function EasyFacts() {
 function HardFacts({ review }) {
   return (
     <>
-      <p>An AI assistant, Claude, decided the answers before the Checker saw any sentence. A second model, gpt-oss-120b, then answered all 50 with the whole article and agreed on {review.agreed}. We checked the rest again and replaced {review.replaced}.</p>
+      <p>An AI assistant, Claude, decided the answers before the Checker saw any sentence. A second model, gpt-oss-120b, then answered all 50 with the whole article and agreed on {review.agreed}. We checked the others against their articles, replaced {review.replaced} that were debatable and reworded {review.reworded}. No second model checked those {review.replaced + review.reworded} new sentences.</p>
       <p>The second model also writes our stories, so on the {review.real} sentences our own Writer wrote, its agreement counts for less.</p>
     </>
   );
@@ -79,7 +79,7 @@ export default function CheckerTest({ data: { rounds, sentences, model, review }
           : <><strong>This is an easy test.</strong> We planted the mistakes ourselves, and most of them are clear. Expect lower scores on real stories.</>}
       </div>
       <p className="hint">Choose any square to see that sentence. + means the Checker got it right{several ? ' in every round' : ''}, − means it didn’t.</p>
-      <Board key={hard ? 'hard' : 'easy'} groups={groups} first={FIRST} view={(row) => <Sentence row={row} />} />
+      <Board key={hard ? 'hard' : 'easy'} groups={groups} first={hard ? FIRST.hard : FIRST.easy} view={(row) => <Sentence row={row} />} />
       <div className="facts">
         <Fact title="Every round" short={several ? `${rounds.length} rounds. ${changed ? `The decision changed on ${changed} sentences.` : `Same decision on all ${sentences.length} sentences.`}` : 'One round so far.'}>
           <div className="scroll">
