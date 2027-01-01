@@ -1,0 +1,88 @@
+{
+  "date": "2027-01-01",
+  "timestamp": "2027-01-01T03:37:42.467382+00:00",
+  "git_sha": "560170f5748787783779dee9c14e6804beecf09f",
+  "counts": {
+    "raw_signals": 74,
+    "after_dedup": 64,
+    "skeptic_passed": 10,
+    "researched": 10,
+    "verified": 10,
+    "analyzed": 5,
+    "final": 5
+  },
+  "content_sources": {
+    "https://dev.to/sarahvarghese/security-resolutions-for-2027-a-30-day-plan-for-developers-8bb": "web_page",
+    "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider": "web_page",
+    "https://pathguided.com/reports/workhorses": "web_page",
+    "https://dev.to/rajan_elangovan_5f24de9a5/a-403-from-the-youtube-api-is-not-one-error-5e41": "web_page",
+    "https://www.freecodecamp.org/news/how-to-write-to-a-file-in-go-and-when-to-use-each-approach/": "web_page",
+    "https://realpython.com/ollama-python/": "web_page",
+    "https://github.com/AffPapa/Kaban": "web_page",
+    "https://river.ai/river-1-base": "web_page",
+    "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/": "web_page",
+    "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/": "web_page"
+  },
+  "models_used": {
+    "openai/gpt-oss-120b": 8,
+    "qwen/qwen3.8-27b": 6
+  },
+  "llm_calls": 15,
+  "durations_seconds": {
+    "skeptic": 3.74,
+    "checker": 30.69,
+    "boss": 0.51,
+    "writer": 12.2,
+    "reviewer": 6.36
+  },
+  "hard_failures": [],
+  "warnings": [],
+  "final_briefs": [
+    {
+      "category": "Career & Learning",
+      "who_cares": "early\u2011career developers who write web apps",
+      "verdict": "READ",
+      "title": "Security Resolutions for 2027: A 30-Day Plan for Developers",
+      "source_url": "https://dev.to/sarahvarghese/security-resolutions-for-2027-a-30-day-plan-for-developers-8bb",
+      "description": "**A concrete 30-day security plan gives developers a daily 5-30-minute task to harden their projects for 2027.** Each step needs no budget and follows advice from OWASP, GitHub and Google's Mandiant team. Turn on MFA for email, source control, and other key accounts, then add a passkey.",
+      "why_it_matters": "Check and add missing security headers like HSTS and CSP to your site."
+    },
+    {
+      "category": "Cool Tool",
+      "who_cares": "students building coding assistants",
+      "verdict": "READ",
+      "title": "Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
+      "source_url": "https://pathguided.com/reports/workhorses",
+      "description": "**Three inexpensive coding models outperformed Claude Opus 5.5 on a 28-task benchmark, showing they can beat a high-end model even at low cost.** By wrapping the open-source Pi agent with a thin runtime layer, the system lifted coding pass rates by about 20 percentage points without retraining or calling a larger model. The runtime uses a brief Turn-1 summary and activates mid-run guards only when a tool result hits a watched failure state, letting cheap models self-review and fix their output.",
+      "why_it_matters": "Adding a JSON profile can boost coding pass rates on average."
+    },
+    {
+      "category": "Ecosystem Update",
+      "who_cares": "backend developers who integrate YouTube Data API",
+      "verdict": "READ",
+      "title": "A 403 From the YouTube API Is Not One Error",
+      "source_url": "https://dev.to/rajan_elangovan_5f24de9a5/a-403-from-the-youtube-api-is-not-one-error-5e41",
+      "description": "**The author shows that a generic 403 handler is often wrong because a YouTube API 403 can mean quota exhausted, rate-limit, permission or a full playlist.** Instead of looking only at the HTTP status, you should read the reason string inside the error body to decide what to do. The provided classifier maps each reason to a remedy (like wait_for_reset or slow_down) and tells you whether to retry or alert the team.",
+      "why_it_matters": "If you keep treating every 401 as an expired token, users without a YouTube channel will be stuck in a reconnect loop."
+    },
+    {
+      "category": "Tech Shift",
+      "who_cares": "students and junior AI developers",
+      "verdict": "INTEGRATE",
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "source_url": "https://river.ai/river-1-base",
+      "description": "**River AI released the River-1-Base model, a 2.66 trillion-parameter open-weight foundation you can download from Hugging Face.** It activates 52.8 billion parameters per token thanks to 50\u00d7 sparsity. You can fine-tune or extend the model with the River API or River Console while keeping full ownership of the weights and data.",
+      "why_it_matters": "River claims it has the lowest code and scientific loss among open models."
+    },
+    {
+      "category": "Watchlist",
+      "who_cares": "security students and early\u2011career developers",
+      "verdict": "READ",
+      "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+      "source_url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+      "description": "**Anthropic's Mythos AI model flagged a serious OpenBSD vulnerability that dates back to a 1998 commit by Niels Provos.** The flaw lives in the TCP selective and forward acknowledgements code he added in November 1998, letting anyone who knows it crash a machine with a single packet. Provos says the episode shows that old code isn't automatically safe and that you must always imagine how things could go wrong.",
+      "why_it_matters": "You can review legacy networking modules in your projects for similar unchecked packet handling to prevent hidden crash bugs."
+    }
+  ],
+  "status": "healthy"
+}

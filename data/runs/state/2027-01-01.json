@@ -1,0 +1,1522 @@
+{
+  "date": "2027-01-01",
+  "stages": {
+    "scout": {
+      "status": "done",
+      "output": {
+        "raw_signals": [
+          {
+            "source": "GitHub",
+            "title": "enshrouded-server-ubuntu-setup",
+            "full_name": "sumitchandrayaan-code/enshrouded-server-ubuntu-setup",
+            "url": "https://github.com/sumitchandrayaan-code/enshrouded-server-ubuntu-setup",
+            "description": "Deploy an Enshrouded server on Ubuntu via SteamCMD \u2014 register it as a service.",
+            "stars": 133,
+            "forks": 0,
+            "language": "HTML"
+          },
+          {
+            "source": "GitHub",
+            "title": "sleepytoken",
+            "full_name": "erkamyaman/sleepytoken",
+            "url": "https://github.com/erkamyaman/sleepytoken",
+            "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
+            "stars": 3030,
+            "forks": 278,
+            "language": "Rust"
+          },
+          {
+            "source": "GitHub",
+            "title": "desktop",
+            "full_name": "nimbra-mail/desktop",
+            "url": "https://github.com/nimbra-mail/desktop",
+            "description": "A calm, fast email client for macOS, Windows and Linux. Native, keyboard-first and private by default. Works with Gmail, Microsoft, IMAP and JMAP. Built in Rust.",
+            "stars": 1756,
+            "forks": 120,
+            "language": "Rust"
+          },
+          {
+            "source": "GitHub",
+            "title": "Kaban",
+            "full_name": "AffPapa/Kaban",
+            "url": "https://github.com/AffPapa/Kaban",
+            "description": "Kaban: Browser & Workspace \u2014 a Mac browser on WebKit where every window is a separate profile with its own cookies, proxy and passwords. Documents, spreadsheets, notes and mail included.",
+            "stars": 1107,
+            "forks": 7,
+            "language": "Swift"
+          },
+          {
+            "source": "GitHub",
+            "title": "obsidian-onyx",
+            "full_name": "SethiRachel/obsidian-onyx",
+            "url": "https://github.com/SethiRachel/obsidian-onyx",
+            "description": "Edits markdown notes with linked backlinks, canvas boards and local-first storage in the Windows app Obsidian Onyx.",
+            "stars": 782,
+            "forks": 0,
+            "language": "Rust"
+          },
+          {
+            "source": "GitHub",
+            "title": "ptc-windchill-13",
+            "full_name": "t3amch/ptc-windchill-13",
+            "url": "https://github.com/t3amch/ptc-windchill-13",
+            "description": "Ptc Windchill 13 is product lifecycle management software that lets engineering teams manage CAD documents and change workflows across a Windows enterprise.",
+            "stars": 776,
+            "forks": 0,
+            "language": "Rust"
+          },
+          {
+            "source": "GitHub",
+            "title": "ECC",
+            "full_name": "affaan-m/ECC",
+            "url": "https://github.com/affaan-m/ECC",
+            "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+            "stars": 332752,
+            "forks": 48405,
+            "language": "JavaScript"
+          },
+          {
+            "source": "GitHub",
+            "title": "archify",
+            "full_name": "tt-a1i/archify",
+            "url": "https://github.com/tt-a1i/archify",
+            "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+            "stars": 116330,
+            "forks": 7991,
+            "language": "JavaScript"
+          },
+          {
+            "source": "GitHub",
+            "title": "OpenHands",
+            "full_name": "OpenHands/OpenHands",
+            "url": "https://github.com/OpenHands/OpenHands",
+            "description": "\ud83d\ude4c OpenHands: AI-Driven Development",
+            "stars": 96797,
+            "forks": 13061,
+            "language": "TypeScript"
+          },
+          {
+            "source": "GitHub",
+            "title": "puppeteer",
+            "full_name": "puppeteer/puppeteer",
+            "url": "https://github.com/puppeteer/puppeteer",
+            "description": "JavaScript API for Chrome and Firefox",
+            "stars": 96025,
+            "forks": 9609,
+            "language": "TypeScript"
+          },
+          {
+            "source": "GitHub",
+            "title": "rtk",
+            "full_name": "rtk-ai/rtk",
+            "url": "https://github.com/rtk-ai/rtk",
+            "description": "CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies",
+            "stars": 92015,
+            "forks": 5985,
+            "language": "Rust"
+          },
+          {
+            "source": "Hacker News",
+            "title": "River-1-Base: 2.66T-parameter open-weight model",
+            "url": "https://river.ai/river-1-base",
+            "description": "River-1-Base: 2.66T-parameter open-weight model"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Chat titles and location data erroneously shared with fraud prevention provider",
+            "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+            "description": "Chat titles and location data erroneously shared with fraud prevention provider"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
+            "url": "https://pathguided.com/reports/workhorses",
+            "description": "Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Claude Sift Beacon Evidence",
+            "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+            "description": "Claude Sift Beacon Evidence"
+          },
+          {
+            "source": "Hacker News",
+            "title": "The $25B Eigenvector [pdf]",
+            "url": "https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf",
+            "description": "The $25B Eigenvector [pdf]"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Open Problems in History",
+            "url": "https://historyproblems.com/about",
+            "description": "Open Problems in History"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Grok 5",
+            "url": "https://spacexsi.com/news/grok-5",
+            "description": "Grok 5"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Grok 5 and River-1-Base",
+            "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+            "description": "Grok 5 and River-1-Base"
+          },
+          {
+            "source": "Hacker News",
+            "title": "What Do People Do All Day?",
+            "url": "https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/",
+            "description": "What Do People Do All Day?"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Fil-C Forks",
+            "url": "https://fil-c.org/forks",
+            "description": "Fil-C Forks"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+            "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+            "description": "Honest errors or fraud? AI audits of scientific papers raise host of questions"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Cavity-fighting kisses inspire a toothpaste made with dead bacteria",
+            "url": "https://english.elpais.com/science-tech/2026-12-29/a-womans-cavity-fighting-kisses-inspire-a-toothpaste-made-with-dead-bacteria.html",
+            "description": "Cavity-fighting kisses inspire a toothpaste made with dead bacteria"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Open Game Master \u2013 Self Hosted D&D Server with AI DM",
+            "url": "https://opengamemaster.com/",
+            "description": "Open Game Master \u2013 Self Hosted D&D Server with AI DM"
+          },
+          {
+            "source": "Hacker News",
+            "title": "AI isn't out of control. Its CEOs are",
+            "url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
+            "description": "AI isn't out of control. Its CEOs are"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Bingo 2027",
+            "url": "https://fi-le.net/bingo/",
+            "description": "Bingo 2027"
+          },
+          {
+            "source": "Hacker News",
+            "title": "ChatGPT Desktop uploads local code with training and analytics off",
+            "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+            "description": "ChatGPT Desktop uploads local code with training and analytics off"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Interesting Research from 1926",
+            "url": "https://bcmullins.github.io/research-from-1926/",
+            "description": "Interesting Research from 1926"
+          },
+          {
+            "source": "Hacker News",
+            "title": "BeanDeck: A Z80 Cyberdeck",
+            "url": "https://painfuldiodes.wordpress.com/2026/01/22/beandeck-z80-cyberdeck/",
+            "description": "BeanDeck: A Z80 Cyberdeck"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Satoshi's miner, the PS3, and a 17-year-old memory leak",
+            "url": "https://bitslog.com/2026/12/30/satoshis-miner-the-ps3-and-a-17-year-old-memory-leak/",
+            "description": "Satoshi's miner, the PS3, and a 17-year-old memory leak"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Plaud \u2013 Cybersecurity Incident",
+            "url": "https://security.plaud.ai/notice",
+            "description": "Plaud \u2013 Cybersecurity Incident"
+          },
+          {
+            "source": "Hacker News",
+            "title": "\"Decompiling\" a defunct browser game through cracks in Math.random[video]",
+            "url": "https://media.ccc.de/v/40c3-3133-deriving-the-stars-decompiling-a-defunct-browser-game-through-cracks-in-math-random",
+            "description": "\"Decompiling\" a defunct browser game through cracks in Math.random[video]"
+          },
+          {
+            "source": "Hacker News",
+            "title": "From Requests to Programs: Agent-Aware Scheduling in vLLM-Router",
+            "url": "https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling",
+            "description": "From Requests to Programs: Agent-Aware Scheduling in vLLM-Router"
+          },
+          {
+            "source": "Hacker News",
+            "title": "\"Good Enough\" Local Inference on Mac",
+            "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
+            "description": "\"Good Enough\" Local Inference on Mac"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Performance Prompts",
+            "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
+            "description": "Performance Prompts"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Firecracker for macOS",
+            "url": "https://github.com/exoharness/firecracker-macos",
+            "description": "Firecracker for macOS"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Wriston, Havelock, and the Return of Orality",
+            "url": "https://nealstephenson.substack.com/p/wriston-havelock-and-the-return-of",
+            "description": "Wriston, Havelock, and the Return of Orality"
+          },
+          {
+            "source": "Dev.to",
+            "title": "I Made 10,649 Pages of AI Slop. Google Buried My Site in One Day.",
+            "url": "https://dev.to/sourabh20022002/i-made-10649-pages-of-ai-slop-google-buried-my-site-in-one-day-154e",
+            "description": "What AI slop actually is, how I shipped it without noticing, and the 7 rules I now use so my AI-built work doesn\u2019t turn into it.\n\n\n\n\nTL;DR: AI slop is content that exists because it was cheap to make, not because anyone needed it. I built a site with about 10,649 AI-assisted pages. On October 16, Go"
+          },
+          {
+            "source": "Dev.to",
+            "title": "How to Build a Color Shade Scale (50 to 950) Like Design Systems Do",
+            "url": "https://dev.to/pulkitgovrani/how-to-build-a-color-shade-scale-50-to-950-like-design-systems-do-4o2g",
+            "description": "You have one brand color, and you need ten. Hover states, borders, subtle backgrounds, dark-mode text, disabled buttons. Tailwind, Material, and most design systems solve this with a numbered scale from 50 (almost white) to 900 or 950 (almost black), and you can generate a decent one from a single h"
+          },
+          {
+            "source": "Dev.to",
+            "title": "Security Resolutions for 2027: A 30-Day Plan for Developers",
+            "url": "https://dev.to/sarahvarghese/security-resolutions-for-2027-a-30-day-plan-for-developers-8bb",
+            "description": "New year, new threat landscape. Rather than a vague promise to \"be more secure\", this post gives you a concrete 30-day plan, one small task a day for the first month of 2027. Every task takes 5 to 30 minutes, needs no budget, and is based on guidance from OWASP, GitHub and Google's Mandiant team tha"
+          },
+          {
+            "source": "Dev.to",
+            "title": "27 TV Calls, Logged and Scored",
+            "url": "https://dev.to/suraj_nandan/27-tv-calls-logged-and-scored-1eej",
+            "description": "On the last Friday of July, a man on American television told his audience he was going to sell his Bitcoin. The reason was a computer that doesnt exist yet. He had just interviewed the boss of IBM about quantum machines, and the conversation spooked him enough to say it out loud, on air.\n\nBitcoin c"
+          },
+          {
+            "source": "Dev.to",
+            "title": "Who Builds the Systems of Sri Lanka's Biggest Hotel Groups? A Map of the IT Companies Behind 10 of Them",
+            "url": "https://dev.to/ka0/who-builds-the-systems-of-sri-lankas-biggest-hotel-groups-a-map-of-the-it-companies-behind-10-of-57m",
+            "description": "You open a hotel website, pick your dates and press \"Book now\". At most of Sri Lanka's biggest hotel groups, the page that takes your booking runs on software from New Zealand, the United States, India, Spain or Poland, even when a Colombo firm built the website around it. This article sets out whic"
+          },
+          {
+            "source": "Dev.to",
+            "title": "A 403 From the YouTube API Is Not One Error",
+            "url": "https://dev.to/rajan_elangovan_5f24de9a5/a-403-from-the-youtube-api-is-not-one-error-5e41",
+            "description": "if (err.status === 403) {\n  return res.status(403).json({ message: \"YouTube API limit reached, try again later\" });\n}\n\n\n\n\n\n\nThat handler is wrong most of the time. In the YouTube Data API, a 403 can mean the project's daily quota is gone, that you are sending requests too quickly, that the caller ma"
+          },
+          {
+            "source": "Dev.to",
+            "title": "Fixing Broken URLs and Indentation When Copying From Claude Code, Codex, and tmux (1.24ms Local Fix)",
+            "url": "https://dev.to/ronineymessjr/fixing-broken-urls-and-indentation-when-copying-from-claude-code-codex-and-tmux-124ms-local-fix-57nm",
+            "description": "TL;DR: Selecting text inside modern terminal TUIs (Claude Code, Codex CLI, Gemini CLI, OpenCode, or tmux split panes) silently corrupts what lands on your clipboard: URLs snap across 80-column wraps, \u256d\u2500/\u2502 box borders and 12\u2192 line-number gutters tag along, and 2-space TUI padding breaks Python/YAML i"
+          },
+          {
+            "source": "Dev.to",
+            "title": "Why Google Antigravity Mobile Hit 1M+ Android Installs in One Week: Free Remote Agents, v2.43.1 Security & /swarm vs. /teamwork",
+            "url": "https://dev.to/pulsar-k/why-google-antigravity-mobile-hit-1m-android-installs-in-one-week-free-remote-agents-v2431-1eba",
+            "description": "On New Year's morning (January 1, 2027), an impressive milestone lit up global developer timelines: the official Google Antigravity Android app (com.google.android.apps.antigravity) crossed 1,000,000+ downloads on the Google Play Store within roughly one week of launch, holding a 4.3-star rating acr"
+          },
+          {
+            "source": "FreeCodeCamp",
+            "title": "How to Build a Spin the Wheel App with HTML, CSS, and JavaScript",
+            "url": "https://www.freecodecamp.org/news/build-a-spin-the-wheel-app-with-html-css-and-javascript/",
+            "description": "A spin-the-wheel picker is one of the most fun and practical front-end projects you can build. People use random wheels for classroom activities, giveaways, team standups, and everyday decisions like"
+          },
+          {
+            "source": "FreeCodeCamp",
+            "title": "How to Write to a File in Go and When to Use Each Approach",
+            "url": "https://www.freecodecamp.org/news/how-to-write-to-a-file-in-go-and-when-to-use-each-approach/",
+            "description": "Writing data to a file is a common task in Go applications. You might need to save application logs, export data to CSV, generate reports, or store information for later use. Go provides several ways"
+          },
+          {
+            "source": "FreeCodeCamp",
+            "title": "How Wearables Detect Signs of Sleep Apnea Using Blood Oxygen and Breathing Rate",
+            "url": "https://www.freecodecamp.org/news/wearables-detect-sleep-apnea/",
+            "description": "Sleep is often the one time in a day when your body can actually take a break. You lie down, close your eyes, and let the tiredness take over. Your breathing continues in the background and you probab"
+          },
+          {
+            "source": "FreeCodeCamp",
+            "title": "freeCodeCamp's Top Open Source Contributors of 2026",
+            "url": "https://www.freecodecamp.org/news/freecodecamp-s-top-open-source-contributors-of-2026/",
+            "description": "2026 has been a super productive year for the global freeCodeCamp community. As we enter our 13th year as a community, we\u2019re firing on all cylinders. We're getting more done than ever so we can help e"
+          },
+          {
+            "source": "FreeCodeCamp",
+            "title": "How to Build a Cheap Personal VPN on AWS Lightsail or EC2 with WireGuard",
+            "url": "https://www.freecodecamp.org/news/how-to-build-a-cheap-personal-vpn-on-aws-lightsail-or-ec2-with-wireguard/",
+            "description": "Public Wi-Fi is convenient, but it can be a little risky, too. Hotels, airports, and caf\u00e9s share the same problem: you don't know who's on the network or who runs it. A virtual private network (VPN) h"
+          },
+          {
+            "source": "FreeCodeCamp",
+            "title": "Christmas presents from the freeCodeCamp community to help you crush it in 2027",
+            "url": "https://www.freecodecamp.org/news/christmas-presents-from-the-freecodecamp-community-to-help-you-crush-it-in-2027/",
+            "description": "The freeCodeCamp community has built SO MUCH this year. I'm proud to announce the following MAJOR improvements to freeCodeCamp. Improvement #1: We just launched the world's first ever FREE Spanish, En"
+          },
+          {
+            "source": "FreeCodeCamp",
+            "title": "How to Dockerize a MERN E-Commerce Microservices App Using Docker, Docker Compose, and Nginx",
+            "url": "https://www.freecodecamp.org/news/how-to-dockerize-a-mern-e-commerce-microservices-app/",
+            "description": "A microservices architecture, often just simply called microservices, is a popular approach to building applications. It breaks down a large system into small, independent services, each designed to d"
+          },
+          {
+            "source": "FreeCodeCamp",
+            "title": "How to Become a Design Engineer: A Beginner's Guide",
+            "url": "https://www.freecodecamp.org/news/how-to-become-a-design-engineer-beginners-guide/",
+            "description": "I've been a design engineer for a long time. It's what I was doing before the term was even coined. I didn't know this job existed back in 2016 when I got started, I've always just enjoyed creating be"
+          },
+          {
+            "source": "Show HN",
+            "title": "Picgrep \u2013 ripgrep for images: cat{2} on sofa -dog, OCR, CLIP",
+            "url": "https://github.com/sunmodza/picgrep",
+            "description": "Picgrep \u2013 ripgrep for images: cat{2} on sofa -dog, OCR, CLIP"
+          },
+          {
+            "source": "Show HN",
+            "title": "Raxis \u2013 I rebuilt PyTorch's core to understand how it works",
+            "url": "https://github.com/pgmesa/raxis",
+            "description": "Raxis \u2013 I rebuilt PyTorch's core to understand how it works"
+          },
+          {
+            "source": "Show HN",
+            "title": "A word folding puzzle featuring a daily fox cartoon",
+            "url": "https://foxmot.com/",
+            "description": "A word folding puzzle featuring a daily fox cartoon"
+          },
+          {
+            "source": "Show HN",
+            "title": "Night Photography Planner",
+            "url": "https://starposure.com/",
+            "description": "Night Photography Planner"
+          },
+          {
+            "source": "Show HN",
+            "title": "Strict \u2013 Peer-to-peer Mac screen sharing powered by Tailscale",
+            "url": "https://strict.ai/blog/peer-to-peer-mac-screen-sharing",
+            "description": "Strict \u2013 Peer-to-peer Mac screen sharing powered by Tailscale"
+          },
+          {
+            "source": "Show HN",
+            "title": "Trapman \u2013 Endless honeypot maze for AI attack agents like ARTEX",
+            "url": "https://github.com/colombo-77/trapman",
+            "description": "Trapman \u2013 Endless honeypot maze for AI attack agents like ARTEX"
+          },
+          {
+            "source": "Show HN",
+            "title": "gpucc \u2013 An experimental fully GPU-based C compiler",
+            "url": "https://github.com/kklemon/gpucc",
+            "description": "gpucc \u2013 An experimental fully GPU-based C compiler"
+          },
+          {
+            "source": "Real Python",
+            "title": "How to Integrate Local LLMs With Ollama and Python",
+            "url": "https://realpython.com/ollama-python/",
+            "description": "Learn how to integrate your Python projects with local models (LLMs) using Ollama for enhanced privacy and cost efficiency."
+          },
+          {
+            "source": "Real Python",
+            "title": "When Do You Use an Ellipsis in Python?",
+            "url": "https://realpython.com/python-ellipsis/",
+            "description": "Learn when to use the Python ellipsis literal as a placeholder for unwritten code, in type hints for tuples and callables, and to slice NumPy arrays."
+          },
+          {
+            "source": "Real Python",
+            "title": "Create and Modify PDF Files in Python",
+            "url": "https://realpython.com/creating-modifying-pdf/",
+            "description": "Use Python to create PDF files and modify them. You'll extract text, merge files, crop and rotate pages, encrypt documents, and build new PDFs."
+          },
+          {
+            "source": "Real Python",
+            "title": "Python's __all__: Packages, Modules, and Wildcard Imports",
+            "url": "https://realpython.com/python-all-attribute/",
+            "description": "Learn how the Python __all__ variable controls wildcard imports, so you can choose which names your modules and packages expose as their public API."
+          },
+          {
+            "source": "Real Python",
+            "title": "Bypassing the GIL for Parallel Processing in Python",
+            "url": "https://realpython.com/python-parallel-processing/",
+            "description": "Learn Python parallel processing techniques that sidestep the GIL, from processes to NumPy, Cython, and ctypes, and speed up your CPU-bound code."
+          },
+          {
+            "source": "Real Python",
+            "title": "Efficient String Concatenation in Python",
+            "url": "https://realpython.com/python-string-concatenation/",
+            "description": "Learn Python string concatenation with the + and += operators, and join many strings efficiently using .join(), StringIO, and print()."
+          },
+          {
+            "source": "Stack Overflow Blog",
+            "title": "Why demand for code is infinite: How AI creates more developer jobs",
+            "url": "https://stackoverflow.blog/2026/12/31/why-demand-for-code-is-infinite-how-ai-creates-more-developer-jobs/",
+            "description": "Not only is there a future for software development, but we\u2019re on the cusp of enormous demand for code developed by humans."
+          },
+          {
+            "source": "Stack Overflow Blog",
+            "title": "Building shared coding guidelines for AI (and people too)",
+            "url": "https://stackoverflow.blog/2026/12/30/coding-guidelines-for-ai-agents-and-people-too/",
+            "description": "Coding guidelines and standards for agents need to be a little different\u2014more explicit, demonstrative of patterns, and obvious."
+          },
+          {
+            "source": "Stack Overflow Blog",
+            "title": "The results of the 2026 Developer Survey are here!",
+            "url": "https://stackoverflow.blog/2026/12/29/the-results-of-the-2026-developer-survey-are-here/",
+            "description": "Below, we\u2019ll highlight some of the results we found interesting about what&#x27;s going in the life of technologists, their technologies, AI usage, and more."
+          },
+          {
+            "source": "Stack Overflow Blog",
+            "title": "What about Bob? The coding agent with governance baked in",
+            "url": "https://stackoverflow.blog/2026/12/29/what-about-bob-the-coding-agent-with-governance-baked-in/",
+            "description": "Ryan chats with Neel Sundaresan, GM of AI and Automation at IBM, about building enterprise-ready coding agents like Bob 2.0 with security and governance baked in from day one."
+          },
+          {
+            "source": "GitHub Blog",
+            "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+            "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
+            "description": "Revisit the stories GitHub Blog readers turned to for building with agents and automating the busywork.\nThe post Coding agents, automation, and Git under the hood: Top blog posts of 2026 appeared first on The GitHub Blog."
+          },
+          {
+            "source": "GitHub Blog",
+            "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+            "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+            "description": "The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge.\nThe post Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong appeared first on The GitHub Bl"
+          },
+          {
+            "source": "GitHub Release",
+            "title": "vercel/next.js Release: v16.6.0-canary.42",
+            "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.42",
+            "description": "New release for vercel/next.js. Tag: v16.6.0-canary.42. Details: ### Core Changes\n\n- Fix webpack federation fixture with React 18: #103797\n- Fix classic Turbopack Module Federation compatibility: #103814\n\n### Misc Changes\n\n- turbo-persistence: fix misaligned thread-local LZ4 table on macOS: #104039\n- turbo-persistence: write the SST files of a commit in parallel:..."
+          },
+          {
+            "source": "GitHub Release",
+            "title": "fastapi/fastapi Release: 0.170.9",
+            "url": "https://github.com/fastapi/fastapi/releases/tag/0.170.9",
+            "description": "New release for fastapi/fastapi. Tag: 0.170.9. Details: > FastAPI includes an official skill that helps coding agents use new features and recommended patterns for your installed version. Install it with `uvx library-skills` in your project. See [Develop with AI](https://fastapi.tiangolo.com/ai-development/).\n\n### Fixes\n\n* \ud83d\udc1b Prevent dependency caches fro..."
+          }
+        ]
+      }
+    },
+    "skeptic": {
+      "status": "done",
+      "output": {
+        "candidates": [
+          {
+            "source": "Dev.to",
+            "title": "Security Resolutions for 2027: A 30-Day Plan for Developers",
+            "url": "https://dev.to/sarahvarghese/security-resolutions-for-2027-a-30-day-plan-for-developers-8bb",
+            "description": "New year, new threat landscape. Rather than a vague promise to \"be more secure\", this post gives you a concrete 30-day plan, one small task a day for the first month of 2027. Every task takes 5 to 30 minutes, needs no budget, and is based on guidance from OWASP, GitHub and Google's Mandiant team tha",
+            "score": 9.0,
+            "kind": "guide"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Chat titles and location data erroneously shared with fraud prevention provider",
+            "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+            "description": "Chat titles and location data erroneously shared with fraud prevention provider",
+            "score": 8.0,
+            "kind": "news"
+          },
+          {
+            "source": "Hacker News",
+            "title": "Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
+            "url": "https://pathguided.com/reports/workhorses",
+            "description": "Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
+            "score": 8.0,
+            "kind": "news"
+          },
+          {
+            "source": "Dev.to",
+            "title": "A 403 From the YouTube API Is Not One Error",
+            "url": "https://dev.to/rajan_elangovan_5f24de9a5/a-403-from-the-youtube-api-is-not-one-error-5e41",
+            "description": "if (err.status === 403) {\n  return res.status(403).json({ message: \"YouTube API limit reached, try again later\" });\n}\n\n\n\n\n\n\nThat handler is wrong most of the time. In the YouTube Data API, a 403 can mean the project's daily quota is gone, that you are sending requests too quickly, that the caller ma",
+            "score": 8.0,
+            "kind": "guide"
+          },
+          {
+            "source": "FreeCodeCamp",
+            "title": "How to Write to a File in Go and When to Use Each Approach",
+            "url": "https://www.freecodecamp.org/news/how-to-write-to-a-file-in-go-and-when-to-use-each-approach/",
+            "description": "Writing data to a file is a common task in Go applications. You might need to save application logs, export data to CSV, generate reports, or store information for later use. Go provides several ways",
+            "score": 8.0,
+            "kind": "guide"
+          },
+          {
+            "source": "Real Python",
+            "title": "How to Integrate Local LLMs With Ollama and Python",
+            "url": "https://realpython.com/ollama-python/",
+            "description": "Learn how to integrate your Python projects with local models (LLMs) using Ollama for enhanced privacy and cost efficiency.",
+            "score": 8.0,
+            "kind": "guide"
+          },
+          {
+            "source": "GitHub",
+            "title": "Kaban",
+            "full_name": "AffPapa/Kaban",
+            "url": "https://github.com/AffPapa/Kaban",
+            "description": "Kaban: Browser & Workspace \u2014 a Mac browser on WebKit where every window is a separate profile with its own cookies, proxy and passwords. Documents, spreadsheets, notes and mail included.",
+            "stars": 1107,
+            "forks": 7,
+            "language": "Swift",
+            "score": 7.0,
+            "kind": "tool"
+          },
+          {
+            "source": "Hacker News",
+            "title": "River-1-Base: 2.66T-parameter open-weight model",
+            "url": "https://river.ai/river-1-base",
+            "description": "River-1-Base: 2.66T-parameter open-weight model",
+            "score": 7.0,
+            "kind": "news"
+          },
+          {
+            "source": "GitHub Blog",
+            "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+            "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+            "description": "The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge.\nThe post Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong appeared first on The GitHub Bl",
+            "score": 7.0,
+            "kind": "news"
+          },
+          {
+            "source": "GitHub Blog",
+            "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+            "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
+            "description": "Revisit the stories GitHub Blog readers turned to for building with agents and automating the busywork.\nThe post Coding agents, automation, and Git under the hood: Top blog posts of 2026 appeared first on The GitHub Blog.",
+            "score": 6.0,
+            "kind": "news"
+          }
+        ],
+        "reserve_candidates": [
+          {
+            "source": "Hacker News",
+            "title": "Grok 5",
+            "url": "https://spacexsi.com/news/grok-5",
+            "description": "Grok 5",
+            "score": 7.0,
+            "kind": "news"
+          },
+          {
+            "source": "Dev.to",
+            "title": "How to Build a Color Shade Scale (50 to 950) Like Design Systems Do",
+            "url": "https://dev.to/pulkitgovrani/how-to-build-a-color-shade-scale-50-to-950-like-design-systems-do-4o2g",
+            "description": "You have one brand color, and you need ten. Hover states, borders, subtle backgrounds, dark-mode text, disabled buttons. Tailwind, Material, and most design systems solve this with a numbered scale from 50 (almost white) to 900 or 950 (almost black), and you can generate a decent one from a single h",
+            "score": 7.0,
+            "kind": "guide"
+          },
+          {
+            "source": "FreeCodeCamp",
+            "title": "How to Become a Design Engineer: A Beginner's Guide",
+            "url": "https://www.freecodecamp.org/news/how-to-become-a-design-engineer-beginners-guide/",
+            "description": "I've been a design engineer for a long time. It's what I was doing before the term was even coined. I didn't know this job existed back in 2016 when I got started, I've always just enjoyed creating be",
+            "score": 7.0,
+            "kind": "guide"
+          },
+          {
+            "source": "Show HN",
+            "title": "Picgrep \u2013 ripgrep for images: cat{2} on sofa -dog, OCR, CLIP",
+            "url": "https://github.com/sunmodza/picgrep",
+            "description": "Picgrep \u2013 ripgrep for images: cat{2} on sofa -dog, OCR, CLIP",
+            "score": 7.0,
+            "kind": "tool"
+          },
+          {
+            "source": "Show HN",
+            "title": "Strict \u2013 Peer-to-peer Mac screen sharing powered by Tailscale",
+            "url": "https://strict.ai/blog/peer-to-peer-mac-screen-sharing",
+            "description": "Strict \u2013 Peer-to-peer Mac screen sharing powered by Tailscale",
+            "score": 7.0,
+            "kind": "tool"
+          },
+          {
+            "source": "Real Python",
+            "title": "When Do You Use an Ellipsis in Python?",
+            "url": "https://realpython.com/python-ellipsis/",
+            "description": "Learn when to use the Python ellipsis literal as a placeholder for unwritten code, in type hints for tuples and callables, and to slice NumPy arrays.",
+            "score": 7.0,
+            "kind": "guide"
+          },
+          {
+            "source": "Real Python",
+            "title": "Create and Modify PDF Files in Python",
+            "url": "https://realpython.com/creating-modifying-pdf/",
+            "description": "Use Python to create PDF files and modify them. You'll extract text, merge files, crop and rotate pages, encrypt documents, and build new PDFs.",
+            "score": 7.0,
+            "kind": "guide"
+          },
+          {
+            "source": "Stack Overflow Blog",
+            "title": "Building shared coding guidelines for AI (and people too)",
+            "url": "https://stackoverflow.blog/2026/12/30/coding-guidelines-for-ai-agents-and-people-too/",
+            "description": "Coding guidelines and standards for agents need to be a little different\u2014more explicit, demonstrative of patterns, and obvious.",
+            "score": 7.0,
+            "kind": "guide"
+          },
+          {
+            "source": "GitHub",
+            "title": "obsidian-onyx",
+            "full_name": "SethiRachel/obsidian-onyx",
+            "url": "https://github.com/SethiRachel/obsidian-onyx",
+            "description": "Edits markdown notes with linked backlinks, canvas boards and local-first storage in the Windows app Obsidian Onyx.",
+            "stars": 782,
+            "forks": 0,
+            "language": "Rust",
+            "score": 6.0,
+            "kind": "tool"
+          },
+          {
+            "source": "Dev.to",
+            "title": "I Made 10,649 Pages of AI Slop. Google Buried My Site in One Day.",
+            "url": "https://dev.to/sourabh20022002/i-made-10649-pages-of-ai-slop-google-buried-my-site-in-one-day-154e",
+            "description": "What AI slop actually is, how I shipped it without noticing, and the 7 rules I now use so my AI-built work doesn\u2019t turn into it.\n\n\n\n\nTL;DR: AI slop is content that exists because it was cheap to make, not because anyone needed it. I built a site with about 10,649 AI-assisted pages. On October 16, Go",
+            "score": 6.0,
+            "kind": "guide"
+          }
+        ]
+      }
+    },
+    "research": {
+      "status": "done",
+      "output": {
+        "researched_candidates": [
+          {
+            "title": "Security Resolutions for 2027: A 30-Day Plan for Developers",
+            "url": "https://dev.to/sarahvarghese/security-resolutions-for-2027-a-30-day-plan-for-developers-8bb",
+            "source": "Dev.to",
+            "description": "",
+            "detailed_content": "this post gives you a concrete 30-day plan, one small task a day for the first month of 2027\n30-day plan, one small task a day for the first month of 2027. Every task takes 5 to 30 minutes, needs no budget, and is based on guidance from OWASP, GitHub and\nEvery task takes 5 to 30 minutes, needs no budget, and is based on guidance from OWASP, GitHub and Google's Mandiant team that appears in the sources below\nTurn on multi-factor authentication for email, your domain registrar, DNS, hosting, source control and cloud console\nCheck your security headers with curl -I on your site and add Strict-Transport-Security, X-Content-Type-Options and a Content-Security-Policy",
+            "content_source": "web_page"
+          },
+          {
+            "title": "Chat titles and location data erroneously shared with fraud prevention provider",
+            "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+            "source": "Hacker News",
+            "description": "Chat titles and location data erroneously shared with fraud prevention provider",
+            "detailed_content": "We recently discovered that we unintentionally sent chat, project, and artifact titles to Sift, a vendor we use to detect fake accounts and fraud. In some limited cases we also shared mobile location data. Sift doesn't need all this data, and we shouldn't have sent it. We're fixing the issue for all users, and Sift is working with us to promptly delete the relevant data from their systems.\nWhat was shared with Sift included:\nChat titles. In most cases these are short summaries automatically generated by Claude, but they can also quote prompts word-for-word, and be edited by users directly. Sift has assured us it does not use this title data to train its models. Full conversations were not shared. Titles were not shared from the Claude API, Amazon Bedrock, Google Vertex AI, Microsoft Foundry, Claude Code in the terminal (CLI), Claude Desktop in third-party (3P) mode, or Claude for Government. Affected surfaces are:\nClaude on the web and Claude Desktop, all plans: June 2024 to December 2026\nClaude Code on the web: January to May 2026\nClaude Code on Claude Desktop: January to December 2026\nClaude Duet on the web and in Claude Desktop: September to December 2026\nPage addresses. If you opened Claude from a link with a pre-filled prompt, the address may have included that prompt. On Claude Console, page addresses may have included search text, usage filters, or the start of a prompt from a shared Playground link. API requests and responses were not shared.\nLocation, in limited cases. If a user had given the Claude mobile app location access, Sift may have collected your device's location on apps released between September 2025 and July 2026.\nWe\u2019re continuing to investigate and will update this page if we discover any further erroneous data sharing with Sift.\nWhat happens next\nIf you use Claude on iOS or Android, make sure your app is version 1.260709 or later. If you use Claude or Claude Duet on the web or in Claude Desktop, refresh any open tabs and restart Claude Desktop. We're auditing the data we share with all other vendors and will share any further updates.",
+            "content_source": "web_page"
+          },
+          {
+            "title": "Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
+            "url": "https://pathguided.com/reports/workhorses",
+            "source": "Hacker News",
+            "description": "",
+            "detailed_content": "Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks\nAdding a thin runtime layer around Pi (a minimal open-source coding agent) closed that gap without training weights or calling a larger model, lifting coding pass rates by roughly 20 percentage points\nAfter a brief Turn-1 environment summary, mid-run guards add zero tokens unless a tool result hits a watched failure state (such as a truncated write, shell file-patching, broken passing tests, or green tests with an unread diff\nAcross all seven coding routes, pass rates rose +18.5 pp on average (95% CI 12.4 to 25.0; all gains except Mistral 5 Flash and GPT-6 Luna remained significant after Holm correction",
+            "content_source": "web_page"
+          },
+          {
+            "title": "A 403 From the YouTube API Is Not One Error",
+            "url": "https://dev.to/rajan_elangovan_5f24de9a5/a-403-from-the-youtube-api-is-not-one-error-5e41",
+            "source": "Dev.to",
+            "description": "",
+            "detailed_content": "In the YouTube Data API, a 403 can mean the project's daily quota is gone, that you are sending requests too quickly, that the caller may not touch this playlist, or that the playlist is full\nThe decision you need to make depends on the reason string inside the body\nError classes are often named after what went wrong. It's more useful to name them after who can fix it, and when , because that decides everything downstream\nIf you treat every 401 as an expired token, a user whose Google account has no YouTube channel gets asked to reconnect",
+            "content_source": "web_page"
+          },
+          {
+            "title": "How to Write to a File in Go and When to Use Each Approach",
+            "url": "https://www.freecodecamp.org/news/how-to-write-to-a-file-in-go-and-when-to-use-each-approach/",
+            "source": "FreeCodeCamp",
+            "description": "Writing data to a file is a common task in Go applications. You might need to save application logs, export data to CSV, generate reports, or store information for later use. Go provides several ways",
+            "detailed_content": "December 31, 2026\n/\n#Go Language\nHow to Write to a File in Go and When to Use Each Approach\nOrim Dominic Adah\nWriting data to a file is a common task in Go applications. You might need to save application logs, export data to CSV, generate reports, or store information for later use.\nGo provides several ways to write data to files, but three approaches you'll encounter frequently are os.WriteFile , os.Create , and bufio.Writer .\nIn this tutorial, you'll learn how each approach works, explore practical code examples, and benchmark buffered and unbuffered writes to understand the performance differences.\nBy the end, you'll know which method to choose for different file-writing scenarios.\nTable of Contents\nPrerequisites\nTo follow along with this tutorial, you'll need:\nGo 1.24+ installed on your computer. Any recent version of Go will work.\nAn understanding of basic Go: functions, slices, loops, and defer\nA terminal where you can run Go programs\nWhat Happens When a Program Writes to a File?\nWriting data to a file generally involves three steps:\nOpen : The program asks the operating system kernel to open the file and return a file handle (a reference to the file it wants to write to). If the file exists on the disk, the operating system returns the file handle to the program, otherwise, it returns an error indicating that the file couldn't be found.\nWrite : The program passes the bytes to be written to the operating system and which writes the bytes to the file. The program doesn't write to the file directly. Instead, the operating system manages the transfer of data to the file.\nWhen a program asks the operating system to write data to a file, it makes a system call (syscall). System calls introduce overhead, particularly when performed frequently.\nClose : The program notifies the operating system that it's done when it has finished sending all the bytes. It does this by closing the file handle. This step is important because an open file consumes system resources. Closing it releases the resources for other programs to use.\nErrors can appear during any of the three steps. For example, if the disk is full, the program won't be able to send more bytes to the OS, and that results in an error. If the program doesn't have write permission for a file, an error will be thrown too.\nThis three-step process is important because it influences which of the following method\nbufio.NewWriterSize and bufio.NewWriter return a writer that has the bufio.Writer interface. Use bufio.Writer when a loop performs many small writes: logs, CSV or JSONL exports, generated files of any large size.\nDoes Buffering Improve Performance?\nFewer system calls sounds nice, but let's be factual and discuss the actual numbers. The program in the snippet below writes the same 10,000 lines (about 37 bytes per line, roughly 370 KB in total), through the same loop twice. In one, it writes it straight to the file (unbuffered) and in the other, through a default bufio.NewWriter (buffered).\npack",
+            "content_source": "web_page"
+          },
+          {
+            "title": "How to Integrate Local LLMs With Ollama and Python",
+            "url": "https://realpython.com/ollama-python/",
+            "source": "Real Python",
+            "description": "Learn how to integrate your Python projects with local models (LLMs) using Ollama for enhanced privacy and cost efficiency.",
+            "detailed_content": "How to Integrate Local LLMs With Ollama and Python\nby Leodanis Pozo Ramos\nUpdated Dec 31, 2026\nReading time estimate 17m\nComments\nintermediate\nai\ntools\nRemove ads\nRecommended Course\nHow to Get Started With Ollama\n(56m)\nIntegrating local large language models (LLMs) into your Python projects using Ollama is a great strategy for improving privacy, reducing costs, and building offline-capable AI-powered apps.\nOllama is an open-source platform that makes it straightforward to run modern LLMs locally on your machine. Once you\u2019ve set up Ollama and pulled the models you want to use, you can connect to them from Python using the ollama library.\nHere\u2019s a quick demo:\nIn this tutorial, you\u2019ll integrate local LLMs into your Python projects using the Ollama platform and its Python SDK.\nYou\u2019ll first set up Ollama and pull a couple of LLMs. Then, you\u2019ll learn how to use chat, text generation, and tool calling from your Python code. These skills will enable you to build AI-powered apps that run locally, improving privacy and cost efficiency.\nGet Your Code: Click here to download a tool-calling example where a local model calls a Python function through Ollama.\nTake the Quiz: Test your knowledge with our interactive \u201cHow to Integrate Local LLMs With Ollama and Python\u201d quiz. You\u2019ll receive a score upon completion to help you track your learning progress:\nInteractive Quiz\nHow to Integrate Local LLMs With Ollama and Python\nCheck your understanding of using Ollama with Python to run local LLMs, generate text, chat, and call tools for private, offline apps.\nPrerequisites\nTo work through this tutorial, you\u2019ll need the following resources and setup:\nOllama installed and running : You\u2019ll need Ollama to use local LLMs. You\u2019ll get to install it and set it up in the next section.\nPython 3.8 or higher : You\u2019ll be using Ollama\u2019s Python software development kit (SDK) , which requires Python 3.8 or higher. If you haven\u2019t already, install Python on your system to fulfill this requirement.\nModels to use : You\u2019ll use llama3.2:latest and codellama:latest in this tutorial. You\u2019ll download them in the next section.\nCapable hardware : You need relatively powerful hardware to run Ollama\u2019s models locally, as they may require considerable resources, including memory, disk space, and CPU power. You may not need a GPU for this tutorial, but local models will run much faster if you have one.\nWith these\nIn the following sections, you\u2019ll learn the basics of how to use these tools to integrate local LLMs into your Python applications and projects.\nInteract With Ollama\u2019s Chat Interface\nHere\u2019s a minimal chat example in Python that resembles the command-line example from the previous section:\nLanguage: Python\n>>> from ollama import chat\n>>> messages = [\n... {\n... \"role\" : \"user\" ,",
+            "content_source": "web_page"
+          },
+          {
+            "title": "Kaban",
+            "url": "https://github.com/AffPapa/Kaban",
+            "source": "GitHub",
+            "description": "Kaban: Browser & Workspace \u2014 a Mac browser on WebKit where every window is a separate profile with its own cookies, proxy and passwords. Documents, spreadsheets, notes and mail included.",
+            "detailed_content": "# Kaban: Browser & Workspace\n**A Mac browser where every window is a separate profile \u2014 with documents, spreadsheets, notes and mail next to it.**\n**Website** \u00b7 **Download** \u00b7 **Help** \u00b7 **Privacy**\nEnglish \u00b7 \u0420\u0443\u0441\u0441\u043a\u0438\u0439\nKaban is built on WebKit, the engine of Safari. Each profile opens in its own window and keeps its own cookies, sign-ins, history, proxy and passwords, so you can use several accounts of the same website side by side. Kaban Hub is one window for all profiles and for your working files. Everything is stored on your Mac.\n## What it does\nProfiles. Separate cookies, history, bookmarks and passwords for each profile. Groups, tags, stages, filters and saved lists keep dozens of profiles in order.\nA proxy per profile. HTTP, HTTPS and SOCKS5. Paste a list and Kaban checks address, country and delay. If the proxy is down, the profile does not connect directly unless you allow it.\nHome. Profiles, recent documents, tables, notes and new mail on one page. You choose the blocks and their order.\nDocuments. Write your own texts, open and save Word files, view PDF. Deleted documents stay in Trash for 30 days; an earlier version opens as a copy.\nSpreadsheets. Tables with formulas. Opens CSV and Excel files, filters rows, saves back to Excel.\nMail with codes. Read Gmail, Yandex and other IMAP mailboxes, each through its profile's proxy. Copy a confirmation code in one click. Read-only: nothing changes in the mailbox.\nAlso inside:\n- **Notes** \u2014 shared and per profile, kept as plain Markdown files.\n- **Temporary Mail** \u2014 an address for sign-ups in one click (optional, see Privacy).\n- **Quick Search (\u2318K)** \u2014 finds a profile, tab, bookmark, note, document, saved message or command.\n- **Backup** \u2014 the Kaban database (profiles, groups, bookmarks, history, settings) in one file, by button or on a schedule; a password protects the copy, and a single profile can be restored from it. Documents, notes and mail are not part of the backup: export them separately.\n- **Kaban Lock** \u2014 hides every window until Touch ID or your Mac password. It is a curtain, not disk encryption.\nThe full list is in the user guide.\n## Install\n1. Download `Kaban-1.2.1-arm64.dmg` from the latest release.\n2. Open the disk image and drag **Kaban** into **Applications**.\n3. Start Kaban, create a profile and open a website. Press **\u2318N** in Kaban Hub for a second profile: it has its own session.\n**Require\n- Profiles, documents, spreadsheets and notes are stored on your Mac. Passwords for websites, proxies and mailboxes are kept in the macOS Keychain.\n- No telemetry, no analytics, no ads.\n- Each profile can have its own proxy. A mailbox connects through the proxy of its profile.\n- Websites and services you connect receive network requests, as in any browser. Search suggestions go to the search engine you chose; a proxy check uses external services to find the network address.\n- One exception to \"everything on your Mac\" is the optional **Temporary Mail**: its addresses and incoming messages are s",
+            "content_source": "web_page"
+          },
+          {
+            "title": "River-1-Base: 2.66T-parameter open-weight model",
+            "url": "https://river.ai/river-1-base",
+            "source": "Hacker News",
+            "description": "",
+            "detailed_content": "Today we are releasing River-1-Base , a 2.66-trillion-parameter open-weight foundation model that activates 52.8B parameters per token (50\u00d7 sparsity) with a native 1M-token context\nactivates 52.8B parameters per token (50\u00d7 sparsity\nOn the River API , engineering teams can specialize open-weight models on their own codebases, schemas, tools, and domain rewards directly from Python using SFT , asynchronous RL ( AsyncTrainer ) , on-policy distillation , and custom loss functions\nRiver-1-Base reaches the lowest held-out code and scientific loss of any open model we tested",
+            "content_source": "web_page"
+          },
+          {
+            "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+            "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+            "source": "GitHub Blog",
+            "description": "",
+            "detailed_content": "In April 2026, Anthropic announced that its Mythos model had found a serious vulnerability in OpenBSD, the security-focused open source operating system\nthe Git repo and started reading through old commit messages. There, from November 1998, was his own commit adding TCP selective and forward acknowledgements.\nA key vul\nThere, from November 1998, was his own commit adding TCP selective and forward acknowledgements\nAccording to Niels, you need \u201cthe aptitude to imagine how can things go wrong\nIf anybody knows about it, they can bring any of these machines down with just a packet,\u201d he told me",
+            "content_source": "web_page"
+          },
+          {
+            "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+            "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
+            "source": "GitHub Blog",
+            "description": "Revisit the stories GitHub Blog readers turned to for building with agents and automating the busywork.\nThe post Coding agents, automation, and Git under the hood: Top blog posts of 2026 appeared first on The GitHub Blog.",
+            "detailed_content": "Coding agents, automation, and Git under the hood: Top blog posts of 2026 - The GitHub Blog Skip to content / Blog\nTry GitHub Copilot app See what's new\nOpen menu Close menu Categories\nAI & ML\nDeveloper skills\nEngineering\nEnterprise software\nNews & insights\nOpen Source\nSecurity\nChangelog\nDocs\nCustomer stories\nSee what's new Try GitHub Copilot app\nAI & ML Learn about artificial intelligence and machine learning across the GitHub ecosystem and the wider industry.\nGenerative AI Learn how to build with generative AI.\nGitHub Copilot Change how you work with GitHub Copilot.\nLLMs Everything developers need to know about LLMs.\nMachine learning Machine learning tips, tricks, and best practices.\nDeveloper skills Resources for developers to grow in their skills and careers.\nApplication development Insights and best practices for building apps.\nCareer growth Tips & tricks to grow as a professional developer.\nGitHub Improve how you use GitHub at work.\nGitHub Education Learn how to move into your first professional role.\nProgramming languages & frameworks Stay current on what\u2019s new (or new again).\nEngineering Get an inside look at how we\u2019re building the home for all developers.\nArchitecture & optimization Discover how we deliver a performant and highly available experience across the GitHub platform.\nEngineering principles Explore best practices for building software at scale with a majority remote team.\nInfrastructure Get a glimpse at the technology underlying the world\u2019s leading AI-powered developer platform.\nPlatform security Learn how we build security into everything we do across the developer lifecycle.\nUser experience Find out what goes into making GitHub the home for all developers.\nEnterprise software Explore how to write, build, and deploy enterprise software at scale.\nAutomation Automating your way to faster and more secure ships.\nCI/CD Guides on continuous integration and delivery.\nCollaboration Tips, tools, and tricks to improve developer collaboration.\nDevOps DevOps resources for enterprise engineering teams.\nDevSecOps How to integrate security into the SDLC.\nGovernance & compliance Ensuring your builds stay clean.\nSecure software development\nNews & insights Keep up with what\u2019s new and notable from inside GitHub.\nCompany news An inside look at news and product updates from GitHub.\nOctoverse Insights into the state of open source on GitHub.\nPolicy The latest \nCoding agents, automation, and Git under the hood: Top blog posts of 2026\nRevisit the stories GitHub Blog readers turned to for building with agents and automating the busywork.\nNatalie Guevara ( @naguevara )\nDecember 30, 2026 | 3 minutes\nShare:\nWhen you give several coding agents work in the same repository, you may hear yourself ask some familiar questions: How do I keep changes separate? Who checks the work? And what happens when everyone tries to push at once?\nAs the content manager of the GitHub Blog, I have a front-row seat to what's happening at GitHub and what you all are most interest",
+            "content_source": "web_page"
+          }
+        ]
+      }
+    },
+    "verify": {
+      "status": "done",
+      "output": {
+        "vetted_candidates": [
+          {
+            "title": "Security Resolutions for 2027: A 30-Day Plan for Developers",
+            "url": "https://dev.to/sarahvarghese/security-resolutions-for-2027-a-30-day-plan-for-developers-8bb",
+            "source": "Dev.to",
+            "description": "",
+            "detailed_content": "this post gives you a concrete 30-day plan, one small task a day for the first month of 2027\n30-day plan, one small task a day for the first month of 2027. Every task takes 5 to 30 minutes, needs no budget, and is based on guidance from OWASP, GitHub and\nEvery task takes 5 to 30 minutes, needs no budget, and is based on guidance from OWASP, GitHub and Google's Mandiant team that appears in the sources below\nTurn on multi-factor authentication for email, your domain registrar, DNS, hosting, source control and cloud console\nCheck your security headers with curl -I on your site and add Strict-Transport-Security, X-Content-Type-Options and a Content-Security-Policy",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "The page supports the headline"
+          },
+          {
+            "title": "Chat titles and location data erroneously shared with fraud prevention provider",
+            "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+            "source": "Hacker News",
+            "description": "Chat titles and location data erroneously shared with fraud prevention provider",
+            "detailed_content": "We recently discovered that we unintentionally sent chat, project, and artifact titles to Sift, a vendor we use to detect fake accounts and fraud. In some limited cases we also shared mobile location data. Sift doesn't need all this data, and we shouldn't have sent it. We're fixing the issue for all users, and Sift is working with us to promptly delete the relevant data from their systems.\nWhat was shared with Sift included:\nChat titles. In most cases these are short summaries automatically generated by Claude, but they can also quote prompts word-for-word, and be edited by users directly. Sift has assured us it does not use this title data to train its models. Full conversations were not shared. Titles were not shared from the Claude API, Amazon Bedrock, Google Vertex AI, Microsoft Foundry, Claude Code in the terminal (CLI), Claude Desktop in third-party (3P) mode, or Claude for Government. Affected surfaces are:\nClaude on the web and Claude Desktop, all plans: June 2024 to December 2026\nClaude Code on the web: January to May 2026\nClaude Code on Claude Desktop: January to December 2026\nClaude Duet on the web and in Claude Desktop: September to December 2026\nPage addresses. If you opened Claude from a link with a pre-filled prompt, the address may have included that prompt. On Claude Console, page addresses may have included search text, usage filters, or the start of a prompt from a shared Playground link. API requests and responses were not shared.\nLocation, in limited cases. If a user had given the Claude mobile app location access, Sift may have collected your device's location on apps released between September 2025 and July 2026.\nWe\u2019re continuing to investigate and will update this page if we discover any further erroneous data sharing with Sift.\nWhat happens next\nIf you use Claude on iOS or Android, make sure your app is version 1.260709 or later. If you use Claude or Claude Duet on the web or in Claude Desktop, refresh any open tabs and restart Claude Desktop. We're auditing the data we share with all other vendors and will share any further updates.",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "The page supports the headline"
+          },
+          {
+            "title": "Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
+            "url": "https://pathguided.com/reports/workhorses",
+            "source": "Hacker News",
+            "description": "",
+            "detailed_content": "Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks\nAdding a thin runtime layer around Pi (a minimal open-source coding agent) closed that gap without training weights or calling a larger model, lifting coding pass rates by roughly 20 percentage points\nAfter a brief Turn-1 environment summary, mid-run guards add zero tokens unless a tool result hits a watched failure state (such as a truncated write, shell file-patching, broken passing tests, or green tests with an unread diff\nAcross all seven coding routes, pass rates rose +18.5 pp on average (95% CI 12.4 to 25.0; all gains except Mistral 5 Flash and GPT-6 Luna remained significant after Holm correction",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "The page supports the headline"
+          },
+          {
+            "title": "A 403 From the YouTube API Is Not One Error",
+            "url": "https://dev.to/rajan_elangovan_5f24de9a5/a-403-from-the-youtube-api-is-not-one-error-5e41",
+            "source": "Dev.to",
+            "description": "",
+            "detailed_content": "In the YouTube Data API, a 403 can mean the project's daily quota is gone, that you are sending requests too quickly, that the caller may not touch this playlist, or that the playlist is full\nThe decision you need to make depends on the reason string inside the body\nError classes are often named after what went wrong. It's more useful to name them after who can fix it, and when , because that decides everything downstream\nIf you treat every 401 as an expired token, a user whose Google account has no YouTube channel gets asked to reconnect",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "The page supports the headline"
+          },
+          {
+            "title": "How to Write to a File in Go and When to Use Each Approach",
+            "url": "https://www.freecodecamp.org/news/how-to-write-to-a-file-in-go-and-when-to-use-each-approach/",
+            "source": "FreeCodeCamp",
+            "description": "Writing data to a file is a common task in Go applications. You might need to save application logs, export data to CSV, generate reports, or store information for later use. Go provides several ways",
+            "detailed_content": "December 31, 2026\n/\n#Go Language\nHow to Write to a File in Go and When to Use Each Approach\nOrim Dominic Adah\nWriting data to a file is a common task in Go applications. You might need to save application logs, export data to CSV, generate reports, or store information for later use.\nGo provides several ways to write data to files, but three approaches you'll encounter frequently are os.WriteFile , os.Create , and bufio.Writer .\nIn this tutorial, you'll learn how each approach works, explore practical code examples, and benchmark buffered and unbuffered writes to understand the performance differences.\nBy the end, you'll know which method to choose for different file-writing scenarios.\nTable of Contents\nPrerequisites\nTo follow along with this tutorial, you'll need:\nGo 1.24+ installed on your computer. Any recent version of Go will work.\nAn understanding of basic Go: functions, slices, loops, and defer\nA terminal where you can run Go programs\nWhat Happens When a Program Writes to a File?\nWriting data to a file generally involves three steps:\nOpen : The program asks the operating system kernel to open the file and return a file handle (a reference to the file it wants to write to). If the file exists on the disk, the operating system returns the file handle to the program, otherwise, it returns an error indicating that the file couldn't be found.\nWrite : The program passes the bytes to be written to the operating system and which writes the bytes to the file. The program doesn't write to the file directly. Instead, the operating system manages the transfer of data to the file.\nWhen a program asks the operating system to write data to a file, it makes a system call (syscall). System calls introduce overhead, particularly when performed frequently.\nClose : The program notifies the operating system that it's done when it has finished sending all the bytes. It does this by closing the file handle. This step is important because an open file consumes system resources. Closing it releases the resources for other programs to use.\nErrors can appear during any of the three steps. For example, if the disk is full, the program won't be able to send more bytes to the OS, and that results in an error. If the program doesn't have write permission for a file, an error will be thrown too.\nThis three-step process is important because it influences which of the following method\nbufio.NewWriterSize and bufio.NewWriter return a writer that has the bufio.Writer interface. Use bufio.Writer when a loop performs many small writes: logs, CSV or JSONL exports, generated files of any large size.\nDoes Buffering Improve Performance?\nFewer system calls sounds nice, but let's be factual and discuss the actual numbers. The program in the snippet below writes the same 10,000 lines (about 37 bytes per line, roughly 370 KB in total), through the same loop twice. In one, it writes it straight to the file (unbuffered) and in the other, through a default bufio.NewWriter (buffered).\npack",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "The page supports the headline"
+          },
+          {
+            "title": "How to Integrate Local LLMs With Ollama and Python",
+            "url": "https://realpython.com/ollama-python/",
+            "source": "Real Python",
+            "description": "Learn how to integrate your Python projects with local models (LLMs) using Ollama for enhanced privacy and cost efficiency.",
+            "detailed_content": "How to Integrate Local LLMs With Ollama and Python\nby Leodanis Pozo Ramos\nUpdated Dec 31, 2026\nReading time estimate 17m\nComments\nintermediate\nai\ntools\nRemove ads\nRecommended Course\nHow to Get Started With Ollama\n(56m)\nIntegrating local large language models (LLMs) into your Python projects using Ollama is a great strategy for improving privacy, reducing costs, and building offline-capable AI-powered apps.\nOllama is an open-source platform that makes it straightforward to run modern LLMs locally on your machine. Once you\u2019ve set up Ollama and pulled the models you want to use, you can connect to them from Python using the ollama library.\nHere\u2019s a quick demo:\nIn this tutorial, you\u2019ll integrate local LLMs into your Python projects using the Ollama platform and its Python SDK.\nYou\u2019ll first set up Ollama and pull a couple of LLMs. Then, you\u2019ll learn how to use chat, text generation, and tool calling from your Python code. These skills will enable you to build AI-powered apps that run locally, improving privacy and cost efficiency.\nGet Your Code: Click here to download a tool-calling example where a local model calls a Python function through Ollama.\nTake the Quiz: Test your knowledge with our interactive \u201cHow to Integrate Local LLMs With Ollama and Python\u201d quiz. You\u2019ll receive a score upon completion to help you track your learning progress:\nInteractive Quiz\nHow to Integrate Local LLMs With Ollama and Python\nCheck your understanding of using Ollama with Python to run local LLMs, generate text, chat, and call tools for private, offline apps.\nPrerequisites\nTo work through this tutorial, you\u2019ll need the following resources and setup:\nOllama installed and running : You\u2019ll need Ollama to use local LLMs. You\u2019ll get to install it and set it up in the next section.\nPython 3.8 or higher : You\u2019ll be using Ollama\u2019s Python software development kit (SDK) , which requires Python 3.8 or higher. If you haven\u2019t already, install Python on your system to fulfill this requirement.\nModels to use : You\u2019ll use llama3.2:latest and codellama:latest in this tutorial. You\u2019ll download them in the next section.\nCapable hardware : You need relatively powerful hardware to run Ollama\u2019s models locally, as they may require considerable resources, including memory, disk space, and CPU power. You may not need a GPU for this tutorial, but local models will run much faster if you have one.\nWith these\nIn the following sections, you\u2019ll learn the basics of how to use these tools to integrate local LLMs into your Python applications and projects.\nInteract With Ollama\u2019s Chat Interface\nHere\u2019s a minimal chat example in Python that resembles the command-line example from the previous section:\nLanguage: Python\n>>> from ollama import chat\n>>> messages = [\n... {\n... \"role\" : \"user\" ,",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "The page supports the headline"
+          },
+          {
+            "title": "Kaban",
+            "url": "https://github.com/AffPapa/Kaban",
+            "source": "GitHub",
+            "description": "Kaban: Browser & Workspace \u2014 a Mac browser on WebKit where every window is a separate profile with its own cookies, proxy and passwords. Documents, spreadsheets, notes and mail included.",
+            "detailed_content": "# Kaban: Browser & Workspace\n**A Mac browser where every window is a separate profile \u2014 with documents, spreadsheets, notes and mail next to it.**\n**Website** \u00b7 **Download** \u00b7 **Help** \u00b7 **Privacy**\nEnglish \u00b7 \u0420\u0443\u0441\u0441\u043a\u0438\u0439\nKaban is built on WebKit, the engine of Safari. Each profile opens in its own window and keeps its own cookies, sign-ins, history, proxy and passwords, so you can use several accounts of the same website side by side. Kaban Hub is one window for all profiles and for your working files. Everything is stored on your Mac.\n## What it does\nProfiles. Separate cookies, history, bookmarks and passwords for each profile. Groups, tags, stages, filters and saved lists keep dozens of profiles in order.\nA proxy per profile. HTTP, HTTPS and SOCKS5. Paste a list and Kaban checks address, country and delay. If the proxy is down, the profile does not connect directly unless you allow it.\nHome. Profiles, recent documents, tables, notes and new mail on one page. You choose the blocks and their order.\nDocuments. Write your own texts, open and save Word files, view PDF. Deleted documents stay in Trash for 30 days; an earlier version opens as a copy.\nSpreadsheets. Tables with formulas. Opens CSV and Excel files, filters rows, saves back to Excel.\nMail with codes. Read Gmail, Yandex and other IMAP mailboxes, each through its profile's proxy. Copy a confirmation code in one click. Read-only: nothing changes in the mailbox.\nAlso inside:\n- **Notes** \u2014 shared and per profile, kept as plain Markdown files.\n- **Temporary Mail** \u2014 an address for sign-ups in one click (optional, see Privacy).\n- **Quick Search (\u2318K)** \u2014 finds a profile, tab, bookmark, note, document, saved message or command.\n- **Backup** \u2014 the Kaban database (profiles, groups, bookmarks, history, settings) in one file, by button or on a schedule; a password protects the copy, and a single profile can be restored from it. Documents, notes and mail are not part of the backup: export them separately.\n- **Kaban Lock** \u2014 hides every window until Touch ID or your Mac password. It is a curtain, not disk encryption.\nThe full list is in the user guide.\n## Install\n1. Download `Kaban-1.2.1-arm64.dmg` from the latest release.\n2. Open the disk image and drag **Kaban** into **Applications**.\n3. Start Kaban, create a profile and open a website. Press **\u2318N** in Kaban Hub for a second profile: it has its own session.\n**Require\n- Profiles, documents, spreadsheets and notes are stored on your Mac. Passwords for websites, proxies and mailboxes are kept in the macOS Keychain.\n- No telemetry, no analytics, no ads.\n- Each profile can have its own proxy. A mailbox connects through the proxy of its profile.\n- Websites and services you connect receive network requests, as in any browser. Search suggestions go to the search engine you chose; a proxy check uses external services to find the network address.\n- One exception to \"everything on your Mac\" is the optional **Temporary Mail**: its addresses and incoming messages are s",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "The page supports the headline"
+          },
+          {
+            "title": "River-1-Base: 2.66T-parameter open-weight model",
+            "url": "https://river.ai/river-1-base",
+            "source": "Hacker News",
+            "description": "",
+            "detailed_content": "Today we are releasing River-1-Base , a 2.66-trillion-parameter open-weight foundation model that activates 52.8B parameters per token (50\u00d7 sparsity) with a native 1M-token context\nactivates 52.8B parameters per token (50\u00d7 sparsity\nOn the River API , engineering teams can specialize open-weight models on their own codebases, schemas, tools, and domain rewards directly from Python using SFT , asynchronous RL ( AsyncTrainer ) , on-policy distillation , and custom loss functions\nRiver-1-Base reaches the lowest held-out code and scientific loss of any open model we tested",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "The page supports the headline"
+          },
+          {
+            "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+            "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+            "source": "GitHub Blog",
+            "description": "",
+            "detailed_content": "In April 2026, Anthropic announced that its Mythos model had found a serious vulnerability in OpenBSD, the security-focused open source operating system\nthe Git repo and started reading through old commit messages. There, from November 1998, was his own commit adding TCP selective and forward acknowledgements.\nA key vul\nThere, from November 1998, was his own commit adding TCP selective and forward acknowledgements\nAccording to Niels, you need \u201cthe aptitude to imagine how can things go wrong\nIf anybody knows about it, they can bring any of these machines down with just a packet,\u201d he told me",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "The page supports the headline"
+          },
+          {
+            "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+            "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
+            "source": "GitHub Blog",
+            "description": "Revisit the stories GitHub Blog readers turned to for building with agents and automating the busywork.\nThe post Coding agents, automation, and Git under the hood: Top blog posts of 2026 appeared first on The GitHub Blog.",
+            "detailed_content": "Coding agents, automation, and Git under the hood: Top blog posts of 2026 - The GitHub Blog Skip to content / Blog\nTry GitHub Copilot app See what's new\nOpen menu Close menu Categories\nAI & ML\nDeveloper skills\nEngineering\nEnterprise software\nNews & insights\nOpen Source\nSecurity\nChangelog\nDocs\nCustomer stories\nSee what's new Try GitHub Copilot app\nAI & ML Learn about artificial intelligence and machine learning across the GitHub ecosystem and the wider industry.\nGenerative AI Learn how to build with generative AI.\nGitHub Copilot Change how you work with GitHub Copilot.\nLLMs Everything developers need to know about LLMs.\nMachine learning Machine learning tips, tricks, and best practices.\nDeveloper skills Resources for developers to grow in their skills and careers.\nApplication development Insights and best practices for building apps.\nCareer growth Tips & tricks to grow as a professional developer.\nGitHub Improve how you use GitHub at work.\nGitHub Education Learn how to move into your first professional role.\nProgramming languages & frameworks Stay current on what\u2019s new (or new again).\nEngineering Get an inside look at how we\u2019re building the home for all developers.\nArchitecture & optimization Discover how we deliver a performant and highly available experience across the GitHub platform.\nEngineering principles Explore best practices for building software at scale with a majority remote team.\nInfrastructure Get a glimpse at the technology underlying the world\u2019s leading AI-powered developer platform.\nPlatform security Learn how we build security into everything we do across the developer lifecycle.\nUser experience Find out what goes into making GitHub the home for all developers.\nEnterprise software Explore how to write, build, and deploy enterprise software at scale.\nAutomation Automating your way to faster and more secure ships.\nCI/CD Guides on continuous integration and delivery.\nCollaboration Tips, tools, and tricks to improve developer collaboration.\nDevOps DevOps resources for enterprise engineering teams.\nDevSecOps How to integrate security into the SDLC.\nGovernance & compliance Ensuring your builds stay clean.\nSecure software development\nNews & insights Keep up with what\u2019s new and notable from inside GitHub.\nCompany news An inside look at news and product updates from GitHub.\nOctoverse Insights into the state of open source on GitHub.\nPolicy The latest \nCoding agents, automation, and Git under the hood: Top blog posts of 2026\nRevisit the stories GitHub Blog readers turned to for building with agents and automating the busywork.\nNatalie Guevara ( @naguevara )\nDecember 30, 2026 | 3 minutes\nShare:\nWhen you give several coding agents work in the same repository, you may hear yourself ask some familiar questions: How do I keep changes separate? Who checks the work? And what happens when everyone tries to push at once?\nAs the content manager of the GitHub Blog, I have a front-row seat to what's happening at GitHub and what you all are most interest",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "The page supports the headline"
+          }
+        ]
+      }
+    },
+    "analyze": {
+      "status": "done",
+      "output": {
+        "vetted_candidates": [
+          {
+            "title": "Security Resolutions for 2027: A 30-Day Plan for Developers",
+            "url": "https://dev.to/sarahvarghese/security-resolutions-for-2027-a-30-day-plan-for-developers-8bb",
+            "source": "Dev.to",
+            "description": "",
+            "detailed_content": "this post gives you a concrete 30-day plan, one small task a day for the first month of 2027\n30-day plan, one small task a day for the first month of 2027. Every task takes 5 to 30 minutes, needs no budget, and is based on guidance from OWASP, GitHub and\nEvery task takes 5 to 30 minutes, needs no budget, and is based on guidance from OWASP, GitHub and Google's Mandiant team that appears in the sources below\nTurn on multi-factor authentication for email, your domain registrar, DNS, hosting, source control and cloud console\nCheck your security headers with curl -I on your site and add Strict-Transport-Security, X-Content-Type-Options and a Content-Security-Policy",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "The page supports the headline"
+          },
+          {
+            "title": "Chat titles and location data erroneously shared with fraud prevention provider",
+            "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+            "source": "Hacker News",
+            "description": "Chat titles and location data erroneously shared with fraud prevention provider",
+            "detailed_content": "We recently discovered that we unintentionally sent chat, project, and artifact titles to Sift, a vendor we use to detect fake accounts and fraud. In some limited cases we also shared mobile location data. Sift doesn't need all this data, and we shouldn't have sent it. We're fixing the issue for all users, and Sift is working with us to promptly delete the relevant data from their systems.\nWhat was shared with Sift included:\nChat titles. In most cases these are short summaries automatically generated by Claude, but they can also quote prompts word-for-word, and be edited by users directly. Sift has assured us it does not use this title data to train its models. Full conversations were not shared. Titles were not shared from the Claude API, Amazon Bedrock, Google Vertex AI, Microsoft Foundry, Claude Code in the terminal (CLI), Claude Desktop in third-party (3P) mode, or Claude for Government. Affected surfaces are:\nClaude on the web and Claude Desktop, all plans: June 2024 to December 2026\nClaude Code on the web: January to May 2026\nClaude Code on Claude Desktop: January to December 2026\nClaude Duet on the web and in Claude Desktop: September to December 2026\nPage addresses. If you opened Claude from a link with a pre-filled prompt, the address may have included that prompt. On Claude Console, page addresses may have included search text, usage filters, or the start of a prompt from a shared Playground link. API requests and responses were not shared.\nLocation, in limited cases. If a user had given the Claude mobile app location access, Sift may have collected your device's location on apps released between September 2025 and July 2026.\nWe\u2019re continuing to investigate and will update this page if we discover any further erroneous data sharing with Sift.\nWhat happens next\nIf you use Claude on iOS or Android, make sure your app is version 1.260709 or later. If you use Claude or Claude Duet on the web or in Claude Desktop, refresh any open tabs and restart Claude Desktop. We're auditing the data we share with all other vendors and will share any further updates.",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "The page supports the headline"
+          },
+          {
+            "title": "Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
+            "url": "https://pathguided.com/reports/workhorses",
+            "source": "Hacker News",
+            "description": "",
+            "detailed_content": "Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks\nAdding a thin runtime layer around Pi (a minimal open-source coding agent) closed that gap without training weights or calling a larger model, lifting coding pass rates by roughly 20 percentage points\nAfter a brief Turn-1 environment summary, mid-run guards add zero tokens unless a tool result hits a watched failure state (such as a truncated write, shell file-patching, broken passing tests, or green tests with an unread diff\nAcross all seven coding routes, pass rates rose +18.5 pp on average (95% CI 12.4 to 25.0; all gains except Mistral 5 Flash and GPT-6 Luna remained significant after Holm correction",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "The page supports the headline"
+          },
+          {
+            "title": "A 403 From the YouTube API Is Not One Error",
+            "url": "https://dev.to/rajan_elangovan_5f24de9a5/a-403-from-the-youtube-api-is-not-one-error-5e41",
+            "source": "Dev.to",
+            "description": "",
+            "detailed_content": "In the YouTube Data API, a 403 can mean the project's daily quota is gone, that you are sending requests too quickly, that the caller may not touch this playlist, or that the playlist is full\nThe decision you need to make depends on the reason string inside the body\nError classes are often named after what went wrong. It's more useful to name them after who can fix it, and when , because that decides everything downstream\nIf you treat every 401 as an expired token, a user whose Google account has no YouTube channel gets asked to reconnect",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "The page supports the headline"
+          },
+          {
+            "title": "How to Write to a File in Go and When to Use Each Approach",
+            "url": "https://www.freecodecamp.org/news/how-to-write-to-a-file-in-go-and-when-to-use-each-approach/",
+            "source": "FreeCodeCamp",
+            "description": "Writing data to a file is a common task in Go applications. You might need to save application logs, export data to CSV, generate reports, or store information for later use. Go provides several ways",
+            "detailed_content": "December 31, 2026\n/\n#Go Language\nHow to Write to a File in Go and When to Use Each Approach\nOrim Dominic Adah\nWriting data to a file is a common task in Go applications. You might need to save application logs, export data to CSV, generate reports, or store information for later use.\nGo provides several ways to write data to files, but three approaches you'll encounter frequently are os.WriteFile , os.Create , and bufio.Writer .\nIn this tutorial, you'll learn how each approach works, explore practical code examples, and benchmark buffered and unbuffered writes to understand the performance differences.\nBy the end, you'll know which method to choose for different file-writing scenarios.\nTable of Contents\nPrerequisites\nTo follow along with this tutorial, you'll need:\nGo 1.24+ installed on your computer. Any recent version of Go will work.\nAn understanding of basic Go: functions, slices, loops, and defer\nA terminal where you can run Go programs\nWhat Happens When a Program Writes to a File?\nWriting data to a file generally involves three steps:\nOpen : The program asks the operating system kernel to open the file and return a file handle (a reference to the file it wants to write to). If the file exists on the disk, the operating system returns the file handle to the program, otherwise, it returns an error indicating that the file couldn't be found.\nWrite : The program passes the bytes to be written to the operating system and which writes the bytes to the file. The program doesn't write to the file directly. Instead, the operating system manages the transfer of data to the file.\nWhen a program asks the operating system to write data to a file, it makes a system call (syscall). System calls introduce overhead, particularly when performed frequently.\nClose : The program notifies the operating system that it's done when it has finished sending all the bytes. It does this by closing the file handle. This step is important because an open file consumes system resources. Closing it releases the resources for other programs to use.\nErrors can appear during any of the three steps. For example, if the disk is full, the program won't be able to send more bytes to the OS, and that results in an error. If the program doesn't have write permission for a file, an error will be thrown too.\nThis three-step process is important because it influences which of the following method\nbufio.NewWriterSize and bufio.NewWriter return a writer that has the bufio.Writer interface. Use bufio.Writer when a loop performs many small writes: logs, CSV or JSONL exports, generated files of any large size.\nDoes Buffering Improve Performance?\nFewer system calls sounds nice, but let's be factual and discuss the actual numbers. The program in the snippet below writes the same 10,000 lines (about 37 bytes per line, roughly 370 KB in total), through the same loop twice. In one, it writes it straight to the file (unbuffered) and in the other, through a default bufio.NewWriter (buffered).\npack",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "The page supports the headline"
+          },
+          {
+            "title": "How to Integrate Local LLMs With Ollama and Python",
+            "url": "https://realpython.com/ollama-python/",
+            "source": "Real Python",
+            "description": "Learn how to integrate your Python projects with local models (LLMs) using Ollama for enhanced privacy and cost efficiency.",
+            "detailed_content": "How to Integrate Local LLMs With Ollama and Python\nby Leodanis Pozo Ramos\nUpdated Dec 31, 2026\nReading time estimate 17m\nComments\nintermediate\nai\ntools\nRemove ads\nRecommended Course\nHow to Get Started With Ollama\n(56m)\nIntegrating local large language models (LLMs) into your Python projects using Ollama is a great strategy for improving privacy, reducing costs, and building offline-capable AI-powered apps.\nOllama is an open-source platform that makes it straightforward to run modern LLMs locally on your machine. Once you\u2019ve set up Ollama and pulled the models you want to use, you can connect to them from Python using the ollama library.\nHere\u2019s a quick demo:\nIn this tutorial, you\u2019ll integrate local LLMs into your Python projects using the Ollama platform and its Python SDK.\nYou\u2019ll first set up Ollama and pull a couple of LLMs. Then, you\u2019ll learn how to use chat, text generation, and tool calling from your Python code. These skills will enable you to build AI-powered apps that run locally, improving privacy and cost efficiency.\nGet Your Code: Click here to download a tool-calling example where a local model calls a Python function through Ollama.\nTake the Quiz: Test your knowledge with our interactive \u201cHow to Integrate Local LLMs With Ollama and Python\u201d quiz. You\u2019ll receive a score upon completion to help you track your learning progress:\nInteractive Quiz\nHow to Integrate Local LLMs With Ollama and Python\nCheck your understanding of using Ollama with Python to run local LLMs, generate text, chat, and call tools for private, offline apps.\nPrerequisites\nTo work through this tutorial, you\u2019ll need the following resources and setup:\nOllama installed and running : You\u2019ll need Ollama to use local LLMs. You\u2019ll get to install it and set it up in the next section.\nPython 3.8 or higher : You\u2019ll be using Ollama\u2019s Python software development kit (SDK) , which requires Python 3.8 or higher. If you haven\u2019t already, install Python on your system to fulfill this requirement.\nModels to use : You\u2019ll use llama3.2:latest and codellama:latest in this tutorial. You\u2019ll download them in the next section.\nCapable hardware : You need relatively powerful hardware to run Ollama\u2019s models locally, as they may require considerable resources, including memory, disk space, and CPU power. You may not need a GPU for this tutorial, but local models will run much faster if you have one.\nWith these\nIn the following sections, you\u2019ll learn the basics of how to use these tools to integrate local LLMs into your Python applications and projects.\nInteract With Ollama\u2019s Chat Interface\nHere\u2019s a minimal chat example in Python that resembles the command-line example from the previous section:\nLanguage: Python\n>>> from ollama import chat\n>>> messages = [\n... {\n... \"role\" : \"user\" ,",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "The page supports the headline"
+          },
+          {
+            "title": "Kaban",
+            "url": "https://github.com/AffPapa/Kaban",
+            "source": "GitHub",
+            "description": "Kaban: Browser & Workspace \u2014 a Mac browser on WebKit where every window is a separate profile with its own cookies, proxy and passwords. Documents, spreadsheets, notes and mail included.",
+            "detailed_content": "# Kaban: Browser & Workspace\n**A Mac browser where every window is a separate profile \u2014 with documents, spreadsheets, notes and mail next to it.**\n**Website** \u00b7 **Download** \u00b7 **Help** \u00b7 **Privacy**\nEnglish \u00b7 \u0420\u0443\u0441\u0441\u043a\u0438\u0439\nKaban is built on WebKit, the engine of Safari. Each profile opens in its own window and keeps its own cookies, sign-ins, history, proxy and passwords, so you can use several accounts of the same website side by side. Kaban Hub is one window for all profiles and for your working files. Everything is stored on your Mac.\n## What it does\nProfiles. Separate cookies, history, bookmarks and passwords for each profile. Groups, tags, stages, filters and saved lists keep dozens of profiles in order.\nA proxy per profile. HTTP, HTTPS and SOCKS5. Paste a list and Kaban checks address, country and delay. If the proxy is down, the profile does not connect directly unless you allow it.\nHome. Profiles, recent documents, tables, notes and new mail on one page. You choose the blocks and their order.\nDocuments. Write your own texts, open and save Word files, view PDF. Deleted documents stay in Trash for 30 days; an earlier version opens as a copy.\nSpreadsheets. Tables with formulas. Opens CSV and Excel files, filters rows, saves back to Excel.\nMail with codes. Read Gmail, Yandex and other IMAP mailboxes, each through its profile's proxy. Copy a confirmation code in one click. Read-only: nothing changes in the mailbox.\nAlso inside:\n- **Notes** \u2014 shared and per profile, kept as plain Markdown files.\n- **Temporary Mail** \u2014 an address for sign-ups in one click (optional, see Privacy).\n- **Quick Search (\u2318K)** \u2014 finds a profile, tab, bookmark, note, document, saved message or command.\n- **Backup** \u2014 the Kaban database (profiles, groups, bookmarks, history, settings) in one file, by button or on a schedule; a password protects the copy, and a single profile can be restored from it. Documents, notes and mail are not part of the backup: export them separately.\n- **Kaban Lock** \u2014 hides every window until Touch ID or your Mac password. It is a curtain, not disk encryption.\nThe full list is in the user guide.\n## Install\n1. Download `Kaban-1.2.1-arm64.dmg` from the latest release.\n2. Open the disk image and drag **Kaban** into **Applications**.\n3. Start Kaban, create a profile and open a website. Press **\u2318N** in Kaban Hub for a second profile: it has its own session.\n**Require\n- Profiles, documents, spreadsheets and notes are stored on your Mac. Passwords for websites, proxies and mailboxes are kept in the macOS Keychain.\n- No telemetry, no analytics, no ads.\n- Each profile can have its own proxy. A mailbox connects through the proxy of its profile.\n- Websites and services you connect receive network requests, as in any browser. Search suggestions go to the search engine you chose; a proxy check uses external services to find the network address.\n- One exception to \"everything on your Mac\" is the optional **Temporary Mail**: its addresses and incoming messages are s",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "The page supports the headline"
+          },
+          {
+            "title": "River-1-Base: 2.66T-parameter open-weight model",
+            "url": "https://river.ai/river-1-base",
+            "source": "Hacker News",
+            "description": "",
+            "detailed_content": "Today we are releasing River-1-Base , a 2.66-trillion-parameter open-weight foundation model that activates 52.8B parameters per token (50\u00d7 sparsity) with a native 1M-token context\nactivates 52.8B parameters per token (50\u00d7 sparsity\nOn the River API , engineering teams can specialize open-weight models on their own codebases, schemas, tools, and domain rewards directly from Python using SFT , asynchronous RL ( AsyncTrainer ) , on-policy distillation , and custom loss functions\nRiver-1-Base reaches the lowest held-out code and scientific loss of any open model we tested",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "The page supports the headline"
+          },
+          {
+            "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+            "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+            "source": "GitHub Blog",
+            "description": "",
+            "detailed_content": "In April 2026, Anthropic announced that its Mythos model had found a serious vulnerability in OpenBSD, the security-focused open source operating system\nthe Git repo and started reading through old commit messages. There, from November 1998, was his own commit adding TCP selective and forward acknowledgements.\nA key vul\nThere, from November 1998, was his own commit adding TCP selective and forward acknowledgements\nAccording to Niels, you need \u201cthe aptitude to imagine how can things go wrong\nIf anybody knows about it, they can bring any of these machines down with just a packet,\u201d he told me",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "The page supports the headline"
+          },
+          {
+            "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+            "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
+            "source": "GitHub Blog",
+            "description": "Revisit the stories GitHub Blog readers turned to for building with agents and automating the busywork.\nThe post Coding agents, automation, and Git under the hood: Top blog posts of 2026 appeared first on The GitHub Blog.",
+            "detailed_content": "Coding agents, automation, and Git under the hood: Top blog posts of 2026 - The GitHub Blog Skip to content / Blog\nTry GitHub Copilot app See what's new\nOpen menu Close menu Categories\nAI & ML\nDeveloper skills\nEngineering\nEnterprise software\nNews & insights\nOpen Source\nSecurity\nChangelog\nDocs\nCustomer stories\nSee what's new Try GitHub Copilot app\nAI & ML Learn about artificial intelligence and machine learning across the GitHub ecosystem and the wider industry.\nGenerative AI Learn how to build with generative AI.\nGitHub Copilot Change how you work with GitHub Copilot.\nLLMs Everything developers need to know about LLMs.\nMachine learning Machine learning tips, tricks, and best practices.\nDeveloper skills Resources for developers to grow in their skills and careers.\nApplication development Insights and best practices for building apps.\nCareer growth Tips & tricks to grow as a professional developer.\nGitHub Improve how you use GitHub at work.\nGitHub Education Learn how to move into your first professional role.\nProgramming languages & frameworks Stay current on what\u2019s new (or new again).\nEngineering Get an inside look at how we\u2019re building the home for all developers.\nArchitecture & optimization Discover how we deliver a performant and highly available experience across the GitHub platform.\nEngineering principles Explore best practices for building software at scale with a majority remote team.\nInfrastructure Get a glimpse at the technology underlying the world\u2019s leading AI-powered developer platform.\nPlatform security Learn how we build security into everything we do across the developer lifecycle.\nUser experience Find out what goes into making GitHub the home for all developers.\nEnterprise software Explore how to write, build, and deploy enterprise software at scale.\nAutomation Automating your way to faster and more secure ships.\nCI/CD Guides on continuous integration and delivery.\nCollaboration Tips, tools, and tricks to improve developer collaboration.\nDevOps DevOps resources for enterprise engineering teams.\nDevSecOps How to integrate security into the SDLC.\nGovernance & compliance Ensuring your builds stay clean.\nSecure software development\nNews & insights Keep up with what\u2019s new and notable from inside GitHub.\nCompany news An inside look at news and product updates from GitHub.\nOctoverse Insights into the state of open source on GitHub.\nPolicy The latest \nCoding agents, automation, and Git under the hood: Top blog posts of 2026\nRevisit the stories GitHub Blog readers turned to for building with agents and automating the busywork.\nNatalie Guevara ( @naguevara )\nDecember 30, 2026 | 3 minutes\nShare:\nWhen you give several coding agents work in the same repository, you may hear yourself ask some familiar questions: How do I keep changes separate? Who checks the work? And what happens when everyone tries to push at once?\nAs the content manager of the GitHub Blog, I have a front-row seat to what's happening at GitHub and what you all are most interest",
+            "content_source": "web_page",
+            "verifier_status": "VALID",
+            "verifier_reason": "The page supports the headline"
+          }
+        ]
+      }
+    },
+    "editor": {
+      "status": "done",
+      "output": {
+        "final_briefs": [
+          {
+            "category": "Career & Learning",
+            "who_cares": "early\u2011career developers who write web apps",
+            "verdict": "READ",
+            "title": "Security Resolutions for 2027: A 30-Day Plan for Developers",
+            "source_url": "https://dev.to/sarahvarghese/security-resolutions-for-2027-a-30-day-plan-for-developers-8bb",
+            "description": "**A concrete 30-day security plan gives developers a daily 5-30-minute task to harden their projects for 2027.** Each step needs no budget and follows advice from OWASP, GitHub and Google's Mandiant team. Turn on MFA for email, source control, and other key accounts, then add a passkey.",
+            "why_it_matters": "Check and add missing security headers like HSTS and CSP to your site."
+          },
+          {
+            "category": "Cool Tool",
+            "who_cares": "students building coding assistants",
+            "verdict": "READ",
+            "title": "Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
+            "source_url": "https://pathguided.com/reports/workhorses",
+            "description": "**Three inexpensive coding models outperformed Claude Opus 5.5 on a 28-task benchmark, showing they can beat a high-end model even at low cost.** By wrapping the open-source Pi agent with a thin runtime layer, the system lifted coding pass rates by about 20 percentage points without retraining or calling a larger model. The runtime uses a brief Turn-1 summary and activates mid-run guards only when a tool result hits a watched failure state, letting cheap models self-review and fix their output.",
+            "why_it_matters": "Adding a JSON profile can boost coding pass rates on average."
+          },
+          {
+            "category": "Ecosystem Update",
+            "who_cares": "backend developers who integrate YouTube Data API",
+            "verdict": "READ",
+            "title": "A 403 From the YouTube API Is Not One Error",
+            "source_url": "https://dev.to/rajan_elangovan_5f24de9a5/a-403-from-the-youtube-api-is-not-one-error-5e41",
+            "description": "**The author shows that a generic 403 handler is often wrong because a YouTube API 403 can mean quota exhausted, rate-limit, permission or a full playlist.** Instead of looking only at the HTTP status, you should read the reason string inside the error body to decide what to do. The provided classifier maps each reason to a remedy (like wait_for_reset or slow_down) and tells you whether to retry or alert the team.",
+            "why_it_matters": "If you keep treating every 401 as an expired token, users without a YouTube channel will be stuck in a reconnect loop."
+          },
+          {
+            "category": "Tech Shift",
+            "who_cares": "students and junior AI developers",
+            "verdict": "INTEGRATE",
+            "title": "River-1-Base: 2.66T-parameter open-weight model",
+            "source_url": "https://river.ai/river-1-base",
+            "description": "**River AI released the River-1-Base model, a 2.66 trillion-parameter open-weight foundation you can download from Hugging Face.** It activates 52.8 billion parameters per token thanks to 50\u00d7 sparsity. You can fine-tune or extend the model with the River API or River Console while keeping full ownership of the weights and data.",
+            "why_it_matters": "River claims it has the lowest code and scientific loss among open models."
+          },
+          {
+            "category": "Watchlist",
+            "who_cares": "security students and early\u2011career developers",
+            "verdict": "READ",
+            "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+            "source_url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+            "description": "**Anthropic's Mythos AI model flagged a serious OpenBSD vulnerability that dates back to a 1998 commit by Niels Provos.** The flaw lives in the TCP selective and forward acknowledgements code he added in November 1998, letting anyone who knows it crash a machine with a single packet. Provos says the episode shows that old code isn't automatically safe and that you must always imagine how things could go wrong.",
+            "why_it_matters": "You can review legacy networking modules in your projects for similar unchecked packet handling to prevent hidden crash bugs."
+          }
+        ]
+      }
+    }
+  },
+  "rejected_urls": [],
+  "restarted": false,
+  "email": {
+    "status": "sent",
+    "attempts": 0,
+    "last_error": null
+  },
+  "attempts": [],
+  "team": {
+    "stories": [
+      {
+        "id": 0,
+        "title": "Security Resolutions for 2027: A 30-Day Plan for Developers",
+        "url": "https://dev.to/sarahvarghese/security-resolutions-for-2027-a-30-day-plan-for-developers-8bb",
+        "source": "Dev.to",
+        "description": "New year, new threat landscape. Rather than a vague promise to \"be more secure\", this post gives you a concrete 30-day plan, one small task a day for the first month of 2027. Every task takes 5 to 30 minutes, needs no budget, and is based on guidance from OWASP, GitHub and Google's Mandiant team tha",
+        "kind": "guide",
+        "status": "approved",
+        "drafts": 1,
+        "excerpt": "Sarah Varghese\nPosted on Jan 1\n\u2022\nAI-assisted\nSecurity Resolutions for 2027: A 30-Day Plan for Developers\nNew year, new threat landscape. Rather than a vague promise to \"be more secure\", this post gives you a concrete 30-day plan, one small task a day for the first month of 2027. Every task takes 5 to 30 minutes, needs no budget, and is based on guidance from OWASP, GitHub and Google's Mandiant team that appears in the sources below.\nHow to use this plan\nPick a repository or a product you own and work through the list in order. Tick items off in a notes file. If a task does not apply, skip it. The goal is not perfection, it is making the easy attacks harder.\nWeek 1: Accounts and credentials\nTurn on multi-factor authentication for email, your domain registrar, DNS, hosting, source control and cloud console. Prefer an authenticator app or a hardware key to SMS.\nAdd a passkey or security key to the two most important accounts: your email and your source control.\nInstall a password manager and replace reused passwords on the same five accounts first.\nList all API tokens and keys you have created. Delete anything you do not recognise or no longer use.\nShorten token lifetimes. Mandiant suggests personal access tokens and API keys that last at most seven days where practical.\nCheck where secrets live. Search your repositories and shell history for keys, using a scanner such as gitleaks or trufflehog.\nRotate anything the scanner finds. Deleting a leaked key from the latest commit does not remove it from git history.\nWeek 2: Code and dependencies\nCommit your lockfile and install with the lockfile-only command in CI, for example npm ci.\nDisable install scripts where you can, with ignore-scripts=true in your project .npmrc.\nTurn on Dependabot or Renovate and set a cooldown so brand-new releases wait a day or more.\nRun a dependency audit (npm audit, pip-audit, composer audit) and fix what is reachable from user input first.\nPin GitHub Actions to full commit SHAs and set default workflow permissions to read-only.\nReview pull_request_target workflows. If you do not need them, remove them.\nRequire code review on the main branch so one stolen token cannot push straight to production.\nWeek 3: Your running application\nCheck your security headers with curl -I on your site and add Strict-Transport-Security, X-Content-Type-Options and a Content-Security-Policy.\nTest rate limiting\nTreat the plan like a fitness habit. Do one task at the same time every day, and keep the notes file in your repository. After 30 days you will have fixed the most common weaknesses behind the incidents reported in 2026: stolen tokens, poisoned dependencies, weak pipelines, missing backups and slow response.\nWhich task on this list is hardest for you to start? Tell me in the comments and I'll reply.\nSources\nOWASP Cheat Sheet Series, including the npm Security, GitHub Actions Security and Authentication cheat sheets\nGoogle Threat Intelligence Group / Mandiant, \"Batten Down Your Packages\" (July",
+        "proven": true,
+        "note": "",
+        "sentences": [
+          {
+            "kind": "fact",
+            "lead": true,
+            "text": "A concrete 30-day security plan gives developers a daily 5-30-minute task to harden their projects for 2027.",
+            "quote": "this post gives you a concrete 30-day plan, one small task a day for the first month of 2027",
+            "around": "Sarah Varghese\nPosted on Jan 1\n\u2022\nAI-assisted\nSecurity Resolutions for 2027: A 30-Day Plan for Developers\nNew year, new threat landscape. Rather than a vague promise to \"be more secure\", this post gives you a concrete 30-day plan, one small task a day for the first month of 2027. Every task takes 5 to 30 minutes, needs no budget, and is based on guidance from OWASP, GitHub and Google's Mandiant team that appears in the sources below.\nHow to use this plan\nPick a repository or a product you own and work through the list in order. Tick items off in a notes file. If a task does not apply, skip it. The goal is not perfection, it is making the easy attacks harder.\nWeek 1: Accounts and credentials\nTurn on multi-factor authenti"
+          },
+          {
+            "kind": "fact",
+            "lead": false,
+            "text": "Each step needs no budget and follows advice from OWASP, GitHub and Google's Mandiant team.",
+            "quote": "Every task takes 5 to 30 minutes, needs no budget, and is based on guidance from OWASP, GitHub and Google's Mandiant team that appears in the sources below",
+            "around": "Sarah Varghese\nPosted on Jan 1\n\u2022\nAI-assisted\nSecurity Resolutions for 2027: A 30-Day Plan for Developers\nNew year, new threat landscape. Rather than a vague promise to \"be more secure\", this post gives you a concrete 30-day plan, one small task a day for the first month of 2027. Every task takes 5 to 30 minutes, needs no budget, and is based on guidance from OWASP, GitHub and Google's Mandiant team that appears in the sources below.\nHow to use this plan\nPick a repository or a product you own and work through the list in order. Tick items off in a notes file. If a task does not apply, skip it. The goal is not perfection, it is making the easy attacks harder.\nWeek 1: Accounts and credentials\nTurn on multi-factor authentication for email, your domain registrar, DNS, hosting, source control and cloud console. Prefer an authenticator app or a hardware key to SMS.\nAdd a passkey "
+          },
+          {
+            "kind": "fact",
+            "lead": false,
+            "text": "Turn on MFA for email, source control, and other key accounts, then add a passkey.",
+            "quote": "Turn on multi-factor authentication for email, your domain registrar, DNS, hosting, source control and cloud console",
+            "around": "y for the first month of 2027. Every task takes 5 to 30 minutes, needs no budget, and is based on guidance from OWASP, GitHub and Google's Mandiant team that appears in the sources below.\nHow to use this plan\nPick a repository or a product you own and work through the list in order. Tick items off in a notes file. If a task does not apply, skip it. The goal is not perfection, it is making the easy attacks harder.\nWeek 1: Accounts and credentials\nTurn on multi-factor authentication for email, your domain registrar, DNS, hosting, source control and cloud console. Prefer an authenticator app or a hardware key to SMS.\nAdd a passkey or security key to the two most important accounts: your email and your source control.\nInstall a password manager and replace reused passwords on the same five accounts first.\nList all API tokens and keys you have created. Delete anything you do not recognise or no longer use.\nShorten token lifetimes. Mandiant suggests personal access tokens and API keys that last at most seve"
+          },
+          {
+            "kind": "idea",
+            "lead": false,
+            "text": "Check and add missing security headers like HSTS and CSP to your site.",
+            "quote": "Check your security headers with curl -I on your site and add Strict-Transport-Security, X-Content-Type-Options and a Content-Security-Policy",
+            "around": "wn so brand-new releases wait a day or more.\nRun a dependency audit (npm audit, pip-audit, composer audit) and fix what is reachable from user input first.\nPin GitHub Actions to full commit SHAs and set default workflow permissions to read-only.\nReview pull_request_target workflows. If you do not need them, remove them.\nRequire code review on the main branch so one stolen token cannot push straight to production.\nWeek 3: Your running application\nCheck your security headers with curl -I on your site and add Strict-Transport-Security, X-Content-Type-Options and a Content-Security-Policy.\nTest rate limiting on login and password reset.\nCheck object-level access. Log in as one user and try to open another user's record by changing the ID in the URL.\nReview cookies. Session cookies should be Secure, HttpOnly and set a SameSite value.\nTurn off debug modes and verbose error pages in production.\nConfirm HTTPS everywhere , with automatic certificate renewal and an alert before expiry.\nWrite a security.txt file so researchers know how "
+          }
+        ],
+        "problems": [],
+        "draft": {
+          "category": "Career & Learning",
+          "who_cares": "early\u2011career developers who write web apps",
+          "verdict": "READ",
+          "title": "Security Resolutions for 2027: A 30-Day Plan for Developers",
+          "source_url": "https://dev.to/sarahvarghese/security-resolutions-for-2027-a-30-day-plan-for-developers-8bb",
+          "description": "**A concrete 30-day security plan gives developers a daily 5-30-minute task to harden their projects for 2027.** Each step needs no budget and follows advice from OWASP, GitHub and Google's Mandiant team. Turn on MFA for email, source control, and other key accounts, then add a passkey.",
+          "why_it_matters": "Check and add missing security headers like HSTS and CSP to your site."
+        }
+      },
+      {
+        "id": 1,
+        "title": "Chat titles and location data erroneously shared with fraud prevention provider",
+        "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+        "source": "Hacker News",
+        "description": "Chat titles and location data erroneously shared with fraud prevention provider",
+        "kind": "news",
+        "status": "accepted",
+        "drafts": 0,
+        "excerpt": "We recently discovered that we unintentionally sent chat, project, and artifact titles to Sift, a vendor we use to detect fake accounts and fraud. In some limited cases we also shared mobile location data. Sift doesn't need all this data, and we shouldn't have sent it. We're fixing the issue for all users, and Sift is working with us to promptly delete the relevant data from their systems.\nWhat was shared with Sift included:\nChat titles. In most cases these are short summaries automatically generated by Claude, but they can also quote prompts word-for-word, and be edited by users directly. Sift has assured us it does not use this title data to train its models. Full conversations were not shared. Titles were not shared from the Claude API, Amazon Bedrock, Google Vertex AI, Microsoft Foundry, Claude Code in the terminal (CLI), Claude Desktop in third-party (3P) mode, or Claude for Government. Affected surfaces are:\nClaude on the web and Claude Desktop, all plans: June 2024 to December 2026\nClaude Code on the web: January to May 2026\nClaude Code on Claude Desktop: January to December 2026\nClaude Duet on the web and in Claude Desktop: September to December 2026\nPage addresses. If you opened Claude from a link with a pre-filled prompt, the address may have included that prompt. On Claude Console, page addresses may have included search text, usage filters, or the start of a prompt from a shared Playground link. API requests and responses were not shared.\nLocation, in limited cases. If a user had given the Claude mobile app location access, Sift may have collected your device's location on apps released between September 2025 and July 2026.\nWe\u2019re continuing to investigate and will update this page if we discover any further erroneous data sharing with Sift.\nWhat happens next\nIf you use Claude on iOS or Android, make sure your app is version 1.260709 or later. If you use Claude or Claude Duet on the web or in Claude Desktop, refresh any open tabs and restart Claude Desktop. We're auditing the data we share with all other vendors and will share any further updates.",
+        "proven": true
+      },
+      {
+        "id": 2,
+        "title": "Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
+        "url": "https://pathguided.com/reports/workhorses",
+        "source": "Hacker News",
+        "description": "Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
+        "kind": "news",
+        "status": "approved",
+        "drafts": 1,
+        "excerpt": "Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks\nLow-cost coding models already know how to write most of the code; they fall short on real repositories because they stop before checking their own edge cases. Adding a thin runtime layer around Pi (a minimal open-source coding agent) closed that gap without training weights or calling a larger model, lifting coding pass rates by roughly 20 percentage points and bringing sub-dollar runs past Claude Opus 5.5.\nRyan Mahoney\n\u00b7\nDec 21, 2026\n\u00b7\nPreprint (not peer reviewed)\nRead preprint\nInspect pi-modulator\nCite paper\nHow Pi Modulator works\nCoding benchmark (28 tasks, 1,258 runs)\nEqual weight across 28 tasks (3 most recent runs each) \u00b7 top 4 routes are within the 28-task confidence interval of Opus\nModel\nServing route\nStock Pi\nGuided Pi\nChange\nGuided cost\nGuided time\nDeepSeek V4.1 Flash\nDeepSeek Official\n77.4% (65/84)\n97.6% (82/84)\n+20.2 pp\n$0.62\u2020\n22.0 min\u2020\nMuse Ember 1.1\nMeta\n67.9% (57/84)\n94.0% (79/84)\n+26.2 pp\n$0.18\u2020\n17.1 min\u2020\nMistral 5 Flash*\nMistral AI\n79.8% (67/84)\n94.0% (78/82)\n+14.3 pp\n$0.71\n23.1 min\nDeepSeek V4.1 Flash\nIsoquant (US, zero-retention)\n70.2% (59/84)\n92.9% (78/84)\n+22.6 pp\n$0.73\n33.1 min\nGPT-6 Luna\nOpenAI\n46.4% (39/84)\n57.1% (48/84)\n+10.7 pp\n$0.34\n59.6 min\nQwen4 35B A3B\nMorph\n38.1% (32/84)\n56.0% (47/84)\n+17.9 pp\n$0.30\n50.1 min\nHY4 Flash\nTencent Cloud\n36.9% (31/84)\n54.8% (46/84)\n+17.9 pp\n$0.15\n22.3 min\nClaude Opus 5.5 (Stock Pi reference)\nAnthropic\n92.9%\n(78/84)\n\u2014\nReference\n$3.77\n12.1 min\nCode review benchmark (14 patches, 419 runs)\n10 defective patches and 4 clean controls \u00b7 equal weight across 14 patches (2 reviews each) \u00b7 coding rank did not predict review rank\nModel\nServing route\nStock Pi\nGuided Pi\nChange\nGuided bugs\nGuided clean\nGuided cost / time\nDeepSeek V4.1 Flash\nDeepSeek Official\n50.0%\n89.3% (25/28)\n+39.3 pp\n19/20\n6/8\n$0.25 \u00b7 9.2 min\nMuse Ember 1.1\nMeta\n57.1%\n85.7% (24/28)\n+28.6 pp\n18/20\n6/8\n$0.03 \u00b7 2.7 min\nHY4 Flash\nTencent Cloud\n50.0%\n78.6% (22/28)\n+28.6 pp\n14/20\n8/8\n$0.03 \u00b7 4.5 min\nDeepSeek V4.1 Flash\nIsoquant (US, zero-retention)\n50.0%\n67.9% (19/28)\n+17.9 pp\n16/20\n3/8\nsee paper\nMistral 5 Flash*\nMistral AI\n25.0%\n50.0% (14/28)\n+25.0 pp\n13/20\n1/8\nsee paper\nGPT-6 Luna\nOpenAI\n21.4%\n46.4% (13/28)\n+25.0 pp\n8/20\n5/8\nsee paper\nQwen4 35B A3B\nMorph\n50.0%\n46.4% (13/28)\n\u22123.6 pp\n6/20\n7/8\nsee paper\nClaude Opus 5.5 (Stock Pi reference)\nAnthropic\n75.0%\n(20/27)\n\u2014\nReference\n12/19\n8\nCandidate models had to list uncached input at \u2264 $0.30/MTok and cost under $35 per billion tokens on our measured agent mix, where 95.1% of tokens are prompt-cache reads ($9.36/1B on Muse Ember 1.1 and $33.37/1B peak on DeepSeek V4.1 Flash vs. $616.60/1B on Claude Opus 5.5; Qwen4 was served on Morph and priced at Alibaba Cloud's $10.11/1B list rate). *Mistral 5 Flash ($39.68/1B) sits just above the $35/1B screen as a boundary comparison, and 2 guided coding runs that called a second model were excluded (78/82 attempts; 94.0% equal-weighted across 28 tasks). DeepSeek Official and Isoquant ran d",
+        "proven": true,
+        "note": "Practical technique to boost coding agent performance significantly.",
+        "sentences": [
+          {
+            "kind": "fact",
+            "lead": true,
+            "text": "Three inexpensive coding models outperformed Claude Opus 5.5 on a 28-task benchmark, showing they can beat a high-end model even at low cost.",
+            "quote": "Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
+            "around": "Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks\nLow-cost coding models already know how to write most of the code; they fall short on real repositories because they stop before checking their own edge cases. Adding a thin runtime layer around Pi (a minimal open-source coding agent) closed that gap without training weights or calling a larger model, lifting coding pass rates by roughly 20 percentage points and bringing sub-dollar runs past Claude Opus 5.5.\nRyan Mahoney\n\u00b7\nDec 21, 2026\n\u00b7\nPreprin"
+          },
+          {
+            "kind": "fact",
+            "lead": false,
+            "text": "By wrapping the open-source Pi agent with a thin runtime layer, the system lifted coding pass rates by about 20 percentage points without retraining or calling a larger model.",
+            "quote": "Adding a thin runtime layer around Pi (a minimal open-source coding agent) closed that gap without training weights or calling a larger model, lifting coding pass rates by roughly 20 percentage points",
+            "around": "Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks\nLow-cost coding models already know how to write most of the code; they fall short on real repositories because they stop before checking their own edge cases. Adding a thin runtime layer around Pi (a minimal open-source coding agent) closed that gap without training weights or calling a larger model, lifting coding pass rates by roughly 20 percentage points and bringing sub-dollar runs past Claude Opus 5.5.\nRyan Mahoney\n\u00b7\nDec 21, 2026\n\u00b7\nPreprint (not peer reviewed)\nRead preprint\nInspect pi-modulator\nCite paper\nHow Pi Modulator works\nCoding benchmark (28 tasks, 1,258 runs)\nEqual weight across 28 tasks (3 most recent runs each) \u00b7 top 4 routes are within the 28-task confidence interval of Opus\nModel\nServing route\nStock Pi\nGuided Pi\nChange\nGuided cost\nGuided time\nDeepSeek V4.1 Flash\nDeepSeek Official\n7"
+          },
+          {
+            "kind": "fact",
+            "lead": false,
+            "text": "The runtime uses a brief Turn-1 summary and activates mid-run guards only when a tool result hits a watched failure state, letting cheap models self-review and fix their output.",
+            "quote": "After a brief Turn-1 environment summary, mid-run guards add zero tokens unless a tool result hits a watched failure state (such as a truncated write, shell file-patching, broken passing tests, or green tests with an unread diff",
+            "around": "% to 61.9%), while lowering scores on smaller models by 5.1 to 6.7 points (DeepSeek V4.1 Flash fell from 28.9% to 23.8%; Claude Sonnet 5.5 fell from 41.6% to 34.9%). Low-cost models lose accuracy without harness scaffolding, yet pasting multi-page checklists into the opening prompt burns context and can send smaller models into tool-call loops.\n@pathguided/pi-modulator extends Pi using declarative JSON profiles rather than a long upfront prompt. After a brief Turn-1 environment summary, mid-run guards add zero tokens unless a tool result hits a watched failure state (such as a truncated write, shell file-patching, broken passing tests, or green tests with an unread diff). On multi-requirement coding tasks, completion gates check that requirements map to passing post-edit tests, and most guided coding runs (80.9%, or 66 of 84 on official DeepSeek) finish with a fresh-session self-review and bounded repair pass by the same low-cost model. In code review, the runtime assembles the specification, diff, named invariants, and fixed verdict format before Turn 1.\nExample build rule from deepseek-official-v2.profile.jso"
+          },
+          {
+            "kind": "idea",
+            "lead": false,
+            "text": "Adding a JSON profile can boost coding pass rates on average.",
+            "quote": "Across all seven coding routes, pass rates rose +18.5 pp on average (95% CI 12.4 to 25.0; all gains except Mistral 5 Flash and GPT-6 Luna remained significant after Holm correction",
+            "around": "22/28)\n+28.6 pp\n14/20\n8/8\n$0.03 \u00b7 4.5 min\nDeepSeek V4.1 Flash\nIsoquant (US, zero-retention)\n50.0%\n67.9% (19/28)\n+17.9 pp\n16/20\n3/8\nsee paper\nMistral 5 Flash*\nMistral AI\n25.0%\n50.0% (14/28)\n+25.0 pp\n13/20\n1/8\nsee paper\nGPT-6 Luna\nOpenAI\n21.4%\n46.4% (13/28)\n+25.0 pp\n8/20\n5/8\nsee paper\nQwen4 35B A3B\nMorph\n50.0%\n46.4% (13/28)\n\u22123.6 pp\n6/20\n7/8\nsee paper\nClaude Opus 5.5 (Stock Pi reference)\nAnthropic\n75.0%\n(20/27)\n\u2014\nReference\n12/19\n8/8\n$1.04 \u00b7 3.3 min\nAcross all seven coding routes, pass rates rose +18.5 pp on average (95% CI 12.4 to 25.0; all gains except Mistral 5 Flash and GPT-6 Luna remained significant after Holm correction). In code review, average accuracy rose +23.0 pp (95% CI 7.1 to 39.8), and no single route differed significantly from Opus across 14 patches (Opus had 19 eligible defective-patch runs; Stock Pi cost, time, and counts are shown on the Opus reference rows). \u2020Coding cost and time for DeepSeek Official and Ember come from a separate 1-attempt-per-task pass after a brief latency-tuning round. Spec Gym 2 grades 26 tasks from seven private repositorie"
+          }
+        ],
+        "problems": [],
+        "draft": {
+          "category": "Cool Tool",
+          "who_cares": "students building coding assistants",
+          "verdict": "READ",
+          "title": "Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
+          "source_url": "https://pathguided.com/reports/workhorses",
+          "description": "**Three inexpensive coding models outperformed Claude Opus 5.5 on a 28-task benchmark, showing they can beat a high-end model even at low cost.** By wrapping the open-source Pi agent with a thin runtime layer, the system lifted coding pass rates by about 20 percentage points without retraining or calling a larger model. The runtime uses a brief Turn-1 summary and activates mid-run guards only when a tool result hits a watched failure state, letting cheap models self-review and fix their output.",
+          "why_it_matters": "Adding a JSON profile can boost coding pass rates on average."
+        }
+      },
+      {
+        "id": 3,
+        "title": "A 403 From the YouTube API Is Not One Error",
+        "url": "https://dev.to/rajan_elangovan_5f24de9a5/a-403-from-the-youtube-api-is-not-one-error-5e41",
+        "source": "Dev.to",
+        "description": "if (err.status === 403) {\n  return res.status(403).json({ message: \"YouTube API limit reached, try again later\" });\n}\n\n\n\n\n\n\nThat handler is wrong most of the time. In the YouTube Data API, a 403 can mean the project's daily quota is gone, that you are sending requests too quickly, that the caller ma",
+        "kind": "guide",
+        "status": "approved",
+        "drafts": 1,
+        "excerpt": "Raj Aravind\nPosted on Jan 1\n\u2022\nAI-assisted\nA 403 From the YouTube API Is Not One Error\nif ( err . status === 403 ) {\nreturn res . status ( 403 ) . json ( { message : \"YouTube API limit reached, try again later\" } ) ;\n}\nThat handler is wrong most of the time. In the YouTube Data API, a 403 can mean the project's daily quota is gone, that you are sending requests too quickly, that the caller may not touch this playlist, or that the playlist is full. \"Try again later\" is good advice for one of those, needs a specific time for another, and is useless for the rest.\nThe HTTP status tells you which family an error belongs to. The decision you need to make depends on the reason string inside the body.\nWhere the reason lives\nA YouTube error body looks like this:\n{\n\"error\" : {\n\"code\" : 403 ,\n\"message\" : \"\u2026\" ,\n\"errors\" : [ { \"domain\" : \"youtube.quota\" , \"reason\" : \"quotaExceeded\" , \"message\" : \"\u2026\" } ]\n}\n}\nThe errors reference lists reasons per method. A few that matter for almost any integration:\nStatus\nReason\nWhat fixes it\n403\nquotaExceeded\nWaiting for the daily reset\n403\nrateLimitExceeded\nSlowing down, then retrying\n403\nplaylistItemsNotAccessible\nA different account or playlist\n403\nplaylistContainsMaximumNumberOfVideos\nAnother playlist\n401\nauthError , expired\nReconnecting the account\n401\nyoutubeSignupRequired\nCreating a YouTube channel\n400\ninvalidPageToken\nRestarting the list\nLook at the two 401 groups. If you treat every 401 as an expired token, a user whose Google account has no YouTube channel gets asked to reconnect. They do, it \"succeeds\", and the next call fails in the same way. Nothing on screen hints that reconnecting can't help.\nClassify by remedy\nError classes are often named after what went wrong. It's more useful to name them after who can fix it, and when , because that decides everything downstream: whether to retry, what to tell the user, and whether to wake somebody up.\n// file: classify.mjs\nconst BY_REASON = {\nquotaExceeded : \"wait_for_reset\" ,\ndailyLimitExceeded : \"wait_for_reset\" ,\nrateLimitExceeded : \"slow_down\" ,\nuserRateLimitExceeded : \"slow_down\" ,\nuserRequestsExceedRateLimit : \"slow_down\" ,\nbackendError : \"retry_soon\" ,\nauthError : \"reconnect\" ,\nexpired : \"reconnect\" ,\nyoutubeSignupRequired : \"needs_channel\" ,\nplaylistItemsNotAccessible : \"not_allowed\" ,\nplaylistContainsMaximumNumberOfVideos : \"target_full\" ,\n} ;\nconst POLICY = {\nwait_for_reset\ndailyLimitExceeded , userRateLimitExceeded and backendError aren't in the YouTube tables quoted above. They're included defensively, because other Google API clients handle them and an extra row costs nothing.\nKeep the wording out of the classifier\nThe classifier returns facts. The sentence shown to a person belongs to the screen that shows it, because the best advice depends on what they were doing:\nconst COPY = {\nneeds_channel : \"This Google account has no YouTube channel yet. Create one, or connect a different account.\" ,\nreconnect : \"Your YouTube connection has expired. Reconnect to contin",
+        "proven": true,
+        "note": "Fixes a common, subtle API error handling mistake.",
+        "sentences": [
+          {
+            "kind": "fact",
+            "lead": true,
+            "text": "The author shows that a generic 403 handler is often wrong because a YouTube API 403 can mean quota exhausted, rate-limit, permission or a full playlist.",
+            "quote": "In the YouTube Data API, a 403 can mean the project's daily quota is gone, that you are sending requests too quickly, that the caller may not touch this playlist, or that the playlist is full",
+            "around": "Raj Aravind\nPosted on Jan 1\n\u2022\nAI-assisted\nA 403 From the YouTube API Is Not One Error\nif ( err . status === 403 ) {\nreturn res . status ( 403 ) . json ( { message : \"YouTube API limit reached, try again later\" } ) ;\n}\nThat handler is wrong most of the time. In the YouTube Data API, a 403 can mean the project's daily quota is gone, that you are sending requests too quickly, that the caller may not touch this playlist, or that the playlist is full. \"Try again later\" is good advice for one of those, needs a specific time for another, and is useless for the rest.\nThe HTTP status tells you which family an error belongs to. The decision you need to make depends on the reason string inside the body.\nWhere the reason lives\nA YouTube error body looks like this:\n{\n\"error\" : {\n\"code\" : 403 ,\n\"message\" : \"\u2026\" ,\n\"errors\" : [ { \"domain\" : \"youtube.quota\" , \"reason\" : \"quotaExceeded\" , \"message\" : \"\u2026\" "
+          },
+          {
+            "kind": "fact",
+            "lead": false,
+            "text": "Instead of looking only at the HTTP status, you should read the reason string inside the error body to decide what to do.",
+            "quote": "The decision you need to make depends on the reason string inside the body",
+            "around": "I limit reached, try again later\" } ) ;\n}\nThat handler is wrong most of the time. In the YouTube Data API, a 403 can mean the project's daily quota is gone, that you are sending requests too quickly, that the caller may not touch this playlist, or that the playlist is full. \"Try again later\" is good advice for one of those, needs a specific time for another, and is useless for the rest.\nThe HTTP status tells you which family an error belongs to. The decision you need to make depends on the reason string inside the body.\nWhere the reason lives\nA YouTube error body looks like this:\n{\n\"error\" : {\n\"code\" : 403 ,\n\"message\" : \"\u2026\" ,\n\"errors\" : [ { \"domain\" : \"youtube.quota\" , \"reason\" : \"quotaExceeded\" , \"message\" : \"\u2026\" } ]\n}\n}\nThe errors reference lists reasons per method. A few that matter for almost any integration:\nStatus\nReason\nWhat fixes it\n403\nquotaExceeded\nWaiting for the daily reset\n403\nrateLimitExceeded\nSlowing down, then retrying\n403\nplaylistItemsNotAccess"
+          },
+          {
+            "kind": "fact",
+            "lead": false,
+            "text": "The provided classifier maps each reason to a remedy (like wait_for_reset or slow_down) and tells you whether to retry or alert the team.",
+            "quote": "Error classes are often named after what went wrong. It's more useful to name them after who can fix it, and when , because that decides everything downstream",
+            "around": "eos\nAnother playlist\n401\nauthError , expired\nReconnecting the account\n401\nyoutubeSignupRequired\nCreating a YouTube channel\n400\ninvalidPageToken\nRestarting the list\nLook at the two 401 groups. If you treat every 401 as an expired token, a user whose Google account has no YouTube channel gets asked to reconnect. They do, it \"succeeds\", and the next call fails in the same way. Nothing on screen hints that reconnecting can't help.\nClassify by remedy\nError classes are often named after what went wrong. It's more useful to name them after who can fix it, and when , because that decides everything downstream: whether to retry, what to tell the user, and whether to wake somebody up.\n// file: classify.mjs\nconst BY_REASON = {\nquotaExceeded : \"wait_for_reset\" ,\ndailyLimitExceeded : \"wait_for_reset\" ,\nrateLimitExceeded : \"slow_down\" ,\nuserRateLimitExceeded : \"slow_down\" ,\nuserRequestsExceedRateLimit : \"slow_down\" ,\nbackendError : \"retry_soon\" ,\nauthError : \"reconnect\" ,\nexpired : \"reconnect\" ,\nyoutubeSignupRequired : \"needs_channel\" ,\nplaylistItemsNotAcc"
+          },
+          {
+            "kind": "idea",
+            "lead": false,
+            "text": "If you keep treating every 401 as an expired token, users without a YouTube channel will be stuck in a reconnect loop.",
+            "quote": "If you treat every 401 as an expired token, a user whose Google account has no YouTube channel gets asked to reconnect",
+            "around": "tter for almost any integration:\nStatus\nReason\nWhat fixes it\n403\nquotaExceeded\nWaiting for the daily reset\n403\nrateLimitExceeded\nSlowing down, then retrying\n403\nplaylistItemsNotAccessible\nA different account or playlist\n403\nplaylistContainsMaximumNumberOfVideos\nAnother playlist\n401\nauthError , expired\nReconnecting the account\n401\nyoutubeSignupRequired\nCreating a YouTube channel\n400\ninvalidPageToken\nRestarting the list\nLook at the two 401 groups. If you treat every 401 as an expired token, a user whose Google account has no YouTube channel gets asked to reconnect. They do, it \"succeeds\", and the next call fails in the same way. Nothing on screen hints that reconnecting can't help.\nClassify by remedy\nError classes are often named after what went wrong. It's more useful to name them after who can fix it, and when , because that decides everything downstream: whether to retry, what to tell the user, and whether to wake somebody up.\n// file: classify.mjs\nconst BY_REASON = {\nquotaExceeded : \"wait_for_reset\" ,"
+          }
+        ],
+        "problems": [],
+        "draft": {
+          "category": "Ecosystem Update",
+          "who_cares": "backend developers who integrate YouTube Data API",
+          "verdict": "READ",
+          "title": "A 403 From the YouTube API Is Not One Error",
+          "source_url": "https://dev.to/rajan_elangovan_5f24de9a5/a-403-from-the-youtube-api-is-not-one-error-5e41",
+          "description": "**The author shows that a generic 403 handler is often wrong because a YouTube API 403 can mean quota exhausted, rate-limit, permission or a full playlist.** Instead of looking only at the HTTP status, you should read the reason string inside the error body to decide what to do. The provided classifier maps each reason to a remedy (like wait_for_reset or slow_down) and tells you whether to retry or alert the team.",
+          "why_it_matters": "If you keep treating every 401 as an expired token, users without a YouTube channel will be stuck in a reconnect loop."
+        }
+      },
+      {
+        "id": 4,
+        "title": "How to Write to a File in Go and When to Use Each Approach",
+        "url": "https://www.freecodecamp.org/news/how-to-write-to-a-file-in-go-and-when-to-use-each-approach/",
+        "source": "FreeCodeCamp",
+        "description": "Writing data to a file is a common task in Go applications. You might need to save application logs, export data to CSV, generate reports, or store information for later use. Go provides several ways",
+        "kind": "guide",
+        "status": "accepted",
+        "drafts": 0,
+        "excerpt": "December 31, 2026\n/\n#Go Language\nHow to Write to a File in Go and When to Use Each Approach\nOrim Dominic Adah\nWriting data to a file is a common task in Go applications. You might need to save application logs, export data to CSV, generate reports, or store information for later use.\nGo provides several ways to write data to files, but three approaches you'll encounter frequently are os.WriteFile , os.Create , and bufio.Writer .\nIn this tutorial, you'll learn how each approach works, explore practical code examples, and benchmark buffered and unbuffered writes to understand the performance differences.\nBy the end, you'll know which method to choose for different file-writing scenarios.\nTable of Contents\nPrerequisites\nTo follow along with this tutorial, you'll need:\nGo 1.24+ installed on your computer. Any recent version of Go will work.\nAn understanding of basic Go: functions, slices, loops, and defer\nA terminal where you can run Go programs\nWhat Happens When a Program Writes to a File?\nWriting data to a file generally involves three steps:\nOpen : The program asks the operating system kernel to open the file and return a file handle (a reference to the file it wants to write to). If the file exists on the disk, the operating system returns the file handle to the program, otherwise, it returns an error indicating that the file couldn't be found.\nWrite : The program passes the bytes to be written to the operating system and which writes the bytes to the file. The program doesn't write to the file directly. Instead, the operating system manages the transfer of data to the file.\nWhen a program asks the operating system to write data to a file, it makes a system call (syscall). System calls introduce overhead, particularly when performed frequently.\nClose : The program notifies the operating system that it's done when it has finished sending all the bytes. It does this by closing the file handle. This step is important because an open file consumes system resources. Closing it releases the resources for other programs to use.\nErrors can appear during any of the three steps. For example, if the disk is full, the program won't be able to send more bytes to the OS, and that results in an error. If the program doesn't have write permission for a file, an error will be thrown too.\nThis three-step process is important because it influences which of the following method\nbufio.NewWriterSize and bufio.NewWriter return a writer that has the bufio.Writer interface. Use bufio.Writer when a loop performs many small writes: logs, CSV or JSONL exports, generated files of any large size.\nDoes Buffering Improve Performance?\nFewer system calls sounds nice, but let's be factual and discuss the actual numbers. The program in the snippet below writes the same 10,000 lines (about 37 bytes per line, roughly 370 KB in total), through the same loop twice. In one, it writes it straight to the file (unbuffered) and in the other, through a default bufio.NewWriter (buffered).\npack",
+        "proven": true
+      },
+      {
+        "id": 5,
+        "title": "How to Integrate Local LLMs With Ollama and Python",
+        "url": "https://realpython.com/ollama-python/",
+        "source": "Real Python",
+        "description": "Learn how to integrate your Python projects with local models (LLMs) using Ollama for enhanced privacy and cost efficiency.",
+        "kind": "guide",
+        "status": "accepted",
+        "drafts": 0,
+        "excerpt": "How to Integrate Local LLMs With Ollama and Python\nby Leodanis Pozo Ramos\nUpdated Dec 31, 2026\nReading time estimate 17m\nComments\nintermediate\nai\ntools\nRemove ads\nRecommended Course\nHow to Get Started With Ollama\n(56m)\nIntegrating local large language models (LLMs) into your Python projects using Ollama is a great strategy for improving privacy, reducing costs, and building offline-capable AI-powered apps.\nOllama is an open-source platform that makes it straightforward to run modern LLMs locally on your machine. Once you\u2019ve set up Ollama and pulled the models you want to use, you can connect to them from Python using the ollama library.\nHere\u2019s a quick demo:\nIn this tutorial, you\u2019ll integrate local LLMs into your Python projects using the Ollama platform and its Python SDK.\nYou\u2019ll first set up Ollama and pull a couple of LLMs. Then, you\u2019ll learn how to use chat, text generation, and tool calling from your Python code. These skills will enable you to build AI-powered apps that run locally, improving privacy and cost efficiency.\nGet Your Code: Click here to download a tool-calling example where a local model calls a Python function through Ollama.\nTake the Quiz: Test your knowledge with our interactive \u201cHow to Integrate Local LLMs With Ollama and Python\u201d quiz. You\u2019ll receive a score upon completion to help you track your learning progress:\nInteractive Quiz\nHow to Integrate Local LLMs With Ollama and Python\nCheck your understanding of using Ollama with Python to run local LLMs, generate text, chat, and call tools for private, offline apps.\nPrerequisites\nTo work through this tutorial, you\u2019ll need the following resources and setup:\nOllama installed and running : You\u2019ll need Ollama to use local LLMs. You\u2019ll get to install it and set it up in the next section.\nPython 3.8 or higher : You\u2019ll be using Ollama\u2019s Python software development kit (SDK) , which requires Python 3.8 or higher. If you haven\u2019t already, install Python on your system to fulfill this requirement.\nModels to use : You\u2019ll use llama3.2:latest and codellama:latest in this tutorial. You\u2019ll download them in the next section.\nCapable hardware : You need relatively powerful hardware to run Ollama\u2019s models locally, as they may require considerable resources, including memory, disk space, and CPU power. You may not need a GPU for this tutorial, but local models will run much faster if you have one.\nWith these\nIn the following sections, you\u2019ll learn the basics of how to use these tools to integrate local LLMs into your Python applications and projects.\nInteract With Ollama\u2019s Chat Interface\nHere\u2019s a minimal chat example in Python that resembles the command-line example from the previous section:\nLanguage: Python\n>>> from ollama import chat\n>>> messages = [\n... {\n... \"role\" : \"user\" ,",
+        "proven": true
+      },
+      {
+        "id": 6,
+        "title": "Kaban",
+        "url": "https://github.com/AffPapa/Kaban",
+        "source": "GitHub",
+        "description": "Kaban: Browser & Workspace \u2014 a Mac browser on WebKit where every window is a separate profile with its own cookies, proxy and passwords. Documents, spreadsheets, notes and mail included.",
+        "kind": "tool",
+        "status": "accepted",
+        "drafts": 0,
+        "excerpt": "# Kaban: Browser & Workspace\n**A Mac browser where every window is a separate profile \u2014 with documents, spreadsheets, notes and mail next to it.**\n**Website** \u00b7 **Download** \u00b7 **Help** \u00b7 **Privacy**\nEnglish \u00b7 \u0420\u0443\u0441\u0441\u043a\u0438\u0439\nKaban is built on WebKit, the engine of Safari. Each profile opens in its own window and keeps its own cookies, sign-ins, history, proxy and passwords, so you can use several accounts of the same website side by side. Kaban Hub is one window for all profiles and for your working files. Everything is stored on your Mac.\n## What it does\nProfiles. Separate cookies, history, bookmarks and passwords for each profile. Groups, tags, stages, filters and saved lists keep dozens of profiles in order.\nA proxy per profile. HTTP, HTTPS and SOCKS5. Paste a list and Kaban checks address, country and delay. If the proxy is down, the profile does not connect directly unless you allow it.\nHome. Profiles, recent documents, tables, notes and new mail on one page. You choose the blocks and their order.\nDocuments. Write your own texts, open and save Word files, view PDF. Deleted documents stay in Trash for 30 days; an earlier version opens as a copy.\nSpreadsheets. Tables with formulas. Opens CSV and Excel files, filters rows, saves back to Excel.\nMail with codes. Read Gmail, Yandex and other IMAP mailboxes, each through its profile's proxy. Copy a confirmation code in one click. Read-only: nothing changes in the mailbox.\nAlso inside:\n- **Notes** \u2014 shared and per profile, kept as plain Markdown files.\n- **Temporary Mail** \u2014 an address for sign-ups in one click (optional, see Privacy).\n- **Quick Search (\u2318K)** \u2014 finds a profile, tab, bookmark, note, document, saved message or command.\n- **Backup** \u2014 the Kaban database (profiles, groups, bookmarks, history, settings) in one file, by button or on a schedule; a password protects the copy, and a single profile can be restored from it. Documents, notes and mail are not part of the backup: export them separately.\n- **Kaban Lock** \u2014 hides every window until Touch ID or your Mac password. It is a curtain, not disk encryption.\nThe full list is in the user guide.\n## Install\n1. Download `Kaban-1.2.1-arm64.dmg` from the latest release.\n2. Open the disk image and drag **Kaban** into **Applications**.\n3. Start Kaban, create a profile and open a website. Press **\u2318N** in Kaban Hub for a second profile: it has its own session.\n**Require\n- Profiles, documents, spreadsheets and notes are stored on your Mac. Passwords for websites, proxies and mailboxes are kept in the macOS Keychain.\n- No telemetry, no analytics, no ads.\n- Each profile can have its own proxy. A mailbox connects through the proxy of its profile.\n- Websites and services you connect receive network requests, as in any browser. Search suggestions go to the search engine you chose; a proxy check uses external services to find the network address.\n- One exception to \"everything on your Mac\" is the optional **Temporary Mail**: its addresses and incoming messages are s",
+        "proven": true
+      },
+      {
+        "id": 7,
+        "title": "River-1-Base: 2.66T-parameter open-weight model",
+        "url": "https://river.ai/river-1-base",
+        "source": "Hacker News",
+        "description": "River-1-Base: 2.66T-parameter open-weight model",
+        "kind": "news",
+        "status": "approved",
+        "drafts": 1,
+        "excerpt": "Dec 31, 2026 \u00b7 The River AI Team\nIntroducing River-1-Base Open-Weight Pretraining Beyond Frontier Efficiency\nToday we are releasing River-1-Base , a 2.66-trillion-parameter open-weight foundation model that activates 52.8B parameters per token (50\u00d7 sparsity) with a native 1M-token context . Built end-to-end by a team of 4 in ~60 days on NVIDIA GB300 GPUs at unprecedented training efficiency (57% MFU) , River-1-Base outperforms base and post-trained models built with 2\u00d7 to 10\u00d7 more pretraining compute.\nDeveloped in the United States, River-1-Base advances two core goals at River:\nCreate the world\u2019s best open-weight models here in the US.\nCreate open-weight models that compete with frontier proprietary models. Our mission is for organizations to fully own the models they use day to day, and to be able to improve them. We are working hard to make that happen.\nDownload weights on Hugging Face \u2197 (opens in a new tab)\nCollaborate on post-training \u203a\nRiver Console \u2197 (opens in a new tab)\nPrivate Eval Set (Dec 2026) \u00b7 OSS NewFiles (Dec 23\u201329, n = 444 \u00b7 4K window, 2K stride)\nHeld-out loss vs. pretraining compute\n\u2605 River-1-Base\nRiver-0 \u2192 River-1\nBase / recovered\nPost-trained*\nUndisclosed tokens (est. 500 TPP)\nEstimated pretraining compute ( 6 \u00d7 N active \u00d7 D FLOPs, log scale, excluding post-training and recovery) versus raw UTF-8 bits per byte (lower is better) on our Private Eval Set (Dec 2026) . The solid line connects River-0-Base ( 23.35B active, 6.50T tokens) and River-1-Base ( 52.80B active, 15.42T tokens), with dotted blue lines marking River-1-Base on both axes. An asterisk marks each post-trained release. Its paired \u201crec.\u201d point shows the same model after fitting a rank-16 LoRA adapter on 56 MB of web text, code and LaTeX. Both points use the same pretraining compute estimate. For external models with undisclosed token counts (hollow diamonds), we show hypothetical 500-TPP budgets ( Amazon Ergo ~27.5T , Kimi K3.1 Pro ~52.0T ).\n50.4\u00d7 sparsity\n2.66T total / 52.8B active \u00b7 1,536 experts/layer\n15.42T tokens\n4.88 \u00d7 10 24 FLOPs \u00b7 1M native context\n57.3% MFU\nSustained BF16-eq (57.7% peak) on 2,304 GB300s\n97.7% goodput\nSteady-state 24h median \u00b7 ~500 ms snapshot reload\nTraining a 50\u00d7-Sparse Model at 57% MFU\nMaking frontier open-weight models practical comes down to two numbers that multiply together during pretraining:\nSample Efficiency\nLearning more per token\nDense and m\nWant to post-train River-1-Base or another open-weight model on your proprietary codebase, enterprise workflows, or RL environments? Our research and engineering team partners directly with companies to design custom SFT, distillation, and RL recipes on the River API.\nCollaborate with our team \u2192\nWeights on Hugging Face \u2197 (opens in a new tab)\nExplore River API docs \u2197 (opens in a new tab)\nReferences\nDeepSeek-AI. DeepSeek-V3 Technical Report (Multi-Head Latent Attention and auxiliary-loss-free load balancing).\nDefa Zhu et al. Hyper-Connections , extended with Doubly-Stochastic Birkhoff / Sinkhorn",
+        "proven": true,
+        "note": "Massive open-weight model release is a major industry milestone.",
+        "sentences": [
+          {
+            "kind": "fact",
+            "lead": true,
+            "text": "River AI released the River-1-Base model, a 2.66 trillion-parameter open-weight foundation you can download from Hugging Face.",
+            "quote": "Today we are releasing River-1-Base , a 2.66-trillion-parameter open-weight foundation model that activates 52.8B parameters per token (50\u00d7 sparsity) with a native 1M-token context",
+            "around": "Dec 31, 2026 \u00b7 The River AI Team\nIntroducing River-1-Base Open-Weight Pretraining Beyond Frontier Efficiency\nToday we are releasing River-1-Base , a 2.66-trillion-parameter open-weight foundation model that activates 52.8B parameters per token (50\u00d7 sparsity) with a native 1M-token context . Built end-to-end by a team of 4 in ~60 days on NVIDIA GB300 GPUs at unprecedented training efficiency (57% MFU) , River-1-Base outperforms base and post-trained models built with 2\u00d7 to 10\u00d7 more pretraining compute.\nDeveloped in the United States, River-1-Base advances two core goals at River:\nCreate the world\u2019s best open-weight models here in the US.\nCreate open-weight models that compete with frontier proprietary models. Our mission is for or"
+          },
+          {
+            "kind": "fact",
+            "lead": false,
+            "text": "It activates 52.8 billion parameters per token thanks to 50\u00d7 sparsity.",
+            "quote": "activates 52.8B parameters per token (50\u00d7 sparsity",
+            "around": "Dec 31, 2026 \u00b7 The River AI Team\nIntroducing River-1-Base Open-Weight Pretraining Beyond Frontier Efficiency\nToday we are releasing River-1-Base , a 2.66-trillion-parameter open-weight foundation model that activates 52.8B parameters per token (50\u00d7 sparsity) with a native 1M-token context . Built end-to-end by a team of 4 in ~60 days on NVIDIA GB300 GPUs at unprecedented training efficiency (57% MFU) , River-1-Base outperforms base and post-trained models built with 2\u00d7 to 10\u00d7 more pretraining compute.\nDeveloped in the United States, River-1-Base advances two core goals at River:\nCreate the world\u2019s best open-weight models here in the US.\nCreate open-weight models that compete with frontier proprieta"
+          },
+          {
+            "kind": "fact",
+            "lead": false,
+            "text": "You can fine-tune or extend the model with the River API or River Console while keeping full ownership of the weights and data.",
+            "quote": "On the River API , engineering teams can specialize open-weight models on their own codebases, schemas, tools, and domain rewards directly from Python using SFT , asynchronous RL ( AsyncTrainer ) , on-policy distillation , and custom loss functions",
+            "around": "ights, Permissive Licensing, and Post-Training on the River API\nWe are releasing River-1-Base on Hugging Face (opens in a new tab) under the permissive River Open Model License : unrestricted commercial use, research, fine-tuning, RL, distillation, and redistribution for organizations of any size, requiring only that any distributed derivative or downstream model clearly carry \u201cRiver\u201d in its name .\nA strong base model is only the starting point. On the River API , engineering teams can specialize open-weight models on their own codebases, schemas, tools, and domain rewards directly from Python using SFT , asynchronous RL ( AsyncTrainer ) , on-policy distillation , and custom loss functions :\nimport os\nimport river_client as river\nfrom river_client import rl\nfrom river_client.renderers import get_renderer\nBASE_MODEL = \"riverai-org/river-1-base\"\nrenderer = get_renderer (BASE_MODEL)\nclient = river. Client (api_key=os.environ[ \"RIVER_API_KEY\" ])\nwith client. session (experiment= \"domain-specialist\" ) as session:\nmodel = session. create_model (\nbase_model=BASE_MODEL,\ntokenizer=renderer.tokenizer,\nlora=river. LoraConfig (rank= 32 , seed"
+          },
+          {
+            "kind": "idea",
+            "lead": false,
+            "text": "River claims it has the lowest code and scientific loss among open models.",
+            "quote": "River-1-Base reaches the lowest held-out code and scientific loss of any open model we tested",
+            "around": "active per token (50.4\u00d7 sparsity) , the highest sparsity of any public autoregressive foundation model.\nEven at 50\u00d7 sparsity, our Rust and CUDA pretraining stack sustained 57% MFU and 97.7% rolling 24-hour goodput across 2,304 NVIDIA GB300 GPUs , more than double the MFU of prior open MoE runs on Blackwell racks. Trained on 15.42 trillion tokens (half the compute of 33T-token DeepSeek-V4-Pro-Base and an estimated 7\u00d7\u201313\u00d7 less than Kimi K3.1 Pro), River-1-Base reaches the lowest held-out code and scientific loss of any open model we tested.\nExtreme cost efficiency. Combining 50\u00d7 sample efficiency with 57% MFU and high goodput makes frontier pretraining dramatically more affordable: the entire run consumed roughly 1.38M GB300 GPU-hours , or ~$7.5M all-in at an example $5.45/hr market rate ( ~$6M at steady-state speed). Cost efficiency is paramount for us because we want River AI to be a profitable company that can power the broad diffusion of user-owned AI models.\nA 4-person team a"
+          }
+        ],
+        "problems": [
+          "A number is not in the article: \"A four-person team trained it in about 60 days on 2,304 GB300 GPUs at 57% MFU, beating larger models that used many more compute cycles.\""
+        ],
+        "draft": {
+          "category": "Tech Shift",
+          "who_cares": "students and junior AI developers",
+          "verdict": "INTEGRATE",
+          "title": "River-1-Base: 2.66T-parameter open-weight model",
+          "source_url": "https://river.ai/river-1-base",
+          "description": "**River AI released the River-1-Base model, a 2.66 trillion-parameter open-weight foundation you can download from Hugging Face.** It activates 52.8 billion parameters per token thanks to 50\u00d7 sparsity. You can fine-tune or extend the model with the River API or River Console while keeping full ownership of the weights and data.",
+          "why_it_matters": "River claims it has the lowest code and scientific loss among open models."
+        }
+      },
+      {
+        "id": 8,
+        "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+        "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+        "source": "GitHub Blog",
+        "description": "The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge.\nThe post Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong appeared first on The GitHub Bl",
+        "kind": "news",
+        "status": "approved",
+        "drafts": 1,
+        "excerpt": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong\nThe co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge.\nPamela Fox ( @pamelafox )\nDecember 29, 2026 | 10 minutes\nShare:\nIn April 2026, Anthropic announced that its Mythos model had found a serious vulnerability in OpenBSD, the security-focused open source operating system. When Niels Provos heard about it, he did what any curious engineer would do: he downloaded the Git repo and started reading through old commit messages. There, from November 1998, was his own commit adding TCP selective and forward acknowledgements.\nA key vulnerability that they found with this great new Mythos model was something that I was responsible for. That is just crazy.\n\u2014 Niels Provos\nHe hadn\u2019t thought about that code in decades, and it\u2019s easy to assume that old code is safe. The bug sat undiscovered for 27 years, but that didn't make it harmless. \u201cIf anybody knows about it, they can bring any of these machines down with just a packet,\u201d he told me.\nNiels has spent his career in the arms race between the people breaking in and the people defending. He co-created bcrypt, helped build Google Safe Browsing, and later led security at Stripe. He also produces cybersecurity EDM and forges swords. I sat down with Niels in his home to talk about all of it.\nWatch my full interview with Niels Provos above. \ud83d\udc46\nWriting crypto code from across the border\nNiels didn\u2019t start out in computer science. \u201cI thought physics was cool,\u201d he said. Physics alone seemed a little boring, so he added mathematics, and he ended up volunteering as the sysadmin for the physics network. Computer science won out because of how quickly you could see results. \u201cVery low bar to entry, very, very quick and easy gratification,\u201d he said.\nHe chose the University of Michigan for his PhD for an unusual reason: it was close to Canada. At the time, the United States restricted the export of cryptography software, but code written in Canada could be shared with the whole world.\nWe literally drove over the border. We sneaked into the labs of the University of Windsor, disconnected their lab computers to hook in our laptops, and then ended up coding in Canada to get the crypto stuff done.\n\u2014 Niels Provos\nEventually the University of \nFor Niels, this connects to a deeper lesson about security: so much of the industry is built around detecting bad things, but \u201cyou can\u2019t detect perfectly.\u201d The most durable approach is to put invariants in place: build systems so that whole categories of attack aren\u2019t possible in the first place.\nSpreading security education through music\nAs a side project, Niels started making electronic music about cybersecurity, which he releases as Activ8te . It began when COVID hit during his time as head of security at Stripe. Suddenly he no longer had a two-hour daily commute, which gave him the time to",
+        "proven": true,
+        "note": "Insightful interview with bcrypt creator on security and AI.",
+        "sentences": [
+          {
+            "kind": "fact",
+            "lead": true,
+            "text": "Anthropic's Mythos AI model flagged a serious OpenBSD vulnerability that dates back to a 1998 commit by Niels Provos.",
+            "quote": "In April 2026, Anthropic announced that its Mythos model had found a serious vulnerability in OpenBSD, the security-focused open source operating system",
+            "around": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong\nThe co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge.\nPamela Fox ( @pamelafox )\nDecember 29, 2026 | 10 minutes\nShare:\nIn April 2026, Anthropic announced that its Mythos model had found a serious vulnerability in OpenBSD, the security-focused open source operating system. When Niels Provos heard about it, he did what any curious engineer would do: he downloaded the Git repo and started reading through old commit messages. There, from November 1998, was his own commit adding TCP selective and forward acknowledgements.\nA key vulnerability that they found with this great new Mythos model was something that I was responsible for. That is just crazy.\n\u2014 Niels Provos\nHe hadn\u2019t thought about that code in decades, and it"
+          },
+          {
+            "kind": "fact",
+            "lead": false,
+            "text": "The flaw lives in the TCP selective and forward acknowledgements code he added in November 1998, letting anyone who knows it crash a machine with a single packet.",
+            "quote": "There, from November 1998, was his own commit adding TCP selective and forward acknowledgements",
+            "around": "n, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge.\nPamela Fox ( @pamelafox )\nDecember 29, 2026 | 10 minutes\nShare:\nIn April 2026, Anthropic announced that its Mythos model had found a serious vulnerability in OpenBSD, the security-focused open source operating system. When Niels Provos heard about it, he did what any curious engineer would do: he downloaded the Git repo and started reading through old commit messages. There, from November 1998, was his own commit adding TCP selective and forward acknowledgements.\nA key vulnerability that they found with this great new Mythos model was something that I was responsible for. That is just crazy.\n\u2014 Niels Provos\nHe hadn\u2019t thought about that code in decades, and it\u2019s easy to assume that old code is safe. The bug sat undiscovered for 27 years, but that didn't make it harmless. \u201cIf anybody knows about it, they can bring any of these machines down with just a packet,\u201d he told me.\nNiels has spent his career in the"
+          },
+          {
+            "kind": "fact",
+            "lead": false,
+            "text": "Provos says the episode shows that old code isn't automatically safe and that you must always imagine how things could go wrong.",
+            "quote": "According to Niels, you need \u201cthe aptitude to imagine how can things go wrong",
+            "around": "bigger problem. Compromised web servers weren\u2019t just attacking other servers; they were infecting every visitor whose browser was vulnerable. That realization turned into the Google Safe Browsing project: a machine learning system that identifies malicious websites, double-checks them, and pushes warnings out to browsers. Today, Google says Safe Browsing helps protect more than five billion devices .\nSo what does it take to do this kind of work? According to Niels, you need \u201cthe aptitude to imagine how can things go wrong.\u201d\nHoneypots, from HoneyD to AI agents\nThat brings us to his work on honeypots, which are decoys, like fake servers, files, or websites, that exist only to attract attackers. A honeypot has no real users, so anyone poking at it is probably up to no good, and defenders can watch what they do. Niels\u2019s early foray into honeypots was HoneyD in the early 2000s. Instead of setting up a separate machine for every decoy, HoneyD let a single computer pret"
+          },
+          {
+            "kind": "idea",
+            "lead": false,
+            "text": "You can review legacy networking modules in your projects for similar unchecked packet handling to prevent hidden crash bugs.",
+            "quote": "If anybody knows about it, they can bring any of these machines down with just a packet,\u201d he told me",
+            "around": "ed reading through old commit messages. There, from November 1998, was his own commit adding TCP selective and forward acknowledgements.\nA key vulnerability that they found with this great new Mythos model was something that I was responsible for. That is just crazy.\n\u2014 Niels Provos\nHe hadn\u2019t thought about that code in decades, and it\u2019s easy to assume that old code is safe. The bug sat undiscovered for 27 years, but that didn't make it harmless. \u201cIf anybody knows about it, they can bring any of these machines down with just a packet,\u201d he told me.\nNiels has spent his career in the arms race between the people breaking in and the people defending. He co-created bcrypt, helped build Google Safe Browsing, and later led security at Stripe. He also produces cybersecurity EDM and forges swords. I sat down with Niels in his home to talk about all of it.\nWatch my full interview with Niels Provos above. \ud83d\udc46\nWriting crypto code from across the border\nNiels didn\u2019t start out in computer science. \u201cI th"
+          }
+        ],
+        "problems": [],
+        "draft": {
+          "category": "Watchlist",
+          "who_cares": "security students and early\u2011career developers",
+          "verdict": "READ",
+          "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+          "source_url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+          "description": "**Anthropic's Mythos AI model flagged a serious OpenBSD vulnerability that dates back to a 1998 commit by Niels Provos.** The flaw lives in the TCP selective and forward acknowledgements code he added in November 1998, letting anyone who knows it crash a machine with a single packet. Provos says the episode shows that old code isn't automatically safe and that you must always imagine how things could go wrong.",
+          "why_it_matters": "You can review legacy networking modules in your projects for similar unchecked packet handling to prevent hidden crash bugs."
+        }
+      },
+      {
+        "id": 9,
+        "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+        "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
+        "source": "GitHub Blog",
+        "description": "Revisit the stories GitHub Blog readers turned to for building with agents and automating the busywork.\nThe post Coding agents, automation, and Git under the hood: Top blog posts of 2026 appeared first on The GitHub Blog.",
+        "kind": "news",
+        "status": "accepted",
+        "drafts": 0,
+        "excerpt": "Coding agents, automation, and Git under the hood: Top blog posts of 2026 - The GitHub Blog Skip to content / Blog\nTry GitHub Copilot app See what's new\nOpen menu Close menu Categories\nAI & ML\nDeveloper skills\nEngineering\nEnterprise software\nNews & insights\nOpen Source\nSecurity\nChangelog\nDocs\nCustomer stories\nSee what's new Try GitHub Copilot app\nAI & ML Learn about artificial intelligence and machine learning across the GitHub ecosystem and the wider industry.\nGenerative AI Learn how to build with generative AI.\nGitHub Copilot Change how you work with GitHub Copilot.\nLLMs Everything developers need to know about LLMs.\nMachine learning Machine learning tips, tricks, and best practices.\nDeveloper skills Resources for developers to grow in their skills and careers.\nApplication development Insights and best practices for building apps.\nCareer growth Tips & tricks to grow as a professional developer.\nGitHub Improve how you use GitHub at work.\nGitHub Education Learn how to move into your first professional role.\nProgramming languages & frameworks Stay current on what\u2019s new (or new again).\nEngineering Get an inside look at how we\u2019re building the home for all developers.\nArchitecture & optimization Discover how we deliver a performant and highly available experience across the GitHub platform.\nEngineering principles Explore best practices for building software at scale with a majority remote team.\nInfrastructure Get a glimpse at the technology underlying the world\u2019s leading AI-powered developer platform.\nPlatform security Learn how we build security into everything we do across the developer lifecycle.\nUser experience Find out what goes into making GitHub the home for all developers.\nEnterprise software Explore how to write, build, and deploy enterprise software at scale.\nAutomation Automating your way to faster and more secure ships.\nCI/CD Guides on continuous integration and delivery.\nCollaboration Tips, tools, and tricks to improve developer collaboration.\nDevOps DevOps resources for enterprise engineering teams.\nDevSecOps How to integrate security into the SDLC.\nGovernance & compliance Ensuring your builds stay clean.\nSecure software development\nNews & insights Keep up with what\u2019s new and notable from inside GitHub.\nCompany news An inside look at news and product updates from GitHub.\nOctoverse Insights into the state of open source on GitHub.\nPolicy The latest \nCoding agents, automation, and Git under the hood: Top blog posts of 2026\nRevisit the stories GitHub Blog readers turned to for building with agents and automating the busywork.\nNatalie Guevara ( @naguevara )\nDecember 30, 2026 | 3 minutes\nShare:\nWhen you give several coding agents work in the same repository, you may hear yourself ask some familiar questions: How do I keep changes separate? Who checks the work? And what happens when everyone tries to push at once?\nAs the content manager of the GitHub Blog, I have a front-row seat to what's happening at GitHub and what you all are most interest",
+        "proven": true
+      }
+    ],
+    "log": [
+      {
+        "agent": "Checker",
+        "did": "accepted 'Security Resolutions for 2027: A 30-Day Plan for Developers'",
+        "why": "Offers detailed 30\u2011day security task list for developers."
+      },
+      {
+        "agent": "Checker",
+        "did": "accepted 'Chat titles and location data erroneously shared with fraud prevention provider'",
+        "why": "Details accidental sharing of chat titles and location data with Sift."
+      },
+      {
+        "agent": "Checker",
+        "did": "accepted 'Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks'",
+        "why": "Presents benchmarks where low\u2011cost models beat Claude Opus 5.5."
+      },
+      {
+        "agent": "Checker",
+        "did": "accepted 'A 403 From the YouTube API Is Not One Error'",
+        "why": "Clarifies various causes of YouTube API 403 responses."
+      },
+      {
+        "agent": "Checker",
+        "did": "accepted 'How to Write to a File in Go and When to Use Each Approach'",
+        "why": "Explains Go file\u2011writing methods and their performance trade\u2011offs."
+      },
+      {
+        "agent": "Checker",
+        "did": "accepted 'How to Integrate Local LLMs With Ollama and Python'",
+        "why": "Tutorial matches title, gives setup steps and code example"
+      },
+      {
+        "agent": "Checker",
+        "did": "accepted 'Kaban'",
+        "why": "Describes Kaban browser features and installation as advertised"
+      },
+      {
+        "agent": "Checker",
+        "did": "accepted 'River-1-Base: 2.66T-parameter open-weight model'",
+        "why": "Announces River-1-Base model with specs, consistent with headline"
+      },
+      {
+        "agent": "Checker",
+        "did": "accepted 'Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong'",
+        "why": "Interview content aligns with headline about Niels Provos"
+      },
+      {
+        "agent": "Checker",
+        "did": "accepted 'Coding agents, automation, and Git under the hood: Top blog posts of 2026'",
+        "why": "Intro matches headline about 2026 top GitHub blog posts"
+      },
+      {
+        "agent": "Boss",
+        "did": "picked 'River-1-Base: 2.66T-parameter open-weight model'",
+        "why": "Massive open-weight model release is a major industry milestone."
+      },
+      {
+        "agent": "Boss",
+        "did": "picked 'Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks'",
+        "why": "Practical technique to boost coding agent performance significantly."
+      },
+      {
+        "agent": "Boss",
+        "did": "picked 'Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong'",
+        "why": "Insightful interview with bcrypt creator on security and AI."
+      },
+      {
+        "agent": "Boss",
+        "did": "picked 'A 403 From the YouTube API Is Not One Error'",
+        "why": "Fixes a common, subtle API error handling mistake."
+      },
+      {
+        "agent": "Boss",
+        "did": "picked 'Security Resolutions for 2027: A 30-Day Plan for Developers'",
+        "why": ""
+      },
+      {
+        "agent": "Writer",
+        "did": "wrote 'Security Resolutions for 2027: A 30-Day Plan for Developers'",
+        "why": ""
+      },
+      {
+        "agent": "Checker",
+        "did": "corrected 'Start by turning on multi-factor authentication for email and source control, and add a passkey to those accounts.'",
+        "why": "Turn on MFA for email, source control, and other key accounts, then add a passkey."
+      },
+      {
+        "agent": "Checker",
+        "did": "corrected 'Checking and adding missing security headers like HSTS and CSP can quickly block common attacks.'",
+        "why": "Check and add missing security headers like HSTS and CSP to your site."
+      },
+      {
+        "agent": "Checker",
+        "did": "approved 'Security Resolutions for 2027: A 30-Day Plan for Developers'",
+        "why": "4 sentences, each with its quote"
+      },
+      {
+        "agent": "Writer",
+        "did": "wrote 'Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks'",
+        "why": ""
+      },
+      {
+        "agent": "Checker",
+        "did": "corrected 'You can add a Pi-Modulator-style JSON profile to any low-cost coding model to boost its success on real-world repositories without extra cos'",
+        "why": "Adding a JSON profile can boost coding pass rates on average."
+      },
+      {
+        "agent": "Checker",
+        "did": "approved 'Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks'",
+        "why": "4 sentences, each with its quote"
+      },
+      {
+        "agent": "Writer",
+        "did": "wrote 'A 403 From the YouTube API Is Not One Error'",
+        "why": ""
+      },
+      {
+        "agent": "Checker",
+        "did": "approved 'A 403 From the YouTube API Is Not One Error'",
+        "why": "4 sentences, each with its quote"
+      },
+      {
+        "agent": "Writer",
+        "did": "wrote 'River-1-Base: 2.66T-parameter open-weight model'",
+        "why": ""
+      },
+      {
+        "agent": "Checker",
+        "did": "corrected 'It only activates 52.8 billion parameters per token thanks to 50\u00d7 sparsity, which makes each token cheap to process.'",
+        "why": "It activates 52.8 billion parameters per token thanks to 50\u00d7 sparsity."
+      },
+      {
+        "agent": "Checker",
+        "did": "corrected 'Because it achieves the lowest code and scientific loss among open models, you can experiment with frontier-level performance without paying'",
+        "why": "River claims it has the lowest code and scientific loss among open models."
+      },
+      {
+        "agent": "Checker",
+        "did": "approved 'River-1-Base: 2.66T-parameter open-weight model'",
+        "why": "4 sentences, each with its quote"
+      },
+      {
+        "agent": "Writer",
+        "did": "wrote 'Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong'",
+        "why": ""
+      },
+      {
+        "agent": "Checker",
+        "did": "approved 'Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong'",
+        "why": "4 sentences, each with its quote"
+      }
+    ],
+    "second_batch": false
+  }
+}
